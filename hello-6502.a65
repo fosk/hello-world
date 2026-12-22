@@ -1,0 +1,18 @@
+; Commodore 64, sintassi xa65; usa la routine KERNAL CHROUT
+CHROUT = $FFD2
+
+        .word $C000
+        * = $C000
+
+        lda #14         ; set di caratteri maiuscole/minuscole
+        jsr CHROUT
+        ldx #0
+loop:   lda msg,x
+        beq done
+        jsr CHROUT
+        inx
+        bne loop
+done:   rts
+
+; PETSCII: le lettere minuscole sono $41-$5A, le maiuscole $C1-$DA
+msg:    .byte $C8,$45,$4C,$4C,$4F,$20,$57,$4F,$52,$4C,$44,$21,13,0
