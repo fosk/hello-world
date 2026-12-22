@@ -1,4 +1,4 @@
--module(hello).
+-module('hello-erlang').
 -export([main/1]).
 
 main(_) ->

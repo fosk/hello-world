@@ -1,6 +1,6 @@
 {-# OPTIONS --guardedness #-}
 
-module hello where
+module hello-agda where
 
 open import Agda.Builtin.IO using (IO)
 open import Agda.Builtin.String using (String)

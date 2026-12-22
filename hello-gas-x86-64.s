@@ -1,5 +1,5 @@
 # Linux x86-64, GNU as
-# as -o hello.o hello-x86_64.s && ld -o hello hello.o && ./hello
+# as -o hello.o hello-gas-x86-64.s && ld -o hello hello.o && ./hello
         .globl  _start
 
         .text

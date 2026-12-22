@@ -1,5 +1,5 @@
 ; MS-DOS .COM, NASM
-; nasm -f bin -o hello.com hello-dos.asm
+; nasm -f bin -o hello.com hello-nasm-dos.asm
         org     100h
 
         mov     ah, 9

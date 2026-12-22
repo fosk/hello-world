@@ -1,4 +1,4 @@
 * text=auto eol=lf
 *.bat text eol=crlf
 *.cmd text eol=crlf
-hello.ws -text
+hello-whitespace.ws -text

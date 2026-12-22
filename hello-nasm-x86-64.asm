@@ -1,5 +1,5 @@
 ; Linux x86-64, NASM
-; nasm -f elf64 hello.asm && ld -o hello hello.o && ./hello
+; nasm -f elf64 -o hello.o hello-nasm-x86-64.asm && ld -o hello hello.o && ./hello
         global  _start
 
         section .text
