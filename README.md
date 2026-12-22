@@ -1,12 +1,14 @@
 # hello-world
 
-"Hello world!" in 346 versioni, ognuna con l'estensione tipica del linguaggio.
+"Hello world!" in 348 versioni, ognuna con l'estensione tipica del linguaggio.
 
 I file seguono lo schema `hello-<linguaggio>.<estensione>`, con il nome del linguaggio in minuscolo.
 
 Alcuni strumenti non accettano il trattino nel nome o pretendono un nome preciso: per esempio Nim, Gleam, Haxe, Coq, MATLAB, Clean, TLA+ e ActionScript. In quei casi il file va rinominato prima dell'uso.
 
 La colonna "Eseguito" indica i file di cui è stato verificato l'output. Gli altri non sono stati provati con un compilatore o interprete reale.
+
+Due casi particolari: il programma Piet è un'immagine PNG (codel di 10 pixel), mentre HQ9+ per definizione stampa "Hello, world!" con la virgola.
 
 ## Linguaggi
 
@@ -349,11 +351,13 @@ La colonna "Eseguito" indica i file di cui è stato verificato l'output. Gli alt
 | Emojicode | [hello-emojicode.emojic](hello-emojicode.emojic) |  |
 | FALSE | [hello-false.f](hello-false.f) |  |
 | GolfScript | [hello-golfscript.gs](hello-golfscript.gs) |  |
+| HQ9+ | [hello-hq9plus.hq9p](hello-hq9plus.hq9p) |  |
 | INTERCAL | [hello-intercal.i](hello-intercal.i) |  |
 | JSFuck | [hello-jsfuck.js](hello-jsfuck.js) | sì |
 | LOLCODE | [hello-lolcode.lol](hello-lolcode.lol) |  |
 | Malbolge | [hello-malbolge.mal](hello-malbolge.mal) | sì |
 | Ook! | [hello-ook.ook](hello-ook.ook) | sì |
+| Piet | [hello-piet.png](hello-piet.png) | sì |
 | Pyth | [hello-pyth.pyth](hello-pyth.pyth) |  |
 | Rockstar | [hello-rockstar.rock](hello-rockstar.rock) |  |
 | Shakespeare | [hello-shakespeare.spl](hello-shakespeare.spl) |  |
