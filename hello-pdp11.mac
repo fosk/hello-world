@@ -1,0 +1,7 @@
+        .TITLE  HELLO
+        .MCALL  .PRINT, .EXIT
+START:  .PRINT  #MSG
+        .EXIT
+MSG:    .ASCIZ  /Hello world!/
+        .EVEN
+        .END    START

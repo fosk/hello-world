@@ -1,0 +1,10 @@
+        text
+        move.l  #msg,-(sp)
+        move.w  #9,-(sp)        ; GEMDOS Cconws
+        trap    #1
+        addq.l  #6,sp
+        clr.w   -(sp)           ; GEMDOS Pterm0
+        trap    #1
+
+        data
+msg:    dc.b    "Hello world!",13,10,0

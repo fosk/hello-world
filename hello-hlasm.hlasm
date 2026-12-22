@@ -1,0 +1,16 @@
+HELLO    CSECT
+HELLO    AMODE 31
+         USING HELLO,15
+         STM   14,12,12(13)
+         LR    12,15
+         DROP  15
+         USING HELLO,12
+         ST    13,SAVE+4
+         LA    13,SAVE
+         WTO   'Hello world!'
+         L     13,SAVE+4
+         LM    14,12,12(13)
+         SR    15,15
+         BR    14
+SAVE     DS    18F
+         END   HELLO
