@@ -3,7 +3,7 @@ package {
 
     public class Hello extends Sprite {
         public function Hello() {
-            trace("Hello world!");
+            trace("Hello, world!");
         }
     }
 }

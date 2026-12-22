@@ -1,4 +1,4 @@
 let
-    Message = "Hello world!"
+    Message = "Hello, world!"
 in
     Message

@@ -4,5 +4,5 @@
 //SYSIN    DD DUMMY
 //SYSUT2   DD SYSOUT=*
 //SYSUT1   DD *
-Hello world!
+Hello, world!
 /*

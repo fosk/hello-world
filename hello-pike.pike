@@ -1,5 +1,5 @@
 int main()
 {
-    write("Hello world!\n");
+    write("Hello, world!\n");
     return 0;
 }

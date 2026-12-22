@@ -1,1 +1,1 @@
-Transcript showCr: 'Hello world!'.
+Transcript showCr: 'Hello, world!'.

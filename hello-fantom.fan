@@ -1,4 +1,4 @@
 class Hello
 {
-  static Void main() { echo("Hello world!") }
+  static Void main() { echo("Hello, world!") }
 }

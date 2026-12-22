@@ -5,5 +5,5 @@ RequestExecutionLevel user
 SilentInstall silent
 
 Section
-    MessageBox MB_OK "Hello world!"
+    MessageBox MB_OK "Hello, world!"
 SectionEnd

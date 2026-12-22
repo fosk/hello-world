@@ -1,2 +1,2 @@
-(display "Hello world!")
+(display "Hello, world!")
 (newline)

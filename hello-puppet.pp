@@ -1,1 +1,1 @@
-notify { 'Hello world!': }
+notify { 'Hello, world!': }

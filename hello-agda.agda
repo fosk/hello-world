@@ -11,4 +11,4 @@ postulate putStrLn : String → IO ⊤
 {-# COMPILE GHC putStrLn = T.putStrLn #-}
 
 main : IO ⊤
-main = putStrLn "Hello world!"
+main = putStrLn "Hello, world!"

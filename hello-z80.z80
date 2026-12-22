@@ -5,4 +5,4 @@
         call    5
         ret
 
-msg:    db      "Hello world!", 13, 10, "$"
+msg:    db      "Hello, world!", 13, 10, "$"

@@ -1,3 +1,3 @@
 label start:
-    "Hello world!"
+    "Hello, world!"
     return

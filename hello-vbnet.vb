@@ -1,5 +1,5 @@
 Module Hello
     Sub Main()
-        System.Console.WriteLine("Hello world!")
+        System.Console.WriteLine("Hello, world!")
     End Sub
 End Module

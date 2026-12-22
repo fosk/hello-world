@@ -4,5 +4,5 @@ import std::io;
 
 fn void main()
 {
-    io::printn("Hello world!");
+    io::printn("Hello, world!");
 }

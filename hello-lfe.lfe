@@ -2,4 +2,4 @@
   (export (main 0)))
 
 (defun main ()
-  (io:format "Hello world!~n"))
+  (io:format "Hello, world!~n"))

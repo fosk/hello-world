@@ -1,4 +1,4 @@
 class Hello
 
     def main
-        print 'Hello world!'
+        print 'Hello, world!'

@@ -1,1 +1,1 @@
-TextWindow.WriteLine("Hello world!")
+TextWindow.WriteLine("Hello, world!")

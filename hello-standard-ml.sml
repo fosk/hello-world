@@ -1,1 +1,1 @@
-val () = print "Hello world!\n"
+val () = print "Hello, world!\n"

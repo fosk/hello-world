@@ -1,2 +1,2 @@
 main : '{IO, Exception} ()
-main = do printLine "Hello world!"
+main = do printLine "Hello, world!"

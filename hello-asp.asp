@@ -1,1 +1,1 @@
-<% Response.Write "Hello world!" %>
+<% Response.Write "Hello, world!" %>

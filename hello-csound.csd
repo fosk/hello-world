@@ -1,7 +1,7 @@
 <CsoundSynthesizer>
 <CsInstruments>
 instr 1
-  prints "Hello world!\n"
+  prints "Hello, world!\n"
 endin
 </CsInstruments>
 <CsScore>

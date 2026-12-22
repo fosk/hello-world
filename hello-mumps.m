@@ -1,3 +1,3 @@
 HELLO ; stampa il saluto
- WRITE "Hello world!",!
+ WRITE "Hello, world!",!
  QUIT

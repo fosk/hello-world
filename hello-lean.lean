@@ -1,2 +1,2 @@
 def main : IO Unit :=
-  IO.println "Hello world!"
+  IO.println "Hello, world!"

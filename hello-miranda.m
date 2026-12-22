@@ -1,1 +1,1 @@
-main = [Stdout "Hello world!\n"]
+main = [Stdout "Hello, world!\n"]

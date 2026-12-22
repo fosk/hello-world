@@ -8,4 +8,4 @@
         mov     ax, 4C00h
         int     21h
 
-msg:    db      "Hello world!", 13, 10, "$"
+msg:    db      "Hello, world!", 13, 10, "$"

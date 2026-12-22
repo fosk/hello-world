@@ -2,7 +2,7 @@
 
 __global__ void hello()
 {
-    printf("Hello world!\n");
+    printf("Hello, world!\n");
 }
 
 int main()

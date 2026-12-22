@@ -3,5 +3,5 @@ program Hello;
 {$APPTYPE CONSOLE}
 
 begin
-  Writeln('Hello world!');
+  Writeln('Hello, world!');
 end.

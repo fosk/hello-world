@@ -1,1 +1,1 @@
-#debug "Hello world!\n"
+#debug "Hello, world!\n"

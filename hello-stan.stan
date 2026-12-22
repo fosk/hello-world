@@ -1,3 +1,3 @@
 transformed data {
-  print("Hello world!");
+  print("Hello, world!");
 }

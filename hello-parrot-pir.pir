@@ -1,3 +1,3 @@
 .sub 'main' :main
-    say 'Hello world!'
+    say 'Hello, world!'
 .end

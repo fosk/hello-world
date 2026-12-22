@@ -1,3 +1,3 @@
 shared void run() {
-    print("Hello world!");
+    print("Hello, world!");
 }

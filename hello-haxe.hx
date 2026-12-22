@@ -1,5 +1,5 @@
 class Hello {
     static function main() {
-        Sys.println("Hello world!");
+        Sys.println("Hello, world!");
     }
 }

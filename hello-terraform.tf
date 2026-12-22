@@ -1,3 +1,3 @@
 output "hello" {
-  value = "Hello world!"
+  value = "Hello, world!"
 }

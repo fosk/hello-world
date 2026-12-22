@@ -1,1 +1,1 @@
-hint "Hello world!";
+hint "Hello, world!";

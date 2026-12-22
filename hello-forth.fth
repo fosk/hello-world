@@ -1,2 +1,2 @@
-.( Hello world!) cr
+.( Hello, world!) cr
 bye

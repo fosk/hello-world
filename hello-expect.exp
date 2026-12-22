@@ -1,2 +1,2 @@
 #!/usr/bin/env expect
-puts "Hello world!"
+puts "Hello, world!"

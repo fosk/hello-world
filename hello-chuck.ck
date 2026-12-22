@@ -1,1 +1,1 @@
-<<< "Hello world!", "" >>>;
+chout <= "Hello, world!" <= IO.newline();

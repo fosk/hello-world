@@ -1,2 +1,2 @@
-echo("Hello world!");
-text("Hello world!");
+echo("Hello, world!");
+text("Hello, world!");

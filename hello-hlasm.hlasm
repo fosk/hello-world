@@ -7,7 +7,7 @@ HELLO    AMODE 31
          USING HELLO,12
          ST    13,SAVE+4
          LA    13,SAVE
-         WTO   'Hello world!'
+         WTO   'Hello, world!'
          L     13,SAVE+4
          LM    14,12,12(13)
          SR    15,15

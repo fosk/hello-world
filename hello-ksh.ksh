@@ -1,2 +1,2 @@
 #!/usr/bin/env ksh
-print -r -- 'Hello world!'
+print -r -- 'Hello, world!'

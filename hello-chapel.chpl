@@ -1,3 +1,3 @@
 module Hello {
-  writeln("Hello world!");
+  writeln("Hello, world!");
 }

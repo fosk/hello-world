@@ -1,4 +1,4 @@
-@msg = private constant [13 x i8] c"Hello world!\00"
+@msg = private constant [14 x i8] c"Hello, world!\00"
 
 declare i32 @puts(ptr)
 

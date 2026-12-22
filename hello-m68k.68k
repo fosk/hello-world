@@ -7,4 +7,4 @@
         trap    #1
 
         data
-msg:    dc.b    "Hello world!",13,10,0
+msg:    dc.b    "Hello, world!",13,10,0

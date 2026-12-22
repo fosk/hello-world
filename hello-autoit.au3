@@ -1,1 +1,1 @@
-ConsoleWrite("Hello world!" & @CRLF)
+ConsoleWrite("Hello, world!" & @CRLF)

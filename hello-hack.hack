@@ -1,4 +1,4 @@
 <<__EntryPoint>>
 function main(): void {
-  echo "Hello world!\n";
+  echo "Hello, world!\n";
 }

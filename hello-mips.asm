@@ -1,5 +1,5 @@
         .data
-msg:    .asciiz "Hello world!\n"
+msg:    .asciiz "Hello, world!\n"
 
         .text
         .globl  main

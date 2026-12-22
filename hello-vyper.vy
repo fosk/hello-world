@@ -2,5 +2,5 @@
 
 @external
 @pure
-def hello() -> String[12]:
-    return "Hello world!"
+def hello() -> String[13]:
+    return "Hello, world!"

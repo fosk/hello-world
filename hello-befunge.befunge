@@ -1,1 +1,4 @@
-"!dlrow olleH">:#,_@
+ >               v
+ v"Hello, world!"<
+ >:v
+ ^,_@

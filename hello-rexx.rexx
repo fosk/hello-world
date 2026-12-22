@@ -1,2 +1,2 @@
 /* REXX */
-say 'Hello world!'
+say 'Hello, world!'

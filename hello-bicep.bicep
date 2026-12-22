@@ -1,1 +1,1 @@
-output hello string = 'Hello world!'
+output hello string = 'Hello, world!'

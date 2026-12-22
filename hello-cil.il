@@ -5,7 +5,7 @@
 {
     .entrypoint
     .maxstack 1
-    ldstr "Hello world!"
+    ldstr "Hello, world!"
     call void [mscorlib]System.Console::WriteLine(string)
     ret
 }

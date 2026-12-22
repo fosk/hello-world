@@ -1,1 +1,1 @@
-plz console.loge with 'Hello world!'
+plz console.loge with 'Hello, world!'

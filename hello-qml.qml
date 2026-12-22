@@ -1,5 +1,5 @@
 import QtQuick
 
 Text {
-    text: "Hello world!"
+    text: "Hello, world!"
 }

@@ -1,3 +1,3 @@
       PROGRAM HELLO
-      WRITE(*,'(A)') 'Hello world!'
+      WRITE(*,'(A)') 'Hello, world!'
       END

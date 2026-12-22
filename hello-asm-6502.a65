@@ -14,5 +14,5 @@ loop:   lda msg,x
         bne loop
 done:   rts
 
-; PETSCII: le lettere minuscole sono $41-$5A, le maiuscole $C1-$DA
-msg:    .byte $C8,$45,$4C,$4C,$4F,$20,$57,$4F,$52,$4C,$44,$21,13,0
+; In PETSCII le lettere minuscole sono $41-$5A, le maiuscole $C1-$DA
+msg:    .byte $C8,$45,$4C,$4C,$4F,$2C,$20,$57,$4F,$52,$4C,$44,$21,13,0

@@ -1,1 +1,1 @@
-mprintf("Hello world!\n");
+mprintf("Hello, world!\n");

@@ -5,7 +5,7 @@
     .limit stack 2
     .limit locals 1
     getstatic java/lang/System/out Ljava/io/PrintStream;
-    ldc "Hello world!"
+    ldc "Hello, world!"
     invokevirtual java/io/PrintStream/println(Ljava/lang/String;)V
     return
 .end method

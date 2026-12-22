@@ -5,7 +5,7 @@
 _start:
         li      a0, 1
         la      a1, msg
-        li      a2, 13
+        li      a2, 14
         li      a7, 64          # sys_write
         ecall
         li      a0, 0
@@ -13,4 +13,4 @@ _start:
         ecall
 
         .section .rodata
-msg:    .ascii  "Hello world!\n"
+msg:    .ascii  "Hello, world!\n"

@@ -1,1 +1,1 @@
-`0:"Hello world!\n"
+`0:"Hello, world!\n"

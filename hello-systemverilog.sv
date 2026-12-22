@@ -1,6 +1,6 @@
 module hello;
   initial begin
-    $display("Hello world!");
+    $display("Hello, world!");
     $finish;
   end
 endmodule

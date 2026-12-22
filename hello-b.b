@@ -1,3 +1,3 @@
 main() {
-    putstr("Hello world!*n");
+    putstr("Hello, world!*n");
 }

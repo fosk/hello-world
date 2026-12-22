@@ -1,3 +1,3 @@
 OpenConsole()
-PrintN("Hello world!")
+PrintN("Hello, world!")
 CloseConsole()

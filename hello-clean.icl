@@ -1,3 +1,3 @@
 module hello
 
-Start = "Hello world!"
+Start = "Hello, world!"

@@ -1,3 +1,3 @@
 solve satisfy;
 
-output ["Hello world!\n"];
+output ["Hello, world!\n"];

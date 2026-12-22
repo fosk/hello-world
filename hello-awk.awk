@@ -1,1 +1,1 @@
-BEGIN { print "Hello world!" }
+BEGIN { print "Hello, world!" }

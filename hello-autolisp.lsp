@@ -1,2 +1,2 @@
-(princ "Hello world!\n")
+(princ "Hello, world!\n")
 (princ)

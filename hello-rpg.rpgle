@@ -1,4 +1,4 @@
 **free
-dsply 'Hello world!';
+dsply 'Hello, world!';
 *inlr = *on;
 return;

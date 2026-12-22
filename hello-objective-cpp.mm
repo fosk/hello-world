@@ -4,6 +4,6 @@
 int main()
 {
     @autoreleasepool {
-        std::cout << [@"Hello world!" UTF8String] << std::endl;
+        std::cout << [@"Hello, world!" UTF8String] << std::endl;
     }
 }

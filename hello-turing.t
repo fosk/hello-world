@@ -1,1 +1,1 @@
-put "Hello world!"
+put "Hello, world!"

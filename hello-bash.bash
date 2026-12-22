@@ -1,2 +1,2 @@
 #!/usr/bin/env bash
-printf '%s\n' 'Hello world!'
+printf '%s\n' 'Hello, world!'

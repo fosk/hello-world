@@ -8,7 +8,7 @@ feature
 
     make
         do
-            print ("Hello world!%N")
+            print ("Hello, world!%N")
         end
 
 end

@@ -2,6 +2,6 @@ default
 {
     state_entry()
     {
-        llSay(0, "Hello world!");
+        llSay(0, "Hello, world!");
     }
 }

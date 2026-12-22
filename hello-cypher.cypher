@@ -1,1 +1,1 @@
-RETURN "Hello world!";
+RETURN "Hello, world!";

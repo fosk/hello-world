@@ -1,4 +1,4 @@
 Begin
-   OutText("Hello world!");
+   OutText("Hello, world!");
    OutImage;
 End;

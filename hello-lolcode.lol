@@ -1,3 +1,3 @@
-HAI 1.2
-VISIBLE "Hello world!"
+HAI 1.3
+VISIBLE "Hello, world!"
 KTHXBYE

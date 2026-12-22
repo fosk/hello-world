@@ -1,1 +1,1 @@
-Print("Hello world!\n");
+Print("Hello, world!\n");

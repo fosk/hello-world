@@ -14,5 +14,5 @@ _start:
         syscall
 
         .section .rodata
-msg:    .ascii  "Hello world!\n"
+msg:    .ascii  "Hello, world!\n"
         .set    len, . - msg

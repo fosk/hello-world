@@ -1,2 +1,2 @@
-(prinl "Hello world!")
+(prinl "Hello, world!")
 (bye)

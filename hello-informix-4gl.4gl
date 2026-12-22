@@ -1,3 +1,3 @@
 MAIN
-    DISPLAY "Hello world!"
+    DISPLAY "Hello, world!"
 END MAIN

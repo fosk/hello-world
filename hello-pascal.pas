@@ -1,4 +1,4 @@
 program Hello;
 begin
-  WriteLn('Hello world!');
+  WriteLn('Hello, world!');
 end.
