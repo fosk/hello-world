@@ -1,5 +1,5 @@
-; stampa "Hello, world!" in modo ascii
-; prima la cella 0 riceve 0 e la cella 1 riceve 1
+; prints "Hello, world!" in ascii mode
+; first, cell 0 receives 0 and cell 1 receives 1
 set0	>	0	set1
 set1	<	1	c0
 ; H
@@ -56,7 +56,7 @@ c44		.	c45
 c45	<	.	c46
 c46		.	c47
 c47		.	c48
-; spazio
+; space
 c48		.	c49
 c49	>	.	c50
 c50	<	.	c51

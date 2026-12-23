@@ -1,7 +1,7 @@
         org     100h
 
         ld      de, msg
-        ld      c, 9            ; BDOS: stampa stringa
+        ld      c, 9            ; BDOS: print string
         call    5
         ret
 

@@ -1,4 +1,4 @@
-Versione "literate": il codice e' solo quello preceduto da >.
+"Literate" version: only the lines that start with > are code.
 
 > main :: IO ()
 > main = putStrLn "Hello, world!"

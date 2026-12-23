@@ -1,3 +1,3 @@
-HELLO ; stampa il saluto
+HELLO ; print the greeting
  WRITE "Hello, world!",!
  QUIT

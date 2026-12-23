@@ -1,6 +1,6 @@
 const std = @import("std");
 
 pub fn main() void {
-    // std.debug.print scrive su stderr, ma e' stabile tra le versioni di Zig
+    // std.debug.print writes to stderr, but it is stable across Zig versions
     std.debug.print("Hello, world!\n", .{});
 }
