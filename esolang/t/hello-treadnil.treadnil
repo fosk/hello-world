@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<Timeplane dims="32,32" xmlns="https://esolangs.org/wiki/Treadnil">
+  <Instant coords="1,1" already="false">
+    <Instructions>
+      <Instruction ins="
+        Nums[Repeat[Out],33,100,108,114,111,119,
+        32,44,111,108,108,101,72,13]/Null" />
+      <Instruction ins="Extinction/Null" />
+    </Instructions>
+    <Stack />
+  </Instant>
+</Timeplane>
