@@ -1,8 +1,8 @@
 # hello-world
 
-"Hello, world!" in 1,804 versions, each with the typical file extension of its language.
+"Hello, world!" in 1,805 versions, each with the typical file extension of its language.
 
-Files are named `hello-<language>.<extension>`, with the language in lowercase. The 394 in the main folder cover the best-known languages. The other 1,410 come from the [Language list](https://esolangs.org/wiki/Language_list) of Esolang and are in `esolang/<initial>/`, because GitHub lists at most 1,000 files per folder.
+Files are named `hello-<language>.<extension>`, with the language in lowercase. The 395 in the main folder cover the best-known languages. The other 1,410 come from the [Language list](https://esolangs.org/wiki/Language_list) of Esolang and are in `esolang/<initial>/`, because GitHub lists at most 1,000 files per folder.
 
 Some tools don't accept a hyphen in the file name or want a specific name: for example Nim, Gleam, Haxe, Coq, MATLAB, Clean, TLA+ and ActionScript. In those cases, rename the file before using it.
 
@@ -1346,6 +1346,7 @@ Special cases: the Piet (10-pixel codels) and Brainloller (1-pixel codels) progr
 | Random-ass Turing Complete Language | [hello-random-ass-turing-complete-language.ratcl](esolang/r/hello-random-ass-turing-complete-language.ratcl) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Random-ass_Turing_Complete_Language) · copied |
 | RASEL | [hello-rasel.rasel](esolang/r/hello-rasel.rasel) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/RASEL) · copied |
 | Rasen | [hello-rasen.rasen](esolang/r/hello-rasen.rasen) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Rasen) · adapted |
+| Rattle | [hello-rattle.rt](hello-rattle.rt) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Rattle_%28programming_language%29) | |
 | Razor | [hello-razor.cshtml](hello-razor.cshtml) | No | Yes | No | [it](https://it.wikipedia.org/wiki/ASP.NET_Razor) | [en](https://en.wikipedia.org/wiki/ASP.NET_Razor) | |
 | rc (Plan 9) | [hello-rc.rc](hello-rc.rc) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Rc_%28Unix_shell%29) | |
 | Re&#58;direction | [hello-redirection.redirection](esolang/r/hello-redirection.redirection) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Re:direction) · copied |
