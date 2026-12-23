@@ -1,0 +1,522 @@
+'use strict';
+// Interpreters for the programs in esolang/c. The README links the page with the rules of each language.
+const {
+  mustMatch, sequence, literals, decimals, hexadecimals, fromBits, brainfuck, dialect, accumulator,
+} = require('../lib/helpers.js');
+
+module.exports = {
+  // C@++
+  'hello-c-at-plusplus.catpp': sequence(/(.)\./, m => m[1]),
+
+  // C-Shop
+  'hello-c-shop.cshop': source => {
+    const t = {};
+    let out = '', B, s1;
+    for (const l of source.split('\n')) {
+      let m;
+      if (m = l.match(/^The big C costs \$(\d+)$/)) B = +m[1];
+      else if (m = l.match(/^The small c costs \$(\d+)$/)) s1 = +m[1];
+      else if (m = l.match(/^Person (\d+) buys (\d+) big C's and (\d+) small c's$/))
+        t[m[1]] = (t[m[1]] || 0) + m[2] * B + m[3] * s1;
+      else if (m = l.match(/^Person (\d+) will pay for his order$/)) out += String.fromCodePoint(t[m[1]]);
+      else if (l !== 'Welcome to C-Shop') throw Error('unknown command ' + l);
+    }
+    return out;
+  },
+
+  // Caca
+  'hello-caca.caca': source => {
+    const L = source.trim().split('\n').map(x => x.trim());
+    let v = 0, out = '';
+    const ex = x => {
+      if (x === 'icaca') out += String.fromCharCode(v);
+      else if (x === 'icacac') v++;
+      else if (x === 'icac') v--;
+      else if (x === 'icacan') v *= v;
+      else throw Error('unexpected ' + x);
+    };
+    for (let i = 0; i < L.length; i++) {
+      const m = L[i].match(/^cacaca(\d+)$/);
+      if (m) {
+        i++;
+        for (let j = 0; j < +m[1]; j++) ex(L[i]);
+      } else ex(L[i]);
+    }
+    return out;
+  },
+
+  // 菜就多练
+  'hello-cai-jiu-duolian.caijiuduolian': accumulator({ increment: '菜', decrement: '就', square: '多', print: '练' }),
+
+  // Calculator
+  'hello-calculator.calculator': source => {
+    const M = {};
+    let out = '';
+    for (const t of source.replace(/\s+/g, '').split(';').filter(x => x)) {
+      let m;
+      if (m = t.match(/^(.+)\.(\d+)\.v$/)) M[m[1]] = +m[2];
+      else if (m = t.match(/^(.+)\.@$/)) {
+        if (!(m[1] in M)) throw Error('unexpected ' + m[1]);
+        out += String.fromCharCode(M[m[1]]);
+      } else if (t !== '.!') throw Error('unexpected ' + t);
+    }
+    return out;
+  },
+
+  // Calcutape
+  'hello-calcutape.calcutape': source => {
+    const stack = [];
+    let out = '';
+    for (const x of source.replace(/\([^)]*\)/g, '')) {
+      if (/\d/.test(x)) stack.push(+x);
+      else if (x === '+') stack.push(stack.pop() + stack.pop());
+      else if (x === '*') stack.push(stack.pop() * stack.pop());
+      else if (x === '_') stack.push(stack.at(-1));
+      else if (x === '@') out += String.fromCharCode(stack.pop());
+      else throw Error('unknown command ' + x);
+    }
+    if (stack.length) throw Error('values left on the stack');
+    return out;
+  },
+
+  // CalScript
+  'hello-calscript.calscript': source => {
+    const w = source.trim().split(/\s+/);
+    const s = [], t = {};
+    let p = 0, out = '';
+    for (let i = 0; i < w.length;) {
+      const a = w.slice(i, i + 2).join(' ');
+      const n = /^(HAA (HEE|HOO)|HEE HOO)$/.test(a) ? 4 : 3;
+      const k = w.slice(i, i + n).map(x => x[1] + x[2]).join(' ');
+      i += n;
+      const g = t[p] || 0;
+      if (k === 'EE EE AA') t[p] = g + 1;
+      else if (k === 'EE EE EE') t[p] = g - 1;
+      else if (k === 'EE AA AA') p++;
+      else if (k === 'EE AA EE') p--;
+      else if (k === 'OO EE AA') {
+        s.push(g);
+        t[p] = 0;
+      } else if (k === 'OO EE EE') s.push(g);
+      else if (k === 'AA OO EE AA') {
+        if (!s.length) throw Error('empty stack');
+        out += String.fromCharCode(s.pop());
+      } else if (k === 'EE OO EE AA') out += String.fromCharCode(g);
+      else throw Error('unknown command ' + k);
+    }
+    return out;
+  },
+
+  // Can
+  'hello-can.can': hexadecimals(/=> c 0x([0-9a-f]{2})\s*/),
+
+  // 操脑
+  'hello-caonao.caonao': dialect({ '《': '>', '》': '<', 一: '+', 十: '-', '，': '.', '）': '[', '（': ']' }),
+
+  // Caps
+  'hello-caps.cps': source => {
+    const entries = [], loaded = [];
+    let out = '';
+    for (const statement of source.split('STOP').map(x => x.trim()).filter(Boolean)) {
+      let m;
+      if (m = statement.match(/^ENTRY (\S+)$/)) entries.push(({ '%s': ' ', '%n': '\n' })[m[1]] ?? m[1]);
+      else if (m = statement.match(/^LOAD &(\d+)$/)) loaded.push(entries[m[1]]);
+      else if (m = statement.match(/^IO_PUSH &(\d+) &0$/))
+        out += mustMatch(loaded[m[1] - 1] ?? '', /^[^]$/)[0];
+      else if (!/^(NOTE .*|BUILD (BLOCK \d+|IO)|CONNECT &0 \/dev\/stdout|UNLOAD \+A)$/.test(statement))
+        throw Error('unknown statement ' + statement);
+    }
+    return out;
+  },
+
+  // CAPscript
+  'hello-capscript.capscript': source => {
+    let a = 0, out = '';
+    for (const x of source.match(/INC|DEC|DBL|HAL|PRC/g)) {
+      if (x === 'INC') a++;
+      else if (x === 'DEC') a--;
+      else if (x === 'DBL') a *= 2;
+      else if (x === 'HAL') a = Math.floor(a / 2);
+      else out += String.fromCodePoint(a);
+    }
+    return out;
+  },
+
+  // CAR#
+  'hello-car-sharp.car#': source => {
+    const T = {};
+    let y = 0, out = '';
+    for (const x of source) {
+      if (x === '+') T[y] = (T[y] || 0) + 1;
+      else if (x === '>') out += String.fromCharCode(T[y] || 0);
+      else if (x === '^') y++;
+      else if (/\S/.test(x)) throw Error('unknown command ' + x);
+    }
+    return out;
+  },
+
+  // cbrain
+  'hello-cbrain.cb': source => {
+    let v = 0, out = '', dig = false;
+    for (const x of source) {
+      if (/\d/.test(x)) {
+        v = dig ? v * 10 + +x : +x;
+        dig = true;
+      } else if (/\s/.test(x)) continue;
+      else if (x === '.') {
+        out += String.fromCharCode(v);
+        dig = false;
+      } else throw Error('unexpected ' + x);
+    }
+    return out;
+  },
+
+  // Cells
+  'hello-cells.cells': source => {
+    let m, out = '', mode = '';
+    const s = source.replace(/\s/g, '');
+    const re = /\((?:(alpha|ascii|num)|(\d+),=_)\)/y;
+    let i = 0;
+    while (i < s.length) {
+      re.lastIndex = i;
+      m = re.exec(s);
+      if (!m) throw Error('unexpected syntax at ' + i);
+      i = re.lastIndex;
+      if (m[1]) mode = m[1];
+      else
+        out +=
+          mode === 'ascii' ? String.fromCharCode(+m[2])
+            : mode === 'alpha' ? String.fromCharCode(96 + +m[2])
+            : m[2];
+    }
+    return out;
+  },
+
+  // Celum
+  'hello-celum.celum': source => {
+    let b = '';
+    const L = source.split('\n').filter(x => x.trim());
+    let bit = '0';
+    L.forEach((l, i) => {
+      const m = l.trim().match(/^([01])::(o+)(\}?)$/);
+      if (!m || m[1] !== bit || (!m[3] && i < L.length - 1)) throw Error('unknown command ' + l);
+      b += bit.repeat(m[2].length);
+      bit = bit === '0' ? '1' : '0';
+    });
+    return fromBits(b, 8, true);
+  },
+
+  // Channeler
+  'hello-channeler.channeler': source => {
+    const L = source.split('\n').map(l => l.replace(/ {2,}#.*$/, ''));
+    if (L.shift().trim() !== 'cc.') throw Error('unexpected register');
+    return L.map(l => sequence(/c1(.)T ?|c1 T ?/, m => m[1] || ' ')(l)).join('');
+  },
+
+  // Cheat
+  'hello-cheat.cheat': source => brainfuck(source),
+
+  // Chefs Kiss
+  'hello-chefs-kiss.chefskiss': accumulator({ increment: '👍', decrement: '👎', print: '👌' }),
+
+  // 彳亍
+  'hello-chichu.chichu': accumulator({ increment: '俄', decrement: '吃', square: '辉', print: '猫', skip: '河' }),
+
+  // Chicken you too beautiful
+  'hello-chicken-you-too-beautiful.cytb': dialect(
+    { beautiful: '>', too: '<', chicken: '+', you: '-', dance: '.', rap: '[', basketball: ']' },
+    'word'
+  ),
+
+  // ChuckScript
+  'hello-chuckscript.cnpl': source => {
+    const m = source.trim().match(/^\[0\]\{(\d+)\}$/);
+    if (!m) throw Error('unexpected program');
+    const b = BigInt(m[1]).toString(2);
+    if (b[0] !== '1' || (b.length - 1) % 8) throw Error('incomplete character');
+    const t = fromBits(b.slice(1), 8);
+    const q = t.match(/^console\.log\("([^"\\]*)"\);\n$/);
+    if (!q) throw Error('unexpected JavaScript ' + JSON.stringify(t));
+    return q[1] + '\n';
+  },
+
+  // ㎠
+  'hello-cm2.cm2': dialect({ '㎠': '>', '㎟': '<', '㏥': '+', '㏦': '-', '㎭': '.', ඞ: ',' }),
+
+  // Coin
+  'hello-coin.coin': source => {
+    const L = source.split('\n').filter(x => x.trim());
+    if (L[0] !== '_=-~(C%C)') throw Error('expected one value');
+    const v = { _: 1 };
+    let out = '';
+    for (const l of L.slice(1)) {
+      let m;
+      if (m = l.match(/^(_\d+)=(_(?:\+_)*)$/)) v[m[1]] = m[2].split('+').length;
+      else if (m = l.match(/^(_\d+)>>$/)) {
+        if (!(m[1] in v)) throw Error('unexpected ' + m[1]);
+        out += String.fromCharCode(v[m[1]]);
+      } else throw Error('unexpected ' + l.slice(0, 30));
+    }
+    return out;
+  },
+
+  // Column
+  'hello-column.column': source => {
+    const line = source.split('\n').map(x => mustMatch(x, /^.?$/)[0] || ' ').join('');
+    return mustMatch(line, /^print "([^"\\]*)"$/)[1];
+  },
+
+  // ,
+  'hello-comma.comma': source => {
+    // the length of each line is the code of a character of the Python program to run
+    const python = source.split('\n')
+      .map(line => String.fromCharCode(mustMatch(line, /^,*$/)[0].length))
+      .join('');
+    return mustMatch(python, /^print\("([^"\\]*)"\)$/)[1];
+  },
+
+  // Comp
+  'hello-comp.comp': decimals(/\\(\d+) # ?/),
+
+  // Complack
+  'hello-complack.complack': source => {
+    const m = mustMatch(source, /^use hello\n((?:  push \d+\n)+)prints c$/);
+    const L = m[1].trim().split('\n').map(x => +x.trim().slice(5));
+    if (L.pop() !== 0) throw Error('unexpected zero');
+    return L.map(x => String.fromCharCode(x)).join('');
+  },
+
+  // ContinuousEquation
+  'hello-continuousequation.continuousequation': source =>
+    literals(/'(.)/)(mustMatch(source, /^0 0 o((?:'.)+)$/)[1]),
+
+  // Cratefuck
+  'hello-cratefuck.cratefuck': source => {
+    const m = [256];
+    let p = 0, h = false, out = '', steps = 0;
+    const J = {}, st = [];
+    [...source].forEach((x, i) => {
+      if (x === '[') st.push(i);
+      if (x === ']') {
+        const a = st.pop();
+        if (a === undefined) throw Error('unmatched ]');
+        J[a] = i;
+        J[i] = a;
+      }
+    });
+    if (st.length) throw Error('unmatched [');
+    for (let i = 0; i < source.length; i++) {
+      if (++steps > 5e6) throw Error('step limit');
+      const x = source[i];
+      if (x === '<') {
+        if (p) p--;
+      } else if (x === '>') p++;
+      else if (x === '*') {
+        if (h) {
+          m[p] = (m[p] || 0) + 1;
+          h = false;
+        } else if (m[p]) {
+          m[p]--;
+          h = true;
+        }
+      } else if (x === '.') out += String.fromCharCode(m[p] || 0);
+      else if (x === '[') {
+        if (!h) i = J[i];
+      } else if (x === ']') i = J[i] - 1;
+    }
+    return out;
+  },
+
+  // Crawssembly
+  'hello-crawssembly.craw': source => {
+    const M = {};
+    let out = '';
+    for (const l of source.split('\n')) {
+      let m;
+      if (m = l.match(/^sav (\d+) (r\d+)$/)) M[m[2]] = +m[1];
+      else if (m = l.match(/^io text char (r\d+)$/)) out += String.fromCharCode(M[m[1]]);
+      else if (l === 'stp') return out;
+      else throw Error('unexpected ' + l);
+    }
+    throw Error('unexpected end');
+  },
+
+  // Crupe
+  'hello-crupe.crupe': source => {
+    const m = mustMatch(source, /^([\d ]+)\n\((\d+),(\d+)\)R±$/);
+    return m[1].split(' ').slice(+m[2], +m[3] + 1).map(x => String.fromCharCode(+x)).join('');
+  },
+
+  // CTFuck
+  'hello-ctfuck.ctfuck': source => {
+    const q = [];
+    let b = '';
+    for (const x of source) {
+      if (x === '$') {
+        if (!q.length) return fromBits(b, 8, 1);
+        q.shift();
+      } else if (x === '0' || x === '1') q.push(+x);
+      else if (x === '.') {
+        if (!q.length) throw Error('unexpected tail');
+        b += q[0];
+      } else if ('[],:|'.includes(x)) throw Error('unsupported command');
+    }
+    if (b.length % 8) throw Error('unexpected number of bits: ' + b.length);
+    return fromBits(b, 8, 1);
+  },
+
+  // Cubix
+  'hello-cubix.cubix': source => {
+    const t = [...source.replace(/\s/g, '')];
+    let n = 1;
+    while (6 * n * n < t.length) n++;
+    while (t.length < 6 * n * n) t.push('.');
+    const F = {
+      U: [[0, 1, 0], [1, 0, 0], [0, 0, 1]], L: [[-1, 0, 0], [0, 0, 1], [0, -1, 0]],
+      F: [[0, 0, 1], [1, 0, 0], [0, -1, 0]], R: [[1, 0, 0], [0, 0, -1], [0, -1, 0]],
+      B: [[0, 0, -1], [-1, 0, 0], [0, -1, 0]], D: [[0, -1, 0], [1, 0, 0], [0, 0, -1]]
+    };
+    const cell = {};
+    const pos = (f, r, q) => {
+      const [N, A, D] = F[f];
+      return [0, 1, 2].map(i =>
+        N[i] ? N[i] > 0 ? n : -1 : A[i] ? A[i] > 0 ? q : n - 1 - q : D[i] > 0 ? r : n - 1 - r);
+    };
+    let i = 0;
+    const put = (f, r, q) => {
+      cell[pos(f, r, q)] = t[i++];
+    };
+    for (let r = 0; r < n; r++) for (let q = 0; q < n; q++) put('U', r, q);
+    for (let r = 0; r < n; r++) for (const f of 'LFRB') for (let q = 0; q < n; q++) put(f, r, q);
+    for (let r = 0; r < n; r++) for (let q = 0; q < n; q++) put('D', r, q);
+    let N = F.L[0], p = pos('L', 0, 0), d = F.L[1];
+    const A = n0 => Object.values(F).find(f => String(f[0]) === String(n0));
+    const neg = v => v.map(x => -x || 0);
+    const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+    const step = () => {
+      const q = p.map((x, j) => x + d[j]);
+      const ax = d.findIndex(x => x);
+      if (q[ax] < 0 || q[ax] >= n) {
+        const oN = N;
+        N = d.slice();
+        d = neg(oN);
+        p = q.map((x, j) => oN[j] ? x + d[j] : x);
+      } else p = q;
+    };
+    // right and left as seen from outside
+    const right = () => {
+      d = neg(cross(N, d));
+    };
+    const left = () => {
+      d = cross(N, d);
+    };
+    const g = v => {
+      const f = A(N);
+      const [, a, b] = f;
+      return v === '>' ? a.slice() : v === '<' ? neg(a) : v === 'v' ? b.slice() : neg(b);
+    };
+    const s = [];
+    let out = '', str = false, steps = 0;
+    while (true) {
+      if (++steps > 5000) throw Error('endless loop after ' + JSON.stringify(out));
+      const x = cell[p];
+      if (x === undefined) throw Error('unexpected value in cell ' + p);
+      if (str) {
+        if (x === '"') str = false;
+        else s.push(x.charCodeAt(0));
+        step();
+        continue;
+      }
+      if (x === '"') str = true;
+      else if (x === '.');
+      else if ('<>^v'.includes(x)) d = g(x);
+      else if (x === '/' || x === '\\') {
+        const [, a, b] = A(N);
+        const h = d.reduce((z, v, j) => z + v * a[j], 0), w = d.reduce((z, v, j) => z + v * b[j], 0);
+        const [h2, w2] = x === '/' ? [-w, -h] : [w, h];
+        d = [0, 1, 2].map(j => h2 * a[j] + w2 * b[j] || 0);
+      } else if (x === 'o') {
+        if (!s.length) throw Error('empty stack');
+        out += String.fromCharCode(s[s.length - 1]);
+      } else if (x === ';') s.pop();
+      else if (x === 'S') s.push(32);
+      else if (x === "'") {
+        step();
+        s.push(cell[p].charCodeAt(0));
+      } else if (x === 'u') {
+        right();
+        step();
+        right();
+      } else if (x === 'U') {
+        left();
+        step();
+        left();
+      } else if (x === '?') {
+        const z = s.length ? s[s.length - 1] : 0;
+        if (z > 0) right();
+        else if (z < 0) left();
+      } else if (x === '@') return out;
+      else throw Error('unknown command ' + x);
+      step();
+    }
+  },
+
+  // Curlyfrick
+  'hello-curlyfrick.curlyfrick': source => {
+    let out = '';
+    for (const l of source.replace(/^\n+|\n+$/g, '').split('\n')) {
+      const [op, ...r] = l.split('\t');
+      const d = r.join('').trim();
+      if (op !== '{}{}.{}') throw Error('unknown instruction ' + op);
+      const e = d.replace(/\{\}/g, '1').replace(/\s/g, '');
+      if (!/^[1()+\-*\/^]+$/.test(e)) throw Error('unexpected expression ' + e);
+      let i = 0;
+      const at = () => {
+        if (e[i] === '(') {
+          i++;
+          const v = ad();
+          if (e[i++] !== ')') throw Error('missing )');
+          return v;
+        }
+        if (e[i] === '1') {
+          i++;
+          return 1;
+        }
+        throw Error('unexpected syntax at ' + i);
+      };
+      const pw = () => {
+        const a = at();
+        if (e[i] === '^') {
+          i++;
+          return a ** pw();
+        }
+        return a;
+      };
+      const mu = () => {
+        let a = pw();
+        while (e[i] === '*' || e[i] === '/') {
+          const k = e[i++], b = pw();
+          a = k === '*' ? a * b : a / b;
+        }
+        return a;
+      };
+      const ad = () => {
+        let a = mu();
+        while (e[i] === '+' || e[i] === '-') {
+          const k = e[i++], b = mu();
+          a = k === '+' ? a + b : a - b;
+        }
+        return a;
+      };
+      const v = ad();
+      if (i !== e.length) throw Error('unexpected content at the end');
+      out += String.fromCharCode(v);
+    }
+    return out;
+  },
+
+  // Cyclic Clockwise Rotating Contraption
+  'hello-cyclic-clockwise-rotating-contraption.ccrc': dialect({
+    Z: '>', '(': '<', i: '+', d: '-', O: '.', ')': '[', ']': ']'
+  }),
+};

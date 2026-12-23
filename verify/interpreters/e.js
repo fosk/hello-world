@@ -1,0 +1,266 @@
+'use strict';
+// Interpreters for the programs in esolang/e. The README links the page with the rules of each language.
+const { STEP_LIMIT, mustMatch, sequence, decimals, dialect, accumulator } = require('../lib/helpers.js');
+
+module.exports = {
+  // Ebur
+  'hello-ebur.ebur': source => mustMatch(source.replace(/\n/g, ''), /^\[([^[\]]*)\]$/)[1],
+
+  // Ebur+
+  'hello-eburplus.eburp': source => {
+    const s = source.trim();
+    const pi = [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9];
+    let i = 0, t = '';
+    for (const n of pi) {
+      if (i >= s.length) break;
+      const w = s.slice(i, i + n);
+      if (w.length < n) throw Error('word too short');
+      t += w;
+      i += n;
+      if (i < s.length && s[i] !== ' ') throw Error('unexpected space at ' + i);
+      i++;
+    }
+    const m = t.match(/^t(.*)bc\.+$/);
+    if (!m) throw Error('unexpected ' + t);
+    return m[1];
+  },
+
+  // Echo
+  'hello-echo.echo': source => {
+    let S = [], W = [], sum = 0, out = '';
+    for (const l of source.split('\n')) {
+      const [k, a, b, d] = l.trim().split(/\s+/);
+      const nu = [];
+      if (k === 'send')
+        for (let i = 0; i < 4; i++)
+          if ((+a >> i) & 1) {
+            const w = { dir: i, at: +b, own: true };
+            W.push(w);
+            nu.push({ dir: i, p: 1, out: true, v: +d, w });
+          }
+      if (k === 'wall') for (let i = 0; i < 4; i++) if ((+a >> i) & 1) W.push({ dir: i, at: +b });
+      if (k === 'print') out += String.fromCharCode(sum);
+      if (!['send', 'wall', 'print'].includes(k)) throw Error('unexpected ' + k);
+      sum = 0;
+      for (const s of S) {
+        if (s.out) {
+          const h = W.find(w => w.dir === s.dir && w.at === s.p);
+          if (h) {
+            s.out = false;
+            W = W.filter(w => w !== h && w !== s.w);
+          }
+        }
+        s.p += s.out ? 1 : -1;
+        if (s.p === 0) sum = (sum + s.v) % 256;
+      }
+      S = S.filter(s => s.p > 0).concat(nu);
+    }
+    return out;
+  },
+
+  // Element
+  'hello-element.element': source => {
+    const m = source.match(/^(.*)`$/);
+    return m[1].replace(/\\(.)/g, '$1');
+  },
+
+  // \ELLOWOS
+  'hello-ellowos.ellowos': accumulator({ increment: 'p', decrement: 'm', square: '#', print: 'o' }),
+
+  // Emo
+  'hello-emo.emo': source => {
+    const L = source.replace(/^\n+|\s+$/g, '').split('\n').map(l => l.replace(/~.*$/, '').trim());
+    const M = {};
+    let p = 0, R = 0, W = 0, cx = '', out = '', steps = 0;
+    const st = [];
+    for (let i = 0; i < L.length; i++) {
+      let s = L[i];
+      if (++steps > STEP_LIMIT) throw Error('step limit');
+      let end = false;
+      if (s[0] === '<') {
+        if (st[st.length - 1] !== i) st.push(i);
+        s = s.slice(1);
+      }
+      if (s.endsWith('>')) {
+        end = true;
+        s = s.slice(0, -1);
+      }
+      for (const x of s) {
+        if (/\s/.test(x) || x === '|') continue;
+        if (x === ';') {
+          W = M[p] || 0;
+          cx = x;
+        } else if (x === ':') {
+          W = R;
+          cx = x;
+        } else if (x === '^') {
+          if (cx === ';') p++;
+          else W++;
+        } else if (x === '-') {
+          if (cx === ';') p--;
+          else W--;
+        } else if (x === 'o') W <<= 1;
+        else if (x === 'c') W >>= 1;
+        else if (x === '(') M[p] = W;
+        else if (x === ')') R = W;
+        else if (x === '}') R = M[p] || 0;
+        else if (x === '{') M[p] = R;
+        else if (x === '@') out += String.fromCharCode(cx === ';' ? M[p] || 0 : W);
+        else throw Error('unexpected ' + x);
+      }
+      if (end) {
+        if (M[p]) i = st[st.length - 1] - 1;
+        else st.pop();
+      }
+    }
+    return out;
+  },
+
+  // EmojiWee
+  'hello-emojiwee.emojiwee': source =>
+    dialect({ '🤧': '+', '🙂': '-', '📝': '.' })(mustMatch(source, /^☣️(.*)😷$/su)[1]),
+
+  // EntropyAssembler
+  'hello-entropyassembler.entropyassembler': source => {
+    let v = 0, out = '';
+    for (const l of source.split('\n')) {
+      const m = l.match(/^SET 0 (\d+)$/);
+      if (m) v = +m[1];
+      else if (l === 'OUT 0') out += String.fromCodePoint(v);
+      else throw Error('unknown command ' + l);
+    }
+    return out;
+  },
+
+  // Error messages appear when you have an "Error messages appear when you have an "Error messages appear when you have an" error." error.
+  'hello-error-messages-appear.ema': decimals(/x(\d+) \*x ?/),
+
+  // ETA
+  'hello-eta.eta': source => {
+    const digits = 'HTAOINS', stack = [];
+    return sequence(/N([HTAOINS]+)E|O/, m => {
+      if (!m[1]) return String.fromCharCode(stack.pop());
+      stack.push([...m[1]].reduce((value, x) => value * 7 + digits.indexOf(x), 0));
+      return '';
+    })(source);
+  },
+
+  // Ételp moc gniruttéy gnitir wérgnirts
+  'hello-etelp-moc-gniruttey-gnitir-wergnirts.emggw': source => {
+    const L = source.split('\n').map(l => l.split(';')[0].trim()).filter(x => x);
+    let s = '', R = [], inr = false, out = '';
+    for (const l of L) {
+      if (l.startsWith('INIT:')) s = l.slice(5).trim().replace(/^"+|"+$/g, '');
+      else if (l.startsWith('RULES:')) inr = true;
+      else if (inr && l.includes('->')) {
+        const i = l.indexOf('->');
+        R.push([l.slice(0, i).trim(), l.slice(i + 2).trim()]);
+      }
+    }
+    for (let k = 0;; k++) {
+      if (k > 999) throw Error('unexpected loop');
+      let ap = false;
+      for (const [p, r] of R) {
+        if (p.includes('*')) throw Error('unexpected wildcard');
+        if (!s.startsWith(p)) continue;
+        let f = '';
+        for (let i = 0; i < r.length;) {
+          if (r.slice(i, i + 2) === '!!') {
+            out += s + '\n';
+            i += 2;
+          } else if (r[i] === '!' && i + 1 < r.length) {
+            out += r[i + 1];
+            i += 2;
+          } else f += r[i++];
+        }
+        s = f + s.slice(p.length);
+        ap = true;
+        break;
+      }
+      if (!ap) return out;
+    }
+  },
+
+  // ewpl
+  'hello-ewpl.ewpl': source => {
+    let v = 0, out = '';
+    for (const x of source.trim()) {
+      if (x === '~') v += 10;
+      else if (x === '=') v -= 10;
+      else if (x === '+') v++;
+      else if (x === '-') v--;
+      else if (x === '_') v = 0;
+      else if (x === '>') out += String.fromCharCode(v);
+      else if (x === '<') out += String.fromCharCode(v) + '\n';
+      else throw Error('unexpected ' + x);
+    }
+    return out;
+  },
+
+  // ExampleFuck
+  'hello-examplefuck.examplefuck': dialect(
+    {
+      'Hello World': '+', 'Cat Program': '-', 'Truth Machine': '>', Quine: '<', Polyglot: ',',
+      'Self Interpreter': '.', FizzBuzz: '[', '99 Bottles of Beer': ']'
+    },
+    'line'
+  ),
+
+  // EXCON
+  'hello-excon.excon': source => {
+    let out = '', b = Array(8).fill(0), p = 7;
+    for (const x of source) {
+      if (x === ':') b.fill(0), p = 7;
+      else if (x === '^') b[p] ^= 1;
+      else if (x === '<') {
+        p--;
+        if (p < 0) throw Error('out of range');
+      } else if (x === '!') out += String.fromCharCode(parseInt(b.join(''), 2));
+    }
+    return out;
+  },
+
+  // EXDotSF
+  'hello-exdotsf.exdotsf': source => {
+    let out = '', s = [];
+    for (let i = 0; i < source.length;) {
+      if (source.startsWith('#c', i)) {
+        s.push(source.charCodeAt(i + 2));
+        i += 3;
+      } else if (source.startsWith('#n', i)) {
+        const j = source.indexOf('\\', i);
+        s.push(+source.slice(i + 2, j));
+        i = j + 1;
+      } else if (source[i] === ';') {
+        if (!s.length) throw Error('empty stack');
+        out += String.fromCharCode(s.pop());
+        i++;
+      } else throw Error('unexpected character ' + source[i]);
+    }
+    if (s.length) throw Error('unexpected content at the end');
+    return out;
+  },
+
+  // Execode
+  'hello-execode.ec': source => {
+    let value = 0, out = '';
+    const lines = source.split('\n');
+    if (lines.shift() !== 'def var 0' || lines.pop() !== 'ter') throw Error('unexpected start or end');
+    for (const line of lines) {
+      const m = mustMatch(line, /^(inc|dec|outchr) 0(?: rpt (\d+))?$/);
+      const times = +(m[2] ?? 1);
+      if (m[1] === 'outchr') out += String.fromCharCode(value).repeat(times);
+      else value += m[1] === 'inc' ? times : -times;
+    }
+    return out;
+  },
+
+  // Exp
+  'hello-exp.exp': source =>
+    source.split('\n').map(line => {
+      const expression = mustMatch(line, /^\{<(.*)>\}$/)[1];
+      const m = mustMatch(expression, /^\|(\^+)\| x \|(\^+)\|(?: ([-+]) \|(\^+)\|)?$/);
+      const extra = m[3] ? (m[3] === '+' ? 1 : -1) * m[4].length : 0;
+      return String.fromCharCode(m[1].length * m[2].length + extra);
+    }).join(''),
+};

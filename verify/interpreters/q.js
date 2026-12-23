@@ -1,0 +1,106 @@
+'use strict';
+// Interpreters for the programs in esolang/q. The README links the page with the rules of each language.
+const { mustMatch, sequence, reversedString, brainfuck } = require('../lib/helpers.js');
+
+module.exports = {
+  // Qoibl
+  'hello-qoibl.qoibl': sequence(/tt ([ye]+) tt(?:\n|$)/, m =>
+    String.fromCharCode(parseInt(m[1].replace(/y/g, 1).replace(/e/g, 0), 2))),
+
+  // Quassaunt
+  'hello-quassaunt.quassaunt': source => {
+    const s = [];
+    let out = '';
+    for (const t of source.trim().split(/\s+/)) {
+      if (t.startsWith('@@')) s.push(t.slice(2));
+      else if (t === '%%Obtain') {
+        if (s.pop() !== '[Whitespace]') throw Error('undefined variable');
+        s.push(' \t\n\r');
+      } else if (t === '%%Head') s.push(s.pop()[0]);
+      else if (t === '%%Concatenate') {
+        const b = s.pop(), a = s.pop();
+        s.push(a + b);
+      } else if (t === '%%Printtoconsole') out += s.pop();
+      else throw Error('unexpected ' + t);
+    }
+    return out;
+  },
+
+  // Queen
+  'hello-queen.queen': source => {
+    const q = [];
+    let out = '';
+    for (const x of source.replace(/\s/g, '')) {
+      if (x === '#') q.push(1);
+      else if (x === ':') q.push(q.at(-1));
+      else if (x === '+') q.push(q.pop() + q.pop());
+      else if (x === '.') out += String.fromCodePoint(q.pop());
+      else throw Error('unknown command ' + x);
+    }
+    return out;
+  },
+
+  // ?!
+  'hello-question-bang.questionbang': source => {
+    // "?" goes to the next command and "!" adds it to the program
+    let command = 0;
+    return brainfuck(
+      sequence(/(\?*)!/, m => {
+        command = (command + m[1].length) % 8;
+        return '+-,.<>[]'[command];
+      })(source.replace(/\s/g, ''))
+    );
+  },
+
+  // QuineFuck
+  'hello-quinefuck.quinefuck': source => brainfuck(source, { print: true }),
+
+  // Quipu
+  'hello-quipu.quipu': source => {
+    const L = source.split('\n');
+    if (L.pop() !== '/\\') throw Error('unexpected output');
+    let s = '';
+    for (const k of L) {
+      if (k === '\\n') s += '\n';
+      else s += mustMatch(k, /^'(.)$/)[1];
+    }
+    return s;
+  },
+
+  // Qwerty
+  'hello-qwerty.qwertyp': reversedString(/^"([^"]*)":!\[;=:!\]$/),
+
+  // Qwertycode
+  'hello-qwertycode.qwertycode': sequence(/BA\((\d+)\)(?:B\.|#B\.#\((\d+)\))\n?/, m =>
+    String.fromCharCode(+m[1]).repeat(+(m[2] || 1))),
+
+  // QWERTYUIOP
+  'hello-qwertyuiop.qwertyuiop': source => {
+    let v = 0, out = '', last = '';
+    const ex = x => {
+      if (x === 'Q') out += String.fromCharCode(v);
+      else if (x === 'W') v = 0;
+      else if (x === 'E') v++;
+      else if (x === 'R') v += 10;
+      else if (x === 'T') v += 100;
+      else if (x === 'Y') v--;
+      else if (x === 'U') v -= 10;
+      else if (x === 'I') v -= 100;
+      else throw Error('unexpected ' + x);
+    };
+    for (const x of source) {
+      if (x === 'F') return out;
+      const n = ({ G: 2, H: 3, J: 4, K: 10 })[x];
+      if (n) {
+        for (let i = 0; i < n; i++) ex(last);
+      } else {
+        ex(x);
+        last = x;
+      }
+    }
+    throw Error('missing F');
+  },
+
+  // QWOP
+  'hello-qwop.qwop': sequence(/P(.)/, m => m[1]),
+};
