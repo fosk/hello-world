@@ -1,0 +1,7 @@
+SND Hello, 1
+SND 32 2
+SND world! 3
+CTA 2
+OUT 1
+OUT 2
+OUT 3

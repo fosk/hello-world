@@ -1,0 +1,4 @@
+@ Simple Hello, world! program
+var = "Hello, world!"
+PRINT var
+END

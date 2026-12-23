@@ -1,0 +1,4 @@
+@datboi(argybois)
+{
+   putBoi("Hello, world!");
+}

@@ -1,0 +1,7 @@
+ca ~ Create stack
+"a ~ Push "Hello," followed by a space and "world!"
+Hello, 'a "a
+world!
+-asr ~ Reverse the stack so it's the same way it was pushed on
+~ As of now I didn't think of a way to generalize outputting strings, so we have this.
+-aoc -aoc -aoc -aoc -aoc -aoc -aoc -aoc -aoc -aoc -aoc -aoc -aoc ~ Lol

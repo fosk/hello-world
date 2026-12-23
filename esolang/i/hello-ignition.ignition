@@ -1,0 +1,12 @@
+Igni
+Name:Hello World
+Type:Other
+:Start
+Load Var1,Message
+Print
+Quit
+
+:Message
+Hello, world!
+:EOF
+Quit

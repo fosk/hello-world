@@ -1,0 +1,25 @@
+beg "please family great almighty program !!!!!!!!!!";
+
+fnctn returns 0 nm main args let v in void calls
+    call main in void endin then
+    call print in
+        call
+            let h = c[] then
+            let h = 72 then
+            let h@1 = 101 then
+            let h@2 = 108 then
+            let h@3 = 108 then
+            let h@4 = 111 then
+            let h@5 = 44 then
+            let h@6 = 32 then
+            let h@7 = 119 then
+            let h@8 = 111 then
+            let h@9 = 114 then
+            let h@10 = 108 then
+            let h@11 = 100 then
+            let h@12 = 33 then
+            let h@13 = 10 then
+            let lng of h[] = 14 then
+        return h[]
+    endin
+;

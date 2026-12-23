@@ -1,0 +1,2 @@
+sar_function print echo "$1"
+print "Hello, world!"

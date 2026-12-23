@@ -1,0 +1,5 @@
+(s1v1(<Hello, world!>)       |Push the string "Hello, world!" onto stack 1
+s2v2(<                       |Begin pushing a list onto stack 2
+  c1p1                       |Print stack 1 and pop
+  b1v02>)                    |Break if 0, push stack 2 onto stack 0, end list
+v02)                         |Push stack 2 onto stack 0

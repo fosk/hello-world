@@ -1,0 +1,34 @@
+mkcard H
+mkcard e
+mkcard l
+mkcard o
+mkcard ,
+mkcard  
+mkcard w
+mkcard r
+mkcard d
+mkcard !
+buysw ns1
+buysw ns2
+buysw ns3
+insert H ns1
+insert e ns1
+insert l ns1
+mkcard l
+insert l ns1
+insert o ns1
+insert , ns2
+insert   ns2
+insert w ns2
+mkcard o
+insert o ns2
+insert r ns2
+mkcard l
+insert l ns3
+insert d ns3
+insert ! ns3
+register acc1
+link ns1 acc1
+link ns2 acc1
+link ns3 acc1
+playsw acc1

@@ -1,0 +1,4 @@
+new "hello"
+queue $"Hello, world!" to "hello"
+queue "hello" to "main"
+output from "main"

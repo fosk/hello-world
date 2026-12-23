@@ -1,0 +1,6 @@
+define main
+    make string "Hello, world!\n" greeting
+    address greeting
+    output text
+    return
+end

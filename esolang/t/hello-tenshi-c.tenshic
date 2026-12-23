@@ -1,0 +1,11 @@
+//an example hello world without libc
+
+BYTE hello_world ="Hello, world!"; // a varible storing the string
+WORD main(){
+    WORD s = 0;
+    
+    while( (BYTE) * (s+$hello_world) != 0 ){ // loops through hello_world and writes it to the MMIO screen.
+        (BYTE) *(s) = (BYTE) * (s + $hello_world);
+   s=s+1; 
+   }
+}

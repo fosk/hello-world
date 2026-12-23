@@ -1,0 +1,15 @@
+$ The lazy way, using the # symbol as a no-op to avoid error code 1 $
+ w
+  {7
+   2}O
+    0w{1
+     01}O0
+      w{108}
+       O0w{108
+        }O0w{111
+         }O0w{44}O
+          0w{32}O0w{
+           119}O0w{111
+            }O0w{114}O0w
+             {108}O0w{100}
+              O0w{33}O0#####

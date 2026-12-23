@@ -1,0 +1,6 @@
+LF
+|Hello, world!
+{_2G} JSIG
+{_2G} JUMP
+OC {_2G} NEG JUMP
+END

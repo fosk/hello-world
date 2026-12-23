@@ -1,0 +1,5 @@
+main segment
+dst (join "Hello, world!", 13)
+pas
+qt
+main ends

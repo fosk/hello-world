@@ -1,0 +1,1 @@
+pipe 'Hello, world!' through output

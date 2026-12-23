@@ -1,0 +1,4 @@
+output 13 2
+"Hello, world!"
+copy 1 2 1
+copy 2 2 15

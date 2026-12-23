@@ -1,0 +1,13 @@
+SYSTEM - INACTIVE ?
+: [ SYSTEM - ACTIVE ! ]
+; [ SYSTEM - INACTIVE ! ]
+
+ACCESS - STDIO ?
+: [ ACCESS - STDIO ! ]
+; [ CODE - 1 !
+    SYSTEM - INACTIVE ! ]
+
+WRITE - AVALIABLE ?
+: [ WRITE - "Hello, world!" ! ]
+; [ CODE - 1 !
+    SYSTEM - INACTIVE ! ]

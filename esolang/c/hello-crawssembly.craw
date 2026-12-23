@@ -1,0 +1,28 @@
+sav 72 r01
+io text char r01
+sav 101 r01
+io text char r01
+sav 108 r01
+io text char r01
+io text char r01
+sav 111 r01
+io text char r01
+sav 44 r01
+io text char r01
+sav 32 r01
+io text char r01
+sav 119 r01
+io text char r01
+sav 111 r01
+io text char r01
+sav 114 r01
+io text char r01
+sav 108 r01
+io text char r01
+sav 100 r01
+io text char r01
+sav 33 r01
+io text char r01
+sav 10 r01
+io text char r01
+stp

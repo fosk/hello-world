@@ -1,0 +1,3 @@
+; Move Hello, world! to %s
+DFS Hello, world!
+MOV C*::%s

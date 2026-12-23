@@ -1,0 +1,14 @@
+#Data DO:
+    WORD 16 "Hello, world!", 13, 10, 0;
+END
+#Main DO:
+    MOV CC, DS;
+    WRT CC;
+    ADD DP, 1;
+    CMP DP, 15;
+    JZR Main;
+    JMP End;
+END
+#End DO:
+    EXIT
+END

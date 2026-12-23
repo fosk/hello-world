@@ -1,0 +1,15 @@
+push nan/a'H  put/char -- H
+push nan/a'e  put/char -- e
+push nan/a'l  put/char -- l
+push nan/a'l  put/char -- l
+push nan/a'o  put/char -- o
+push nan/a',  put/char -- ,
+push nan/x'20 put/char -- space
+push nan/a'w  put/char -- w
+push nan/a'o  put/char -- o
+push nan/a'r  put/char -- r
+push nan/a'l  put/char -- l
+push nan/a'd  put/char -- d
+push nan/a'!  put/char -- !
+push nan/x'0A put/char -- newline
+stop

@@ -1,0 +1,19 @@
+==== HEADER ====
+COMMAND FLOW
+    1
+CHARACTER SEMANTICS
+    H
+        p("Hello, world!")
+    Q
+        p({{CODE}})
+    9
+        p({{99BOB}})
+    +
+        a++
+STARTUP
+    a = 0
+    placeholders = ["CODE", "99BOB"]
+CHECKSUM
+    115
+==== END HEADER ====
+H

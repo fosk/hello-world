@@ -1,0 +1,4 @@
+(async () => {
+  println("Hello, world!")
+  exit(0)
+})()

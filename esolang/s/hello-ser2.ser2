@@ -1,0 +1,7 @@
+!print--:#o:--:#c:#n: / wrote--:'@output--:#o:#c :#n:
+!print--:#o:     eol: / wrote- :'@output--:#o:&0a:
+!wrote--:'@iopair--:#o:#c:#n: / print--:#o:#n:
+!wrote- :'@iopair--:#o:#c:    / #o:
+
+!'@run-:#: / print--:#:
+--:'H:--:'e:--:'l:--:'l:--:'o:--:',:--:' :--:'w:--:'o:--:'r:--:'l:--:'d:--:'!:eol:

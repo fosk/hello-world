@@ -1,0 +1,22 @@
+#Section Tape
+ db 48
+ db 65
+ db 6C
+ db 6C
+ db 6F
+ db 2C
+ db 20
+ db 77
+ db 6F
+ db 72
+ db 6C
+ db 64
+ db 21
+#Section Code
+ Main:
+ LENGTH tpa, 8
+ INT 2
+ #Repeat 12   ;A preprocessor to repeat 12 times
+ SHRLF tpa, 8
+ INT 2
+ #End Repeat

@@ -1,0 +1,7 @@
+# This one abuses the looping mechanic.
+{0}   {0}   {0}
+x{72,101,108,108,111,44,32,119,111,114,108,100,33} = L# List
+i{1,1,2}{!Lr}{+} # If the {1,1,2} value is not equal to the list value at the position
+                # corresponding to how many times this line has been evaluated, increment.
+e{a} # Output as ASCII.
+g{2}

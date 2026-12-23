@@ -1,0 +1,4 @@
+GBL;
+Bug("1", "Hello, world!");
+Scuttle("1");
+Write;

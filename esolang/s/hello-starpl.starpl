@@ -1,0 +1,6 @@
+use STDIO.SLB
+let namespace <- std;
+
+proc main start
+print("Hello, world!");
+main end

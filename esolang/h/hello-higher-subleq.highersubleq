@@ -1,0 +1,8 @@
+int printf(char * a);
+
+char *a = "Hello, world!\n";
+
+void main()
+{
+  printf(a);
+}

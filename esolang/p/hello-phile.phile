@@ -1,0 +1,3 @@
+OPEN "stdout.stream";
+WRITE "stdout.stream" "Hello, world!";
+CLOSE "stdout.stream";

@@ -1,0 +1,1 @@
+C:\Standard\System\io\format\print\ln("Hello, world!");

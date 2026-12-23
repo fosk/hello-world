@@ -1,0 +1,2 @@
+Kava.function main;
+(print|Hello, world!|:)

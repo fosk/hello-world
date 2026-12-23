@@ -1,0 +1,2 @@
+compile [1]
+therm("Hello, world!\n")

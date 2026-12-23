@@ -1,0 +1,4 @@
+Load "output.exe"
+When app.run = True
+  Call write:string With const "Hello, world!"
+  End

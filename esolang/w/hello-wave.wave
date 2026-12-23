@@ -1,0 +1,3 @@
+~! STRT               ?? Start program
+@/`"Hello, world!"%     ?? Print string Hello, world!
+!! END                ?? End program

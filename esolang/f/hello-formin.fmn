@@ -1,0 +1,3 @@
+create#/greeting|'Hello, world!'/#
+spew#/greeting/#
+bye

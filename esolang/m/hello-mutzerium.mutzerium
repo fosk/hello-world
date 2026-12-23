@@ -1,0 +1,1 @@
+for "Hello, world!" i {put-char i}

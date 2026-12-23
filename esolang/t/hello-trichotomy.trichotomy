@@ -1,0 +1,18 @@
+START
+%M1: -1
+%cr: 10
+%space: 32
+START:
+/push msg1; /call PRINT
+/print cr
+/halt
+% msg1: ? "Hello, world!" 0
+
+PRINT:
+/pop print_char
+Print_Loop:
+/ret? *print_char   # looks for the trailing 0
+/print *print_char 1
+M1 print_char    # To move the pointer along, you have to subtract -1.
+/goto Print_Loop
+% print_char: 0

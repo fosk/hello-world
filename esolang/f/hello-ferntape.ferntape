@@ -1,0 +1,1 @@
+push inc 72 push inc 101 push inc 108 push inc 108 push inc 111 push inc 44 push inc 32 push inc 119 push inc 111 push inc 114 push inc 108 push inc 100 push inc 33 push pull [ pull asci ]

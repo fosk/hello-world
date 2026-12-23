@@ -1,0 +1,6 @@
+#bound 1;
+
+int main(int[][] args) {
+   io.put.strnl("Hello, world!");
+   return 0;
+}

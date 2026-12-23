@@ -1,0 +1,9 @@
+Hello, world!\0
+Abc!?
+Start;       0>i
+Get data;    *i>x
+Check end;   [x=0]:Done
+Increment;   i+1>i
+Print char;  x>!
+Loop back;   :Get data
+Done;        0>?

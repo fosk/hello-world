@@ -1,0 +1,4 @@
+main
+{
+   'Hello, world!\n' outa //'"Hello, world!\n" outs' is also viable
+}

@@ -1,0 +1,1 @@
+when a=0 then set a=1 put "Hello, world!"

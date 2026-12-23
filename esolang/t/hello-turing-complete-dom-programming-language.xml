@@ -1,0 +1,7 @@
+<?xml version="1.0" ?>
+<function name="main" id="1">
+	<line>
+		<command>PRINT</command>
+		<arg1>Hello, world!</arg1>
+	</line>
+</function>

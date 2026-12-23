@@ -1,0 +1,3 @@
+┏ var text
+┣ assign Hello, world!
+┗ print text

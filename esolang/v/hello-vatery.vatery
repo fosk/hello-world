@@ -1,0 +1,3 @@
+MakeNewVariableCalled Hello, world!
+ThisVariableIsFunction print
+print Name(Hello, world!)

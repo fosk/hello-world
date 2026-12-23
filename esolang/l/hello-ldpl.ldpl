@@ -1,0 +1,2 @@
+PROCEDURE:
+    DISPLAY "Hello, world!" CRLF

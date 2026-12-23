@@ -1,0 +1,25 @@
+INC 48   |h|
+OUT
+INC 001D   |e|
+OUT
+INC 0007   |l|
+OUT
+OUT
+INC 0003   |o|
+OUT
+DEC 0043   |\44|
+OUT
+DEC 000C   |\32|
+OUT
+INC 0057   |w|
+OUT
+DEC 0008   |o|
+OUT
+INC 0003   |r|
+OUT
+DEC 0006   |l|
+OUT
+DEC 0008   |d|
+OUT
+DEC 0043   |!|
+OUT

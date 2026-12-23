@@ -1,0 +1,4 @@
+*text "Hello, world!"
+dvr *text
+pas
+brk

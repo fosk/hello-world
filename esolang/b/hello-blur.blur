@@ -1,0 +1,4 @@
+int blur() {
+    print("Hello, world!");
+    return 0;
+}

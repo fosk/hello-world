@@ -1,0 +1,4 @@
+deliverable core_objective() {
+    stakeholder_update("Hello, world!\n");
+    deliver 0;
+}

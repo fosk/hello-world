@@ -3,3 +3,4 @@
 *.cmd text eol=crlf
 hello-whitespace.ws -text
 *.png binary
+esolang/** -text

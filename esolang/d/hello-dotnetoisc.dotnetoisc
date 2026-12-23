@@ -1,0 +1,45 @@
+@: Make the framework easily changeable for users of this program
+   who may not have .NET 6.0 ;
+'dotnet' 'junk' 'junk' 'junk' ']]SET' 'set return 1' @:
+    ;'net6.0' 'framework'
+@: Create the .csproj file ;
+'set return 1' 'junk' 'junk' 'junk' ']]WRITE' 'write return 1' @:
+    ;'hello.csproj' '@:
+    ;@3CProject Sdk="Microsoft.NET.Sdk"@3E@0A@:
+    ;@3CPropertyGroup@3E@0A@:
+    ;@3COutputType@3EExe@3C/OutputType@3E@0A@:
+    ;@3CTargetFramework@3E=framework]@3C/TargetFramework@3E@0A@:
+    ;@3C/PropertyGroup@3E@0A@:
+    ;@3C/Project@3E'
+@: Create the .cs file ;
+'write return 1' 'junk' 'junk' 'junk' ']]WRITE' 'write re@:
+    ;turn 2' 'hello.cs' '@:
+    ;using System;@0A@:
+    ;@0A@:
+    ;public class Program {@0A@:
+    ;    public static void Main() {@0A@:
+    ;        Console.WriteLine("Hello, world!");@0A@:
+    ;    }@0A@:
+    ;}'
+@: Build the program into ./bin/Debug/net6.0/ 
+   (may be different if you changed the 'framework' variable) ;
+'write return 2' 'junk' 'junk' 'junk' 'dotnet' 'build' @:
+    ;'hello.csproj'
+@: Run the program ;
+'dotnet' ']]' ']]' ']]' 'dotnet' './bin/Debug/=framework]/@:
+    ;hello.dll'
+@: Delete the files created by this program ;
+'dotnet' 'junk' 'junk' 'junk' ']]DEL' 'del return 1' './bin/'
+'del return 1' 'junk' 'junk' 'junk' ']]DEL' 'del return 2' @:
+    ;'hello.cs'
+'del return 2' 'junk' 'junk' 'junk' ']]DEL' 'end' 'hello.csproj'
+@: An effective no-op statement to end the program.
+
+   Not technically a no-op, since the 'junk' variable becomes
+   the output, but since we won't use 'junk' anymore, it won't
+   matter.
+ 
+   Note that using most other commands would cause some change to
+   the filesystem, and library commands won't work since they require
+   a place to jump to. ;
+'end' 'junk' 'junk' 'junk' 'dotnet' '--version'

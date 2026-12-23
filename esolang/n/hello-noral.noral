@@ -1,0 +1,15 @@
+# just store all the ascii values in screen memory
+sto 0100 48
+sto 0101 65
+sto 0102 6c
+sto 0103 6c
+sto 0104 6f
+sto 0105 2c
+sto 0106 20
+sto 0107 77
+sto 0108 6f
+sto 0109 72
+sto 010a 6c
+sto 010b 64
+sto 010c 21
+brk

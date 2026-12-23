@@ -1,0 +1,5 @@
+FuncCall(
+  Function=Print(
+    Contents=String('Hello, world!')
+  )
+)

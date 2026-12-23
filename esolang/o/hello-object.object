@@ -1,0 +1,3 @@
+code.uses:iostudio ...IoStudio is the main I/O Library
+code.writeline.params:"Hello, world!"
+code.writeline.execute

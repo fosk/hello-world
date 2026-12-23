@@ -1,0 +1,16 @@
+DATA SEGMENT
+    ALLOC BYTE 'Hello, world!', 13, 10, 0
+DATA ENDS
+CODE SEGMENT
+START: 
+    MOV DP, 0
+GO: 
+    MOV AX, DS
+    WRT 1, AX
+    INC DP
+    CMP DS, 0
+    JNE GO
+OK: 
+    HLT
+CODE ENDS
+END START

@@ -1,0 +1,5 @@
+Adam MakeVar "HelloWorld"
+Adam Split "Test1", "Test2"
+Test1 SetVar HelloWorld "Hello, world!"
+Test1 Write HelloWorld
+Test2 Die

@@ -1,0 +1,18 @@
+; Assumes that it is running on a MX08-A. Not a good example of portable code :)
+%DEF TERMINAL_DEVICE_ID 0xFF000001 ; MX08-A terminal
+%DEF MMIO0 0x02000000
+%DEF STR_HELLO_WORLD_LEN 13
+[ORG 0x000000]
+_START:
+  PUSHI24 0x001000
+  PUSHRSP ; Set up return stack. Not used in this demo, but worth setting up.
+  PUSHI8 2
+  PUSHI32 TERMINAL_DEVICE_ID
+  MAPDEV
+  PUSHI8 STR_HELLO_WORLD_LEN
+  PUSHI24 STR_HELLO_WORLD
+  PUSHI32 MMIO0
+  COPY
+.HANG: JUMPRELI8 0x00
+
+STR_HELLO_WORLD: DB "Hello, world!"

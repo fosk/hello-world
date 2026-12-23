@@ -1,0 +1,2 @@
+write(1, "Hello, world!")
+out(1, N)

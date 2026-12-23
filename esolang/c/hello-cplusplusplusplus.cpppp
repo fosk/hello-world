@@ -1,0 +1,7 @@
+#include<stdc++++.h>
+using namespace std;
+int func main()
+{
+    print("Hello, world!");
+    return 0;
+}
