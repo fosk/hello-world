@@ -6,6 +6,10 @@
 const ONLY = `tee >(cat >&2) | sed 's/^[[:space:]]*//; s/[[:space:]]*$//' | grep -x 'Hello, world!'`;
 const NET = 'C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\';
 
+// Prints a page with Chrome and reads the text of the PDF: it is the only way to see what a style sheet adds.
+const pdf = page => `google-chrome --headless --no-sandbox --disable-gpu --user-data-dir=$PWD/chrome --print-to-pdf=page.pdf ${page} 2> log && pdftotext page.pdf - | ${ONLY}`;
+const web = "echo '<!DOCTYPE html><link rel=stylesheet href=hello.css><body>' > page.html && " + pdf('page.html');
+
 // The keys are the names of the programs in languages/.
 module.exports = {
   // Ubuntu, with its packages
@@ -387,6 +391,7 @@ module.exports = {
     'hello-execline.execline': `execlineb -P FILE`,
     'hello-fantom.fan': `fan FILE`,
     'hello-fypp.fypp': `fypp FILE`,
+    'hello-gerbil.ss': `gxi FILE`,
     'hello-gosu.gsp': `gosu FILE | ${ONLY}`,
     'hello-grap.grap': `grap FILE | groff -p -Tascii | grep -o 'Hello, world!'`,
     'hello-joker.joke': `joker FILE`,
@@ -416,6 +421,56 @@ module.exports = {
     'hello-yq.yq': `yq -n --from-file FILE`,
   },
 
+  // more Ubuntu packages, for a second machine
+  apt2: {
+    'hello-agda.agda': `agda -c --ghc-flag=-Wno-star-is-type FILE > log 2>&1 && ./hello-agda || { cat log >&2; false; }`,
+    'hello-asm-6502-apple2.s': `cl65 -t none --start-addr 0x300 -o hello.bin FILE && node "$CPU" 6502 hello.bin 0x300`,
+    'hello-asm-6502.a65': `xa -o hello.prg FILE && tail -c +3 hello.prg > hello.bin && node "$CPU" 6502 hello.bin 0xC000`,
+    'hello-basex.bxs': `basex FILE`,
+    'hello-css.css': `cp FILE hello.css && ${web}`,
+    'hello-delphi.dpr': `fpc -Mdelphi -ohello FILE > log && ./hello`,
+    'hello-flow.js.flow': `babeljs --presets /usr/share/nodejs/@babel/preset-flow FILE > hello.js && node hello.js`,
+    'hello-freemarker.ftl': `echo 'import freemarker.template.*; class Main { public static void main(String[] a) throws Exception { Configuration c = new Configuration(Configuration.VERSION_2_3_31); c.setDirectoryForTemplateLoading(new java.io.File(".")); c.getTemplate("FILE").process(null, new java.io.OutputStreamWriter(System.out)); } }' > Main.java && java -cp /usr/share/java/freemarker.jar Main.java`,
+    'hello-gdscript.gd': `xvfb-run -a godot3 --audio-driver Dummy -s FILE | ${ONLY}`,
+    'hello-jsp.jsp': `tomcat10-instance-create -p 8123 -c 8124 site > log && mkdir -p site/webapps/ROOT && cp FILE site/webapps/ROOT && site/bin/startup.sh > log && curl -s --retry 20 --retry-connrefused --retry-delay 1 localhost:8123/FILE; code=$?; site/bin/shutdown.sh > log; exit $code`,
+    'hello-jsx.jsx': `echo 'import React from "react"; import { renderToStaticMarkup } from "react-dom/server"; import Hello from "./FILE"; console.log(renderToStaticMarkup(React.createElement(Hello)));' > main.mjs && NODE_PATH=/usr/share/nodejs esbuild main.mjs --bundle --platform=node --jsx=automatic --outfile=main.js --log-level=error && node main.js | sed 's/<[^>]*>//g'`,
+    'hello-less.less': `lessc FILE hello.css && ${web}`,
+    'hello-lilypond.ly': `lilypond -s -o hello FILE && pdftotext hello.pdf - | ${ONLY}`,
+    // the window of UCBLogo doesn't write to the standard output, but it can copy the session to a file
+    'hello-logo.logo': `printf 'dribble "out\nload "FILE\nnodribble\nbye\n' > run.lg; xvfb-run -a timeout 60 ucblogo run.lg > log 2>&1 < /dev/null; cat out | ${ONLY}`,
+    'hello-nasm-dos.asm': `nasm -f bin -o hello.com FILE && SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=dummy timeout 60 dosbox -c 'mount c .' -c c: -c 'hello > out.txt' -c exit > log 2>&1; cat OUT.TXT`,
+    'hello-opencl.cl': `/usr/bin/python3 -c "import pyopencl as cl; c = cl.create_some_context(False); q = cl.CommandQueue(c); cl.Program(c, open('FILE').read()).build().hello(q, (1,), None).wait(); q.finish()"`,
+    'hello-openscad.scad': `openscad -o hello.svg FILE 2>&1 | sed -n 's/^ECHO: "\\(.*\\)"$/\\1/p'`,
+    'hello-pov-ray.pov': `povray +IFILE +W8 +H8 -D -F 2>&1 | ${ONLY}`,
+    'hello-sass.sass': `sassc -a FILE hello.css && ${web}`,
+    'hello-scss.scss': `sassc FILE hello.css && ${web}`,
+    'hello-smarty.tpl': `php -r 'require "/usr/share/php/smarty4/Smarty.class.php"; $s = new Smarty(); $s->setTemplateDir("."); $s->setCompileDir("c"); $s->display("FILE");'`,
+    'hello-stylus.styl': `stylus < FILE > hello.css && ${web}`,
+    'hello-supercollider.scd': `QT_QPA_PLATFORM=offscreen timeout 30 sclang FILE | ${ONLY}`,
+    'hello-svg.svg': `${pdf('FILE')}`,
+    'hello-text.txt': `cat FILE`,
+    'hello-turbo-pascal.pas': `fpc -Mtp -ohello FILE > log && (sleep 2; echo) | TERM=xterm timeout 20 script -qc ./hello /dev/null | sed 's/\\x1b\\[[0-9;?]*[A-Za-z]//g' | tr -d '\\r' | ${ONLY}`,
+    'hello-twig.twig': `php -r 'require "/usr/share/php/Twig/autoload.php"; echo (new Twig\\Environment(new Twig\\Loader\\FilesystemLoader(".")))->render("FILE");'`,
+    'hello-ucsd-pascal.text': `cp FILE hello.pas && fpc hello.pas > log && ./hello`,
+    'hello-velocity.vm': `echo 'import org.apache.velocity.*; import org.apache.velocity.app.*; class Main { public static void main(String[] a) throws Exception { VelocityEngine e = new VelocityEngine(); e.setProperty("runtime.log.logsystem.class", "org.apache.velocity.runtime.log.NullLogChute"); e.init(); java.io.StringWriter w = new java.io.StringWriter(); e.getTemplate("FILE").merge(new VelocityContext(), w); System.out.print(w); } }' > Main.java && java -cp '/usr/share/java/*' Main.java`,
+    'hello-z80-spectrum.asm': `pasmo FILE hello.bin && node "$CPU" z80 hello.bin 0x8000`,
+    'hello-z80.z80': `pasmo FILE hello.com && node "$CPU" z80 hello.com`,
+  },
+
+  // the same as brew, for a third machine
+  brew3: {
+    'hello-cypher.cypher': `NEO4J_AUTH=none; conf=$(brew --prefix neo4j)/libexec/conf/neo4j.conf; echo dbms.security.auth_enabled=false >> $conf; neo4j start > log 2>&1; for i in $(seq 40); do cypher-shell --format plain -f FILE > out 2> log && break; sleep 2; done; neo4j stop > log2 2>&1; tail -n 1 out | tr -d '"'`,
+    'hello-eiffel.e': `cp FILE hello.e && ec -batch -finalize -c_compile hello.e > log 2>&1; find . -path "*F_code/hello" -type f -exec {} \\;`,
+    'hello-frege.fr': `cp FILE Hello.fr; jar=$(find $(brew --prefix frege)/ -name '*.jar' | head -1); java=$JAVA_HOME_8_X64/bin/java; $java -Xss4m -jar $jar -j -d . Hello.fr > log 2>&1; $JAVA_HOME_8_X64/bin/javac -cp $jar:. Hello.java 2>> log; $java -Xss4m -cp $jar:. Hello 2>> log | ${ONLY}`,
+    'hello-ispc.ispc': `ispc --target=host --pic -h hello.h -o hello.o FILE && printf '#include "hello.h"\\nint main(void) { hello(); return 0; }\\n' > main.c && gcc -o hello main.c hello.o && ./hello`,
+    'hello-logtalk.lgt': `swilgt -g "logtalk_load('hello-logtalk')" -t halt < /dev/null 2>&1 | ${ONLY}`,
+    'hello-lout.lt': `lout -s FILE > hello.ps && ps2pdf hello.ps && pdftotext hello.pdf - | ${ONLY}`,
+    'hello-mariadb.sql': `mariadb-install-db --no-defaults --datadir=$PWD/data > log 2>&1; mariadbd --no-defaults --datadir=$PWD/data --socket=$PWD/s --skip-networking > log 2>&1 & sleep 1; for i in $(seq 30); do mariadb --no-defaults -S $PWD/s -N -B < FILE 2> /dev/null && break; sleep 1; done; kill %1`,
+    'hello-robot-framework.robot': `robot --console none --output NONE --log NONE --report NONE FILE | ${ONLY}`,
+    'hello-solidity.sol': `solc --bin-runtime FILE | tail -n 1 > code && evm run --codefile code --input 19ff1d21 | tail -n 1 | sed 's/^0x//' | cut -c129- | xxd -r -p | tr -d '\\0'`,
+    'hello-terraform.tf': `tofu init -input=false > log && tofu apply -auto-approve > log && tofu output -raw hello`,
+  },
+
   macos: {
     'hello-applescript.applescript': 'osascript FILE 2>&1',
     'hello-objective-c.m': 'clang -framework Foundation -o hello FILE && ./hello',
@@ -426,11 +481,13 @@ module.exports = {
   windows: {
     'hello-batch.bat': 'cmd /d /c .\\FILE',
     'hello-cil.il': `${NET}ilasm /quiet /output:hello.exe FILE > log && .\\hello.exe`,
+    'hello-cpp-cli.cpp': `for /f "delims=" %i in ('"%ProgramFiles(x86)%\\Microsoft Visual Studio\\Installer\\vswhere" -latest -property installationPath') do @(call "%i\\VC\\Auxiliary\\Build\\vcvars64.bat" > log) && cl /nologo /clr FILE > cl.log && .\\hello-cpp-cli.exe`,
     'hello-cmd.cmd': 'cmd /d /c .\\FILE',
     'hello-csharp.cs': `${NET}csc /nologo /out:hello.exe FILE && .\\hello.exe`,
     'hello-jscript-net.js': `${NET}jsc /nologo /out:hello.exe FILE && .\\hello.exe`,
     'hello-jscript.js': 'cscript //nologo //E:JScript FILE',
     'hello-powershell.ps1': 'powershell -NoProfile -ExecutionPolicy Bypass -File FILE',
+    'hello-t-sql.sql': 'sqllocaldb start MSSQLLocalDB > log && sqlcmd -S "(localdb)\\MSSQLLocalDB" -i FILE',
     'hello-vbnet.vb': `${NET}vbc /nologo /out:hello.exe FILE && .\\hello.exe`,
     'hello-vbscript.vbs': 'cscript //nologo FILE',
     'hello-wsf.wsf': 'cscript //nologo FILE',

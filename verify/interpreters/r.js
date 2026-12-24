@@ -1,7 +1,8 @@
 'use strict';
 // Interpreters for the programs in esolang/r. The README links the page with the rules of each language.
 const {
-  mustMatch, sequence, decimals, hexadecimals, binaries, reversedString, fromBits, popFrom, dialect, tapeText,
+  STEP_LIMIT, mustMatch, sequence, decimals, hexadecimals, binaries, reversedString, fromBits, popFrom,
+  matchBrackets, dialect, tapeText, walk,
 } = require('../lib/helpers.js');
 
 module.exports = {
@@ -489,4 +490,62 @@ module.exports = {
 
   // Ruckfish
   'hello-ruckfish.ruckfish': tapeText('i', 'd'),
+
+  // Redcode
+  'hello-redcode.red': source => {
+    const core = [], names = {};
+    for (const line of source.split('\n').map(line => line.replace(/;.*/, '').trimEnd()).filter(line => line.trim())) {
+      const [, name, code, a, b] = mustMatch(line, /^(\w+)?\s+(\S+)\s+([^,\s]+)\s*,\s*(\S+)$/);
+      if (name) names[name] = core.length;
+      core.push({ code, a, b });
+    }
+    const read = (operand, at) => {
+      const [, mode, value] = mustMatch(operand, /^([#}]?)(\w+)$/);
+      return { mode, value: /^\d+$/.test(value) ? +value : names[value] - at };
+    };
+    const cells = core.map(({ code, a, b }, at) => ({ code, a: read(a, at), b: read(b, at) }));
+    let out = '';
+    for (let i = 0, steps = 0; cells[i].code !== 'dat'; steps++) {
+      if (steps > STEP_LIMIT) throw Error('step limit');
+      const { code, a, b } = cells[i];
+      let target = i + a.value;
+      // the bracket goes through the first field of the cell, and increments it afterwards
+      if (a.mode === '}') target += cells[target].a.value++;
+      if (code === 'sts.a') out += String.fromCharCode(cells[target].a.value);
+      else if (code === 'sts.b') out += String.fromCharCode(cells[target].b.value);
+      else if (code === 'djn' && b.mode === '#') {
+        if (--b.value) {
+          i = target;
+          continue;
+        }
+      } else throw Error('unknown instruction ' + code);
+      i++;
+    }
+    return out;
+  },
+
+  // refract
+  'hello-refract.r': source => walk(source, {
+    r: s => s.stack.reverse(),
+    v: s => s.turn(0, 1),
+    '<': s => s.turn(-1, 0),
+    m: s => s.stack.push(s.stack.length ? 0 : 1),
+    '?': s => { if (!s.pop()) s.move(); },
+    ';': s => { s.running = false; },
+    o: s => s.print(),
+  }),
+
+  // RUM
+  'hello-rum.rum': source => {
+    const [, text, code] = mustMatch(source, /^"([^"]*)"(.*)\n?$/), input = [...text, '\0'], jumps = matchBrackets([...code]);
+    let cell = 0, out = '';
+    for (let i = 0; i < code.length; i++) {
+      const x = code[i];
+      if (x === ',') cell = input.shift().charCodeAt(0);
+      else if (x === '.') out += String.fromCharCode(cell);
+      else if (x === '[' && !cell || x === ']' && cell) i = jumps[i];
+      else if (!'[]'.includes(x)) throw Error('unknown command ' + x);
+    }
+    return out;
+  },
 };

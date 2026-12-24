@@ -1,7 +1,8 @@
 'use strict';
 // Interpreters for the programs in esolang/b. The README links the page with the rules of each language.
 const {
-  STEP_LIMIT, mustMatch, sequence, literals, decimals, binaries, fromBits, brainfuck, dialect, befunge,
+  STEP_LIMIT, mustMatch, sequence, literals, decimals, binaries, fromBits, matchBrackets, brainfuck, dialect,
+  befunge, walk, chicken,
 } = require('../lib/helpers.js');
 
 module.exports = {
@@ -1142,6 +1143,94 @@ module.exports = {
       const s = i + b[i + 2];
       for (let j = 0; j < b[i + 3]; j++) out += String.fromCharCode(b[s + j]);
       i += 4;
+    }
+    return out;
+  },
+
+  // beeswax
+  'hello-beeswax.beeswax': source => {
+    // the underscore starts a bee to the left, that leaves at once, and one to the right: here the program is on one line
+    const line = mustMatch(source, /^_(.*)\n?$/)[1];
+    let printing = false, out = '';
+    for (const x of line) {
+      if (x === '`') printing = !printing;
+      else if (printing) out += x;
+      else throw Error('unknown command ' + x);
+    }
+    return out;
+  },
+
+  // Befreege
+  'hello-befreege.befreege': befunge,
+
+  // Brainfuck extended
+  'hello-brainfuck-extended.bx': source => {
+    const [, text, code] = mustMatch(source, /^\$([^$]*)\$(.*)\n?$/s);
+    // the text goes in the cells from the pointer, that doesn't move
+    const cells = [...text].map(x => x.charCodeAt(0)), jumps = matchBrackets([...code]);
+    let pointer = 0, out = '';
+    for (let i = 0; i < code.length; i++) {
+      const x = code[i];
+      if (x === '>') pointer++;
+      else if (x === '<') pointer--;
+      else if (x === '.') out += String.fromCharCode(cells[pointer]);
+      else if (x === '[' && !cells[pointer] || x === ']' && cells[pointer]) i = jumps[i];
+      else if (!'[]'.includes(x)) throw Error('unknown command ' + x);
+    }
+    return out;
+  },
+
+  // Braingolf
+  'hello-braingolf.braingolf': source => {
+    let greedy = false;
+    const stack = [];
+    const out = walk(source, {
+      '&': () => { greedy = true; },
+      '@': s => {
+        // the modifier makes the command use the whole stack, from its start
+        s.out += String.fromCodePoint(...greedy ? s.stack.splice(0) : [s.pop()]);
+        greedy = false;
+        stack.splice(0, Infinity, ...s.stack);
+      },
+    }, { wrap: false });
+    // the last item left is printed at the end
+    return out + (stack.at(-1) ?? '');
+  },
+
+  // BRB
+  'hello-brb.brb': source => {
+    const tape = source.trimEnd();
+    let pointer = 0, out = '';
+    for (let i = 0; i < tape.length; i++) {
+      if (tape[i] === ';') i = tape.indexOf(';', i + 1);
+      else if (tape[i] === '{') pointer++;
+      else if (tape[i] === '}') pointer--;
+      else if (tape[i] === "'") out += tape[pointer]; // the tape is the program itself
+      else throw Error('unknown command ' + tape[i]);
+    }
+    return out;
+  },
+
+  // Brian & Chuck
+  'hello-brian-and-chuck.brianandchuck': source => {
+    // the code of each of the two programs is the tape of the other, and the pointer of one is the head of the other
+    const tapes = source.trimEnd().split('\n').map(line => [...line].map(x => x === '_' ? 0 : x.charCodeAt(0)));
+    const heads = [0, 0];
+    let active = 0, out = '';
+    for (let steps = 0; heads[active] < tapes[active].length; steps++) {
+      if (steps > STEP_LIMIT) throw Error('step limit');
+      const other = 1 - active, cell = tapes[other][heads[other]] ?? 0, x = String.fromCharCode(tapes[active][heads[active]]);
+      if (x === '?') {
+        if (cell) {
+          active = other;
+          heads[active]++;
+          continue;
+        }
+      } else if (x === '.') out += active ? String.fromCharCode(cell % 256) : '';
+      else if (x === '>') heads[other]++;
+      else if (x === '<') heads[other] = Math.max(0, heads[other] - 1);
+      else throw Error('unknown command ' + x);
+      heads[active]++;
     }
     return out;
   },

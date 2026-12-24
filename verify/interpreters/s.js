@@ -2,7 +2,7 @@
 // Interpreters for the programs in esolang/s. The README links the page with the rules of each language.
 const {
   STEP_LIMIT, mustMatch, sequence, literals, decimals, reversedString, repeated, codeList, fromBits, popFrom,
-  brainfuck, dialect, accumulator, subleq,
+  brainfuck, dialect, accumulator, befunge, walk, subleq,
 } = require('../lib/helpers.js');
 
 // Self-modifying Brainfuck: the tape also holds the program, that starts from cell 0.
@@ -893,4 +893,181 @@ module.exports = {
 
   // Symesol
   'hello-symesol.symesol': decimals(/o(\d+)/),
+
+  // SADOL
+  'hello-sadol.sadol': source => {
+    // Polish notation: a comma is a number, with the count of its digits before them, and a quote is a string, with its length first
+    let i = 0, out = '';
+    const evaluate = () => {
+      const x = source[i++];
+      if (/\d/.test(x)) return +x;
+      if (x === ',') {
+        const digits = evaluate();
+        i += digits;
+        return +source.slice(i - digits, i);
+      }
+      if (x === '"') {
+        const length = evaluate();
+        i += length;
+        return source.slice(i - length, i);
+      }
+      if (x === '!') {
+        const value = evaluate();
+        out += value;
+        return value;
+      }
+      throw Error('unknown function ' + x);
+    };
+    while (i < source.trimEnd().length) evaluate();
+    return out;
+  },
+
+  // SMISC
+  'hello-smisc.sm': source => {
+    // the program is its own memory; a string takes one line for each character
+    const lines = source.trimEnd().split('\n').flatMap(line => /^".*"$/.test(line) ? [...line.slice(1, -1)].map(x => x.charCodeAt(0)) : [line]);
+    let out = '', active = true;
+    for (let steps = 0; active; steps++) {
+      if (steps > STEP_LIMIT) throw Error('step limit');
+      active = false;
+      for (let i = 0; i < lines.length; i++) {
+        if (typeof lines[i] === 'number') continue;
+        const [, command, ...numbers] = mustMatch(lines[i], /^(output|copy) (\d+) (\d+)(?: (\d+))?$/), [n, a, b] = numbers.map(Number);
+        active = true;
+        const block = lines.slice(a - 1, a - 1 + n);
+        if (command === 'output') out += String.fromCharCode(...block.map(x => typeof x === 'number' ? x : 0));
+        else lines.splice(b - 1, n, ...block);
+      }
+    }
+    return out;
+  },
+
+  // √Befunge
+  'hello-sqrt-befunge.sqrtbefunge': source => {
+    const line = source.trimEnd();
+    return walk(line, {
+      '⁒': () => {},
+      '<': s => s.turn(-1, 0),
+      ',': s => s.print(),
+    }, { wrap: false, x: [...line].indexOf('⁒') });
+  },
+
+  // StackStacks
+  'hello-stackstacks.stackstacks': source => {
+    const code = source.replace(/\/\/.*$/gm, ''), [, body] = mustMatch(code, /^main\s*\{(.*)\}\s*$/s), stack = [];
+    let out = '';
+    for (const word of body.match(/'[^']*'|"[^"]*"|\S+/g)) {
+      const characters = [...word.slice(1, -1).replaceAll('\\n', '\n')].reverse();
+      if (word[0] === "'") stack.push(...characters);
+      else if (word[0] === '"') stack.push(characters);
+      else if (word === 'outa') out += stack.splice(0).reverse().join('');
+      else if (word === 'outs') out += stack.pop().reverse().join('');
+      else throw Error('unknown instruction ' + word);
+    }
+    return out;
+  },
+
+  // *><>
+  'hello-starfish.starfish': source => {
+    // after a dive only the commands that move the pointer work, until it rises
+    let below = false;
+    const above = run => s => { if (!below) run(s); };
+    return walk(source, {
+      '>': s => s.turn(1, 0),
+      '|': s => s.turn(-s.dx, s.dy),
+      O: () => { below = false; },
+      u: above(() => { below = true; }),
+      r: above(s => s.stack.reverse()),
+      o: above(s => s.print()),
+      l: above(s => s.stack.push(s.stack.length)),
+      '?': above(s => { if (!s.pop()) s.move(); }),
+      '!': above(s => s.move()),
+      ';': above(s => { s.running = false; }),
+    });
+  },
+
+  // Strelnokoff
+  'hello-strelnokoff.strelnokoff': source => {
+    const rules = source.split('\n').map(line => line.replace(/\bREM.*/, '').trim()).filter(Boolean)
+      .map(line => mustMatch(line, /^(\w) = (.*)$/).slice(1));
+    const runInOrder = shuffle => {
+      const variables = {};
+      let out = '';
+      // each operator gets the rest of the expression from `words`; when `live` is false nothing is printed
+      const evaluate = text => {
+        const words = text.match(/PRINT CHAR|'.'|\w+|[-+*\/=>()]/g);
+        const atom = live => {
+          const word = words.shift();
+          if (word === '(') {
+            const value = comparison(live);
+            words.shift();
+            return value;
+          }
+          if (word === 'PRINT CHAR') {
+            const value = atom(live);
+            if (live) out += String.fromCharCode(value);
+            return value;
+          }
+          return word[0] === "'" ? word.charCodeAt(1) : /^\d/.test(word) ? +word : variables[word] ?? 0;
+        };
+        const product = live => {
+          let value = atom(live);
+          while (words[0] === '*' || words[0] === '/') {
+            const operator = words.shift(), right = atom(live && (operator === '/' || value !== 0));
+            value = operator === '*' ? value * right : right ? Math.trunc(value / right) : 0;
+          }
+          return value;
+        };
+        const sum = live => {
+          let value = product(live);
+          while (words[0] === '+' || words[0] === '-') value += (words.shift() === '+' ? 1 : -1) * product(live);
+          return value;
+        };
+        const comparison = live => {
+          let value = sum(live);
+          while (words[0] === '=' || words[0] === '>') value = +(words.shift() === '=' ? value === sum(live) : value > sum(live));
+          return value;
+        };
+        return comparison(true);
+      };
+      // the rules run in any order; the program ends when none of them changes anything
+      for (let rounds = 0; rounds < 5000; rounds++) {
+        let changed = false;
+        for (const [name, text] of shuffle(rules)) {
+          const value = evaluate(text);
+          changed ||= value !== (variables[name] ?? 0);
+          variables[name] = value;
+        }
+        if (!changed) return out;
+      }
+      throw Error('step limit');
+    };
+    const rotate = n => rules => [...rules.slice(n), ...rules.slice(0, n)];
+    return [rules => rules, rules => [...rules].reverse(), rotate(3), rotate(8), rotate(14)].map(runInOrder);
+  },
+
+  // Surtic
+  'hello-surtic.surtic': source => {
+    const strings = {};
+    let out = '', rest = source.trimEnd();
+    while (rest) {
+      const [all, name, text, printed] = mustMatch(rest, /^(?:S(\d+)'((?:[^'\\]|\\.)*)'|OS(\d+))/);
+      if (name) strings[name] = text.replace(/\\(.)/g, (m, x) => x === 'n' ? '\n' : x);
+      else out += strings[printed];
+      rest = rest.slice(all.length);
+    }
+    return out;
+  },
+
+  // Soallang
+  'hello-soallang.sl': source => {
+    const stack = [], pop = popFrom(stack);
+    let out = '';
+    for (const part of source.trimEnd().match(/"[^"]*"|./g)) {
+      if (part[0] === '"') stack.push(part.slice(1, -1));
+      else if (part === 'o') out += pop();
+      else throw Error('unknown command ' + part);
+    }
+    return out;
+  },
 };

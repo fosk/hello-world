@@ -3,7 +3,7 @@
 //
 //   node verify/compilers.js <group> [filter]
 //
-// The groups are apt, brew, brew2, macos and windows: see .github/workflows/verify.yml for the tools they need.
+// The groups are apt, apt2, brew, brew2, brew3, macos and windows: see .github/workflows/verify.yml for the tools they need.
 // The exit code is 1 if a program doesn't print the text or its tool is missing.
 const fs = require('node:fs');
 const os = require('node:os');
@@ -15,6 +15,7 @@ const folderOf = require('./lib/folder.js');
 const ROOT = path.join(__dirname, '..');
 const TEXT = 'Hello, world!';
 const TIME_LIMIT = 180000;
+const CPU = path.join(__dirname, 'lib', 'cpu.js');
 
 const [group, filter = ''] = process.argv.slice(2);
 if (!Object.hasOwn(GROUPS, group ?? '')) {
@@ -24,7 +25,7 @@ if (!Object.hasOwn(GROUPS, group ?? '')) {
 
 const run = (command, folder) => new Promise(resolve => {
   const child = exec(command, {
-    cwd: folder, timeout: TIME_LIMIT, maxBuffer: 1e8, shell: group === 'windows' ? undefined : '/bin/bash',
+    cwd: folder, env: { ...process.env, CPU }, timeout: TIME_LIMIT, maxBuffer: 1e8, shell: group === 'windows' ? undefined : '/bin/bash',
   }, (error, stdout, stderr) => resolve({ error, stdout, stderr }));
   child.stdin.end();
 });

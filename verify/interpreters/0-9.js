@@ -1,7 +1,7 @@
 'use strict';
 // Interpreters for the programs in esolang/0-9. The README links the page with the rules of each language.
 const {
-  STEP_LIMIT, mustMatch, sequence, literals, decimals, codeList, fromBits, dialect, runJavaScript,
+  STEP_LIMIT, mustMatch, sequence, literals, decimals, codeList, fromBits, popFrom, dialect, walk, runJavaScript,
 } = require('../lib/helpers.js');
 
 module.exports = {
@@ -350,4 +350,65 @@ module.exports = {
 
   // 96
   'hello-96.96': source => codeList(mustMatch(source, /^([\d,]+)"\n;/)[1]),
+
+  // 0(nop^)
+  'hello-0-nop.0nop': source => {
+    const stack = [], strings = {}, pop = popFrom(stack);
+    let pad = null, out = '';
+    for (const x of source.trimEnd()) {
+      // between the parentheses the characters go to the pad, and the quote saves it with the number on the stack
+      if (pad !== null && x === ')') pad = null;
+      else if (pad !== null && x === '"') strings[pop()] = pad;
+      else if (pad !== null) pad += x;
+      else if (/\d/.test(x)) stack.push(+x);
+      else if (x === '$') stack.push(stack.at(-1));
+      else if (x === '(') pad = '';
+      else if (x === '`') out += strings[pop()];
+      else throw Error('unknown command ' + x);
+    }
+    return out;
+  },
+
+  // 1><>
+  'hello-1fish.1fish': source => {
+    const loops = [];
+    return walk(source, {
+      r: s => s.stack.reverse(),
+      o: s => s.print(),
+      '(': s => {
+        if (s.stack.length) loops.push(s.x);
+        else while (s.at(s.x, 0) !== ')') s.x++;
+      },
+      ')': s => {
+        if (s.stack.length) s.x = loops.at(-1);
+        else loops.pop();
+      },
+    }, { wrap: false });
+  },
+
+  // 2dFish
+  'hello-2dfish.2dfish': source => {
+    let text = '';
+    return walk(source, {
+      '/': s => s.turn(1, 0),
+      '\\': s => s.turn(-1, 0),
+      v: s => s.turn(0, 1),
+      '^': s => s.turn(0, -1),
+      '(': s => {
+        text = '';
+        for (s.move(); s.at(s.x, s.y) !== ')'; s.move()) text += s.at(s.x, s.y);
+      },
+      '*': s => {
+        s.out += text;
+        text = '';
+      },
+      '@': s => { s.running = false; },
+    });
+  },
+
+  // 33
+  'hello-33.33': source => {
+    const [, text] = mustMatch(source, /^"([^"]*)"p\n?$/);
+    return text.replaceAll('\\n', '\n');
+  },
 };

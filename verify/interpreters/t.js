@@ -561,4 +561,68 @@ module.exports = {
     }
     return out;
   },
+
+  // Taglate
+  'hello-taglate.taglate': source => {
+    const [text, ...code] = source.trimEnd().split('\n'), queue = [...text];
+    let out = '';
+    for (const x of code.join('')) {
+      if (x === 'i') out += queue.shift();
+      else if (x === 'e') queue.push(queue.shift());
+      else if (x === 'f') queue.shift();
+      else throw Error('unknown command ' + x);
+    }
+    return out;
+  },
+
+  // TEPCS
+  'hello-tepcs.tepcs': source => {
+    // a command ends at its last exclamation mark; the first one starts the program
+    const [first, ...lines] = source.trimEnd().split('\n');
+    mustMatch(first, /^~~~!$/);
+    return lines.map(line => mustMatch(line, /^~\^(.*)!$/)[1]).join('\n');
+  },
+
+  // Tetanus
+  'hello-tetanus.tet': source => {
+    const [pattern, replacement, ...data] = source.split('\n');
+    const group = +mustMatch(replacement, /\\(\d)~/)[1], text = replacement.replaceAll('~', '').replace(/\\(\d)/g, '$$$1');
+    let string = data.join('\n').trimEnd(), out = '';
+    for (let match, steps = 0; (match = string.match(RegExp(pattern))); steps++) {
+      if (steps > 1000) throw Error('step limit');
+      out += match[group];
+      string = string.replace(RegExp(pattern, 'g'), text);
+    }
+    return out;
+  },
+
+  // Trampolines
+  'hello-trampolines.tramp': source => {
+    const lines = source.trimEnd().split('\n'), away = v => Math.sign(v) * Math.ceil(Math.abs(v));
+    let y = lines.findIndex(line => line.includes('o')), x = lines[y].indexOf('o'), vx = 0, vy = 0, out = '';
+    for (let steps = 0; steps < 1000; steps++) {
+      vy += 0.5;
+      x += away(vx);
+      y += away(vy);
+      const command = lines[y]?.[x];
+      if (command === '|') vx = -vx;
+      else if (command === '-') vy = -vy;
+      else if (command === '.') out += lines[y].slice(x + 1).match(/^"([^"]*)"/)?.[1] ?? '\n';
+      else if (command === '#') return out;
+      else if (command !== ' ') throw Error('unknown command ' + command);
+    }
+    throw Error('the program never ends');
+  },
+
+  // Tri
+  'hello-tri.tri': source => {
+    let out = '';
+    const code = source.replace(/^\/\/.*\/\/$/m, '').trim();
+    for (const part of code.match(/\([^)]*\)|\S+/g)) {
+      if (part[0] === '(') out += part.slice(1, -1);
+      else if (part === 'lin') out += '\n';
+      else throw Error('unknown command ' + part);
+    }
+    return out;
+  },
 };

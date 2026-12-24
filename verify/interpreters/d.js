@@ -1,8 +1,6 @@
 'use strict';
 // Interpreters for the programs in esolang/d. The README links the page with the rules of each language.
-const {
-  STEP_LIMIT, mustMatch, sequence, decimals, fromBits, popFrom, brainfuck, dialect, accumulator,
-} = require('../lib/helpers.js');
+const { STEP_LIMIT, mustMatch, sequence, decimals, fromBits, popFrom, brainfuck, dialect, accumulator } = require('../lib/helpers.js');
 
 module.exports = {
   // DateTri
@@ -544,5 +542,20 @@ module.exports = {
       else throw Error('unknown instruction ' + op);
     }
     throw Error('missing final goose');
+  },
+
+  // Dunka!
+  'hello-dunka.dunka': source => {
+    const values = new Set();
+    let out = '';
+    for (const line of source.trimEnd().split('\n')) {
+      const [, command, list] = mustMatch(line, /^([!D]) ([\d-]+)(?: U)?$/);
+      for (const code of list.split('-')) {
+        if (command === '!') values.add(code);
+        else if (!values.has(code)) throw Error('unknown value ' + code);
+        else out += String.fromCharCode(code);
+      }
+    }
+    return out;
   },
 };

@@ -1,8 +1,6 @@
 'use strict';
 // Interpreters for the programs in esolang/g. The README links the page with the rules of each language.
-const {
-  STEP_LIMIT, mustMatch, sequence, literals, repeated, popFrom, builtIn, brainfuck, dialect,
-} = require('../lib/helpers.js');
+const { STEP_LIMIT, mustMatch, sequence, literals, repeated, popFrom, builtIn, brainfuck, dialect, walk } = require('../lib/helpers.js');
 
 module.exports = {
   // Gabuzomeu
@@ -250,4 +248,51 @@ module.exports = {
 
   // GuLang
   'hello-gulang.gulang': literals(/:(.)"/),
+
+  // Grin
+  'hello-grin.grin': source => {
+    let out = '', printing = false;
+    for (const x of source.trimEnd()) {
+      if (printing) {
+        if (x === ')') printing = false;
+        else out += x;
+      } else if (x === '(') printing = true;
+      else if (x === ')') out += '\n';
+      else throw Error('unknown command ' + x);
+    }
+    return out;
+  },
+
+  // Grok
+  'hello-grok.grok': source => {
+    // the text between i and the backtick is pushed from its end, and an empty stack gives zero
+    let text = null, register = 0;
+    const top = s => s.stack.at(-1) ?? 0, pop = s => s.stack.pop() ?? 0;
+    const commands = {
+      i: () => { text = ''; },
+      h: s => s.turn(-1, 0),
+      j: s => s.turn(0, 1),
+      k: s => s.turn(0, -1),
+      l: s => s.turn(1, 0),
+      Y: s => { register = top(s); },
+      p: s => {
+        s.stack.push(register);
+        register = 0;
+      },
+      '!': s => s.stack.push(pop(s) ? 0 : 1),
+      '}': s => { if (!pop(s)) s.turn(-s.dy, s.dx); },
+      w: s => { s.out += String.fromCharCode(pop(s)); },
+      q: s => { s.running = false; },
+    };
+    const inserting = x => s => {
+      if (text === null) {
+        if (!commands[x]) throw Error('unknown command ' + x);
+        commands[x](s);
+      } else if (x === '`') {
+        s.stack.push(...[...text].reverse().map(c => c.charCodeAt(0)));
+        text = null;
+      } else text += x;
+    };
+    return walk(source, Object.fromEntries([...new Set(source)].map(x => [x, x === ' ' ? s => { if (text !== null) inserting(x)(s); } : inserting(x)])));
+  },
 };

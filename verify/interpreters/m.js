@@ -2,7 +2,7 @@
 // Interpreters for the programs in esolang/m. The README links the page with the rules of each language.
 const {
   STEP_LIMIT, mustMatch, sequence, literals, decimals, reversedString, codeList, fromBits, atomicNumber, brainfuck,
-  dialect, tapeText, chicken,
+  dialect, tapeText, walk, chicken,
 } = require('../lib/helpers.js');
 
 module.exports = {
@@ -786,6 +786,41 @@ module.exports = {
       } else if (x === 15) s.push(s[s.length - 1]);
       else if (x === 16) return out;
       else throw Error('unknown command ' + x);
+    }
+    return out;
+  },
+
+  // MagiStack
+  'hello-magistack.magistack': source => {
+    // a skip goes on to the next character of the list, or to the end of the program
+    const skip = (s, direction, stops) => {
+      do s.x += direction; while (s.x >= 0 && s.at(s.x, 0) !== ' ' && !stops.includes(s.at(s.x, 0)));
+    };
+    return walk(source.trimEnd(), {
+      '~': s => s.stack.reverse(),
+      '|': () => {},
+      ',': s => s.print(),
+      '?': s => s.stack.push(s.stack.length),
+      0: s => s.stack.push(0),
+      '=': s => { if (s.pop() !== s.pop()) s.x++; },
+      '#': s => skip(s, 1, '#|]'),
+      '@': s => skip(s, -1, '@|['),
+    }, { wrap: false });
+  },
+
+  // Marbelous
+  'hello-marbelous.mbl': source => {
+    let marbles = [], out = '';
+    const rows = source.trimEnd().split('\n').filter(line => !line.startsWith('#')).map(line => line.split(' '));
+    rows.forEach((row, y) => row.forEach((cell, x) => {
+      if (cell !== '..') marbles.push({ x, y, value: parseInt(mustMatch(cell, /^[\dA-F]{2}$/)[0], 16) });
+    }));
+    // at each tick all the marbles fall by one row, and those that leave the board are printed from the left
+    while (marbles.length) {
+      for (const marble of marbles) marble.y++;
+      const fallen = marbles.filter(marble => marble.y >= rows.length).sort((a, b) => a.x - b.x);
+      out += String.fromCharCode(...fallen.map(marble => marble.value));
+      marbles = marbles.filter(marble => marble.y < rows.length);
     }
     return out;
   },

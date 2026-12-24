@@ -1,8 +1,8 @@
 'use strict';
 // Interpreters for the programs in languages/. The README links the page with the rules of each language.
 const {
-  STEP_LIMIT, mustMatch, sequence, literals, decimals, fromBits, popFrom, builtIn, matchBrackets, brainfuck, dialect,
-  befunge, chicken, runJavaScript,
+  STEP_LIMIT, mustMatch, sequence, literals, decimals, fromBits, popFrom, builtIn, brainfuck, dialect, befunge,
+  chicken, runJavaScript,
 } = require('../lib/helpers.js');
 const readPng = require('../lib/png.js');
 
@@ -616,5 +616,127 @@ module.exports = {
     const names = { ' ': 'S', '\t': 'T', '\n': 'L' }, program = [...source].map(x => names[x] ?? '').join('');
     return sequence(/SSS([ST]+)LTLSS/, m =>
       String.fromCharCode(parseInt(m[1].replace(/S/g, 0).replace(/T/g, 1), 2)))(mustMatch(program, /^(.*)LLL$/)[1]);
+  },
+
+  // Rail
+  'hello-rail.rail': source => {
+    const lines = source.split('\n'), stack = [], at = (x, y) => lines[y]?.[x] ?? ' ';
+    let x = lines[0].indexOf('$'), y = 0, dx = 1, dy = 1, out = '';
+    // the train starts to the south-east; when the track ends it can turn by 45 degrees
+    const TURNS = [[1, 1], [1, 0], [0, 1]];
+    for (let steps = 0; steps < 1000; steps++) {
+      if (at(x + dx, y + dy) === ' ') {
+        const turn = TURNS.find(([a, b]) => at(x + a, y + b) !== ' ');
+        if (!turn) throw Error('the train crashes');
+        [dx, dy] = turn;
+      }
+      x += dx;
+      y += dy;
+      const command = at(x, y);
+      if (command === '[') {
+        const text = lines[y].slice(x + 1, lines[y].indexOf(']', x));
+        stack.push(text.replaceAll('\\n\\', '\n'));
+        x += text.length + 1;
+      } else if (command === 'o') out += stack.pop();
+      else if (command === '#') return out;
+      else if (!'-\\'.includes(command)) throw Error('unknown command ' + command);
+    }
+    throw Error('the train never stops');
+  },
+
+  // Thue
+  'hello-thue.t': source => {
+    const [, table, start] = mustMatch(source, /^(.*?)\n::=\n(.*)$/s), rules = table.split('\n').map(line => line.split('::='));
+    let state = start.trimEnd(), out = '';
+    for (let steps = 0; ; steps++) {
+      if (steps > STEP_LIMIT) throw Error('step limit');
+      const rule = rules.find(([left]) => state.includes(left));
+      if (!rule) return out;
+      // a tilde prints the rest of the rule
+      if (rule[1][0] === '~') out += rule[1].slice(1);
+      state = state.replace(rule[0], () => rule[1][0] === '~' ? '' : rule[1]);
+    }
+  },
+
+  // Underload
+  'hello-underload.ul': source => {
+    const stack = [], pop = popFrom(stack);
+    let out = '', program = source.trimEnd();
+    while (program) {
+      if (program[0] === '(') {
+        let end = 0, depth = 0;
+        do {
+          depth += program[end] === '(' ? 1 : program[end] === ')' ? -1 : 0;
+          end++;
+        } while (depth);
+        stack.push(program.slice(1, end - 1));
+        program = program.slice(end);
+      } else {
+        const x = program[0];
+        program = program.slice(1);
+        if (x === 'S') out += pop();
+        else if (x === '^') program = pop() + program;
+        else throw Error('unknown command ' + x);
+      }
+    }
+    return out;
+  },
+
+  // FALSE
+  'hello-false.f': source => {
+    const stack = [], pop = popFrom(stack);
+    let out = '';
+    // a string is printed, and a comma prints a character
+    for (const part of source.trim().match(/"[^"]*"|\d+|\S/g)) {
+      if (part[0] === '"') out += part.slice(1, -1);
+      else if (/\d/.test(part)) stack.push(+part);
+      else if (part === ',') out += String.fromCharCode(pop());
+      else throw Error('unknown command ' + part);
+    }
+    return out;
+  },
+
+  // GolfScript
+  'hello-golfscript.gs': source => {
+    // a string is pushed, and the whole stack is printed at the end with a newline
+    const stack = [];
+    let rest = source.trim();
+    while (rest) {
+      const [all, text] = mustMatch(rest, /^"((?:[^"\\]|\\.)*)"\s*/);
+      stack.push(text);
+      rest = rest.slice(all.length);
+    }
+    return stack.join('') + '\n';
+  },
+
+  // ///
+  'hello-slashes.slashes': source => {
+    let program = source, out = '';
+    for (let steps = 0; program; steps++) {
+      if (steps > STEP_LIMIT) throw Error('step limit');
+      if (program[0] === '/') {
+        const [all, pattern, replacement] = mustMatch(program, /^\/((?:[^\/\\]|\\.)*)\/((?:[^\/\\]|\\.)*)\//s);
+        const plain = text => text.replace(/\\(.)/gs, '$1');
+        program = program.slice(all.length);
+        while (program.includes(plain(pattern))) {
+          if (steps++ > STEP_LIMIT) throw Error('step limit');
+          program = program.replace(plain(pattern), () => plain(replacement));
+        }
+      } else {
+        if (program[0] === '\\') program = program.slice(1);
+        out += program[0];
+        program = program.slice(1);
+      }
+    }
+    return out;
+  },
+
+  // Whenever
+  'hello-whenever.whenever': source => {
+    // the lines run in a random order, each as many times as it is in the list; here none depends on another
+    const todo = source.trimEnd().split('\n').map(line => mustMatch(line, /^\d+ print\("([^"]*)"\);$/)[1]);
+    let out = '';
+    while (todo.length) out += todo.splice(Math.floor(Math.random() * todo.length), 1)[0] + '\n';
+    return out;
   },
 };

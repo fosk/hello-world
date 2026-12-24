@@ -1,8 +1,8 @@
 'use strict';
 // Interpreters for the programs in esolang/p. The README links the page with the rules of each language.
 const {
-  STEP_LIMIT, mustMatch, sequence, literals, decimals, reversedString, repeated, codeList, fromBits, popFrom, builtIn,
-  brainfuck, dialect, accumulator,
+  STEP_LIMIT, mustMatch, sequence, literals, decimals, reversedString, repeated, codeList, fromBits, popFrom,
+  builtIn, matchBrackets, brainfuck, dialect, accumulator,
 } = require('../lib/helpers.js');
 
 module.exports = {
@@ -817,6 +817,100 @@ module.exports = {
       else if (x === ';') out += String.fromCharCode(m[P0]);
       else if (/\s/.test(x));
       else throw Error('unexpected ' + x);
+    }
+    return out;
+  },
+
+  // P1eq
+  'hello-p1eq.p1eq': source => {
+    // the assembly of Subleq: a colon after the name of an address, a question mark or nothing for the next one, a dot before the data
+    const words = [], names = {};
+    for (const line of source.split('\n').map(line => line.replace(/^\s*#.*$/, '').trim()).filter(Boolean)) {
+      const parts = line.match(/(?:\w+:)?(?:"[^"]*"|\([^)]*\)|\S+)/g), isData = parts[0] === '.';
+      if (isData) parts.shift();
+      for (const part of parts) {
+        const [, name, value] = mustMatch(part, /^(?:(\w+):)?(.*)$/);
+        if (name) names[name] = words.length;
+        if (value[0] === '"') words.push(...[...value.slice(1, -1).replaceAll('\\n', '\n')].map(x => x.charCodeAt(0)));
+        else if (value) words.push(value);
+      }
+      if (!isData && parts.length === 2) words.push(words.length + 1);
+    }
+    const evaluate = (word, at) => {
+      if (typeof word === 'number') return word;
+      const [, base, change = 0] = mustMatch(word.replace(/[()]/g, ''), /^(-?\w+)([+-]\d+)?$/);
+      return (/^-?\d+$/.test(base) ? +base : names[base] ?? mustMatch(base, /^$/)) + +change;
+    };
+    const memory = words.map(evaluate);
+    let out = '';
+    for (let i = 0, steps = 0; i >= 0; steps++) {
+      if (steps > STEP_LIMIT) throw Error('step limit');
+      const [a, b, c] = memory.slice(i, i + 3);
+      if (b === -1) out += String.fromCharCode(memory[a]);
+      const same = b >= 0 && memory[b] === memory[a] + 1;
+      if (b >= 0) memory[b] = memory[a] + 1;
+      i = same ? c : i + 3;
+    }
+    return out;
+  },
+
+  // Path
+  'hello-path.path': source => {
+    const lines = source.split('\n'), stack = [];
+    let cache = '';
+    for (const x of lines[0]) {
+      if (/\d/.test(x)) stack.push(+x);
+      else if (x === 'q') cache += lines[stack.pop()]; // the lines are counted from zero
+      else if (x === '@') return cache;
+      else throw Error('unknown command ' + x);
+    }
+    throw Error('the program never ends');
+  },
+
+  // Platts
+  'hello-platts.platts': source => {
+    // a tag system: the first symbol chooses what to add at the end, then the first two are removed
+    const [count, ...lines] = source.trimEnd().split('\n'), rules = {};
+    for (const line of lines.slice(0, +count)) rules[line[0]] = [line[1], line.slice(2)];
+    let text = lines.slice(+count).join('\n'), printing = false, out = '';
+    for (let steps = 0; text.length >= 2; steps++) {
+      if (steps > STEP_LIMIT) throw Error('step limit');
+      const [operator, added] = rules[text[0]] ?? ['|', ''];
+      if (operator === '!') break;
+      if (operator === '>') printing = !printing;
+      else if (printing) out += added;
+      text = text.slice(2) + added;
+    }
+    return out;
+  },
+
+  // PNID
+  'hello-pnid.pnid': source => {
+    const [, text, code] = mustMatch(source, /^"([^"]*)"\^(.*)\n?$/), cells = [...text].map(x => x.charCodeAt(0));
+    // after ^ the pointer is again on the first cell
+    const commands = code.replaceAll('n', '>').replaceAll('p', '<').replaceAll('(', '[').replaceAll(')', ']').replaceAll('w', '.');
+    const jumps = matchBrackets([...commands]);
+    let pointer = 0, out = '';
+    for (let i = 0; i < commands.length; i++) {
+      const x = commands[i];
+      if (x === '>') pointer++;
+      else if (x === '<') pointer--;
+      else if (x === '.') out += String.fromCharCode(cells[pointer]);
+      else if (x === '[' && !cells[pointer] || x === ']' && cells[pointer]) i = jumps[i];
+      else if (!'[]'.includes(x)) throw Error('unknown command ' + x);
+    }
+    return out;
+  },
+
+  // Point
+  'hello-point.pnt': source => {
+    const [, text, body] = mustMatch(source, /^"([^"]*)"\[([^\]]*)\]\n?$/);
+    // the text is pushed from its end, over a zero, and the loop stops there
+    const stack = [0, ...[...text].reverse().map(x => x.charCodeAt(0))], pop = popFrom(stack);
+    let out = '';
+    while (stack.at(-1)) for (const x of body) {
+      if (x !== '.') throw Error('unknown command ' + x);
+      out += String.fromCharCode(pop());
     }
     return out;
   },

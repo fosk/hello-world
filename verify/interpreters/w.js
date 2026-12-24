@@ -92,4 +92,17 @@ module.exports = {
 
   // wsad
   'hello-wsad.wsad': dialect({ sd: '>', sa: '<', ww: '+', ws: '-', ss: '.', wa: '[', wd: ']' }, 2),
+
+  // WCDA
+  'hello-wcda.wcda': source => {
+    let string, out = '', rest = source.trimEnd();
+    while (rest) {
+      const [all, text] = mustMatch(rest, /^(?:"|O|“([^”]*)”)/);
+      if (text !== undefined) string += text;
+      else if (all === '"') string = '';
+      else out += string;
+      rest = rest.slice(all.length);
+    }
+    return out;
+  },
 };

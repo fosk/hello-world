@@ -1,8 +1,8 @@
 'use strict';
 // Interpreters for the programs in esolang/a. The README links the page with the rules of each language.
 const {
-  STEP_LIMIT, mustMatch, sequence, literals, decimals, repeated, codeList, fromBits, popFrom, builtIn, atomicNumber,
-  matchBrackets, brainfuck, dialect, subleq,
+  STEP_LIMIT, mustMatch, sequence, literals, decimals, repeated, codeList, fromBits, popFrom, builtIn,
+  atomicNumber, matchBrackets, brainfuck, dialect, accumulator, walk, subleq,
 } = require('../lib/helpers.js');
 
 // Assembler for Addleq. An instruction has three addresses: without the third one, it goes on to the next
@@ -516,4 +516,81 @@ module.exports = {
   // AuFI
   'hello-aufi.aufi': source =>
     source.split(' ').map(symbol => String.fromCharCode(atomicNumber(symbol) + 8)).join(''),
+
+  // A Slow Language
+  'hello-a-slow-language.aslowlanguage': source => walk(source, {
+    r: s => s.turn(1, 0),
+    l: s => s.turn(-1, 0),
+    u: s => s.turn(0, -1),
+    d: s => s.turn(0, 1),
+    '~': s => s.stack.reverse(),
+    _: s => s.turn(s.stack.length ? 1 : -1, 0),
+    O: s => s.print(),
+    x: s => { s.running = false; },
+  }),
+
+  // Abc!?
+  'hello-abc-bang-question.abcbq': source => {
+    const [data, code] = source.trimEnd().split('\nAbc!?\n');
+    // the escape codes are a backslash and a number
+    const memory = [...data.replace(/\\(\d+)/g, (m, code) => String.fromCharCode(code))].map(x => x.charCodeAt(0));
+    const lines = code.split('\n').map(line => mustMatch(line, /^([^;]+);\s*(.*)$/).slice(1));
+    const variables = {}, value = x => /^\d+$/.test(x) ? +x : variables[x] ?? 0;
+    const jump = label => lines.findIndex(([name]) => name === label);
+    let out = '';
+    for (let i = 0, steps = 0; i < lines.length; i++) {
+      if (steps++ > STEP_LIMIT) throw Error('step limit');
+      const [, condition, target, from, to] = mustMatch(lines[i][1], /^(?:(?:\[(.*)\])?:(.+)|([^>]+)>(.))$/);
+      if (target) {
+        const [, a, b] = condition ? mustMatch(condition, /^(\w)=(\w+)$/) : [0, 0, 0];
+        if (value(a) === value(b)) i = jump(target) - 1;
+      } else {
+        const [, star, a, b] = mustMatch(from, /^(\*?)(\w+)(?:\+(\w+))?$/);
+        const result = star ? memory[value(a)] : value(a) + (b ? value(b) : 0);
+        if (to === '!') out += String.fromCharCode(result);
+        else if (to === '?') return out;
+        else variables[to] = result;
+      }
+    }
+    return out;
+  },
+
+  // ACIDIC
+  'hello-acidic.acidic': source => {
+    // the first line is the data, the second is the program, from right to left
+    const [data, program] = source.trimEnd().split('\n');
+    let out = '';
+    for (const x of [...program].reverse()) {
+      if ('*=Pcv'.includes(x)) out += data;
+      else if ('+>Qdw'.includes(x)) return out;
+      else throw Error('unknown command ' + x);
+    }
+    throw Error('the program never ends');
+  },
+
+  // A.T.A.L.
+  'hello-a-t-a-l.atal': source => {
+    const variables = {};
+    let out = '', rest = source.trimEnd();
+    while (rest) {
+      const [all, text, name, printed] = mustMatch(rest, /^(?:"([^"]*)"\.(\w),|o\.(\w),)/);
+      if (name) variables[name] = text;
+      else out += variables[printed];
+      rest = rest.slice(all.length);
+    }
+    return out;
+  },
+
+  // AGS
+  'hello-ags.ags': source => {
+    const stacks = {};
+    let out = '', rest = source.trim();
+    while (rest) {
+      const [all, name, text, printed] = mustMatch(rest, /^(?:PUSH (\w+) "([^"]*)"|\)(\w+)\()\s*/);
+      if (name) (stacks[name] ??= []).push(text);
+      else out += stacks[printed].at(-1);
+      rest = rest.slice(all.length);
+    }
+    return out;
+  },
 };

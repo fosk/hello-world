@@ -1,6 +1,6 @@
 'use strict';
 // Interpreters for the programs in esolang/v. The README links the page with the rules of each language.
-const { mustMatch, reversedString } = require('../lib/helpers.js');
+const { STEP_LIMIT, mustMatch, reversedString } = require('../lib/helpers.js');
 
 module.exports = {
   // Varnand
@@ -111,6 +111,73 @@ module.exports = {
       if (m) v = m[1].length - 1;
       else if (l === 'charprint') out += String.fromCharCode(v);
       else throw Error('unexpected ' + l);
+    }
+    return out;
+  },
+
+  // Versert
+  'hello-versert.versert': source => {
+    const lines = source.trimEnd().split('\n').map(line => [...line].map(x => x.charCodeAt(0)));
+    const width = Math.max(...lines.map(line => line.length)), height = lines.length;
+    let x = 0, y = 0, dx = 1, dy = 0, px = 0, py = 0, a = 0, b = 0, out = '';
+    const move = () => {
+      x = (x + dx + width) % width;
+      y = (y + dy + height) % height;
+    };
+    for (let steps = 0; steps < STEP_LIMIT; steps++) {
+      const command = String.fromCharCode(lines[y][x] ?? 32);
+      if (/\d/.test(command)) a = +command;
+      else if (command === '+') b += a;
+      else if (command === '-') b -= a;
+      else if (command === '*') b *= a;
+      else if (command === '~') [a, b] = [b, a];
+      else if (command === '/') [dx, dy] = [-dy, -dx];
+      else if (command === '\\') [dx, dy] = [dy, dx];
+      else if (command === '@') return out;
+      else if (command === '#') { if (!b) move(); }
+      else if (command === '.') out += String.fromCharCode(a & 255);
+      else if (command === '{') b = lines[py]?.[px] ?? 32;
+      else if (command === '|') [px, py] = [px + a, py + b];
+      else if (command === '}') lines[py][px] = b & 255;
+      else if (command !== ' ') throw Error('unknown command ' + command);
+      move();
+    }
+    throw Error('step limit');
+  },
+
+  // VoidPtr
+  'hello-voidptr.vptr': source => {
+    const names = {};
+    const text = source.replace(/#stream (\d+) "([^"]*)" ((?:\$\d+ )*)#end/, (m, start, string, others) =>
+      [...[...string].map(x => x.charCodeAt(0)), ...others.match(/\d+/g)].map((value, i) => `$${value} -> ${+start + i}`).join('\n'))
+      .replace(/#def (\w+)\s+(\d+) #end/g, (m, name, value) => { names[name] = value; return ''; });
+    const instructions = [], labels = {};
+    for (const line of text.split('\n').map(line => line.trim()).filter(Boolean)) {
+      const full = line.replace(/(?<!['_])\b[a-z]\w*/g, word => names[word] ?? word).replace(/\$ /g, '$');
+      const label = full.match(/^(_\w+)$/), jump = full.match(/^(\?.*) ('\w+)$/);
+      if (label) labels[label[1]] = instructions.length;
+      else instructions.push(...jump ? jump.slice(1) : [full]);
+    }
+    const memory = [], address = x => x[0] === '[' ? memory[x.slice(1, -1)] ?? 0 : +x;
+    const value = x => x[0] === '$' ? +x.slice(1) : memory[address(x)] ?? 0;
+    const operations = { '&': (a, b) => a & b, '|': (a, b) => a | b, '^': (a, b) => a ^ b, '<': (a, b) => a << b, '>': (a, b) => a >> b };
+    let out = '';
+    for (let i = 0, steps = 0; i < instructions.length; i++) {
+      if (steps++ > STEP_LIMIT) throw Error('step limit');
+      const line = instructions[i];
+      if (line[0] === "'") {
+        if (!(line.slice(1) in labels)) throw Error('unknown label ' + line);
+        i = labels[line.slice(1)] - 1;
+      } else if (line[0] === '?') { // skips the next instruction if the value is not zero
+        if (value(line.slice(2))) i++;
+      } else {
+        const [, a, operator, b, to] = mustMatch(line, /^(\S+)(?: ([&|^<>]) (\S+))?\s+-> (\S+)$/);
+        memory[address(to)] = (operator ? operations[operator](value(a), value(b)) : value(a)) & 255;
+        // writing to the address 0 calls the system: 2 prints the character at the address that is in 1
+        if (memory[0] === 2) out += String.fromCharCode(value(`${memory[1]}`));
+        else if (memory[0]) throw Error('unknown system call');
+        memory[0] = 0;
+      }
     }
     return out;
   },

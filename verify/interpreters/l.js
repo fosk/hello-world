@@ -1,8 +1,6 @@
 'use strict';
 // Interpreters for the programs in esolang/l. The README links the page with the rules of each language.
-const {
-  mustMatch, sequence, literals, decimals, binaries, popFrom, brainfuck, dialect,
-} = require('../lib/helpers.js');
+const { mustMatch, sequence, literals, decimals, binaries, popFrom, brainfuck, dialect, walk } = require('../lib/helpers.js');
 
 module.exports = {
   // La Weá
@@ -425,5 +423,22 @@ module.exports = {
       return '';
     });
     return decimals(/\}(\d+);/)(program.replace(/\*(\d)/g, (all, name) => rules[name]));
+  },
+
+  // Ly
+  'hello-ly.ly': source => {
+    const loops = [];
+    return walk(source, {
+      r: s => s.stack.reverse(),
+      o: s => s.print(),
+      '[': s => {
+        if (s.stack.at(-1)) loops.push(s.x);
+        else while (s.at(s.x, 0) !== ']') s.x++;
+      },
+      ']': s => {
+        if (s.stack.at(-1)) s.x = loops.at(-1);
+        else loops.pop();
+      },
+    }, { wrap: false });
   },
 };

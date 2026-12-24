@@ -1,7 +1,7 @@
 'use strict';
 // Interpreters for the programs in esolang/c. The README links the page with the rules of each language.
 const {
-  mustMatch, sequence, literals, decimals, hexadecimals, fromBits, brainfuck, dialect, accumulator,
+  mustMatch, sequence, literals, decimals, hexadecimals, fromBits, brainfuck, dialect, accumulator, walk, chicken,
 } = require('../lib/helpers.js');
 
 module.exports = {
@@ -519,4 +519,74 @@ module.exports = {
   'hello-cyclic-clockwise-rotating-contraption.ccrc': dialect({
     Z: '>', '(': '<', i: '+', d: '-', O: '.', ')': '[', ']': ']'
   }),
+
+  // ,,,
+  'hello-commata.commata': source => {
+    const [, text] = mustMatch(source, /^"([^"]*)"?$/);
+    // at the end the top of the stack is printed; the text goes on to the end of the file if the second quote is missing
+    return text;
+  },
+
+  // Cardinal
+  'hello-cardinal.cardinal': source => {
+    const lines = source.trimEnd().split('\n'), pointers = [];
+    lines.forEach((line, y) => [...line].forEach((x, i) => {
+      if (x === '%') for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) pointers.push({ x: i, y, dx, dy, printing: false });
+    }));
+    let out = '';
+    while (pointers.length) {
+      for (const pointer of [...pointers]) {
+        pointer.x += pointer.dx;
+        pointer.y += pointer.dy;
+        const x = lines[pointer.y]?.[pointer.x];
+        if (x === undefined || x === 'x' && !pointer.printing) pointers.splice(pointers.indexOf(pointer), 1);
+        else if (x === '"') pointer.printing = !pointer.printing;
+        else if (pointer.printing) out += x;
+        else if (x === ';') out += '\n';
+        else throw Error('unknown command ' + x);
+      }
+    }
+    return out;
+  },
+
+  // Chronos
+  'hello-chronos.chronos': source => walk(source, {
+    '>': s => s.turn(1, 0),
+    '<': s => s.turn(-1, 0),
+    '^': s => s.turn(0, -1),
+    v: s => s.turn(0, 1),
+    0: s => s.stack.push(0),
+    ':': s => s.stack.push(s.stack.at(-1)),
+    '?': s => { if (s.pop()) s.move(); },
+    ',': s => s.print(),
+    '@': s => { s.running = false; },
+  }),
+
+  // Circuit
+  'hello-circuit.circuit': source => {
+    let value = '1', out = '', started = false;
+    for (const part of source.trimEnd().match(/"[^"]*"|./g)) {
+      if (part === '>') started = true;
+      else if (!started) throw Error('no electricity');
+      else if (part[0] === '"') value = part.slice(1, -1);
+      else if (part === 'O') out += value;
+      else if (part === ':') return out;
+      else if (part !== '-') throw Error('unknown symbol ' + part);
+    }
+    throw Error('the wire has no end');
+  },
+
+  // Cyclical
+  'hello-cyclical.cyclical': source => {
+    // each function has a name for each of the three moments of the cycle
+    const NAMES = [['write', 'print', 'output']], stack = [];
+    let out = '';
+    source.match(/"[^"]*"|\S+/g).forEach((word, i) => {
+      const cycle = i % 3, versions = NAMES.find(names => names.includes(word));
+      if (!versions) stack.push(word.replace(/^"|"$/g, ''));
+      else if (versions[cycle] !== word) throw Error('wrong cycle');
+      else out += stack.pop();
+    });
+    return out;
+  },
 };

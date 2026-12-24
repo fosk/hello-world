@@ -1,6 +1,6 @@
 'use strict';
 // Interpreters for the programs in esolang/q. The README links the page with the rules of each language.
-const { mustMatch, sequence, reversedString, brainfuck } = require('../lib/helpers.js');
+const { STEP_LIMIT, mustMatch, sequence, reversedString, brainfuck } = require('../lib/helpers.js');
 
 module.exports = {
   // Qoibl
@@ -103,4 +103,27 @@ module.exports = {
 
   // QWOP
   'hello-qwop.qwop': sequence(/P(.)/, m => m[1]),
+
+  // Quiner
+  'hello-quiner.quiner': source => {
+    // two queues, one with the code and the other with the data, that swap when the code ends
+    let code = { text: source.trimEnd(), next: 0 }, data = { text: '', next: 0 }, out = '';
+    for (let steps = 0; ; steps++) {
+      if (steps > STEP_LIMIT) throw Error('step limit');
+      if (code.next >= code.text.length) {
+        if (data.next >= data.text.length) return out;
+        [code, data] = [data, code];
+        continue;
+      }
+      const [all, number, x] = code.text.slice(code.next).match(/^(\d*)(.?)/s), n = number ? +number : 1;
+      code.next += all.length;
+      if (x === '>') {
+        data.text += code.text.slice(code.next, code.next + n);
+        code.next += n;
+      } else if (x === '.') {
+        out += data.text.slice(-n);
+        data.text = data.text.slice(0, -n);
+      } else throw Error('unknown command ' + x);
+    }
+  },
 };

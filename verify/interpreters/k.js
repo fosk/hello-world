@@ -1,6 +1,6 @@
 'use strict';
 // Interpreters for the programs in esolang/k. The README links the page with the rules of each language.
-const { sequence, builtIn, dialect } = require('../lib/helpers.js');
+const { mustMatch, sequence, builtIn, dialect } = require('../lib/helpers.js');
 
 module.exports = {
   // Kalgarn
@@ -102,4 +102,37 @@ module.exports = {
 
   // 锟斤拷烫烫烫fuck
   'hello-kunjinkao-tangtangtang-fuck.ktf': dialect({ 龘: '>', 齉: '<', 爨: '+', 靐: '-', 麤: '.', 鬱: '[', 亹: ']' }),
+
+  // Kkipple
+  'hello-kkipple.kkipple': source => {
+    const stacks = {};
+    let out = '', rest = source.trimEnd();
+    while (rest) {
+      const [all, text, to, name] = mustMatch(rest, /^(?:"([^"]*)">([a-zA-Z@&_]+)|\s*([a-zA-Z@&_]*)\*)/);
+      if (to) (stacks[to] ??= []).push(...[...text].reverse());
+      const special = name || to;
+      if (all.endsWith('*') || rest[all.length] === '*') {
+        if (special !== 'o') throw Error('not the output stack');
+        out += stacks.o.splice(0).reverse().join('');
+      }
+      rest = rest.slice(all.length + (rest[all.length] === '*' ? 1 : 0));
+    }
+    return out;
+  },
+
+  // Klaus
+  'hello-klaus.klaus': source => {
+    const [, statements, register, expected, value] =
+      mustMatch(source, /^\w+:(.*;)\?\?equ:(\w),(\d+);\n1:R,(\d+)!\n?$/), registers = {};
+    let out = '';
+    // the track goes on until its condition is true
+    for (let steps = 0; steps < 100; steps++) {
+      for (const [, name, number, text, printed] of statements.matchAll(/LO(\w),(\d+);|O'(.)';|O(\w);/g)) {
+        if (name) registers[name] = number;
+        else out += text ?? registers[printed];
+      }
+      if (registers[register] === expected && value) return out;
+    }
+    throw Error('the track never ends');
+  },
 };

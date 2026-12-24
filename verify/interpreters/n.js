@@ -343,4 +343,20 @@ module.exports = {
 
   // Nybbleist
   'hello-nybbleist.nybbleist': source => Buffer.from(source.slice(1, -1), 'hex').toString(),
+
+  // Nymal
+  'hello-nymal.nymal': source => {
+    const [, line] = mustMatch(source, /^#\d+ (.*)\n?$/), stacks = [[]];
+    let out = '';
+    for (const part of line.match(/"[^"]*"|./g)) {
+      const stack = stacks.at(-1);
+      if (part === ':') stack.push([]);
+      else if (part === ']') stacks.push(stack.at(-1));
+      else if (part[0] === '"') stack.push(part.slice(1, -1));
+      else if (part === '(') out += stack.at(-1);
+      else if (part === '/') return out;
+      else throw Error('unknown command ' + part);
+    }
+    throw Error('the program never ends');
+  },
 };

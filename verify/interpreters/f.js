@@ -1,8 +1,8 @@
 'use strict';
 // Interpreters for the programs in esolang/f. The README links the page with the rules of each language.
 const {
-  STEP_LIMIT, mustMatch, sequence, literals, decimals, fromBits, builtIn, matchBrackets, brainfuck, dialect,
-  accumulator,
+  STEP_LIMIT, mustMatch, sequence, literals, decimals, fromBits, popFrom, builtIn, matchBrackets, brainfuck,
+  dialect, accumulator, walk,
 } = require('../lib/helpers.js');
 
 // Func: the program is a single expression made of calls. In Func++ each character is also a function
@@ -607,5 +607,100 @@ module.exports = {
     const b = m[1].trim().split(/\s+/);
     if (b.some(x => x.length > 1)) throw Error('missing separator');
     return fromBits(b.join(''), 8, true);
+  },
+
+  // Fishing
+  'hello-fishing.fishing': source => {
+    const lines = source.trimEnd().split('\n'), dock = { D: 1, C: 1, '+': 1, '-': 1, v: 1, '^': 1 };
+    let length = 0, down = 0, text = false, cell = '', out = '';
+    for (let x = 0; dock[lines[0][x]]; x++) {
+      const piece = lines[0][x];
+      if (piece === '+') length++;
+      else if (piece === '-') length--;
+      else if (piece === 'v') down = 1;
+      else if (piece === '^') down = -1;
+      else if (piece === 'C') {
+        const fish = lines[down * length]?.[x] ?? ' ';
+        if (fish === '`') text = !text;
+        else if (text) cell += fish;
+        else if (fish === 'P') out += cell;
+        else if (fish === 'N') out += cell + '\n';
+        else throw Error('unknown fish ' + fish);
+      }
+    }
+    return out;
+  },
+
+  // Fission
+  'hello-fission.fission': source => {
+    // one atom, that starts from the R
+    const start = source.indexOf('R');
+    let printing = false;
+    return walk(source, {
+      R: s => s.turn(1, 0),
+      '"': () => { printing = !printing; },
+      N: s => { s.out += '\n'; },
+      ';': s => { s.running = false; },
+      ...Object.fromEntries([...new Set(source.replace(/[RN";\n]/g, ''))].map(x => [x, s => {
+        if (!printing) throw Error('unknown component ' + x);
+        s.out += x;
+      }])),
+    }, { quote: null, x: start });
+  },
+
+  // Flkl
+  'hello-flkl.flkl': source => {
+    let data = '', out = '';
+    let rest = source.trimEnd();
+    while (rest) {
+      const [all, text] = mustMatch(rest, /^(?:f([^|]*)\|a|p)/);
+      if (text === undefined) out += data;
+      else data = text;
+      rest = rest.slice(all.length);
+    }
+    return out;
+  },
+
+  // ForWhile
+  'hello-forwhile.forwhile': source => {
+    const parts = source.trimEnd().match(/"[^"]*"|\d+|./g), stack = [], loops = [], pop = popFrom(stack);
+    let out = '';
+    for (let i = 0; i < parts.length; i++) {
+      const x = parts[i];
+      if (x[0] === '"') stack.push(...[...x.slice(1, -1)].map(c => c.charCodeAt(0)), x.length - 2);
+      else if (x === '(') {
+        const counter = pop();
+        if (counter < 1) i = parts.indexOf(')', i);
+        else {
+          loops.push({ start: i, counter });
+          stack.push(counter);
+        }
+      } else if (x === ')') {
+        const loop = loops.at(-1);
+        if (pop() && --loop.counter > 0) {
+          i = loop.start;
+          stack.push(loop.counter);
+        } else loops.pop();
+      } else if (x === ',') { // brings the nth value from the top to the top
+        const n = pop();
+        if (n < 1 || n > stack.length) throw Error('wrong rotation');
+        stack.push(...stack.splice(-n, 1));
+      } else if (x === '#') out += String.fromCharCode(stack.at(-1) % 256);
+      else throw Error('unknown command ' + x);
+    }
+    return out;
+  },
+
+  // Freestajlo
+  'hello-freestajlo.freestajlo': source => {
+    const [, text, body] = mustMatch(source, /^"([^"]*)"@\{([^{}]*)\}\n?$/);
+    // the text is pushed from its end, over a zero; the loop goes on until the top is zero, without popping it
+    const stack = [0, ...[...text].reverse().map(x => x.codePointAt(0))], pop = popFrom(stack);
+    let out = '';
+    while (stack.at(-1)) for (const x of body) {
+      if (x !== '.') throw Error('unknown command ' + x);
+      out += String.fromCodePoint(pop());
+    }
+    return out;
   },
 };

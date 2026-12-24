@@ -1,8 +1,6 @@
 'use strict';
 // Interpreters for the programs in esolang/i. The README links the page with the rules of each language.
-const {
-  mustMatch, sequence, literals, decimals, hexadecimals, brainfuck, dialect, accumulator,
-} = require('../lib/helpers.js');
+const { mustMatch, sequence, literals, decimals, hexadecimals, brainfuck, dialect, accumulator } = require('../lib/helpers.js');
 
 module.exports = {
   // ΙΧΘΥΣ
@@ -253,4 +251,27 @@ module.exports = {
         /^\?CLASS\? @\w+@\n {4}\?METHOD\? @\w+@\n {8}\{ECHO\} \[([0-9A-F]+)\] => \[2F6465762F7374646F7574\]$/
       )[1]
     ),
+
+  // Inline
+  'hello-inline.inline': source => {
+    const memory = [], [, first, text, second] = mustMatch(source, /^\$s\[(\d+):h\]\((.*):a\)\*s\[(\d+):h\]\/\/\n?$/);
+    [...text, '\0'].forEach((x, i) => { memory[parseInt(first, 16) + i] = x; });
+    let out = '';
+    for (let i = parseInt(second, 16); memory[i] !== '\0'; i++) out += memory[i];
+    return out;
+  },
+
+  // Interrobang
+  'hello-interrobang.itr': source => {
+    const [, text, body] = mustMatch(source, /^"([^"]*)"\{([^{}]*)\}\n?$/);
+    // the text is written from its end, so the pointer stops on its first character
+    const cells = [...text].reverse().map(x => x.charCodeAt(0));
+    let pointer = cells.length - 1, out = '';
+    while (cells[pointer]) for (const x of body) {
+      if (x === '!') out += String.fromCharCode(cells[pointer]);
+      else if (x === 'l') pointer--;
+      else throw Error('unknown command ' + x);
+    }
+    return out;
+  },
 };

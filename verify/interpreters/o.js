@@ -114,4 +114,22 @@ module.exports = {
     }
     throw Error('step limit');
   },
+
+  // Ouroboros
+  'hello-ouroboros.ouroboros': source => {
+    // one snake; it dies when it eats the command that it is running
+    const snake = source.trimEnd().match(/"[^"]*"|\d+|./g), stack = [];
+    let length = snake.length, out = '';
+    for (let i = 0, steps = 0; ; i = (i + 1) % length) {
+      if (steps++ > STEP_LIMIT) throw Error('step limit');
+      const x = snake[i];
+      if (x[0] === '"') stack.push(...[...x.slice(1, -1)].reverse());
+      else if (/\d/.test(x)) stack.push(+x);
+      else if (x === 'o') out += stack.pop() ?? '\0';
+      else if (x === '(') {
+        length -= stack.pop();
+        if (length <= i) return out;
+      } else throw Error('unknown command ' + x);
+    }
+  },
 };

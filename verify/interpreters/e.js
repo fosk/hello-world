@@ -1,6 +1,6 @@
 'use strict';
 // Interpreters for the programs in esolang/e. The README links the page with the rules of each language.
-const { STEP_LIMIT, mustMatch, sequence, decimals, dialect, accumulator } = require('../lib/helpers.js');
+const { STEP_LIMIT, mustMatch, sequence, decimals, matchBrackets, dialect, accumulator } = require('../lib/helpers.js');
 
 module.exports = {
   // Ebur
@@ -263,4 +263,48 @@ module.exports = {
       const extra = m[3] ? (m[3] === '+' ? 1 : -1) * m[4].length : 0;
       return String.fromCharCode(m[1].length * m[2].length + extra);
     }).join(''),
+
+  // Easy
+  'hello-easy.easy': source => {
+    // the program is read from the input, one command or loop at a time, and so are the characters it asks for
+    const cells = [0];
+    let position = 0, pointer = 0, out = '';
+    const END = Symbol('end');
+    const read = () => {
+      if (position >= source.length) throw END;
+      return source[position++];
+    };
+    const readLoop = () => {
+      let code = '[';
+      for (let depth = 1; depth;) {
+        const x = read();
+        depth += x === '[' ? 1 : x === ']' ? -1 : 0;
+        code += x;
+      }
+      return code;
+    };
+    const execute = code => {
+      const jumps = matchBrackets([...code]);
+      for (let i = 0; i < code.length; i++) {
+        const x = code[i], cell = cells[pointer] ?? 0;
+        if (x === '+') cells[pointer] = (cell + 1) % 256;
+        else if (x === '-') cells[pointer] = (cell + 255) % 256;
+        else if (x === '>') pointer++;
+        else if (x === '<') pointer--;
+        else if (x === '.') cells[pointer] = read().charCodeAt(0);
+        else if (x === ',') out += String.fromCharCode(cell);
+        else if (x === '[' && !cell || x === ']' && cell) i = jumps[i];
+        else if (!'[]'.includes(x)) throw END;
+      }
+    };
+    try {
+      for (;;) {
+        const x = read();
+        execute(x === '[' ? readLoop() : x);
+      }
+    } catch (error) {
+      if (error !== END) throw error;
+    }
+    return out;
+  },
 };

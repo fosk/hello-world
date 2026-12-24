@@ -253,8 +253,44 @@ const runJavaScript = (source, globals = {}) => {
   return lines.join('\n');
 };
 
+// Languages on a grid, or on a single line: a pointer starts at the top left, goes right and runs a command for each character.
+// The commands get the state, where they can change the position, the direction and the stack. Between two quotes the characters
+// are pushed. Without `wrap` the program ends at the edge. An unknown character is an error.
+const walk = (source, commands, { quote = '"', wrap = true, x = 0, y = 0 } = {}) => {
+  const lines = source.replace(/\n$/, '').split('\n').map(line => [...line]);
+  const width = Math.max(...lines.map(line => line.length)), height = lines.length;
+  const state = {
+    x, y, dx: 1, dy: 0, stack: [], out: '', running: true, at: (x, y) => lines[y]?.[x] ?? ' ',
+    turn(dx, dy) { state.dx = dx; state.dy = dy; },
+    move() {
+      state.x += state.dx;
+      state.y += state.dy;
+      if (wrap) {
+        state.x = (state.x + width) % width;
+        state.y = (state.y + height) % height;
+      } else if (state.x < 0 || state.y < 0 || state.x >= width || state.y >= height) state.running = false;
+    },
+    pop() {
+      if (!state.stack.length) throw Error('empty stack');
+      return state.stack.pop();
+    },
+    print() { state.out += String.fromCodePoint(state.pop()); },
+  };
+  let quoted = false;
+  for (let steps = 0; state.running; steps++) {
+    if (steps > STEP_LIMIT) throw Error('step limit');
+    const command = state.at(state.x, state.y);
+    if (command === quote) quoted = !quoted;
+    else if (quoted) state.stack.push(command.codePointAt(0));
+    else if (Object.hasOwn(commands, command)) commands[command](state);
+    else if (command !== ' ') throw Error('unknown command ' + command);
+    if (state.running) state.move();
+  }
+  return state.out;
+};
+
 module.exports = {
   STEP_LIMIT, mustMatch, sequence, literals, decimals, hexadecimals, binaries, reversedString, repeated, collect,
   codeList, fromBits, popFrom, builtIn, atomicNumber, matchBrackets, brainfuck, dialect, accumulator, tapeText,
-  befunge, subleq, chicken, runJavaScript,
+  befunge, walk, subleq, chicken, runJavaScript,
 };
