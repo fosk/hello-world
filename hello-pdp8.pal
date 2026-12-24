@@ -1,0 +1,18 @@
+/ PDP-8, PAL III: prints Hello, world! on the teletype
+*10
+PTR,    MSG-1           / the PDP-8 increments it before each use
+
+*200
+START,  CLA CLL
+        TAD I PTR       / next character
+        SNA             / skip if not zero
+        HLT
+        TLS             / print it
+        TSF             / wait for the teletype
+        JMP .-1
+        JMP START
+
+MSG,    110; 145; 154; 154; 157; 54; 40
+        167; 157; 162; 154; 144; 41
+        15; 12; 0
+$

@@ -1,0 +1,10 @@
+(literalize start)
+
+(p hello
+  (start)
+-->
+  (write |Hello, world!| (crlf))
+  (halt))
+
+(make start)
+(run)

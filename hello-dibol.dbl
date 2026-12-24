@@ -1,0 +1,8 @@
+        RECORD  HELLO
+,       A13,    'Hello, world!'
+        PROC
+        OPEN(8,O,'TT:')
+        WRITES(8,HELLO)
+        CLOSE 8
+        STOP
+        END

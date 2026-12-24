@@ -1,0 +1,5 @@
+C     FORTRAN IV, WITH A HOLLERITH CONSTANT
+      WRITE(6,10)
+   10 FORMAT(14H Hello, world!)
+      STOP
+      END

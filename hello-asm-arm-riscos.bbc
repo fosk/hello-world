@@ -1,0 +1,17 @@
+REM RISC OS, assembler of BBC BASIC V
+DIM code% 100
+FOR pass% = 0 TO 2 STEP 2
+P% = code%
+[ OPT pass%
+  ADR R0, message
+  SWI "OS_Write0"
+  SWI "OS_NewLine"
+  MOV PC, R14
+.message
+  EQUS "Hello, world!"
+  EQUB 0
+  ALIGN
+]
+NEXT
+CALL code%
+END

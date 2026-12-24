@@ -1,0 +1,29 @@
+; Data General Nova, RDOS
+        .titl   hello
+        .nrel
+        .ent    start
+
+start:  lda     0,@pmsg         ; next two characters
+        mov#    0,0,snr         ; skip if not zero
+        jmp     done
+        .systm
+        .pchar                  ; print the first
+        jmp     er
+        movs    0,0             ; swap the bytes
+        .systm
+        .pchar                  ; print the second
+        jmp     er
+        isz     pmsg
+        jmp     start
+
+done:   .systm
+        .rtn
+er:     .systm
+        .ertn
+        halt
+
+pmsg:   .+1
+        .txt    /Hello, world!<15><12>/
+        0
+
+        .end    start

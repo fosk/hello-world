@@ -1,0 +1,2 @@
+(princ "Hello, world!")
+(terpri)

@@ -1,0 +1,11 @@
+        TITLE   HELLO
+        SEARCH  MONSYM          ; TOPS-20 system calls
+
+GO:     RESET%
+        HRROI   1,[ASCIZ /Hello, world!
+/]
+        PSOUT%                  ; print the string
+        HALTF%
+        JRST    GO              ; after a CONTINUE
+
+        END     GO
