@@ -1,0 +1,3 @@
+BEGIN "HELLO"
+    PRINT("Hello, world!", '15 & '12);
+END "HELLO"

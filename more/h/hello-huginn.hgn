@@ -1,0 +1,8 @@
+#! /bin/sh
+exec huginn --no-argv -E "${0}" "${@}"
+#! huginn
+
+main() {
+	print( "Hello, world!\n" );
+	return ( 0 );
+}

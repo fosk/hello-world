@@ -1,0 +1,7 @@
+module helloworld;
+extern printf;
+
+@Integer main [
+    printf("Hello, world!\n");
+    return 0;
+]

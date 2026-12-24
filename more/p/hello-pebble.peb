@@ -1,0 +1,9 @@
+program examples\hello
+
+begin
+
+	echo "Hello, world!"
+	pause
+	kill
+
+end

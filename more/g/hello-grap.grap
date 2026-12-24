@@ -1,0 +1,4 @@
+.G1
+coord x 0,4 y 0,4
+"Hello, world!" at 2,2
+.G2

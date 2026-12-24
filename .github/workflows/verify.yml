@@ -55,7 +55,14 @@ jobs:
             alex aplus-fsf aspectj autoconf binutils-loongarch64-linux-gnu binutils-mips64-linux-gnuabi64
             binutils-powerpc-linux-gnu binutils-sh4-linux-gnu ed fricas glpk-utils grads gri happy jam javacc
             lemon libtemplate-perl libxml2-utils menhir meson ninja-build node-nunjucks noweb pandoc peg
-            python3-django python3-jmespath python3-tornado qmake6 qt6-base-dev ragel rake re2c texlive-pictures"
+            python3-django python3-jmespath python3-tornado qmake6 qt6-base-dev ragel rake re2c texlive-pictures
+            9base abcm2ps ansible-core ats2-lang autogen binutils-avr binutils-mips-linux-gnu binutils-powerpc64-linux-gnu
+            binutils-sparc64-linux-gnu bmake bwbasic cc65 chuck coccinelle curl elpi firebird3.0-server-core
+            firebird3.0-utils foma fop frotz generate-ninja gm2 gmic gpp halibut inform6-compiler jflex
+            jimsh libhtml-mason-perl libhtml-template-perl libmojolicious-perl libsystemc-dev libtext-template-perl linuxdoc-tools
+            mksh mscgen nasm nginx ngspice nix-bin nmap ocaml plantuml
+            praat puppet-agent python3-cheetah python3-cogapp python3-empy python3-genshi racc radare2
+            ruby-mustache sash scons simavr swig texlive-luatex yash yasm yodl yosys zoem"
           have=""; for p in $want; do if apt-cache policy $p | grep -q 'Candidate: [0-9]'; then have="$have $p"; else echo "MISSING $p"; fi; done
           sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends $have > /dev/null
       - run: node verify/compilers.js apt
@@ -75,7 +82,10 @@ jobs:
           brew update --quiet
           brew install --quiet antlr ballerina calc c3c chapel coconut crystal cue dafny dart-sdk elan-init fennel flix gleam gluon gnu-smalltalk gravity harbour idris2 inko io \
             janet just koka lfe lolcode luau mercury miller murex neko never nickel nushell odin oils-for-unix opa picat pkl ponyc poppler qbe rhai scala sile snobol4 souffle tengo txr typst vlang \
-            wren-cli zeek zig > /dev/null
+            wren-cli zeek zig \
+            arturo bigloo chaiscript d2 duckdb duckscript execline fantom fypp gnu-apl go-task gosu grap jolie joker kona \
+            latino liquidsoap lisette min-lang ngs numbat oak oksh ol premake ryelang squirrel-lang starlark-rust toit umka-lang umple \
+            xgo xlispstat xmake xqilla yq > /dev/null
           elan default stable
           # Ballerina and Flix need a recent Java
           echo "$JAVA_HOME_25_X64/bin" >> "$GITHUB_PATH"

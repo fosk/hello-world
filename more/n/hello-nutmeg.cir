@@ -1,0 +1,6 @@
+* Prints a greeting
+.control
+echo "Hello, world!"
+quit
+.endc
+.end

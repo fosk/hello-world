@@ -1,0 +1,4 @@
+###sysinclude standard.uh
+#g
+."Hello, world!\n"
+end

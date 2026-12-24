@@ -1,0 +1,6 @@
+def hello(target, source, env):
+    print("Hello, world!")
+
+env = Environment()
+AlwaysBuild(env.Command("hello", None, Action(hello, None)))
+Default("hello")

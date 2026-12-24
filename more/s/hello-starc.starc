@@ -1,0 +1,6 @@
+Funktion main()
+    Ausgeben "Hello, world!"
+    gebe_zurueck 0
+Ende
+
+main()

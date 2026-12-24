@@ -1,0 +1,1 @@
+(gimp-message "Hello, world!")

@@ -1,0 +1,1 @@
+Call SalMessageBox( 'Hello, world!', 'Greeting', MB_Ok )

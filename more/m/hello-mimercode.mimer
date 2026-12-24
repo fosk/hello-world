@@ -1,0 +1,3 @@
+program HelloWorld
+  WriteLn("Hello, world!")
+end

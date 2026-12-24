@@ -1,0 +1,2 @@
+PRINT [IPRINT=*; SQUASH=yes] 'Hello, world!'
+STOP

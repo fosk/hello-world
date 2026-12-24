@@ -1,0 +1,8 @@
+DIRECTORY
+  IODefs USING [CR, WriteChar, WriteString];
+
+Hello: PROGRAM IMPORTS IODefs =
+  BEGIN
+  IODefs.WriteString["Hello, world!"L];
+  IODefs.WriteChar[IODefs.CR];
+  END.

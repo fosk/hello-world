@@ -35,8 +35,9 @@ const work = async () => {
   while (programs.length) {
     const [file, command] = programs.shift();
     const folder = fs.mkdtempSync(path.join(os.tmpdir(), 'hello-'));
-    fs.copyFileSync(path.join(ROOT, file), path.join(folder, file));
-    const { error, stdout, stderr } = await run(command.replaceAll('FILE', file), folder);
+    const name = path.basename(file);
+    fs.copyFileSync(path.join(ROOT, file), path.join(folder, name));
+    const { error, stdout, stderr } = await run(command.replaceAll('FILE', name), folder);
     // the text can be followed by the end of the line
     if (!error && [TEXT, TEXT + '\n', TEXT + '\r\n'].includes(stdout)) console.log('ok      ' + file);
     else {

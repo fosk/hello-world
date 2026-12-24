@@ -1,0 +1,3 @@
+#@gmic
+hello :
+  echo_stdout "Hello, world!"

@@ -1,0 +1,14 @@
+OBJECT Codeunit 50000 Hello
+{
+  PROPERTIES
+  {
+    OnRun=BEGIN
+            MESSAGE('Hello, world!');
+          END;
+  }
+  CODE
+  {
+    BEGIN
+    END.
+  }
+}

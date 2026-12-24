@@ -1,0 +1,9 @@
+PROGRAM "hello"
+VERSION "0.0003"
+
+DECLARE FUNCTION Entry()
+
+FUNCTION Entry()
+  PRINT "Hello, world!"
+END FUNCTION
+END PROGRAM

@@ -27,13 +27,13 @@ const runWithLimit = (run, source) => {
   return runInThisContext('task()', { timeout: TIME_LIMIT });
 };
 
-const folders = ['', ...fs.readdirSync(path.join(ROOT, 'esolang')).map(folder => `esolang/${folder}/`)];
+const folders = ['', ...['esolang', 'more'].flatMap(parent => fs.readdirSync(path.join(ROOT, parent)).map(folder => `${parent}/${folder}/`))];
 const files = folders.flatMap(folder =>
   fs.readdirSync(path.join(ROOT, folder)).filter(name => name.startsWith('hello-')).map(name => folder + name));
 
-// The interpreters are divided like the programs: root.js for the main folder and one file for each other folder.
+// The interpreters are divided like the programs: root.js for the main folder and one file for each folder of esolang/. Those of more/ have none.
 const interpreters = {};
-for (const folder of folders) {
+for (const folder of folders.filter(folder => !folder.startsWith('more/'))) {
   const module = folder ? path.basename(folder) : 'root';
   for (const [name, run] of Object.entries(require(`./interpreters/${module}.js`))) interpreters[folder + name] = run;
 }

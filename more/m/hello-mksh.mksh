@@ -1,0 +1,2 @@
+#!/usr/bin/env mksh
+print 'Hello, world!'

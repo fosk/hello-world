@@ -1,0 +1,9 @@
+SET HEADING OFF;
+SET TERM ^ ;
+
+EXECUTE BLOCK RETURNS (greeting VARCHAR(20))
+AS
+BEGIN
+  greeting = 'Hello, world!';
+  SUSPEND;
+END^

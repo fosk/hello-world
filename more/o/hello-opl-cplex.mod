@@ -1,0 +1,3 @@
+execute {
+  writeln("Hello, world!");
+}

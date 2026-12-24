@@ -1,0 +1,7 @@
+OPENCONSOLE
+
+PRINT"Hello, world!"
+
+CLOSECONSOLE
+
+END

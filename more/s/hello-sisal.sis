@@ -1,0 +1,9 @@
+define main
+
+% SISAL has no built-in strings: this one is an array of characters.
+
+type string = array[character];
+
+function main(returns string)
+  "Hello, world!"
+end function

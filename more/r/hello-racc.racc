@@ -1,0 +1,12 @@
+class Hello
+rule
+  hello : { puts 'Hello, world!' }
+end
+
+---- inner
+  def next_token
+    [false, false]
+  end
+
+---- footer
+Hello.new.do_parse

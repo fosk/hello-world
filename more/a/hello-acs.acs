@@ -1,0 +1,6 @@
+#include "zcommon.acs"
+
+script "Hello" ENTER
+{
+    Print(s:"Hello, world!");
+}

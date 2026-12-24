@@ -1,0 +1,3 @@
+JOB INPUT NULL
+  DISPLAY 'Hello, world!'
+  STOP

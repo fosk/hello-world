@@ -1,0 +1,3 @@
+CALC:
+  @WRITE('Hello, world!', @NEWLINE(1));
+ENDCALC

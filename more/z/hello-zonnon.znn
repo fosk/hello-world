@@ -1,0 +1,4 @@
+module Main;
+begin
+  writeln("Hello, world!")
+end Main.

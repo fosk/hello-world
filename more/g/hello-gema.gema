@@ -1,0 +1,2 @@
+*= ! ignore the content of the input
+\B=Hello, world!\! ! start the output with this text

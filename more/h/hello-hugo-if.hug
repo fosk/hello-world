@@ -1,0 +1,6 @@
+routine init
+{
+    print "Hello, world!"
+    pause
+    quit
+}
