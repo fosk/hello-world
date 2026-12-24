@@ -1,0 +1,5 @@
+program hello;
+#include( "stdlib.hhf" )
+begin hello;
+    stdout.put( "Hello, world!", nl );
+end hello;

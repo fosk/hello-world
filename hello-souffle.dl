@@ -1,0 +1,4 @@
+.decl hello(text: symbol)
+.output hello(IO=stdout)
+
+hello("Hello, world!").

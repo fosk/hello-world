@@ -1,0 +1,12 @@
+100H:
+
+/* CP/M */
+BDOS: PROCEDURE (FN, ARG);
+    DECLARE FN BYTE, ARG ADDRESS;
+    GO TO 5;
+END BDOS;
+
+CALL BDOS(9, .('Hello, world!$'));
+CALL BDOS(0, 0);
+
+EOF

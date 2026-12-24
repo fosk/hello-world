@@ -1,0 +1,4 @@
+PROGRAM HELLO
+BEGIN
+  PRINT("Hello, world!")
+END PROGRAM

@@ -9,6 +9,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { runInThisContext } = require('node:vm');
 const { TEXTS, LENGTHS } = require('./lib/texts.js');
+const commands = Object.assign({}, ...Object.values(require('./lib/commands.js')));
 
 const ROOT = path.join(__dirname, '..');
 const TEXT = 'Hello, world!';
@@ -61,7 +62,7 @@ const check = file => {
   return 'read';
 };
 
-// The table in the README must list each file once and mark as verified the programs that have an interpreter.
+// The table in the README must list each file once and mark as verified the programs that have an interpreter or a command for the real tool.
 const checkTable = () => {
   const problems = [], listed = new Set();
   for (const line of fs.readFileSync(path.join(ROOT, 'README.md'), 'utf8').split('\n')) {
@@ -70,7 +71,7 @@ const checkTable = () => {
     const file = decodeURIComponent(link);
     if (path.basename(file) !== name || !files.includes(file)) problems.push(`README.md: wrong link to ${file}`);
     if (listed.has(file)) problems.push(`README.md: ${file} is listed twice`);
-    if (interpreters[file] && verified === 'No') problems.push(`README.md: ${file} is not marked as verified`);
+    if ((interpreters[file] || commands[file]) && verified === 'No') problems.push(`README.md: ${file} is not marked as verified`);
     listed.add(file);
   }
   for (const file of files) if (!listed.has(file)) problems.push(`README.md: ${file} is missing`);
@@ -89,7 +90,7 @@ for (const file of files.filter(file => !filter || file.includes(filter))) {
 }
 if (!filter) {
   problems.push(...checkTable());
-  for (const file in interpreters) if (!files.includes(file)) problems.push(`${file}: the program is missing`);
+  for (const file in { ...interpreters, ...commands }) if (!files.includes(file)) problems.push(`${file}: the program is missing`);
 }
 for (const problem of problems) console.log('PROBLEM ' + problem);
 console.log(`${count.run} run, ${count.read} read, ${count.skipped} skipped, ${problems.length} problems`);

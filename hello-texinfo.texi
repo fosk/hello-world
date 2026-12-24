@@ -1,0 +1,6 @@
+\input texinfo
+@settitle Hello
+
+Hello, world!
+
+@bye

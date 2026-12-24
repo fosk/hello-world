@@ -1,0 +1,8 @@
+fmod HELLO is
+  protecting STRING .
+  op hello : -> String .
+  eq hello = "Hello, world!" .
+endfm
+
+reduce hello .
+quit

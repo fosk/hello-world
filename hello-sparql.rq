@@ -1,0 +1,4 @@
+SELECT ?hello
+WHERE {
+  BIND("Hello, world!" AS ?hello)
+}

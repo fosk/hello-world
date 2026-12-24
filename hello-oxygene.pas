@@ -1,0 +1,18 @@
+namespace Hello;
+
+interface
+
+type
+  HelloClass = class
+  public
+    class method Main;
+  end;
+
+implementation
+
+class method HelloClass.Main;
+begin
+  writeLn('Hello, world!');
+end;
+
+end.

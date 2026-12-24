@@ -16,9 +16,20 @@ Each program gets one of these results:
 
 The script also checks the encoding of the files and the table in the main README.
 
+## Real compilers
+
+`compilers.js` runs the most common languages with their real tools and compares the output:
+
+```
+node verify/compilers.js apt
+```
+
+The groups are `apt` (Ubuntu packages), `brew` (Homebrew on Linux), `macos` and `windows`. The tools must already be installed: [the workflow](../.github/workflows/verify.yml) does it on GitHub Actions at each push. A second argument only runs the matching files. When a tool also prints something else, such as a banner, the command keeps only the line with the text.
+
 ## Contents
 
 - `verify.js`: the script.
+- `compilers.js`: runs the programs with the real tools, with the commands in `lib/commands.js`.
 - `interpreters/`: one interpreter for each language, divided like the programs. `root.js` is for the main folder, the other files are for the folders of `esolang/`.
 - `lib/helpers.js`: what the interpreters share, starting with Brainfuck and its dialects.
 - `lib/png.js`: reads the images of Piet and Brainloller.

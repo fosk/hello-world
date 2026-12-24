@@ -1,0 +1,9 @@
+        .title  hello
+
+msg:    .ascid  "Hello, world!"
+
+        .entry  start, ^m<>
+        pushaq  msg
+        calls   #1, g^lib$put_output
+        ret
+        .end    start
