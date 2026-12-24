@@ -1,0 +1,7 @@
+:- use_module(library(chr)).
+
+:- chr_constraint hello/0.
+
+hello <=> writeln('Hello, world!').
+
+:- initialization(hello).

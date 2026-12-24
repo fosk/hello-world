@@ -1,0 +1,7 @@
+module 'hello' ['main'/0]
+    attributes []
+
+'main'/0 =
+    fun () ->
+        call 'io':'format' ("Hello, world!~n")
+end

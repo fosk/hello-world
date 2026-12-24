@@ -1,0 +1,5 @@
+program Hello
+    function main()
+        SysLib.writeStdout("Hello, world!");
+    end
+end

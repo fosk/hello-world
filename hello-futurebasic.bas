@@ -1,0 +1,3 @@
+window 1
+print @"Hello, world!"
+HandleEvents

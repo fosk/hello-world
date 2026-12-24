@@ -1,0 +1,15 @@
+PARSER_BEGIN(Hello)
+public class Hello {
+    public static void main(String[] args) throws ParseException {
+        new Hello(System.in).hello();
+    }
+}
+PARSER_END(Hello)
+
+SKIP : { " " | "\n" }
+
+void hello() :
+{}
+{
+    <EOF> { System.out.println("Hello, world!"); }
+}

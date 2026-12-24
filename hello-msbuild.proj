@@ -1,0 +1,5 @@
+<Project>
+  <Target Name="Hello">
+    <Message Importance="high" Text="Hello, world!" />
+  </Target>
+</Project>

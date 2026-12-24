@@ -1,0 +1,5 @@
+This script prints a greeting.
+
+<<*>>=
+echo 'Hello, world!'
+@

@@ -1,0 +1,1 @@
+(put-line "Hello, world!")

@@ -1,0 +1,19 @@
+%include {
+#include <assert.h>
+#include <stdio.h>
+#include <stdlib.h>
+}
+
+hello ::= words.
+words ::= . { puts("Hello, world!"); }
+words ::= words WORD.
+
+%code {
+int main(void)
+{
+    void *parser = ParseAlloc(malloc);
+    Parse(parser, 0, 0);
+    ParseFree(parser, free);
+    return 0;
+}
+}

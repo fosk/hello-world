@@ -1,0 +1,12 @@
+%{
+#include <stdio.h>
+%}
+
+hello = { puts("Hello, world!"); }
+
+%%
+
+int main(void)
+{
+    return !yyparse();
+}

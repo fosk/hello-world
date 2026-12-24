@@ -51,7 +51,11 @@ jobs:
             python3-mako python3-rdflib ratfor ruby-haml ruby-liquid ruby-slim slsh texinfo yorick
             binutils-alpha-linux-gnu binutils-hppa-linux-gnu binutils-m68k-linux-gnu gcc-mipsel-linux-gnu libc6-dev-mipsel-cross
             palbart simh ant form freefem++ genius gmsh graphviz gretl librep16 nqp rep
-            yacas z3"
+            yacas z3
+            alex aplus-fsf aspectj autoconf binutils-loongarch64-linux-gnu binutils-mips64-linux-gnuabi64
+            binutils-powerpc-linux-gnu binutils-sh4-linux-gnu ed fricas glpk-utils grads gri happy jam javacc
+            lemon libtemplate-perl libxml2-utils menhir meson ninja-build node-nunjucks noweb pandoc peg
+            python3-django python3-jmespath python3-tornado qmake6 qt6-base-dev ragel rake re2c texlive-pictures"
           have=""; for p in $want; do if apt-cache policy $p | grep -q 'Candidate: [0-9]'; then have="$have $p"; else echo "MISSING $p"; fi; done
           sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends $have > /dev/null
       - run: node verify/compilers.js apt
@@ -69,8 +73,8 @@ jobs:
           eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
           echo /home/linuxbrew/.linuxbrew/bin >> "$GITHUB_PATH"
           brew update --quiet
-          brew install --quiet ballerina c3c chapel coconut crystal cue dafny dart-sdk elan-init fennel flix gleam gnu-smalltalk gravity harbour idris2 inko io \
-            janet just koka lfe lolcode luau mercury murex neko nickel nushell odin oils-for-unix opa picat pkl ponyc poppler scala snobol4 souffle tengo typst vlang \
+          brew install --quiet antlr ballerina calc c3c chapel coconut crystal cue dafny dart-sdk elan-init fennel flix gleam gluon gnu-smalltalk gravity harbour idris2 inko io \
+            janet just koka lfe lolcode luau mercury miller murex neko never nickel nushell odin oils-for-unix opa picat pkl ponyc poppler qbe rhai scala sile snobol4 souffle tengo txr typst vlang \
             wren-cli zeek zig > /dev/null
           elan default stable
           # Ballerina and Flix need a recent Java
