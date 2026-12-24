@@ -3,13 +3,14 @@
 //
 //   node verify/compilers.js <group> [filter]
 //
-// The groups are apt, brew, macos and windows: see .github/workflows/verify.yml for the tools they need.
+// The groups are apt, brew, brew2, macos and windows: see .github/workflows/verify.yml for the tools they need.
 // The exit code is 1 if a program doesn't print the text or its tool is missing.
 const fs = require('node:fs');
 const os = require('node:os');
 const path = require('node:path');
 const { exec } = require('node:child_process');
 const GROUPS = require('./lib/commands.js');
+const folderOf = require('./lib/folder.js');
 
 const ROOT = path.join(__dirname, '..');
 const TEXT = 'Hello, world!';
@@ -28,22 +29,21 @@ const run = (command, folder) => new Promise(resolve => {
   child.stdin.end();
 });
 
-const programs = Object.entries(GROUPS[group]).filter(([file]) => file.includes(filter)), problems = [], total = programs.length;
+const programs = Object.entries(GROUPS[group]).filter(([name]) => name.includes(filter)), problems = [], total = programs.length;
 
 // Takes the next program until there are none left.
 const work = async () => {
   while (programs.length) {
-    const [file, command] = programs.shift();
+    const [name, command] = programs.shift();
     const folder = fs.mkdtempSync(path.join(os.tmpdir(), 'hello-'));
-    const name = path.basename(file);
-    fs.copyFileSync(path.join(ROOT, file), path.join(folder, name));
+    fs.copyFileSync(path.join(ROOT, folderOf('languages', name), name), path.join(folder, name));
     const { error, stdout, stderr } = await run(command.replaceAll('FILE', name), folder);
     // the text can be followed by the end of the line
-    if (!error && [TEXT, TEXT + '\n', TEXT + '\r\n'].includes(stdout)) console.log('ok      ' + file);
+    if (!error && [TEXT, TEXT + '\n', TEXT + '\r\n'].includes(stdout)) console.log('ok      ' + name);
     else {
-      problems.push(file);
+      problems.push(name);
       const reason = error ? (error.killed ? 'too slow' : `exit code ${error.code}`) : 'wrong output';
-      console.log(`PROBLEM ${file}: ${reason}\n  stdout ${JSON.stringify(stdout.slice(0, 500))}\n  stderr ${JSON.stringify(stderr.slice(-800))}`);
+      console.log(`PROBLEM ${name}: ${reason}\n  stdout ${JSON.stringify(stdout.slice(0, 500))}\n  stderr ${JSON.stringify(stderr.slice(-800))}`);
     }
     try { fs.rmSync(folder, { recursive: true, force: true }); } catch { /* some tools leave files that can't be deleted */ }
   }

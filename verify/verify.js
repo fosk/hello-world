@@ -9,7 +9,11 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { runInThisContext } = require('node:vm');
 const { TEXTS, LENGTHS } = require('./lib/texts.js');
-const commands = Object.assign({}, ...Object.values(require('./lib/commands.js')));
+const folderOf = require('./lib/folder.js');
+
+// Adds the folder to the names of the programs in languages/.
+const withFolder = table => Object.fromEntries(Object.entries(table).map(([name, value]) => [folderOf('languages', name) + name, value]));
+const commands = withFolder(Object.assign({}, ...Object.values(require('./lib/commands.js'))));
 
 const ROOT = path.join(__dirname, '..');
 const TEXT = 'Hello, world!';
@@ -27,15 +31,14 @@ const runWithLimit = (run, source) => {
   return runInThisContext('task()', { timeout: TIME_LIMIT });
 };
 
-const folders = ['', ...['esolang', 'more'].flatMap(parent => fs.readdirSync(path.join(ROOT, parent)).map(folder => `${parent}/${folder}/`))];
+const folders = ['languages', 'esolang'].flatMap(parent => fs.readdirSync(path.join(ROOT, parent)).map(folder => `${parent}/${folder}/`));
 const files = folders.flatMap(folder =>
   fs.readdirSync(path.join(ROOT, folder)).filter(name => name.startsWith('hello-')).map(name => folder + name));
 
-// The interpreters are divided like the programs: root.js for the main folder and one file for each folder of esolang/. Those of more/ have none.
-const interpreters = {};
-for (const folder of folders.filter(folder => !folder.startsWith('more/'))) {
-  const module = folder ? path.basename(folder) : 'root';
-  for (const [name, run] of Object.entries(require(`./interpreters/${module}.js`))) interpreters[folder + name] = run;
+// The interpreters are in languages.js, for the whole languages/ folder, and in one file for each folder of esolang/.
+const interpreters = withFolder(require('./interpreters/languages.js'));
+for (const folder of folders.filter(folder => folder.startsWith('esolang/'))) {
+  for (const [name, run] of Object.entries(require(`./interpreters/${path.basename(folder)}.js`))) interpreters[folder + name] = run;
 }
 
 // Returns how the program was checked, or stops at the first problem.

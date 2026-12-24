@@ -68,8 +68,24 @@ jobs:
       - run: node verify/compilers.js apt
 
   brew:
+    name: ${{ matrix.group }}
     runs-on: ubuntu-24.04
     timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - group: brew
+            formulas: >-
+              antlr ballerina calc c3c chapel coconut crystal cue dafny dart-sdk elan-init fennel flix gleam gluon
+              gnu-smalltalk gravity harbour idris2 inko io janet just koka lfe lolcode luau mercury miller murex neko
+              never nickel nushell odin oils-for-unix opa picat pkl ponyc poppler qbe rhai scala sile snobol4 souffle
+              tengo txr typst vlang wren-cli zeek zig
+          - group: brew2
+            formulas: >-
+              arturo bigloo chaiscript d2 duckdb duckscript execline fantom fypp gnu-apl go-task gosu grap jolie joker
+              kona latino liquidsoap lisette min-lang ngs numbat oak oksh ol premake ryelang squirrel-lang
+              starlark-rust toit umka-lang umple xgo xlispstat xmake xqilla yq
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -80,17 +96,12 @@ jobs:
           eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
           echo /home/linuxbrew/.linuxbrew/bin >> "$GITHUB_PATH"
           brew update --quiet
-          brew install --quiet antlr ballerina calc c3c chapel coconut crystal cue dafny dart-sdk elan-init fennel flix gleam gluon gnu-smalltalk gravity harbour idris2 inko io \
-            janet just koka lfe lolcode luau mercury miller murex neko never nickel nushell odin oils-for-unix opa picat pkl ponyc poppler qbe rhai scala sile snobol4 souffle tengo txr typst vlang \
-            wren-cli zeek zig \
-            arturo bigloo chaiscript d2 duckdb duckscript execline fantom fypp gnu-apl go-task gosu grap jolie joker kona \
-            latino liquidsoap lisette min-lang ngs numbat oak oksh ol premake ryelang squirrel-lang starlark-rust toit umka-lang umple \
-            xgo xlispstat xmake xqilla yq > /dev/null
-          elan default stable
+          brew install --quiet ${{ matrix.formulas }} > /dev/null
+          [ ${{ matrix.group }} != brew ] || elan default stable
           # Ballerina and Flix need a recent Java
           echo "$JAVA_HOME_25_X64/bin" >> "$GITHUB_PATH"
           echo "JAVA_HOME=$JAVA_HOME_25_X64" >> "$GITHUB_ENV"
-      - run: node verify/compilers.js brew
+      - run: node verify/compilers.js ${{ matrix.group }}
 
   macos:
     runs-on: macos-latest

@@ -1,5 +1,5 @@
 'use strict';
-// Interpreters for the programs in the main folder. The README links the page with the rules of each language.
+// Interpreters for the programs in languages/. The README links the page with the rules of each language.
 const {
   STEP_LIMIT, mustMatch, sequence, literals, decimals, fromBits, popFrom, builtIn, matchBrackets, brainfuck, dialect,
   befunge, chicken, runJavaScript,

@@ -24,13 +24,14 @@ The script also checks the encoding of the files and the table in the main READM
 node verify/compilers.js apt
 ```
 
-The groups are `apt` (Ubuntu packages), `brew` (Homebrew on Linux), `macos` and `windows`. The tools must already be installed: [the workflow](../.github/workflows/verify.yml) does it on GitHub Actions at each push. A second argument only runs the matching files. When a tool also prints something else, such as a banner, the command keeps only the line with the text.
+The groups are `apt` (Ubuntu packages), `brew` and `brew2` (Homebrew on Linux, in two parts to save time), `macos` and `windows`. The tools must already be installed: [the workflow](../.github/workflows/verify.yml) does it on GitHub Actions at each push. A second argument only runs the matching files. When a tool also prints something else, such as a banner, the command keeps only the line with the text.
 
 ## Contents
 
 - `verify.js`: the script.
 - `compilers.js`: runs the programs with the real tools, with the commands in `lib/commands.js`.
-- `interpreters/`: one interpreter for each language, divided like the programs. `root.js` is for the main folder, the other files are for the folders of `esolang/`.
+- `interpreters/`: one interpreter for each language, divided like the programs. `languages.js` is for `languages/`, the other files are for the folders of `esolang/`.
+- `lib/folder.js`: finds the folder of a program from its name.
 - `lib/helpers.js`: what the interpreters share, starting with Brainfuck and its dialects.
 - `lib/png.js`: reads the images of Piet and Brainloller.
 - `lib/texts.js`: finds the text of the programs that hold it in pieces or as character codes.
