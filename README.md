@@ -2,9 +2,9 @@
 
 [![Verify](https://github.com/fosk/hello-world/actions/workflows/verify.yml/badge.svg)](https://github.com/fosk/hello-world/actions/workflows/verify.yml)
 
-"Hello, world!" in 1,985 versions, each with the typical file extension of its language.
+"Hello, world!" in 2,000 versions, each with the typical file extension of its language.
 
-Files are named `hello-<language>.<extension>`, with the language in lowercase. The 575 in the main folder cover the best-known languages. The other 1,410 come from the [Language list](https://esolangs.org/wiki/Language_list) of Esolang and are in `esolang/<initial>/`, because GitHub lists at most 1,000 files per folder.
+Files are named `hello-<language>.<extension>`, with the language in lowercase. The 590 in the main folder cover the best-known languages. The other 1,410 come from the [Language list](https://esolangs.org/wiki/Language_list) of Esolang and are in `esolang/<initial>/`, because GitHub lists at most 1,000 files per folder.
 
 Some tools don't accept a hyphen in the file name or want a specific name: for example Nim, Gleam, Haxe, Coq, MATLAB, Clean, TLA+ and ActionScript. In those cases, rename the file before using it.
 
@@ -18,7 +18,7 @@ node verify/verify.js
 
 It runs 768 programs and compares their output. It only makes sure that the others contain the text.
 
-At each push, [GitHub Actions](.github/workflows/verify.yml) runs this script and also runs 199 programs with their real compilers and interpreters on Linux, macOS and Windows. See [verify/README.md](verify/README.md) for the details.
+At each push, [GitHub Actions](.github/workflows/verify.yml) runs this script and also runs 214 programs with their real compilers and interpreters on Linux, macOS and Windows. See [verify/README.md](verify/README.md) for the details.
 
 ## How to read the table
 
@@ -222,6 +222,7 @@ Special cases: the Piet (10-pixel codels) and Brainloller (1-pixel codels) progr
 | Andrei Machine 9000 | [hello-andrei-machine-9000.am9](esolang/a/hello-andrei-machine-9000.am9) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Andrei_Machine_9000) · copied |
 | Ans | [hello-ans.ans](esolang/a/hello-ans.ans) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Ans) · adapted |
 | Answer Set Programming (clingo) | [hello-clingo.lp](hello-clingo.lp) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Answer_set_programming) | [en](https://en.wikipedia.org/wiki/Answer_set_programming) | |
+| Ant | [hello-ant.xml](hello-ant.xml) | Yes | | No | [it](https://it.wikipedia.org/wiki/Apache_Ant) | [en](https://en.wikipedia.org/wiki/Apache_Ant) | |
 | Ante | [hello-ante.ante](esolang/a/hello-ante.ante) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Ante) · copied |
 | AnyGolf | [hello-anygolf.anygolf](esolang/a/hello-anygolf.anygolf) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/AnyGolf) · adapted |
 | AoA | [hello-aoa.aoa](esolang/a/hello-aoa.aoa) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/AoA) · adapted |
@@ -770,6 +771,7 @@ Special cases: the Piet (10-pixel codels) and Brainloller (1-pixel codels) progr
 | Forbin | [hello-forbin.forbin](esolang/f/hello-forbin.forbin) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Forbin) · adapted |
 | Foreach | [hello-foreach.forx](esolang/f/hello-foreach.forx) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Foreach) · adapted |
 | Forget | [hello-forget.forget](esolang/f/hello-forget.forget) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Forget) · adapted |
+| FORM | [hello-form.frm](hello-form.frm) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/FORM_%28symbolic_manipulation_system%29) | |
 | Formin | [hello-formin.fmn](esolang/f/hello-formin.fmn) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Formin) · adapted |
 | Forobj | [hello-forobj.forobj](esolang/f/hello-forobj.forobj) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Forobj) · adapted |
 | Forth | [hello-forth.fth](hello-forth.fth) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Forth_%28linguaggio%29) | [en](https://en.wikipedia.org/wiki/Forth_%28programming_language%29) | [Esolang](https://esolangs.org/wiki/Forth) |
@@ -784,6 +786,7 @@ Special cases: the Piet (10-pixel codels) and Brainloller (1-pixel codels) progr
 | FRAK | [hello-frak.frak](esolang/f/hello-frak.frak) | No | No | Yes | | | [Esolang](https://esolangs.org/wiki/FRAK) · adapted |
 | Franz Lisp | [hello-franz-lisp.l](hello-franz-lisp.l) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Franz_Lisp) | |
 | Free Esolang | [hello-free-esolang.free.fe.freso.big.crazy](esolang/f/hello-free-esolang.free.fe.freso.big.crazy) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Free_Esolang) · copied |
+| FreeFEM | [hello-freefem.edp](hello-freefem.edp) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/FreeFem%2B%2B) | |
 | FreeMarker | [hello-freemarker.ftl](hello-freemarker.ftl) | No | Yes | No | [it](https://it.wikipedia.org/wiki/FreeMarker) | [en](https://en.wikipedia.org/wiki/FreeMarker) | |
 | Freestajlo | [hello-freestajlo.freestajlo](esolang/f/hello-freestajlo.freestajlo) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Freestajlo) · adapted |
 | Frege | [hello-frege.fr](hello-frege.fr) | No | Yes | No | | | |
@@ -825,6 +828,7 @@ Special cases: the Piet (10-pixel codels) and Brainloller (1-pixel codels) progr
 | Generic 2D Brainfuck | [hello-generic-2d-brainfuck.2b](esolang/g/hello-generic-2d-brainfuck.2b) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Generic_2D_Brainfuck) · adapted |
 | Genewrath | [hello-genewrath.genewrath](esolang/g/hello-genewrath.genewrath) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Genewrath) · adapted |
 | Genie | [hello-genie.gs](hello-genie.gs) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Vala_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Vala_%28programming_language%29) | |
+| Genius (GEL) | [hello-genius.gel](hello-genius.gel) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Genius_%28mathematics_software%29) | |
 | Geometry | [hello-geometry.geometry](esolang/g/hello-geometry.geometry) | No | No | Yes | | | [Esolang](https://esolangs.org/wiki/Geometry) · adapted |
 | Ger | [hello-ger.ger](esolang/g/hello-ger.ger) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Ger) · adapted |
 | GFA BASIC | [hello-gfa-basic.lst](hello-gfa-basic.lst) | No | Yes | No | [it](https://it.wikipedia.org/wiki/GFA-BASIC) | [en](https://en.wikipedia.org/wiki/GFA_BASIC) | |
@@ -834,6 +838,7 @@ Special cases: the Piet (10-pixel codels) and Brainloller (1-pixel codels) progr
 | Glass | [hello-glass.glass](esolang/g/hello-glass.glass) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Glass) · adapted |
 | Glava | [hello-glava.glava](esolang/g/hello-glava.glava) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Glava) · adapted |
 | Gleam | [hello-gleam.gleam](hello-gleam.gleam) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Gleam_%28programming_language%29) | |
+| Gmsh | [hello-gmsh.geo](hello-gmsh.geo) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Gmsh) | [en](https://en.wikipedia.org/wiki/Gmsh) | |
 | gnuplot | [hello-gnuplot.gnuplot](hello-gnuplot.gnuplot) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Gnuplot) | [en](https://en.wikipedia.org/wiki/Gnuplot) | |
 | Go | [hello-go.go](hello-go.go) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Go_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Go_%28programming_language%29) | |
 | Go back | [hello-go-back.goback](esolang/g/hello-go-back.goback) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Go_back) · adapted |
@@ -869,6 +874,7 @@ Special cases: the Piet (10-pixel codels) and Brainloller (1-pixel codels) progr
 | Guess | [hello-guess.guess](esolang/g/hello-guess.guess) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Guess) · copied |
 | Guessing | [hello-guessing.guessing](esolang/g/hello-guessing.guessing) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Guessing) · adapted |
 | GuLang | [hello-gulang.gulang](esolang/g/hello-gulang.gulang) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/GuLang) · adapted |
+| gvpr | [hello-gvpr.gvpr](hello-gvpr.gvpr) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Graphviz) | [en](https://en.wikipedia.org/wiki/Graphviz) | |
 | GW-BASIC | [hello-gw-basic.bas](hello-gw-basic.bas) | No | Yes | No | [it](https://it.wikipedia.org/wiki/GW-BASIC) | [en](https://en.wikipedia.org/wiki/GW-BASIC) | |
 | <a name="letter-h"></a>Hack | [hello-hack.hack](hello-hack.hack) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Hack_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Hack_%28programming_language%29) | |
 | Half-Broken Car in Heavy Traffic | [hello-half-broken-car-in-heavy-traffic.hbciht](esolang/h/hello-half-broken-car-in-heavy-traffic.hbciht) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Half-Broken_Car_in_Heavy_Traffic) · copied |
@@ -876,6 +882,7 @@ Special cases: the Piet (10-pixel codels) and Brainloller (1-pixel codels) progr
 | HaltJS | [hello-haltjs.haltjs](esolang/h/hello-haltjs.haltjs) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/HaltJS) · adapted |
 | Haml | [hello-haml.haml](hello-haml.haml) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Haml) | |
 | HAN | [hello-han.han](esolang/h/hello-han.han) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/HAN) · copied |
+| Hansl (gretl) | [hello-hansl.inp](hello-hansl.inp) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Gretl) | [en](https://en.wikipedia.org/wiki/Gretl) | |
 | Hanzifuck | [hello-hanzifuck.hanzifuck](esolang/h/hello-hanzifuck.hanzifuck) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Hanzifuck) · adapted |
 | HAPPA | [hello-happa.hpa](esolang/h/hello-happa.hpa) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/HAPPA) · copied |
 | Happy | [hello-happy.happy](esolang/h/hello-happy.happy) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Happy) · adapted |
@@ -945,6 +952,7 @@ Special cases: the Piet (10-pixel codels) and Brainloller (1-pixel codels) progr
 | Informix 4GL | [hello-informix-4gl.4gl](hello-informix-4gl.4gl) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Informix-4GL) | |
 | Inject | [hello-inject.inject](esolang/i/hello-inject.inject) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Inject) · copied |
 | Ink | [hello-ink.ink](hello-ink.ink) | No | | No | | | |
+| Inko | [hello-inko.inko](hello-inko.inko) | Yes | Yes | No | | | |
 | Inline | [hello-inline.inline](esolang/i/hello-inline.inline) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Inline) · adapted |
 | Inno Setup | [hello-inno-setup.iss](hello-inno-setup.iss) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Inno_Setup) | |
 | Integ | [hello-integ.int](esolang/i/hello-integ.int) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Integ) · adapted |
@@ -1005,6 +1013,7 @@ Special cases: the Piet (10-pixel codels) and Brainloller (1-pixel codels) progr
 | Julia | [hello-julia.jl](hello-julia.jl) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Julia_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Julia_%28programming_language%29) | |
 | Jumping True | [hello-jumping-true.jumpingtrue](esolang/j/hello-jumping-true.jumpingtrue) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Jumping_True) · adapted |
 | Jungle | [hello-jungle.jungle](esolang/j/hello-jungle.jungle) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Jungle) · adapted |
+| Just | [hello-just.just](hello-just.just) | Yes | | No | | | |
 | Just Another Verybad esolAng | [hello-just-another-verybad-esolang.jave](esolang/j/hello-just-another-verybad-esolang.jave) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Just_Another_Verybad_esolAng) · adapted |
 | JUSTIF | [hello-justif.justif](esolang/j/hello-justif.justif) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/JUSTIF) · adapted |
 | <a name="letter-k"></a>K | [hello-k.k](hello-k.k) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/K_%28programming_language%29) | |
@@ -1060,6 +1069,7 @@ Special cases: the Piet (10-pixel codels) and Brainloller (1-pixel codels) progr
 | LFE (Lisp Flavoured Erlang) | [hello-lfe.lfe](hello-lfe.lfe) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/LFE_%28programming_language%29) | |
 | Libertas | [hello-libertas.libertas](esolang/l/hello-libertas.libertas) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Libertas) · adapted |
 | Liberty BASIC | [hello-liberty-basic.bas](hello-liberty-basic.bas) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Liberty_BASIC) | |
+| librep | [hello-librep.jl](hello-librep.jl) | Yes | Yes | No | | | |
 | LICE | [hello-lice.lice](esolang/l/hello-lice.lice) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/LICE) · copied |
 | Lii | [hello-lii.lii](esolang/l/hello-lii.lii) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Lii) · copied |
 | LilyPond | [hello-lilypond.ly](hello-lilypond.ly) | No | Yes | No | [it](https://it.wikipedia.org/wiki/GNU_LilyPond) | [en](https://en.wikipedia.org/wiki/LilyPond) | |
@@ -1212,6 +1222,7 @@ Special cases: the Piet (10-pixel codels) and Brainloller (1-pixel codels) progr
 | MultiStacker | [hello-multistacker.stkr](esolang/m/hello-multistacker.stkr) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/MultiStacker) · adapted |
 | MUMPS | [hello-mumps.m](hello-mumps.m) | No | Yes | No | [it](https://it.wikipedia.org/wiki/MUMPS) | [en](https://en.wikipedia.org/wiki/MUMPS) | |
 | Muppp | [hello-muppp.muppp](esolang/m/hello-muppp.muppp) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Muppp) · adapted |
+| Murex | [hello-murex.mx](hello-murex.mx) | Yes | Yes | No | | | |
 | Muriel | [hello-muriel.muriel](esolang/m/hello-muriel.muriel) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Muriel) · copied |
 | Mutzerium | [hello-mutzerium.mutzerium](esolang/m/hello-mutzerium.mutzerium) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Mutzerium) · copied |
 | MyScript | [hello-myscript.myscript](esolang/m/hello-myscript.myscript) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/MyScript) · adapted |
@@ -1255,6 +1266,7 @@ Special cases: the Piet (10-pixel codels) and Brainloller (1-pixel codels) progr
 | NoRAL | [hello-noral.noral](esolang/n/hello-noral.noral) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/NoRAL) · adapted |
 | Not Python | [hello-not-python.notpython](esolang/n/hello-not-python.notpython) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Not_Python) · copied |
 | NOTE | [hello-note.note](esolang/n/hello-note.note) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/NOTE) · copied |
+| NQP | [hello-nqp.nqp](hello-nqp.nqp) | Yes | Yes | No | | | |
 | Nqubl | [hello-nqubl.nqubl](esolang/n/hello-nqubl.nqubl) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Nqubl) · copied |
 | NSIS | [hello-nsis.nsi](hello-nsis.nsi) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Nullsoft#Nullsoft_Scriptable_Install_System) | |
 | NTCM | [hello-ntcm.ntcm](esolang/n/hello-ntcm.ntcm) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/NTCM) · copied |
@@ -1648,6 +1660,7 @@ Special cases: the Piet (10-pixel codels) and Brainloller (1-pixel codels) progr
 | SMITHb | [hello-smithb.smithb](esolang/s/hello-smithb.smithb) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/SMITHb) · adapted |
 | SML (esolang) | [hello-sml-esolang.sml](esolang/s/hello-sml-esolang.sml) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/SML) · copied |
 | smotslang | [hello-smotslang.smotslang](esolang/s/hello-smotslang.smotslang) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Smotslang) · adapted |
+| SMT-LIB | [hello-smt-lib.smt2](hello-smt-lib.smt2) | Yes | | No | | [en](https://en.wikipedia.org/wiki/Satisfiability_modulo_theories) | |
 | Snake Script | [hello-snake-script.snakescript](esolang/s/hello-snake-script.snakescript) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Snake_Script) · copied |
 | Snake Shit | [hello-snake-shit.snakeshit](esolang/s/hello-snake-shit.snakeshit) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Snake_Shit) · adapted |
 | SNOBOL4 | [hello-snobol4.sno](hello-snobol4.sno) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/SNOBOL#SNOBOL4) | [Esolang](https://esolangs.org/wiki/SNOBOL5) |
@@ -1764,6 +1777,7 @@ Special cases: the Piet (10-pixel codels) and Brainloller (1-pixel codels) progr
 | TEIJFOP | [hello-teijfop.teijfop](esolang/t/hello-teijfop.teijfop) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/TEIJFOP) · adapted |
 | Teleporto | [hello-teleporto.teleporto](esolang/t/hello-teleporto.teleporto) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Teleporto) · adapted |
 | Tellurium | [hello-tellurium.tl](esolang/t/hello-tellurium.tl) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Tellurium) · copied |
+| Tengo | [hello-tengo.tengo](hello-tengo.tengo) | Yes | Yes | No | | | |
 | Tenshi C | [hello-tenshi-c.tenshic](esolang/t/hello-tenshi-c.tenshic) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Tenshi_C) · adapted |
 | TEPCS | [hello-tepcs.tepcs](esolang/t/hello-tepcs.tepcs) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/TEPCS) · adapted |
 | Tercet | [hello-tercet.trc](esolang/t/hello-tercet.trc) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Tercet) · adapted |
@@ -1957,7 +1971,8 @@ Special cases: the Piet (10-pixel codels) and Brainloller (1-pixel codels) progr
 | XRay | [hello-xray.xray](esolang/x/hello-xray.xray) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/XRay) · copied |
 | XSLT | [hello-xslt.xsl](hello-xslt.xsl) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/XSL_Transformations) | [en](https://en.wikipedia.org/wiki/XSLT) | |
 | Xtend | [hello-xtend.xtend](hello-xtend.xtend) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Xtend) | |
-| <a name="letter-y"></a>Yappacino | [hello-yappacino.yap](esolang/y/hello-yappacino.yap) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Yappacino) · adapted |
+| <a name="letter-y"></a>Yacas | [hello-yacas.ys](hello-yacas.ys) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Yacas) | [en](https://en.wikipedia.org/wiki/Yacas) | |
+| Yappacino | [hello-yappacino.yap](esolang/y/hello-yappacino.yap) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Yappacino) · adapted |
 | Yaren | [hello-yaren.yaren](esolang/y/hello-yaren.yaren) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Yaren) · copied |
 | YASBL | [hello-yasbl.yasbl](esolang/y/hello-yasbl.yasbl) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/YASBL) · adapted |
 | YATDEL | [hello-yatdel.yatdel](esolang/y/hello-yatdel.yatdel) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/YATDEL) · adapted |

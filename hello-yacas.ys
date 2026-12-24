@@ -1,0 +1,2 @@
+WriteString("Hello, world!");
+NewLine();

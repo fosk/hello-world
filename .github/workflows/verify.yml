@@ -50,7 +50,8 @@ jobs:
             binutils-sparc64-linux-gnu bison bpftrace clips fasm flex gambas3-scripter gambas3-runtime maude nickle node-ejs python3-docutils
             python3-mako python3-rdflib ratfor ruby-haml ruby-liquid ruby-slim slsh texinfo yorick
             binutils-alpha-linux-gnu binutils-hppa-linux-gnu binutils-m68k-linux-gnu gcc-mipsel-linux-gnu libc6-dev-mipsel-cross
-            palbart simh"
+            palbart simh ant form freefem++ genius gmsh graphviz gretl librep16 nqp rep
+            yacas z3"
           have=""; for p in $want; do if apt-cache policy $p | grep -q 'Candidate: [0-9]'; then have="$have $p"; else echo "MISSING $p"; fi; done
           sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends $have > /dev/null
       - run: node verify/compilers.js apt
@@ -68,8 +69,8 @@ jobs:
           eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
           echo /home/linuxbrew/.linuxbrew/bin >> "$GITHUB_PATH"
           brew update --quiet
-          brew install --quiet ballerina c3c chapel coconut crystal cue dafny dart-sdk elan-init fennel flix gleam gnu-smalltalk gravity harbour idris2 io \
-            janet koka lfe lolcode luau mercury neko nickel nushell odin oils-for-unix opa picat pkl ponyc poppler scala snobol4 souffle typst vlang \
+          brew install --quiet ballerina c3c chapel coconut crystal cue dafny dart-sdk elan-init fennel flix gleam gnu-smalltalk gravity harbour idris2 inko io \
+            janet just koka lfe lolcode luau mercury murex neko nickel nushell odin oils-for-unix opa picat pkl ponyc poppler scala snobol4 souffle tengo typst vlang \
             wren-cli zeek zig > /dev/null
           elan default stable
           # Ballerina and Flix need a recent Java
