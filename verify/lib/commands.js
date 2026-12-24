@@ -21,6 +21,7 @@ module.exports = {
     'hello-beanshell.bsh': 'bsh FILE',
     'hello-bison.y': 'bison -o hello.c FILE && gcc -o hello hello.c && ./hello',
     'hello-bpftrace.bt': `sudo bpftrace FILE | ${ONLY}`,
+    'hello-c-knr.c': 'gcc -std=c89 -o hello FILE && ./hello',
     'hello-c.c': 'gcc -Wall -Werror -o hello FILE && ./hello',
     'hello-cil.il': 'ilasm -quiet -output:hello.exe FILE > log && mono hello.exe',
     'hello-clips.clp': `clips -f2 FILE | ${ONLY}`,

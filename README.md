@@ -2,9 +2,9 @@
 
 [![Verify](https://github.com/fosk/hello-world/actions/workflows/verify.yml/badge.svg)](https://github.com/fosk/hello-world/actions/workflows/verify.yml)
 
-"Hello, world!" in 1,928 versions, each with the typical file extension of its language.
+"Hello, world!" in 1,930 versions, each with the typical file extension of its language.
 
-Files are named `hello-<language>.<extension>`, with the language in lowercase. The 518 in the main folder cover the best-known languages. The other 1,410 come from the [Language list](https://esolangs.org/wiki/Language_list) of Esolang and are in `esolang/<initial>/`, because GitHub lists at most 1,000 files per folder.
+Files are named `hello-<language>.<extension>`, with the language in lowercase. The 520 in the main folder cover the best-known languages. The other 1,410 come from the [Language list](https://esolangs.org/wiki/Language_list) of Esolang and are in `esolang/<initial>/`, because GitHub lists at most 1,000 files per folder.
 
 Some tools don't accept a hyphen in the file name or want a specific name: for example Nim, Gleam, Haxe, Coq, MATLAB, Clean, TLA+ and ActionScript. In those cases, rename the file before using it.
 
@@ -18,7 +18,7 @@ node verify/verify.js
 
 It runs 768 programs and compares their output. It only makes sure that the others contain the text.
 
-At each push, [GitHub Actions](.github/workflows/verify.yml) runs this script and also runs 192 programs with their real compilers and interpreters on Linux, macOS and Windows. See [verify/README.md](verify/README.md) for the details.
+At each push, [GitHub Actions](.github/workflows/verify.yml) runs this script and also runs 193 programs with their real compilers and interpreters on Linux, macOS and Windows. See [verify/README.md](verify/README.md) for the details.
 
 ## How to read the table
 
@@ -261,6 +261,7 @@ Special cases: the Piet (10-pixel codels) and Brainloller (1-pixel codels) progr
 | Assembly RISC-V | [hello-gas-riscv64.s](hello-gas-riscv64.s) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/RISC-V_assembly_language) | |
 | Assembly s390x | [hello-gas-s390x.s](hello-gas-s390x.s) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Z/Architecture) | |
 | Assembly SPARC V9 | [hello-gas-sparc64.s](hello-gas-sparc64.s) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/SPARC) | [en](https://en.wikipedia.org/wiki/SPARC) | |
+| Assembly VAX (Ultrix) | [hello-vax-ultrix.s](hello-vax-ultrix.s) | No | Yes | No | [it](https://it.wikipedia.org/wiki/VAX) | [en](https://en.wikipedia.org/wiki/VAX) | |
 | Assembly x86-64 (fasm) | [hello-fasm-x86-64.asm](hello-fasm-x86-64.asm) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/FASM) | [en](https://en.wikipedia.org/wiki/Flat_Assembler) | |
 | Assembly x86-64 (GNU as) | [hello-gas-x86-64.s](hello-gas-x86-64.s) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/GNU_Assembler) | |
 | Assembly x86-64 (NASM, Linux) | [hello-nasm-x86-64.asm](hello-nasm-x86-64.asm) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/NASM_%28informatica%29) | [en](https://en.wikipedia.org/wiki/Netwide_Assembler) | |
@@ -417,6 +418,7 @@ Special cases: the Piet (10-pixel codels) and Brainloller (1-pixel codels) progr
 | Byte-based Instruction Jumping | [hello-byte-based-instruction-jumping.bbij](esolang/b/hello-byte-based-instruction-jumping.bbij) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Byte-based_Instruction_Jumping) · adapted |
 | Bytemap | [hello-bytemap.bytemap](esolang/b/hello-bytemap.bytemap) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Bytemap) · adapted |
 | <a name="letter-c"></a>C | [hello-c.c](hello-c.c) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/C_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/C_%28programming_language%29) | [Esolang](https://esolangs.org/wiki/C) |
+| C (K&#38;R) | [hello-c-knr.c](hello-c-knr.c) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/C_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/C_%28programming_language%29) | |
 | C flat -- | [hello-c-flat-minusminus.cflatmm](esolang/c/hello-c-flat-minusminus.cflatmm) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/C_flat_--) · adapted |
 | C shell | [hello-csh.csh](hello-csh.csh) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/C_shell) | [en](https://en.wikipedia.org/wiki/C_shell) | |
 | C-Shop | [hello-c-shop.cshop](esolang/c/hello-c-shop.cshop) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/C-Shop) · adapted |
