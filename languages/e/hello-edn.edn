@@ -1,0 +1,2 @@
+; extensible data notation, the syntax of the data in Clojure
+{:message "Hello, world!"}

@@ -1,0 +1,18 @@
+HELLO-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-IDENTITY FROM SNMPv2-SMI;
+
+helloMIB MODULE-IDENTITY
+    LAST-UPDATED "202401010000Z"
+    ORGANIZATION "Example"
+    CONTACT-INFO "Example"
+    DESCRIPTION  "A greeting"
+    ::= { iso org(3) dod(6) internet(1) private(4) enterprises(1) 99999 }
+
+greeting OBJECT-IDENTITY
+    STATUS      current
+    DESCRIPTION "Hello, world!"
+    ::= { helloMIB 1 }
+
+END

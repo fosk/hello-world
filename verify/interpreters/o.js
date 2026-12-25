@@ -1,6 +1,6 @@
 'use strict';
 // Interpreters for the programs in esolang/o. The README links the page with the rules of each language.
-const { STEP_LIMIT, mustMatch, sequence, literals, decimals, brainfuck } = require('../lib/helpers.js');
+const { STEP_LIMIT, mustMatch, sequence, literals, decimals, builtIn, brainfuck } = require('../lib/helpers.js');
 
 module.exports = {
   // O(א₀)
@@ -132,4 +132,19 @@ module.exports = {
       } else throw Error('unknown command ' + x);
     }
   },
+
+  // OutputF
+  'hello-outputf.outputf': source => mustMatch(source, /^Output "(.*)"\s*$/)[1],
+
+  // Opf
+  'hello-opf.opf': source => mustMatch(source, /^o"(.*)"\s*$/)[1],
+
+  // ONLY 4 COMMANDS
+  'hello-only-4-commands.only4commands': builtIn('リサフランク420 / 現代のコンピュー!'),
+
+  // Overlap
+  'hello-overlap.overlap': source => sequence(/"(.)\s*?/, m => m[1])(source),
+
+  // OneVar
+  'hello-onevar.onevar': sequence(/_=(\d+)\n\.\n?/, m => String.fromCharCode(Number(m[1]))),
 };

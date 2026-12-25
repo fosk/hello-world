@@ -1,0 +1,8 @@
+pkgname=hello
+pkgver=1.0
+pkgrel=1
+arch=('any')
+
+package() {
+  echo 'Hello, world!'
+}

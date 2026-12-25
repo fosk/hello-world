@@ -1,6 +1,6 @@
 'use strict';
 // Interpreters for the programs in esolang/j. The README links the page with the rules of each language.
-const { mustMatch, sequence, decimals, runJavaScript } = require('../lib/helpers.js');
+const { mustMatch, sequence, decimals, brainfuck, dialect, runJavaScript } = require('../lib/helpers.js');
 
 module.exports = {
   // JamogusLamogusAmogus
@@ -70,4 +70,12 @@ module.exports = {
   // Jumping True
   'hello-jumping-true.jumpingtrue': sequence(/ascii((?: [01]){8})\n?/, m =>
     String.fromCharCode(parseInt(m[1].replace(/ /g, ''), 2))),
+
+  // JC-0715
+  'hello-jc-0715.jc0715': dialect(
+    { Just: '>', mod: '<', 'it.': '+', Why: '-', T3: '.', must: ',', use: '[', 'Lucas???': ']' }, 'word',
+  ),
+
+  // Jumplang
+  'hello-jumplang.jumplang': source => brainfuck(source.replaceAll('^', '++').replaceAll('v', '--')),
 };

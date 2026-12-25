@@ -24,7 +24,7 @@ The script also checks the encoding of the files and the table in the main READM
 node verify/compilers.js apt
 ```
 
-The groups are `apt` and `apt2` (Ubuntu packages), `brew`, `brew2` and `brew3` (Homebrew on Linux), divided to save time and then `macos` and `windows`. The tools must already be installed: [the workflow](../.github/workflows/verify.yml) does it on GitHub Actions at each push. A second argument only runs the matching files. When a tool also prints something else, such as a banner, the command keeps only the line with the text.
+The groups are `apt`, `apt2` and `apt3` (Ubuntu packages), `brew`, `brew2`, `brew3` and `brew4` (Homebrew on Linux), divided to save time and then `macos` and `windows`. The tools must already be installed: [the workflow](../.github/workflows/verify.yml) does it on GitHub Actions at each push. A second argument only runs the matching files. When a tool also prints something else, such as a banner, the command keeps only the line with the text.
 
 ## Contents
 

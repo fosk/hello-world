@@ -1,0 +1,5 @@
+protocol Hello {
+  record Greeting {
+    string message = "Hello, world!";
+  }
+}

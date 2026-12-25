@@ -1,0 +1,7 @@
+<SAMI>
+<HEAD><TITLE>Greeting</TITLE></HEAD>
+<BODY>
+<SYNC Start=0><P Class=ENCC>Hello, world!
+<SYNC Start=5000><P Class=ENCC>&nbsp;
+</BODY>
+</SAMI>

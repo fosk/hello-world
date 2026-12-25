@@ -1,7 +1,8 @@
 'use strict';
 // Interpreters for the programs in esolang/n. The README links the page with the rules of each language.
 const {
-  STEP_LIMIT, mustMatch, sequence, literals, decimals, binaries, reversedString, repeated, brainfuck, dialect,
+  STEP_LIMIT, mustMatch, sequence, literals, decimals, binaries, reversedString, repeated, popFrom, brainfuck,
+  dialect,
 } = require('../lib/helpers.js');
 
 module.exports = {
@@ -358,5 +359,58 @@ module.exports = {
       else throw Error('unknown command ' + part);
     }
     throw Error('the program never ends');
+  },
+
+  // Nairb
+  'hello-nairb.nairb': source => brainfuck(source.replace(/([-+<>])(\d+)/g, (_, command, times) => command.repeat(times))),
+
+  // NestFuck
+  'hello-nestfuck.nestfuck': source => {
+    let level = 0, program = '';
+    for (const x of source) {
+      if (x === '(') level++;
+      else if (x === ')') level--;
+      else if (x === '.') program += '><+-.,[]'[level];
+    }
+    return brainfuck(program);
+  },
+
+  // Nah
+  'hello-nah.nah': source => {
+    const stack = [], pop = popFrom(stack);
+    let out = '', count = 0;
+    for (const word of source.trim().split(/\s+/)) {
+      if (word === 'Nah') {
+        count++;
+        continue;
+      }
+      if (word !== 'Yeah') throw Error('unknown word ' + word);
+      if (count < 10) stack.push(count);
+      else if (count === 10) stack.push(pop() + pop());
+      else if (count === 14) stack.push(stack.at(-1));
+      else if (count === 15) out += String.fromCodePoint(pop());
+      else throw Error('unsupported command ' + count);
+      count = 0;
+    }
+    return out;
+  },
+
+  // NONE
+  'hello-none.none': source => {
+    const steps = { '++': 1, '--': -1, '+v': 5, '-v': -5, '+x': 10, '-x': -10, '+t': 20, '-t': -20 };
+    const sum = text => (text.match(/[-+][-+vxt]/g) || []).reduce((value, step) => value + steps[step], 0);
+    let index = 0, capital = false;
+    return sequence(/[-+][-+vxt]|s\(([^)]*)\)|[_^pc]/, m => {
+      if (m[1] !== undefined) return '_.!?,:()@#'[sum(m[1])];
+      if (m[0] === '_') return ' ';
+      if (m[0] === 'c') index = 0;
+      else if (m[0] === '^') capital = true;
+      else if (m[0] === 'p') {
+        const letter = String.fromCharCode((capital ? 64 : 96) + index);
+        capital = false;
+        return letter;
+      } else index += steps[m[0]];
+      return '';
+    })(source);
   },
 };

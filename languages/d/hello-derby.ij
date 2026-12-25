@@ -1,0 +1,2 @@
+CONNECT 'jdbc:derby:memory:hello;create=true';
+VALUES 'Hello, world!';

@@ -1,8 +1,8 @@
 'use strict';
 // Interpreters for the programs in esolang/m. The README links the page with the rules of each language.
 const {
-  STEP_LIMIT, mustMatch, sequence, literals, decimals, reversedString, codeList, fromBits, atomicNumber, brainfuck,
-  dialect, tapeText, walk, chicken,
+  STEP_LIMIT, mustMatch, sequence, literals, decimals, reversedString, codeList, fromBits, popFrom, atomicNumber,
+  matchBrackets, brainfuck, dialect, accumulator, tapeText, walk, chicken,
 } = require('../lib/helpers.js');
 
 module.exports = {
@@ -821,6 +821,81 @@ module.exports = {
       const fallen = marbles.filter(marble => marble.y >= rows.length).sort((a, b) => a.x - b.x);
       out += String.fromCharCode(...fallen.map(marble => marble.value));
       marbles = marbles.filter(marble => marble.y < rows.length);
+    }
+    return out;
+  },
+
+  // Memescript
+  'hello-memescript.memescript': source => {
+    const words = [
+      'frick frack', 'diddily dack', 'patty wack', 'snick snack', 'crack pack', 'slack mack', 'quarterback', 'crackerjack', 'biofeedback',
+      'backtrack', 'thumbtack', 'sidetrack', 'tic tac',
+    ];
+    const text = mustMatch(source, /^what the\s([^]*)$/)[1];
+    const values = text.match(RegExp(words.join('|'), 'g')).map(x => words.indexOf(x) + 1);
+    const stack = [], pop = popFrom(stack);
+    let out = '';
+    for (let i = 0; i < values.length; i++) {
+      const command = values[i];
+      if (command === 6) pop();
+      else {
+        const next = values[++i];
+        if (command === 1) stack.push(next);
+        else if (command === 2) stack.push(pop() + next);
+        else if (command === 3) stack.push(pop() - next);
+        else if (command === 4) stack.push(pop() * next);
+        else if (command === 7 && next === 2) out += String.fromCharCode(stack.at(-1));
+        else throw Error('unsupported command ' + words[command - 1]);
+      }
+    }
+    return out;
+  },
+
+  // Mindcrap
+  'hello-mindcrap.mindcrap': source => {
+    let value = 0, out = '';
+    for (const [token] of source.replace(/~[^~]*~/g, '').matchAll(/\d+|\S/g)) {
+      if (/\d/.test(token)) value = Number(token);
+      else if (/[A-Za-z]/.test(token)) value = token.charCodeAt(0);
+      else if (token === '.') out += String.fromCharCode(value);
+      else if (token === '+') value++;
+      else if (token === '-') value--;
+      else throw Error('unsupported command ' + token);
+    }
+    return out;
+  },
+
+  // Minil
+  'hello-minil.minil': accumulator({ increment: '+', decrement: '-', print: '%', zero: 'r' }),
+
+  // Mot
+  'hello-mot.mot': source => {
+    let value = 0, out = '';
+    for (const x of source.replace(/\s/g, '')) {
+      if (x === ')') value++;
+      else if (x === '+') value %= 256;
+      else if (x === '≠') out += String.fromCharCode(value);
+      else throw Error('unsupported command ' + x);
+    }
+    return out;
+  },
+
+  // Matrixfuck
+  'hello-matrixfuck.matrixfuck': source => {
+    // Two turns of 45 degrees make the pointer go down instead of right. The reader never turns.
+    const cells = {}, jumps = matchBrackets([...source]), steps = [[1, 0], [1, 1], [0, 1], [-1, 1], [-1, 0], [-1, -1], [0, -1], [1, -1]];
+    let x = 0, y = 0, direction = 0, out = '';
+    for (let i = 0; i < source.length; i++) {
+      const command = source[i], cell = x + ',' + y, value = cells[cell] || 0, move = '< >'.indexOf(command) - 1;
+      if (command === '}') direction = (direction + 1) % 8;
+      else if (command === '{') direction = (direction + 7) % 8;
+      else if (command === '<' || command === '>') {
+        x += move * steps[direction][0];
+        y += move * steps[direction][1];
+      } else if (command === '+') cells[cell] = value + 1;
+      else if (command === '-') cells[cell] = value - 1;
+      else if (command === '.') out += String.fromCharCode(value);
+      else if (command === '[' && !value || command === ']' && value) i = jumps[i];
     }
     return out;
   },

@@ -1,0 +1,6 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Greeting;;;;
+FN:Greeting
+NOTE:Hello\, world!
+END:VCARD

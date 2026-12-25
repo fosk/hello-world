@@ -1,6 +1,6 @@
 'use strict';
 // Interpreters for the programs in esolang/x. The README links the page with the rules of each language.
-const { mustMatch, sequence, literals, builtIn } = require('../lib/helpers.js');
+const { mustMatch, sequence, literals, builtIn, brainfuck } = require('../lib/helpers.js');
 
 module.exports = {
   // x-D
@@ -55,4 +55,26 @@ module.exports = {
 
   // XRay
   'hello-xray.xray': builtIn('H;'),
+
+  // Xt
+  'hello-xt.xt': source => {
+    const lines = source.split('\n').map(line => [...line]), end = lines.findIndex(line => line.length < 8);
+    let program = '';
+    for (let i = 0; i + 1 < end; i += 2) program += lines[i + 1].map(x => '><+-.,[]'[lines[i].indexOf(x)] || '').join('');
+    return brainfuck(program);
+  },
+
+  // XBF
+  'hello-xbf.xbf': source => {
+    let value = 0, out = '';
+    for (const x of source.trim()) {
+      if (/[0-9A-F]/.test(x)) value = (value % 16) * 16 + parseInt(x, 16);
+      else if (x === '.') out += String.fromCharCode(value);
+      else throw Error('unknown command ' + x);
+    }
+    return out;
+  },
+
+  // Xjansk
+  'hello-xjansk.xjansk': source => sequence(/(\d+)s ?/, m => String.fromCharCode(Number(m[1])))(source),
 };

@@ -1,8 +1,6 @@
 'use strict';
 // Interpreters for the programs in esolang/h. The README links the page with the rules of each language.
-const {
-  STEP_LIMIT, mustMatch, sequence, literals, decimals, hexadecimals, popFrom, brainfuck, dialect,
-} = require('../lib/helpers.js');
+const { STEP_LIMIT, mustMatch, sequence, literals, decimals, hexadecimals, popFrom, brainfuck, dialect } = require('../lib/helpers.js');
 
 module.exports = {
   // 哈基米
@@ -324,4 +322,73 @@ module.exports = {
     }
     return out;
   },
+
+  // Horizontally spinning fish
+  'hello-horizontally-spinning-fish.spinningfish': dialect(
+    { '><>': '>', '<><': '<', '<+>': '+', '<->': '-', '<>': '.', '><': ',', '<<': '[', '>>': ']' }, 'word',
+  ),
+
+  // huf
+  'hello-huf.huf': source => [...source.matchAll(/#([^#@]*)@/g)].map(([, segment]) => {
+    let number = 0, multiplier = 0, out = '';
+    for (const x of segment) {
+      if (x === '+' && multiplier) multiplier++;
+      else if (x === '+') number++;
+      else if (x === '|') multiplier = 1;
+      else if (x === '!') {
+        number *= multiplier - 1;
+        multiplier = 0;
+      } else if (x === '>') {
+        out += String.fromCodePoint(number);
+        number = 0;
+      }
+    }
+    return out;
+  }).join(''),
+
+  // Hanoiing
+  'hello-hanoiing.hanoiing': sequence(/=(\d+)o\s*/, m => String.fromCodePoint(Number(m[1]))),
+
+  // High ASM
+  'hello-high-asm.highasm': source => {
+    const [, name, text, printed] = mustMatch(source, /^VAR:\n\s+(\w+): "([^"]*)"\nEND VAR\nOUT (\w+)\nHLT\s*$/);
+    if (name !== printed) throw Error('unknown variable ' + printed);
+    return text;
+  },
+
+  // Heartfuck
+  'hello-heartfuck.heartfuck': source => {
+    const cells = {};
+    let pointer = 0, out = '';
+    for (const x of source.replace(/\s/g, '')) {
+      const value = cells[pointer] || 0;
+      if (x === '+') cells[pointer] = value + 1;
+      else if (x === '-') cells[pointer] = value - 1;
+      else if (x === '>') pointer++;
+      else if (x === '<') pointer--;
+      else if (x === '/') cells[pointer - 1] = value;
+      else if (x === '\\') cells[pointer + 1] = value;
+      else if (x === '.') out += String.fromCharCode(value);
+      else throw Error('unsupported instruction ' + x);
+    }
+    return out;
+  },
+
+  // Hargfak
+  'hello-hargfak.hargfak': source => {
+    const stack = [], pop = popFrom(stack);
+    let value = 0, out = '';
+    for (const x of source.replace(/\s/g, '')) {
+      if (x === '+') value = (value + 1) % 256;
+      else if (x === '-') value = (value + 255) % 256;
+      else if (x === ';') stack.push(value);
+      else if (x === ':') value = pop();
+      else if (x === '.') out += String.fromCharCode(value);
+      else throw Error('unsupported command ' + x);
+    }
+    return out;
+  },
+
+  // Halt halt halt
+  'hello-halt-halt-halt.hhh': source => brainfuck(mustMatch(source, /^[^?]*$/)[0]),
 };

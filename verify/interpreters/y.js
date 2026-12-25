@@ -1,6 +1,6 @@
 'use strict';
 // Interpreters for the programs in esolang/y. The README links the page with the rules of each language.
-const { mustMatch, hexadecimals } = require('../lib/helpers.js');
+const { mustMatch, sequence, hexadecimals, popFrom, brainfuck } = require('../lib/helpers.js');
 
 module.exports = {
   // Yaren
@@ -45,5 +45,28 @@ module.exports = {
       else throw Error('unexpected jump');
     }
     throw Error('the program does not end');
+  },
+
+  // You are Reading the Name of this Esolang
+  'hello-you-are-reading-the-name-of-this-esolang.youarereading': source => {
+    // "0" is not a well-formed program, so it halts at once and its result is a 1.
+    const text = source.trim().replaceAll('[0]', '1');
+    const codes = { 1: '+', '000': '-', '010': '>', '011': '<', '0011': ']', '00100': '[', '001010': '.', '0010110': ',' };
+    return brainfuck(sequence(/1|000|010|0011|00100|001010|0010110|011/, m => codes[m[0]])(text));
+  },
+
+  // YAASEL
+  'hello-yaasel.yaasel': source => {
+    const stack = [], pop = popFrom(stack);
+    let out = '';
+    for (const x of source) {
+      if (x === '*') stack.push(0);
+      else if (x === '+') stack.push(pop() + 1);
+      else if (x === '-') stack.push(pop() - 1);
+      else if (x === '#') pop();
+      else if (x === '%') out += String.fromCharCode(stack.at(-1));
+      else if (/\S/.test(x)) throw Error('unsupported instruction ' + x);
+    }
+    return out;
   },
 };

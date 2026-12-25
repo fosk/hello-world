@@ -1,7 +1,8 @@
 'use strict';
 // Interpreters for the programs in esolang/c. The README links the page with the rules of each language.
 const {
-  mustMatch, sequence, literals, decimals, hexadecimals, fromBits, brainfuck, dialect, accumulator, walk, chicken,
+  mustMatch, sequence, literals, decimals, hexadecimals, fromBits, popFrom, brainfuck, dialect, accumulator, walk,
+  chicken,
 } = require('../lib/helpers.js');
 
 module.exports = {
@@ -587,6 +588,153 @@ module.exports = {
       else if (versions[cycle] !== word) throw Error('wrong cycle');
       else out += stack.pop();
     });
+    return out;
+  },
+
+  // CodeFuck
+  'hello-codefuck.codefuck': source => brainfuck(source.replace(/([-+<>.])(\d+)/g, (_, command, times) => command.repeat(times))),
+
+  // Cupid
+  'hello-cupid.cupid': dialect({ '>>': ',', '<<': '.', '->': '>', '<-': '<', '><': '+', '<>': '-', '-<': '[', '>-': ']' }, 2),
+
+  // CLAG
+  'hello-clag.clag': source => {
+    // C is the Cyrillic letter, L the Latin one, A the Armenian one and G the Greek one.
+    const letters = { '\u043E': 'C', o: 'L', '\u0585': 'A', '\u03BF': 'G' }, 
+      digits = ['AC', 'AL', 'AA', 'AG', 'GC', 'GL', 'GA', 'GG'];
+    const names = [...source].map(x => letters[x] || '').join('').match(/../g);
+    let value = 0, out = '';
+    for (let i = 0; i < names.length; i++) {
+      if (names[i] === 'LC') out += String.fromCharCode(value);
+      else if (names[i] === 'CA' || names[i] === 'CG') {
+        const sign = names[i] === 'CA' ? 1 : -1;
+        let number = 0;
+        while (digits.includes(names[i + 1])) number = number * 8 + digits.indexOf(names[++i]);
+        value += sign * number;
+      } else throw Error('unsupported command ' + names[i]);
+    }
+    return out;
+  },
+
+  // C flavored BrainF*ck
+  'hello-c-flavored-brainfck.cbf': source => {
+    const lines = source.trim().split('\n').map(line => line.trim());
+    mustMatch(lines.slice(0, 4).join(' '), /^#include <stdio\.h> int main\(\) \{ unsigned char tape\[30000\] = \{0\}; int ptr = 0;$/);
+    mustMatch(lines.slice(-2).join(' '), /^return 0; \}$/);
+    return dialect({
+      '++ptr;': '>', '--ptr;': '<', '++tape[ptr];': '+', '--tape[ptr];': '-', 'while (tape[ptr]) {': '[', '}': ']',
+      'putchar(tape[ptr]);': '.',
+    }, 'line')(lines.slice(4, -2).join('\n'));
+  },
+
+  // ¢%
+  'hello-cent-percent.centpercent': source => {
+    const stack = [], pop = popFrom(stack);
+    let out = '';
+    for (const command of source.replace(/\s/g, '').match(/.{1,4}/gu)) {
+      if (command === '%%¢¢') stack.push(1);
+      else if (command === '%%%¢') out += String.fromCodePoint(stack.at(-1));
+      else if (command === '¢¢%¢') stack.push(stack.at(-1));
+      else if (command === '¢¢¢¢') pop();
+      else if (command === '¢%%¢') stack.push(pop() + pop());
+      else if (command === '¢¢¢%') stack.push(pop(), pop());
+      else if (command === '¢%%%') stack.push(pop() - pop());
+      else throw Error('unknown command ' + command);
+    }
+    return out;
+  },
+
+  // Cogc
+  'hello-cogc.cogc': source => {
+    const variables = {};
+    let current, out = '';
+    for (const [command, argument] of source.trim().split('\n').map(line => line.trim().split(' '))) {
+      if (command === 'create') variables[argument] = 0;
+      else if (command === 'gotvar') current = argument;
+      else if (command === 'comvar') current = undefined;
+      else if (command === 'delete') delete variables[argument];
+      else if (command === 'add') variables[current] += Number(argument);
+      else if (command === 'sub') variables[current] -= Number(argument);
+      else if (command === 'print') out += String.fromCharCode(variables[current]);
+      else throw Error('unknown command ' + command);
+    }
+    return out;
+  },
+
+  // Cortex language 3A
+  'hello-cortex-language-3a.cortex3a': source => {
+    const cells = Array(16).fill(0);
+    let pointer = 0, out = '';
+    for (const x of source.replace(/\s/g, '')) {
+      if (x === '&') cells[pointer]++;
+      else if (x === '$') cells[pointer]--;
+      else if (x === '*') cells[pointer] **= 2;
+      else if (x === '~') pointer = (pointer + 1) % 16;
+      else if (x === '[') out += String.fromCodePoint(cells[pointer]);
+      else throw Error('unsupported command ' + x);
+    }
+    return out;
+  },
+
+  // ,*"':;!?.+
+  'hello-comma-asterisk-quotes.commaasterisk': source => {
+    const stack = [], pop = popFrom(stack);
+    let out = '';
+    for (const x of source.replace(/\s/g, '')) {
+      if (x === '+') stack.push(1);
+      else if (x === ';') stack.push(pop() + pop());
+      else if (x === '?') out += String.fromCharCode(pop());
+      else throw Error('unsupported command ' + x);
+    }
+    return out;
+  },
+
+  // CharCode
+  'hello-charcode.charcode': source => {
+    let value = 0, out = '';
+    for (const x of source) {
+      if (x === '+') value++;
+      else if (x === '-') value--;
+      else if (x === '<') value *= 10;
+      else if (x === '>') value = Math.floor(value / 10);
+      else if (x === '#') value = 0;
+      else if (x === '*') value += 10;
+      else if (x === '/') value -= 10;
+      else if (x === '!') {
+        out += String.fromCharCode(value);
+        value = 0;
+      }
+    }
+    return out;
+  },
+
+  // COPY WITH @
+  'hello-copy-with-at.copywithat': source => {
+    const stack = [1], pop = popFrom(stack);
+    let out = '';
+    for (const x of source.replace(/\s/g, '')) {
+      if (x === '@') stack.push(stack.at(-1));
+      else if (x === '#') pop();
+      else if (x === '+') stack.push(pop() + 1);
+      else if (x === '-') stack.push(pop() - 1);
+      else if (x === ';') out += String.fromCharCode(stack.at(-1));
+      else throw Error('unsupported symbol ' + x);
+    }
+    return out;
+  },
+
+  // CFuck
+  'hello-cfuck.cfuck': source => {
+    const queue = [];
+    let value = 0, out = '';
+    for (const x of source.replace(/\s/g, '')) {
+      if (x === '+') value = (value + 1) % 256;
+      else if (x === '-') value = (value + 255) % 256;
+      else if (x === '*') queue.push(value);
+      else if (x === '%') value = queue.shift();
+      else if (x === '.') out += String.fromCharCode(value);
+      else throw Error('unsupported command ' + x);
+    }
     return out;
   },
 };

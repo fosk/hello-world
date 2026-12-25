@@ -1,0 +1,5 @@
+syntax = "proto2";
+
+message Greeting {
+  optional string text = 1 [default = "Hello, world!"];
+}

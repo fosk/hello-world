@@ -1,0 +1,12 @@
+import java_cup.runtime.*;
+
+parser code {:
+  public static void main(String[] args) {
+    System.out.println("Hello, world!");
+  }
+:};
+
+terminal WORLD;
+non terminal greeting;
+
+greeting ::= WORLD;

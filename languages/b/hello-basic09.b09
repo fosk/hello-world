@@ -1,0 +1,3 @@
+PROCEDURE hello
+PRINT "Hello, world!"
+END

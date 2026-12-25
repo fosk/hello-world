@@ -1,0 +1,4 @@
+(rule
+ (alias hello)
+ (action
+  (echo "Hello, world!\n")))

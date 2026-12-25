@@ -625,4 +625,98 @@ module.exports = {
     }
     return out;
   },
+
+  // tinyBF
+  'hello-tinybf.tinybf': source => {
+    let forward = true, program = '';
+    for (const [token] of source.matchAll(/==|=|[+>|]/g)) {
+      if (token === '=') forward = !forward;
+      else if (token === '==') program += '.';
+      else program += { '+': '-+', '>': '<>', '|': '][' }[token][Number(forward)];
+    }
+    return brainfuck(program);
+  },
+
+  // Tttt
+  'hello-tttt.tttt': dialect({ a: '++', b: '-', c: '>', d: '<<', e: '.', h: ',', i: '[', j: ']' }),
+
+  // TinyF
+  'hello-tinyf.tinyf': source => {
+    const cells = {};
+    let pointer = 0, out = '';
+    for (const x of source) {
+      const value = cells[pointer] || 0;
+      if (x === '+') cells[pointer] = value + 1;
+      else if (x === '-') cells[pointer] = value - 1;
+      else if (x === '*') cells[pointer] = value * (cells[pointer + 1] || 0);
+      else if (x === '>') pointer++;
+      else if (x === '<') pointer--;
+      else if (x === '.') out += String.fromCharCode(value);
+    }
+    return out;
+  },
+
+  // THRAT
+  'hello-thrat.thrat': source => {
+    let operation = 0, program = '';
+    for (const x of source) {
+      if (x === ';') operation = (operation + 1) % 10;
+      else if (x === ':') program += ' +-><[] .,'[operation];
+    }
+    return brainfuck(program);
+  },
+
+  // This esolang is a brainfuck derivative
+  'hello-this-esolang-is-a-brainfuck-derivative.thisesolang': source => {
+    const sentence = 'This esolang is a brainfuck derivative';
+    return brainfuck(source.split('\n').filter(line => line.length === sentence.length).map(line => {
+      return '+-,.><[]'[[...line].filter((x, i) => x !== sentence[i]).length % 8];
+    }).join(''));
+  },
+
+  // Toadskin
+  'hello-toadskin.toadskin': source => {
+    const words = {}, stack = [0];
+    const text = source.replace(/:(.)([^;]*);/g, (_, name, body) => {
+      words[name] = body;
+      return '';
+    });
+    let out = '';
+    for (const x of [...text].map(x => words[x] || x).join('')) {
+      if (x === '+') stack.push(stack.pop() + 1);
+      else if (x === '-') stack.push(stack.pop() - 1);
+      else if (x === '>') stack.push(0);
+      else if (x === '<') stack.pop();
+      else if (x === '.') out += String.fromCharCode(stack.at(-1));
+      else if (/\S/.test(x)) throw Error('unknown command ' + x);
+    }
+    return out;
+  },
+
+  // ~
+  'hello-tilde-esolang.tilde': source => {
+    const [, pushes] = mustMatch(source, /^((?:! \d+ \d+ \d+ \|\s*)+)\{ \$ \}\s*$/), queue = [];
+    for (const [, x, y, z] of pushes.matchAll(/! (\d+) (\d+) (\d+) \|/g)) {
+      if (Number(x) === Number(y)) queue.unshift(Number(z));
+      else queue.pop();
+    }
+    let out = '';
+    while (queue[0]) out += String.fromCharCode(queue.shift());
+    return out;
+  },
+
+  // ~X
+  'hello-tilde-x.tildex': source => {
+    const lines = source.trim().split('\n').map(line => Number(mustMatch(line, /^~ (\d+)/)[1])), cells = {};
+    let pointer = 0, out = '';
+    for (let i = 0; i < lines.length; i++) {
+      const mode = i % 4, value = cells[pointer] || 0;
+      if (mode === 0) cells[pointer] = (value + lines[i]) % 256;
+      else if (mode === 1) pointer += lines[i];
+      else if (mode === 2 && lines[i] === 0) out += String.fromCharCode(value);
+      else if (mode === 2) throw Error('unsupported input');
+      else if (value === 0) i = lines[i] - 2;
+    }
+    return out;
+  },
 };

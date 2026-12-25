@@ -1,0 +1,4 @@
+<!DOCTYPE message [
+  <!ELEMENT message - O (#PCDATA)>
+]>
+<message>Hello, world!

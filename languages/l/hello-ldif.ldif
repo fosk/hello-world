@@ -1,0 +1,4 @@
+dn: cn=greeting,dc=example,dc=com
+objectClass: device
+cn: greeting
+description: Hello, world!

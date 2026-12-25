@@ -1,0 +1,4 @@
+create greeting (message = c13)
+append to greeting (message = "Hello, world!")
+range of g is greeting
+retrieve (g.message)

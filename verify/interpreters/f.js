@@ -703,4 +703,32 @@ module.exports = {
     }
     return out;
   },
+
+  // FrainBuck--
+  'hello-frainbuck-minusminus.frainbuck': source => {
+    let value = 0;
+    return walk(source, {
+      '+': () => { value = (value + 1) % 256; },
+      '~': state => state.turn(-state.dy, state.dx),
+      $: state => { state.out += String.fromCharCode(value); },
+    }, { wrap: false });
+  },
+
+  // FastBrain
+  'hello-fastbrain.fastbrain': source => {
+    const axes = '><^Vabcdefghijklmnopqrstuvwxyz', cells = {}, position = Array(15).fill(0), jumps = matchBrackets([...source]);
+    let out = '';
+    for (let i = 0; i < source.length; i++) {
+      const x = source[i], cell = position.join(), value = cells[cell] || 0, axis = axes.indexOf(x);
+      if (axis >= 0) position[axis >> 1] += axis % 2 ? -1 : 1;
+      else if (x === '+') cells[cell] = value + 1;
+      else if (x === '-') cells[cell] = value - 1;
+      else if (x === '.') out += String.fromCharCode(value);
+      else if (x === '[' && !value || x === ']' && value) i = jumps[i];
+    }
+    return out;
+  },
+
+  // FuckBrain
+  'hello-fuckbrain.fuckbrain': source => brainfuck(mustMatch(source, /^[^#()]*$/)[0]),
 };

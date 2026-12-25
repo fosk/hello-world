@@ -135,4 +135,17 @@ module.exports = {
     }
     throw Error('the track never ends');
   },
+
+  // KAGAWA
+  'hello-kagawa.kagawa': dialect(
+    { Weu: '>', 'Wē': '<', 'Θa': '+', 'Θauzawa': '-', Lo: '.', La: ',', Zwa: '[', Zwazawa: ']' }, 'word',
+  ),
+
+  // 彁
+  'hello-ka.kafuck': dialect({ 妛: '>', 挧: '<', 暃: '+', 椦: '-', 槞: '.', 蟐: ',', 駲: '[', 墸: ']', 壥: '' }),
+
+  // K-on Fuck
+  'hello-k-on-fuck.keionfuck': source => dialect(
+    { AAA: '>', AAB: '<', ABA: '+', ABB: '-', BBA: '[', BBB: ']', BAA: '.', BAB: ',' }, 3,
+  )(source.replaceAll('うん', 'A').replaceAll('たん', 'B')),
 };

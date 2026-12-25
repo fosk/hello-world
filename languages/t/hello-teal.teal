@@ -1,0 +1,5 @@
+#pragma version 8
+byte "Hello, world!"
+log
+int 1
+return

@@ -2,7 +2,7 @@
 // Interpreters for the programs in esolang/s. The README links the page with the rules of each language.
 const {
   STEP_LIMIT, mustMatch, sequence, literals, decimals, reversedString, repeated, codeList, fromBits, popFrom,
-  brainfuck, dialect, accumulator, befunge, walk, subleq,
+  builtIn, brainfuck, dialect, accumulator, befunge, walk, subleq,
 } = require('../lib/helpers.js');
 
 // Self-modifying Brainfuck: the tape also holds the program, that starts from cell 0.
@@ -1070,4 +1070,124 @@ module.exports = {
     }
     return out;
   },
+
+  // Symbolic Brainfuck
+  'hello-symbolic-brainfuck.symbf': dialect(
+    { '→': '>', '←': '<', '▲': '+', '▼': '-', '¡': '.', '¿': ',', '≤': '[', '≥': ']' },
+  ),
+
+  // 诗
+  'hello-shi.shi': source => {
+    const digits = source.trim().split('\n').map(line => line.match(/\p{Script=Han}/gu).length % 10).join(''), cells = {};
+    let pointer = 0, out = '';
+    for (let i = 0; i < digits.length; i++) {
+      const operation = digits[i], count = Number(digits[i + 1]) || 10;
+      if (operation === '3') cells[pointer] = (cells[pointer] || 0) + count;
+      else if (operation === '4') cells[pointer] = (cells[pointer] || 0) - count;
+      else if (operation === '5') pointer += count;
+      else if (operation === '6') pointer -= count;
+      else if (operation === '7') out += String.fromCharCode(cells[pointer]);
+      else throw Error('unsupported instruction ' + operation);
+      if ('3456'.includes(operation)) i++;
+    }
+    return out;
+  },
+
+  // Subtract
+  'hello-subtract.subtract': source => {
+    const stack = [], pop = popFrom(stack);
+    let out = '';
+    for (const x of source) {
+      if (x === '!') stack.push(1);
+      else if (x === '-') {
+        const a = pop();
+        stack.push(pop() - a);
+      } else if (x === ':') stack.push(stack.at(-1));
+      else if (x === '.') out += String.fromCharCode(pop());
+      else if (/\S/.test(x)) throw Error('unknown command ' + x);
+    }
+    return out;
+  },
+
+  // Stacklan
+  'hello-stacklan.stacklan': source => {
+    const stack = [], pop = popFrom(stack);
+    let out = '';
+    for (const x of source) {
+      if (x === '>') stack.push(1);
+      else if (x === '<') pop();
+      else if (x === '+') stack.push(pop() + pop());
+      else if (x === '-') stack.push(-pop() + pop());
+      else if (x === '.') out += String.fromCharCode(stack.at(-1));
+    }
+    return out;
+  },
+
+  // Segfuck
+  'hello-segfuck.segfuck': source => {
+    const cells = {};
+    let pointer = 0, out = '';
+    for (const x of source) {
+      if (x === '0') cells[pointer] = 0;
+      else if (x === '>') pointer++;
+      else if (x === '<') pointer--;
+      else if (x === '.') out += String.fromCharCode(cells[pointer]);
+      else if (x === '+' || x === '-') {
+        if (!(pointer in cells)) throw Error('uninitialized cell');
+        cells[pointer] += x === '+' ? 1 : -1;
+      }
+    }
+    return out;
+  },
+
+  // Stack Up
+  'hello-stack-up.stackup': source => {
+    const stack = [], pop = popFrom(stack);
+    let out = '';
+    for (const line of source.trim().split('\n')) {
+      if (line === 'NEW') stack.push(0);
+      else if (line === 'INC') stack.push(pop() + 1);
+      else if (line === 'DEC') stack.push(pop() - 1);
+      else if (line === 'CLN') stack.push(stack.at(-1));
+      else if (line === 'ADD') stack.push(pop() + pop());
+      else if (line === 'OUA') out += String.fromCharCode(pop());
+      else if (line === 'END') return out;
+      else throw Error('unsupported command ' + line);
+    }
+    throw Error('no END');
+  },
+
+  // ; ;;
+  'hello-semicolons.semicolons': source => sequence(/`(.)|@[^]*|([^/\\`;#@! ])| /, m => m[1] || m[2] || '')(source),
+
+  // SAY HELLO!!!
+  'hello-say-hello.sayhello': builtIn('H'),
+
+  // SMIL (Structured and Methodic and Innovative Language)
+  'hello-smil-esolang.smileys': source => {
+    mustMatch(source, /^<3\s*:B\s*<\/3\s*$/);
+    return builtIn(':B')(':B');
+  },
+
+  // Spyrodecimal
+  'hello-spyrodecimal.spyrodecimal': accumulator({ increment: '2', decrement: '3', print: '1', zero: '8' }),
+
+  // 诗 (cleverxia)
+  'hello-shi-cleverxia.shicleverxia': source => {
+    const stack = [], pop = popFrom(stack);
+    let out = '';
+    for (const word of source.trim().split(/[\x00-\x7f]+/)) {
+      const command = [...word].length % 10;
+      if (command === 1) stack.push(1);
+      else if (command === 2) stack.push(pop() + pop());
+      else if (command === 3) out += String.fromCodePoint(stack.at(-1));
+      else if (command === 4) stack.push(stack.at(-1));
+      else if (command === 6) stack.push(pop() * pop());
+      else throw Error('unsupported command ' + word);
+    }
+    return out;
+  },
+
+  // SGMJQFuck
+  'hello-sgmjqfuck.sgmjqfuck': source => brainfuck(mustMatch(source, /^([^sgmjq]*)q\n$/)[1]),
 };

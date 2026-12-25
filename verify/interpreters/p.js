@@ -2,7 +2,7 @@
 // Interpreters for the programs in esolang/p. The README links the page with the rules of each language.
 const {
   STEP_LIMIT, mustMatch, sequence, literals, decimals, reversedString, repeated, codeList, fromBits, popFrom,
-  builtIn, matchBrackets, brainfuck, dialect, accumulator,
+  builtIn, atomicNumber, matchBrackets, brainfuck, dialect, accumulator,
 } = require('../lib/helpers.js');
 
 module.exports = {
@@ -914,4 +914,105 @@ module.exports = {
     }
     return out;
   },
+
+  // PocketBF
+  'hello-pocketbf.pocketbf': source => {
+    let forward = true, program = '';
+    for (const [token] of source.matchAll(/;|=|[+>|]/g)) {
+      if (token === '=') forward = !forward;
+      else if (token === ';') program += '.';
+      else program += { '+': '-+', '>': '<>', '|': '][' }[token][Number(forward)];
+    }
+    return brainfuck(program);
+  },
+
+  // ProgFk
+  'hello-progfk.progfk': source => {
+    const cells = Array(8 * source.length).fill('0');
+    let pointer = 0, out = '';
+    for (const x of source.trim()) {
+      if (x === '1') pointer++;
+      else if (x === '2') pointer--;
+      else if (x === '3') cells[pointer] = '0';
+      else if (x === '4') cells[pointer] = '1';
+      else if (x === '7') out += fromBits(cells.slice(pointer, pointer + 8).join(''), 8);
+      else throw Error('unsupported instruction ' + x);
+    }
+    return out;
+  },
+
+  // PlusOrMinus
+  'hello-plusorminus.plusorminus': source => {
+    let value = 0, out = '';
+    for (const x of source) {
+      if (x === '+') value = (value + 1) % 256;
+      else if (x === '-') {
+        out += String.fromCharCode(value);
+        value = (value + 255) % 256;
+      }
+    }
+    return out;
+  },
+
+  // pP
+  'hello-pp-esolang.pp': builtIn('p'),
+
+  // PTotE
+  'hello-ptote.ptote': sequence(/([A-Z][a-z]?)\s*/, m => String.fromCharCode(atomicNumber(m[1]) + 9)),
+
+  // ++C+=C++ + ++C;
+  'hello-plusplus-c-plus-equals.cpluseq': source => {
+    let mode = 0, program = '';
+    for (const x of source.replace(/\s/g, '')) {
+      if (x === 'C') mode = 1 - mode;
+      else if (x === '+') program += '-+'[mode];
+      else if (x === '=') program += '<>'[mode];
+      else if (x === ',') program += '.,'[mode];
+      else throw Error('unsupported command ' + x);
+    }
+    return brainfuck(program);
+  },
+
+  // Prelude
+  'hello-prelude.prelude': source => {
+    // A program with a single voice.
+    const stack = [], pop = () => stack.pop() || 0;
+    let out = '';
+    for (const x of source.replace(/\n$/, '')) {
+      if (/\d/.test(x)) stack.push(Number(x));
+      else if (x === '+') stack.push(pop() + pop());
+      else if (x === '-') stack.push(-pop() + pop());
+      else if (x === '!') out += String.fromCharCode(pop());
+      else throw Error('unsupported instruction ' + x);
+    }
+    return out;
+  },
+
+  // Purple
+  'hello-purple.purple': source => {
+    const memory = [...source.replace(/\n$/, '')].map(x => x.charCodeAt(0)), registers = { a: 0, b: 0, i: 0 };
+    const read = name => {
+      if (name === '1') return 1;
+      if (name in registers) return registers[name];
+      if (name === 'A' || name === 'B') return memory[registers[name.toLowerCase()]] || 0;
+      return undefined;
+    };
+    let out = '';
+    for (let steps = 0; steps < STEP_LIMIT; steps++) {
+      const [x, y, z] = [0, 1, 2].map(n => String.fromCharCode(memory[registers.i + n] || 0));
+      if (!'abiABo'.includes(x) || read(y) === undefined || read(z) === undefined) return out;
+      const value = read(y) - read(z);
+      if (x === 'o') out += value > 0 && value < 256 ? String.fromCharCode(value) : '';
+      else if (x in registers) registers[x] = value;
+      else memory[registers[x.toLowerCase()]] = value;
+      registers.i += 3;
+    }
+    throw Error('step limit');
+  },
+
+  // Persistent brainfuck
+  'hello-persistent-brainfuck.persistentbf': source => brainfuck(mustMatch(source, /^[^!]*$/)[0]),
+
+  // ++Brainfuck
+  'hello-plusplus-brainfuck.ppbf': source => brainfuck(mustMatch(source, /^[-+.\s]*$/)[0]),
 };

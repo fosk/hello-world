@@ -1,0 +1,8 @@
+PROGRAM hello
+DECLARE EXTERNAL SUB greet
+CALL greet
+END
+
+EXTERNAL SUB greet
+PRINT "Hello, world!"
+END SUB

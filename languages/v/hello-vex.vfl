@@ -1,0 +1,4 @@
+cvex hello()
+{
+    printf("Hello, world!\n");
+}

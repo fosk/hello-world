@@ -1,0 +1,7 @@
+`include "disciplines.vams"
+
+module hello;
+    analog begin
+        @(initial_step) $strobe("Hello, world!");
+    end
+endmodule

@@ -1,0 +1,29 @@
+create c
+gotvar c
+add 72
+print
+add 29
+print
+add 7
+print
+print
+add 3
+print
+sub 67
+print
+sub 12
+print
+add 87
+print
+sub 8
+print
+add 3
+print
+sub 6
+print
+sub 8
+print
+sub 67
+print
+comvar c
+delete c

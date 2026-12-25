@@ -1,0 +1,6 @@
+\documentclass{article}
+\begin{document}
+<<echo=FALSE, results=tex>>=
+cat("Hello, world!")
+@
+\end{document}

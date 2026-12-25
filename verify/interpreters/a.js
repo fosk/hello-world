@@ -593,4 +593,47 @@ module.exports = {
     }
     return out;
   },
+
+  // Alphabet Stew
+  'hello-alphabet-stew.stew': dialect({ s: '>', d: '<', e: '+', u: '-', b: '.', t: '[', i: ']' }),
+
+  // ASCIIfuck
+  'hello-asciifuck.asciifuck': source => brainfuck([...source.trim()].map(x => {
+    const code = x.charCodeAt(0), command = code > 99 ? Math.floor(code / 100) + Math.floor(code / 10) % 10 : Math.floor(code / 10);
+    return ' +-><,.[]'[command].repeat(code % 10);
+  }).join('')),
+
+  // ABrainloller
+  'hello-abrainloller.abrainloller': dialect({ A: '>', B: '<', C: '+', D: '-', E: '.', F: ',', G: '[', H: ']' }),
+
+  // AllChar
+  'hello-allchar.allchar': source => mustMatch(source, /^'([^']*)'\s*$/)[1],
+
+  // Ascet
+  'hello-ascet.ascet': builtIn('H'),
+
+  // akdrfsbathnede knem
+  'hello-akdrfsbathnede-knem.akdrfsbathnede': source => {
+    const stack = [], pop = popFrom(stack);
+    let carried, out = '';
+    for (const x of source.replace(/\s/g, '')) {
+      if (x === '#') stack.push(1);
+      else if (x === '^') carried = pop();
+      else if (x === 'v') stack.push(carried);
+      else if (x === 'V') stack.push(carried, carried);
+      else if (x === '+') stack.push(pop() + carried);
+      else if (x === '-') stack.push(pop() - carried);
+      else if (x === '*') stack.push(pop() * carried);
+      else if (x === 'U') out += String.fromCodePoint(carried);
+      else throw Error('unsupported command ' + x);
+    }
+    return out;
+  },
+
+  // *brainfuck
+  'hello-asterisk-brainfuck.asteriskbf': source => {
+    // Every command works on cell 0.
+    const [, commands] = mustMatch(source, /^0([-+.\s]*)$/);
+    return brainfuck(commands);
+  },
 };

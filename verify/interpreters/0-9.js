@@ -411,4 +411,49 @@ module.exports = {
     const [, text] = mustMatch(source, /^"([^"]*)"p\n?$/);
     return text.replaceAll('\\n', '\n');
   },
+
+  // 10Brainfuck
+  'hello-10brainfuck.10bf': dialect({ 1: '>', 2: '<', 3: '+', 4: '-', 5: '.', 6: ',', 7: '[', 8: ']' }),
+
+  // 36
+  'hello-36.36': source => {
+    const symbols = ['0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ', '(!@#$%^&*)abcdefghijklmnopqrstuvwxyz', ' .,:;?=_/|\\~©[]{}"\'+-<>'];
+    let value = 0, out = '';
+    for (const x of source.trim()) {
+      if (x === '0') value = 0;
+      else if (x === '+') value = (value + 1) % 36;
+      else if (x === '5' || x === '7') value = value * Number(x) % 36;
+      else if (x in { A: 1, a: 1, '!': 1 }) out += symbols['Aa!'.indexOf(x)][value];
+      else throw Error('unsupported command ' + x);
+    }
+    return out;
+  },
+
+  // 11
+  'hello-11.11': source => {
+    const [, program] = mustMatch(source, /^Eleven(.*)nevelE\s*$/), stack = [], pop = popFrom(stack);
+    return sequence(/OneTwo-One|5Point5Times2|1One|11/, ([command]) => {
+      if (command === '1One') return String.fromCharCode(stack.at(-1));
+      if (command === '11') stack.push(11);
+      else stack.push(command === 'OneTwo-One' ? pop() - 1 : pop() * 2);
+      return '';
+    })(program);
+  },
+
+  // 3 (islptng)
+  'hello-3-islptng.3islptng': source => {
+    const stack = [], pop = popFrom(stack);
+    let out = '';
+    for (const x of source.replace(/\s/g, '')) {
+      if (x === '3') stack.push(3);
+      else if (x === '=') stack.push(stack.at(-1));
+      else if (x === '+') stack.push(pop() + pop());
+      else if (x === '*') stack.push(pop() * pop());
+      else if (x === '-') stack.push(-pop());
+      else if (x === '/') stack.push(1 / pop() * pop());
+      else if (x === '.') out += String.fromCodePoint(pop());
+      else throw Error('unsupported command ' + x);
+    }
+    return out;
+  },
 };

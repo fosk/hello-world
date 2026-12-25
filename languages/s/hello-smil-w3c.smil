@@ -1,0 +1,5 @@
+<smil xmlns="http://www.w3.org/ns/SMIL">
+  <body>
+    <text src="data:text/plain,Hello, world!" dur="5s"/>
+  </body>
+</smil>

@@ -25,10 +25,14 @@ const TEXTS = {
   'hello-aendzirae.aendzirae': codes(/^x\{([\d,]+)\}/m),
   'hello-aetherc.aetherc': strings,
   'hello-asm-6502.a65': petscii,
+  'hello-asm-6502-vic20.s': petscii,
   'hello-bitbitjump.bitbitjump': codes(/H:([\d\s]+) -1$/m),
   'hello-cionom.cio': separateCodes(/^ +copy\*\[\+\]=c 0 \d+ (\d+)$/gm),
   'hello-dunka.dunka': codes(/^D ([\d-]+)$/m),
   'hello-goto-machine.gotomachine': separateCodes(/^x \(M,\d+\) (\d+) \(R,\1\)/gm),
+  // commas are escaped
+  'hello-icalendar.ics': source => mustMatch(source, /^SUMMARY:(.*)$/m)[1].replace('\\,', ','),
+  'hello-vcard.vcf': source => mustMatch(source, /^NOTE:(.*)$/m)[1].replace('\\,', ','),
   'hello-klaus.klaus': source => literals(/O'(.)';/)(mustMatch(source, /^HelloWorld:LOh,2;(.*)\?\?/)[1]),
   // a character is printed as many times as the printers after it
   'hello-numero-28.numero28': collect(/\u2044(.)\u2044(\u2399+)/gu, m => m[1].repeat(m[2].length)),

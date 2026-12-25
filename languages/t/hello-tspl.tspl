@@ -1,0 +1,5 @@
+SIZE 60 mm,40 mm
+GAP 2 mm,0 mm
+CLS
+TEXT 50,50,"3",0,1,1,"Hello, world!"
+PRINT 1

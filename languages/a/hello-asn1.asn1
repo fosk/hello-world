@@ -1,0 +1,5 @@
+Hello DEFINITIONS ::= BEGIN
+
+greeting UTF8String ::= "Hello, world!"
+
+END

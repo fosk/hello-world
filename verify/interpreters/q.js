@@ -1,6 +1,6 @@
 'use strict';
 // Interpreters for the programs in esolang/q. The README links the page with the rules of each language.
-const { STEP_LIMIT, mustMatch, sequence, reversedString, brainfuck } = require('../lib/helpers.js');
+const { STEP_LIMIT, mustMatch, sequence, reversedString, popFrom, brainfuck } = require('../lib/helpers.js');
 
 module.exports = {
   // Qoibl
@@ -125,5 +125,30 @@ module.exports = {
         data.text = data.text.slice(0, -n);
       } else throw Error('unknown command ' + x);
     }
+  },
+
+  // QwertyScript
+  'hello-qwertyscript.qwertyscript': source => {
+    const stack = [], pop = popFrom(stack);
+    let out = '';
+    for (const [token] of source.matchAll(/Q[QWERTYUIOP]|[WTUR]/g)) {
+      if (token[0] === 'Q') stack.push('QWERTYUIOP'.indexOf(token[1]));
+      else if (token === 'W') pop();
+      else if (token === 'T') stack.push(pop() + pop());
+      else if (token === 'U') stack.push(pop() * pop());
+      else out += String.fromCharCode(stack.at(-1));
+    }
+    return out;
+  },
+
+  // Quell
+  'hello-quell.quell': source => {
+    const cells = {};
+    return source.trim().split('\n').map(line => {
+      const [, name, cell, value] = mustMatch(line, /^(SET|OUT) (\d+)(?: (\d+))?$/);
+      if (name === 'OUT') return String.fromCharCode(cells[cell]);
+      cells[cell] = Number(value);
+      return '';
+    }).join('');
   },
 };

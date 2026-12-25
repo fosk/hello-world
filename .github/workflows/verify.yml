@@ -68,6 +68,23 @@ jobs:
               lilypond nasm node-babel7 node-less node-react node-react-dom node-stylus openscad pasmo
               php-cli php-twig pocl-opencl-icd poppler-utils povray python3-pyopencl sassc smarty4
               supercollider-language tomcat10-user ucblogo velocity xa65 xauth xvfb
+          - group: apt3
+            packages: >-
+              afnix apache2-bin aribas automake binutils-or1k-elf binutils-xtensa-lx106 blueprint-compiler caddy cafeobj
+              capnproto cc65 ckermit clojure cup curl cwltool dash device-tree-compiler dex dovecot-core
+              dovecot-sieve emacs-nox erlang-base erlang-dev erlang-parsetools exim4-daemon-light faust ffmpeg gdb
+              generator-scripting-language gettext ghc gir1.2-gtk-4.0 gperf gpsbabel graphviz groff haproxy hjson-go jmol
+              jq kakoune lammps lftp libboost1.83-tools-dev libcommons-jexl3-java libderby-java
+              libgraph-easy-perl libh2-java libjs-handlebars libjs-underscore libmvel-java libognl-java libparse-bbcode-perl
+              librivescript-perl libspring-expression-java libstringtemplate4-java libtenjin-perl libtext-xslate-perl libxml2-utils
+              lie lld-18 llvm-18 mathomatic minicom mlir-18-tools nasm netcdf-bin node-cson-parser node-dot
+              ocaml-dune omake opensp pandoc pasmo pikchr-cli pkg-config poppler-utils ppp procmail protobuf-compiler
+              python3-behave python3-blockdiag python3-feedparser python3-graphql-core python3-json5 python3-ldap
+              python3-networkx python3-protobuf python3-rdflib python3-tempita python3-vobject python3-yaml python3-yaql
+              qemu-system-x86 qemu-user r-base-core r-cran-knitr redis-server redis-tools rpm ruby ruby-foreman ruby-hocon ronn
+              sdcc sdcc-ucsim snakemake snek-bin sng snmp supervisor surgescript thrift-compiler tmux uuagc vim-nox yara
+              9base parser3-cgi systemd derby-tools ocaml-nox libcommons-logging-java python3-lxml
+              xvfb xauth libspring-core-java
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -104,6 +121,10 @@ jobs:
             formulas: >-
               cypher-shell eiffelstudio ethereum frege ghostscript ispc logtalk lout mariadb neo4j opentofu poppler
               robot-framework solidity swi-prolog
+          - group: brew4
+            formulas: >-
+              apache-spark avro-tools cadence cake cromwell cryptol csvq futhark hurl mongosh nextflow pandoc
+              prog8 prqlc risor sbt svgbob urweb xidel ytt
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7

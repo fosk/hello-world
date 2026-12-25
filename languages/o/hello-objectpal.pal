@@ -1,0 +1,3 @@
+method run(var eventInfo Event)
+  msgInfo("Greeting", "Hello, world!")
+endMethod

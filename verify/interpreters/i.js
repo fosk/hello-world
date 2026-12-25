@@ -1,6 +1,6 @@
 'use strict';
 // Interpreters for the programs in esolang/i. The README links the page with the rules of each language.
-const { mustMatch, sequence, literals, decimals, hexadecimals, brainfuck, dialect, accumulator } = require('../lib/helpers.js');
+const { mustMatch, sequence, literals, decimals, hexadecimals, fromBits, brainfuck, dialect, accumulator } = require('../lib/helpers.js');
 
 module.exports = {
   // ΙΧΘΥΣ
@@ -274,4 +274,21 @@ module.exports = {
     }
     return out;
   },
+
+  // ImTooLazyToMakeAnActuallyGoodEsolang
+  'hello-imtoolazytomakeanactuallygoodesolang.imtoolazy': source => {
+    let bit = 0, queue = '', out = '';
+    for (const x of source) {
+      if (x === '-') bit = 1 - bit;
+      else if (x === '.') queue += bit;
+      else if (x === ',') {
+        out += fromBits(queue, queue.length);
+        queue = '';
+      }
+    }
+    return out;
+  },
+
+  // Inverted
+  'hello-inverted.inverted': source => dialect({ dec: '+', inc: '-', left: '>', right: '<', text: '.', while: '[', end: ']' }, 'line')(source),
 };

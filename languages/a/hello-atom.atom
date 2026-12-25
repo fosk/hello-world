@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Greetings</title>
+  <id>urn:greetings</id>
+  <updated>2024-01-01T00:00:00Z</updated>
+  <author><name>World</name></author>
+  <entry>
+    <title>Hello, world!</title>
+    <id>urn:greetings:1</id>
+    <updated>2024-01-01T00:00:00Z</updated>
+  </entry>
+</feed>

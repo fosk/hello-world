@@ -558,4 +558,123 @@ module.exports = {
     }
     return out;
   },
+
+  // Deadfuck
+  'hello-deadfuck.deadfuck': dialect({ i: '+', d: ',', s: '.', o: '<', O: '>', l: '[', L: ']' }),
+
+  // 掉爆子脑
+  'hello-diaobaozinao.diaobaozinao': dialect({ 右: '<', 左: '>', 下: '+', 上: '-', 写: ',', 读: '.', 终: '[', 始: ']' }),
+
+  // DoWhileFuck
+  'hello-dowhilefuck.dowhilefuck': source => {
+    const cells = {}, starts = [];
+    let pointer = 0, out = '';
+    for (let i = 0; i < source.length; i++) {
+      const x = source[i], value = cells[pointer] || 0;
+      if (x === '+') cells[pointer] = value + 1;
+      else if (x === '-') cells[pointer] = value - 1;
+      else if (x === '>') pointer++;
+      else if (x === '<') pointer--;
+      else if (x === '.') out += String.fromCharCode(value);
+      else if (x === '[') starts.push(i);
+      else if (x === ')') {
+        if (value) i = starts.at(-1);
+        else starts.pop();
+      }
+    }
+    return out;
+  },
+
+  // Dumbf*ck
+  'hello-dumbfck.dumbfck': source => {
+    const cells = {};
+    let pointer = 0, out = '';
+    for (const x of source) {
+      const value = cells[pointer] || 0;
+      if (x === '<') pointer++;
+      else if (x === '>') pointer--;
+      else if (x === '/') cells[pointer] = (value >> 3 | value << 5) & 255;
+      else if (x === '.') cells[pointer] = value ^ 1;
+      else if (x === ',') out += String.fromCharCode(value);
+    }
+    return out;
+  },
+
+  // DotSF
+  'hello-dotsf.dotsf': source => {
+    const stack = [], pop = popFrom(stack);
+    let out = '';
+    for (const x of source.replace(/\s/g, '')) {
+      if (/\d/.test(x)) stack.push(Number(x));
+      else if (x === '+') stack.push(pop() + pop());
+      else if (x === '*') stack.push(pop() * pop());
+      else if (x === '_') stack.push(stack.at(-1));
+      else if (x === ';') out += String.fromCharCode(pop());
+      else throw Error('unsupported command ' + x);
+    }
+    return out;
+  },
+
+  // DigitLang
+  'hello-digitlang.digitlang': decimals(/(\d+)\s*/),
+
+  // Diner
+  'hello-diner.diner': source => {
+    const stack = [], pop = popFrom(stack);
+    let out = '';
+    for (const [phrase, digit] of source.matchAll(/A number (\d)|, Extra pickles|, Make it Bigger|That's all\.|\w+/g)) {
+      if (digit) stack.push(Number(digit));
+      else if (phrase === 'Uh') stack.push(pop() + pop());
+      else if (phrase === 'and') stack.push(pop() * pop());
+      else if (phrase === ', Extra pickles') stack.push(stack.at(-1));
+      else if (phrase === ', Make it Bigger') out += String.fromCharCode(pop());
+      else if (phrase === "That's all.") return out;
+      else throw Error('unknown words ' + phrase);
+    }
+    throw Error('the program does not end');
+  },
+
+  // derpcode
+  'hello-derpcode.derpcode': source => {
+    const cells = Array(source.length).fill('0');
+    let pointer = 0, out = '';
+    for (const word of source.trim().split(/\s+/)) {
+      if (word === 'herp') cells[pointer] = cells[pointer] === '1' ? '0' : '1';
+      else if (word === 'derp') pointer++;
+      else if (word === 'a-derp') pointer--;
+      else if (word === '.') out += fromBits(cells.slice(pointer, pointer + 8).join(''), 8);
+      else throw Error('unknown word ' + word);
+    }
+    return out;
+  },
+
+  // Dipole
+  'hello-dipole.dipole': source => {
+    const cells = [0, 0];
+    let out = '';
+    for (const x of source.replace(/\s/g, '')) {
+      const sum = (cells[0] + cells[1]) % 256;
+      if (x === 'N') cells[0] = (cells[0] + 1) % 256;
+      else if (x === 'S') cells[1] = (cells[1] + 255) % 256;
+      else if (x === '>') cells[0] = sum;
+      else if (x === '<') cells[1] = sum;
+      else if (x === 'O') out += String.fromCharCode(cells[0]);
+      else if (x === 'Q') out += String.fromCharCode(cells[1]);
+      else throw Error('unsupported command ' + x);
+    }
+    return out;
+  },
+
+  // Do-code
+  'hello-do-code.docode': source => {
+    let value = 0, out = '';
+    for (const line of source.trim().split('\n')) {
+      const [, instruction] = mustMatch(line, /^do \(([-+a-z]+)\)$/);
+      if (instruction === '+i') value = (value + 1) % 256;
+      else if (instruction === '-i') value = (value + 255) % 256;
+      else if (instruction === 'pra') out += String.fromCharCode(value);
+      else throw Error('unsupported instruction ' + instruction);
+    }
+    return out;
+  },
 };

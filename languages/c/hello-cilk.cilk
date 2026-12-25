@@ -1,0 +1,14 @@
+#include <stdio.h>
+#include <cilk/cilk.h>
+
+void hello(void)
+{
+    printf("Hello, world!\n");
+}
+
+int main(void)
+{
+    cilk_spawn hello();
+    cilk_sync;
+    return 0;
+}

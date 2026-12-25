@@ -1,0 +1,2 @@
+greeting : String 13
+greeting = "Hello, world!"

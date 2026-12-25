@@ -1,6 +1,6 @@
 'use strict';
 // Interpreters for the programs in esolang/v. The README links the page with the rules of each language.
-const { STEP_LIMIT, mustMatch, reversedString } = require('../lib/helpers.js');
+const { STEP_LIMIT, mustMatch, reversedString, popFrom } = require('../lib/helpers.js');
 
 module.exports = {
   // Varnand
@@ -178,6 +178,43 @@ module.exports = {
         else if (memory[0]) throw Error('unknown system call');
         memory[0] = 0;
       }
+    }
+    return out;
+  },
+
+  // Velocityfuck
+  'hello-velocityfuck.velocityfuck': source => {
+    const cells = {};
+    let pointer = 0, velocity = 0, out = '';
+    for (const x of source) {
+      if (!'<>+-.~'.includes(x)) continue;
+      pointer += velocity;
+      if (x === '>') velocity++;
+      else if (x === '<') velocity--;
+      else if (x === '+') cells[pointer] = (cells[pointer] || 0) + 1;
+      else if (x === '-') cells[pointer] = (cells[pointer] || 0) - 1;
+      else if (x === '.') out += String.fromCharCode(cells[pointer]);
+    }
+    return out;
+  },
+
+  // VD3
+  'hello-vd3.vd3': source => source.trim().split('\n').map(line => {
+    const [, x, y, z] = mustMatch(line, /^OUT<-(-?\d+)\^(-?\d+)\^(-?\d+)$/).map(Number);
+    return String.fromCharCode(x + y + z);
+  }).join(''),
+
+  // Vertical
+  'hello-vertical.vrt': source => {
+    const stack = [], pop = popFrom(stack);
+    let register = 0, out = '';
+    for (const x of source) {
+      if (x === '1') register++;
+      else if (x === '|') register--;
+      else if (x === ')') register = 0;
+      else if (x === 'l') stack.push(register);
+      else if (x === 'I') pop();
+      else if (x === '!') out += String.fromCharCode(stack.at(-1));
     }
     return out;
   },

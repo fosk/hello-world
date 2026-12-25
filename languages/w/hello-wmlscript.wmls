@@ -1,0 +1,4 @@
+extern function hello()
+{
+    Dialogs.alert("Hello, world!");
+};

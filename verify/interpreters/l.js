@@ -1,6 +1,6 @@
 'use strict';
 // Interpreters for the programs in esolang/l. The README links the page with the rules of each language.
-const { mustMatch, sequence, literals, decimals, binaries, popFrom, brainfuck, dialect, walk } = require('../lib/helpers.js');
+const { mustMatch, sequence, literals, decimals, binaries, popFrom, brainfuck, dialect, accumulator, walk } = require('../lib/helpers.js');
 
 module.exports = {
   // La Weá
@@ -440,5 +440,54 @@ module.exports = {
         else loops.pop();
       },
     }, { wrap: false });
+  },
+
+  // LolKek
+  'hello-lolkek.lolkek': source => brainfuck(source.replace(/([-+])1/g, '$1')),
+
+  // L00P
+  'hello-l00p.l00p': source => {
+    let value = 0, out = '';
+    for (let i = 0; ; i = (i + 1) % source.length) {
+      const x = source[i];
+      if (x === '0') value = 0;
+      else if (x === '+') value++;
+      else if (x === '-') value--;
+      else if (x === '*') value *= 2;
+      else if (x === '_') value *= -1;
+      else if (x === '.') out += String.fromCharCode(value);
+      else if (x === '&') return out;
+    }
+  },
+
+  // Lossia
+  'hello-lossia.lossia': source => {
+    const stack = [], pop = popFrom(stack);
+    let out = '';
+    for (const [, x] of source.replace(/\s/g, '').matchAll(/l(.)/g)) {
+      if (x === '-') stack.push(-1);
+      else if (x === 's') stack.push(pop() - pop());
+      else if (x === 'x') stack.push(pop(), pop());
+      else if (x === '[') stack.push(stack.at(-1));
+      else if (x === 'i') out += String.fromCodePoint(stack.at(-1));
+      else throw Error('unsupported command l' + x);
+    }
+    return out;
+  },
+
+  // Left Curly Brace Symbol
+  'hello-left-curly-brace-symbol.leftcurlybrace': source => {
+    const [, path] = mustMatch(source, /^a\{(.*)\n?$/);
+    let accumulator = 0, cell = 0, out = '';
+    for (const x of path) {
+      if (/\d/.test(x)) accumulator = Number(x);
+      else if (x !== '}') throw Error('unsupported character ' + x);
+      else if (accumulator === 1) cell++;
+      else if (accumulator === 2) cell--;
+      else if (accumulator === 5) out += String.fromCharCode(cell);
+      else if (accumulator === 9) return out;
+      else throw Error('unsupported function ' + accumulator);
+    }
+    throw Error('unexpected end of file');
   },
 };

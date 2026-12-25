@@ -1,0 +1,6 @@
+[Unit]
+Description=Greeting
+
+[Service]
+Type=oneshot
+ExecStart=/bin/echo "Hello, world!"

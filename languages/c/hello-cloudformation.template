@@ -1,0 +1,7 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Resources:
+  Nothing:
+    Type: AWS::CloudFormation::WaitConditionHandle
+Outputs:
+  Greeting:
+    Value: Hello, world!

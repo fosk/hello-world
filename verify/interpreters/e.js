@@ -1,6 +1,6 @@
 'use strict';
 // Interpreters for the programs in esolang/e. The README links the page with the rules of each language.
-const { STEP_LIMIT, mustMatch, sequence, decimals, matchBrackets, dialect, accumulator } = require('../lib/helpers.js');
+const { STEP_LIMIT, mustMatch, sequence, decimals, popFrom, builtIn, matchBrackets, dialect, accumulator } = require('../lib/helpers.js');
 
 module.exports = {
   // Ebur
@@ -307,4 +307,40 @@ module.exports = {
     }
     return out;
   },
+
+  // EchoLang
+  'hello-echolang.echolang': accumulator({ increment: '+', decrement: '-', print: '.' }),
+
+  // =,-&~
+  'hello-equals-comma-minus-and-tilde.dashes': source => {
+    const stack = [], pop = popFrom(stack);
+    let out = '';
+    for (const command of source.trim().split(/\s+/)) {
+      if (command === '-') stack.push(0);
+      else if (command === '=') stack.push(pop() + 1);
+      else if (command === '≡') stack.push(pop() + 10);
+      else if (command === '~') stack.push(pop() + 100);
+      else if (command === '≡=') out += String.fromCodePoint(pop());
+      else throw Error('unsupported command ' + command);
+    }
+    return out;
+  },
+
+  // Excellang
+  'hello-excellang.csv': source => {
+    const [first, ...cells] = source.trim().split(',');
+    if (first !== 'start') throw Error('no thread starts');
+    let data = 0, out = '';
+    for (const cell of cells) {
+      const [command, argument] = cell.split(' ');
+      if (command === 'add') data += Number(argument);
+      else if (command === 'sub') data = Math.max(0, data - Number(argument));
+      else if (command === 'cout') out += String.fromCharCode(data % 256);
+      else throw Error('unsupported command ' + cell);
+    }
+    return out;
+  },
+
+  // EISC
+  'hello-eisc.eisc': builtIn('Hello'),
 };

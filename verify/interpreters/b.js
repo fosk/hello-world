@@ -1,8 +1,8 @@
 'use strict';
 // Interpreters for the programs in esolang/b. The README links the page with the rules of each language.
 const {
-  STEP_LIMIT, mustMatch, sequence, literals, decimals, binaries, fromBits, matchBrackets, brainfuck, dialect,
-  befunge, walk, chicken,
+  STEP_LIMIT, mustMatch, sequence, literals, decimals, binaries, fromBits, popFrom, builtIn, matchBrackets,
+  brainfuck, dialect, befunge, walk, chicken,
 } = require('../lib/helpers.js');
 
 module.exports = {
@@ -1233,5 +1233,132 @@ module.exports = {
       heads[active]++;
     }
     return out;
+  },
+
+  // BrainEmoji
+  'hello-brainemoji.brainemoji': dialect({ '👉': '>', '👈': '<', '👍': '+', '👎': '-', '🫵': '.', '🫱': '[', '🫲': ']' }),
+
+  // Brainfuck(B,R,A,I,N,F,U,C,K)
+  'hello-brainfuck-of-brainfuck.bfbrainfuck': source => dialect(
+    { b: '+', r: '-', a: ',', i: '.', n: '<', f: '>', u: '[', c: ']', k: '' },
+  )(source.toLowerCase()),
+
+  // Brainbits
+  'hello-brainbits.brainbits': source => {
+    const cells = Array(8 * source.length).fill('0');
+    let pointer = 0, out = '';
+    for (const x of source) {
+      if (x === '\\') cells[pointer] = cells[pointer] === '1' ? '0' : '1';
+      else if (x === '>') pointer++;
+      else if (x === '<') pointer--;
+      else if (x === '.') out += fromBits(cells.slice(pointer, pointer + 8).join(''), 8);
+    }
+    return out;
+  },
+
+  // Brainstuck
+  'hello-brainstuck.brainstuck': source => {
+    const stack = [], pop = popFrom(stack);
+    let out = '';
+    for (const x of source) {
+      if (x === '0') stack.push(0);
+      else if (x === '+') stack.push(pop() + 1);
+      else if (x === '-') stack.push(pop() - 1);
+      else if (x === ':') stack.push(stack[stack.length - 1 - pop()]);
+      else if (x === '.') out += String.fromCharCode(pop());
+    }
+    return out;
+  },
+
+  // Bra㏌fuck
+  'hello-brainfuck-ligatures.brainfuck': source => {
+    const ligatures = {
+      '⩩': '+++++++++', '⌗': '++++', '卅': '+++', '艹': '++', '⩶': '------', '≡': '---', '=': '--', ':': '..', '≪': '<<', '≫': '>>',
+      '⋘': '<<<', '⋙': '>>>',
+    };
+    return brainfuck([...source].map(x => ligatures[x] || x).join(''));
+  },
+
+  // Boo!
+  'hello-boo-esolang.booesolang': source => {
+    mustMatch(source, /^H\[1\]\s*$/);
+    return builtIn('H')('H');
+  },
+
+  // Bifuck
+  'hello-bifuck.bifuck': source => brainfuck(source.replace(/\s/g, '').split('.').filter(Boolean).map(x => '><+-.,[]'[x.length - 1]).join('')),
+
+  // BracketsLang
+  'hello-bracketslang.bracketslang': source => {
+    let value = 0, out = '';
+    for (const pair of source.replace(/\s/g, '').match(/../g)) {
+      if (pair === '{}') value++;
+      else if (pair === '<>') value = 0;
+      else if (pair === '()') out += String.fromCharCode(value);
+      else throw Error('unsupported command ' + pair);
+    }
+    return out;
+  },
+
+  // BrainJuice
+  'hello-brainjuice.brainjuice': source => mustMatch(source, /^"([^"]*)"\s*$/)[1],
+
+  // Brainfun
+  'hello-brainfun.brainfun': source => mustMatch(source, /^=(.*)\n\.\s*$/)[1],
+
+  // Broken Calculator
+  'hello-broken-calculator.brokencalculator': decimals(/PCR (\d+)\n?/),
+
+  // Binary-encoded Minsky machine
+  'hello-binary-encoded-minsky-machine.bmm': source => {
+    const registers = {};
+    return sequence(/110(1+)0|0(1+)0/, ([, increment, output]) => {
+      if (output) return String.fromCharCode(registers[output]);
+      registers[increment] = (registers[increment] || 0) + 1;
+      return '';
+    })(source.replace(/\s/g, ''));
+  },
+
+  // Brainlove
+  'hello-brainlove.brainlove': source => {
+    const cells = {};
+    let storage = 0, pointer = 0, out = '';
+    for (const x of source.trim()) {
+      if (x === '+') cells[pointer] = (cells[pointer] || 0) + 1;
+      else if (x === '-') cells[pointer] = (cells[pointer] || 0) - 1;
+      else if (x === '>') pointer++;
+      else if (x === '<') pointer--;
+      else if (x === '$') storage = cells[pointer] || 0;
+      else if (x === '!') cells[pointer] = storage;
+      else if (x === '.') out += String.fromCharCode(cells[pointer]);
+      else throw Error('unsupported command ' + x);
+    }
+    return out;
+  },
+
+  // BrainInt
+  'hello-brainint.brainint': source => {
+    const cells = {};
+    let pointer = 0, out = '';
+    for (const x of source) {
+      const value = cells[pointer] || 0, next = cells[pointer + 1] || 0;
+      if (x === '+') cells[pointer] = value + 1;
+      else if (x === '-') cells[pointer] = value - 1;
+      else if (x === '>') pointer++;
+      else if (x === '<') pointer--;
+      else if (x === '*') cells[pointer] = value * next;
+      else if (x === '.') out += String.fromCharCode(value);
+      else if (x === '@') return out;
+      else if (/\S/.test(x)) throw Error('unsupported command ' + x);
+    }
+    return out;
+  },
+
+  // BestFriends.js
+  'hello-bestfriends.js.bestfriends': source => {
+    // A program with a single row, where the pointer never turns.
+    const [, row] = mustMatch(source, /^([-+<>.[\]]*)@\s*$/);
+    if (/\[[^\]]*\[/.test(row)) throw Error('nested loops');
+    return brainfuck(row);
   },
 };

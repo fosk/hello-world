@@ -1,0 +1,4 @@
+.LOGON tdpid/user
+SELECT 'Hello, world!';
+.LOGOFF
+.QUIT

@@ -1,0 +1,13 @@
+#SNG: a picture with a greeting
+IHDR {
+    width: 1; height: 1; bitdepth: 8;
+    using grayscale;
+}
+tEXt {
+    keyword: "Title";
+    text: "Hello, world!";
+}
+IMAGE {
+    pixels hex
+00
+}

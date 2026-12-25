@@ -1,0 +1,4 @@
+// keys without quotes, single quotes and trailing commas
+{
+  message: 'Hello, world!',
+}

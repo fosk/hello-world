@@ -1,0 +1,4 @@
+PROGRAM hello
+    OPTION TYPE = EXPLICIT
+    PRINT "Hello, world!"
+END PROGRAM

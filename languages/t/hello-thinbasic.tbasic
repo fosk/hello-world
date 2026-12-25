@@ -1,0 +1,4 @@
+Uses "Console"
+
+PrintL "Hello, world!"
+WaitKey

@@ -295,4 +295,56 @@ module.exports = {
     };
     return walk(source, Object.fromEntries([...new Set(source)].map(x => [x, x === ' ' ? s => { if (text !== null) inserting(x)(s); } : inserting(x)])));
   },
+
+  // ごぼうとにんじん炒めたやつ
+  'hello-gobo-to-ninjin.gobonin': dialect({ i: '>', l: '<', I: '+', '|': '-', '.': '.', ':': ',', '¡': '[', '!': ']' }),
+
+  // Golunar
+  'hello-golunar.golunar': source => {
+    const number = BigInt(source.trim());
+    const bits = number.toString(2).slice(1);
+    return dialect({ '000': '>', '001': '<', '010': '+', '011': '-', 100: '.', 101: ',', 110: '[', 111: ']' }, 3)(bits);
+  },
+
+  // Gödelang
+  'hello-godelang.godelang': source => {
+    const commands = { 1: '>', 2: '<', 3: '+', 5: '-', 7: '+'.repeat(16), 9: '-'.repeat(16), 10: '.', 11: ',', 13: '[', 14: ']' };
+    let number = BigInt(source.trim()), program = '';
+    const primes = [];
+    for (let n = 2; number > 1n; n++) {
+      if (primes.some(prime => n % prime === 0)) continue;
+      primes.push(n);
+      let power = 0;
+      while (number % BigInt(n) === 0n) {
+        number /= BigInt(n);
+        power++;
+      }
+      program += commands[power];
+    }
+    return brainfuck(program);
+  },
+
+  // Goatoo
+  'hello-goatoo.goatoo': source => {
+    const stack = [];
+    let out = '';
+    for (const line of source.replace(/\n$/, '').split('\n')) {
+      if (line[0] === '|') stack.push(line.charCodeAt(1));
+      else if (line === ']') out += String.fromCharCode(stack.at(-1));
+      else throw Error('unsupported command ' + line);
+    }
+    return out;
+  },
+
+  // Guava
+  'hello-guava.guava': source => {
+    const [, text, commands] = mustMatch(source, /^"([^"]*)"([<>@]*)\s*$/), cells = [...text];
+    let pointer = cells.length, out = '';
+    for (const x of commands) {
+      if (x === '<') pointer--;
+      else if (x === '>') pointer++;
+      else out += cells[pointer];
+    }
+    return out;
+  },
 };

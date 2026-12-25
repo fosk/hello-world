@@ -1,0 +1,4 @@
+netcdf hello {
+// global attributes:
+	:message = "Hello, world!" ;
+}

@@ -1,0 +1,5 @@
+VAR:
+    D: "Hello, world!"
+END VAR
+OUT D
+HLT

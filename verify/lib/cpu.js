@@ -22,10 +22,13 @@ const stack = [0];
 
 const zilog = () => {
   let a = 0, c = 0, de = 0, hl = 0, zero = false;
-  // the calls to the system: CP/M at 5, and the ROM of the ZX Spectrum at 1601h and 10h
+  // the calls to the system: CP/M at 5, the ROM of the ZX Spectrum at 1601h and 10h, and the routines of other computers
+  // that print the character in A: MSX at A2h, Amstrad CPC at BB5Ah, TRS-80 at 33h
   const system = target => {
     if (target === 5 && c === 9) for (let i = de; memory[i] !== 36; i++) out += String.fromCharCode(memory[i]);
     else if (target === 0x10) out += a === 13 ? '\n' : String.fromCharCode(a);
+    else if (target === 0xa2 || target === 0xbb5a) out += a === 13 ? '' : String.fromCharCode(a);
+    else if (target === 0x33) out += a === 13 ? '\n' : String.fromCharCode(a);
     else if (target !== 0x1601 || a !== 2) throw Error('unknown call to ' + target.toString(16));
   };
   for (let steps = 0; pc !== 0; steps++) {
@@ -54,7 +57,7 @@ const mos = () => {
   let a = 0, x = 0, zero = false;
   // the routines that print the character in A
   const system = target => {
-    if (target === 0xffd2) { // Commodore 64, with the lowercase character set
+    if (target === 0xffd2) { // Commodore 64 and VIC-20, with the lowercase character set
       if (a === 13) out += '\n';
       else if (a >= 0x41 && a <= 0x5a) out += String.fromCharCode(a + 32);
       else if (a >= 0xc1 && a <= 0xda) out += String.fromCharCode(a - 128);
@@ -62,7 +65,8 @@ const mos = () => {
     } else if (target === 0xfded) { // Apple II, where the high bit is set
       if (a < 128) throw Error('the high bit is not set');
       out += a === 0x8d ? '\n' : String.fromCharCode(a - 128);
-    } else throw Error('unknown call to ' + target.toString(16));
+    } else if (target === 0xffe3) out += a === 13 ? '\n' : String.fromCharCode(a); // BBC Micro
+    else throw Error('unknown call to ' + target.toString(16));
   };
   const branch = condition => { const offset = signed(next()); if (condition) pc += offset; };
   for (let steps = 0; pc !== 0; steps++) {

@@ -2,7 +2,7 @@
 // Interpreters for the programs in esolang/r. The README links the page with the rules of each language.
 const {
   STEP_LIMIT, mustMatch, sequence, decimals, hexadecimals, binaries, reversedString, fromBits, popFrom,
-  matchBrackets, dialect, tapeText, walk,
+  matchBrackets, brainfuck, dialect, tapeText, walk,
 } = require('../lib/helpers.js');
 
 module.exports = {
@@ -545,6 +545,72 @@ module.exports = {
       else if (x === '.') out += String.fromCharCode(cell);
       else if (x === '[' && !cell || x === ']' && cell) i = jumps[i];
       else if (!'[]'.includes(x)) throw Error('unknown command ' + x);
+    }
+    return out;
+  },
+
+  // romanF
+  'hello-romanf.romanf': dialect({ I: '+', V: '-', X: '>', L: '<', D: '.,', C: '[', M: ']' }),
+
+  // RISBF
+  'hello-risbf.risbf': source => {
+    let pointer = true, program = '';
+    for (const [token] of source.matchAll(/\/[-+*/]|[-+*]/g)) {
+      if (token === '*') pointer = !pointer;
+      else if (token[0] === '/') program += { '//': '.', '/*': ',', '/+': '[', '/-': ']' }[token];
+      else if (pointer) program += token === '+' ? '>' : '<';
+      else program += token;
+    }
+    return brainfuck(program);
+  },
+
+  // Readable Brainfuck
+  'hello-readable-brainfuck.rbf': source => {
+    let value = 0, out = '';
+    for (const command of source.trim().split(/[;\n]/)) {
+      if (/^SET \d+$/i.test(command)) value = Number(command.slice(4));
+      else if (/^PRNT$/i.test(command)) out += String.fromCharCode(value);
+      else if (/^EXIT$/i.test(command)) return out;
+      else throw Error('unsupported command ' + command);
+    }
+    return out;
+  },
+
+  // Reset
+  'hello-reset.reset': source => {
+    let value = 0, out = '';
+    for (const x of source) {
+      if (x === '1') value++;
+      else if (x === 's') value--;
+      else if (x === 't') value *= value;
+      else if (x === 'E') value *= 2;
+      else if (x === 'R') value = 0;
+      else if (x === 'r') out += String.fromCharCode(value);
+      else if (x === 'T') return out;
+      else if (/\S/.test(x)) throw Error('unsupported instruction ' + x);
+    }
+    return out;
+  },
+
+  // ROTfuck
+  'hello-rotfuck.rotfuck': source => {
+    // Without jumps every command runs once, after the source has rotated once for each command before it.
+    const order = '+-><,.[]';
+    const program = [...source.replace(/\s/g, '')].map((x, i) => order[(order.indexOf(x) + i) % 8]).join('');
+    if (/[[\]]/.test(program)) throw Error('unsupported jump');
+    return brainfuck(program);
+  },
+
+  // RecurseMe
+  'hello-recurseme.recurseme': source => {
+    const [, program] = mustMatch(source, /^\[([^\]]*)\]/);
+    let value = 0, register = 0, out = '';
+    for (const x of program.replace(/\s/g, '')) {
+      if (x === '+') value++;
+      else if (x === '-') value--;
+      else if (x === 'a') [value, register] = [register, value];
+      else if (x === ':') out += String.fromCharCode(register);
+      else throw Error('unsupported command ' + x);
     }
     return out;
   },

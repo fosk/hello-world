@@ -1,0 +1,5 @@
+message=Hello, world!
+
+Name: hello
+Description: Greeting
+Version: 1.0

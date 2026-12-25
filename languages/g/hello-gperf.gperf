@@ -1,0 +1,14 @@
+%{
+#include <stdio.h>
+#include <string.h>
+%}
+%%
+hello
+world
+%%
+int main(void)
+{
+    if (in_word_set("hello", 5) && in_word_set("world", 5))
+        puts("Hello, world!");
+    return 0;
+}

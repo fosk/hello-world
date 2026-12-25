@@ -1,6 +1,6 @@
 'use strict';
 // Interpreters for the programs in esolang/z. The README links the page with the rules of each language.
-const { dialect } = require('../lib/helpers.js');
+const { mustMatch, dialect } = require('../lib/helpers.js');
 
 module.exports = {
   // Zalgo
@@ -41,4 +41,25 @@ module.exports = {
 
   // 只因你太美
   'hello-zhiyin-ni-taimei.zhiyinnitaimei': dialect({ 只因: '>', 你: '<', 太: '+', 美: '-', 跳: '.', RAP: '[', 篮球: ']' }, 'word'),
+
+  // zzz
+  'hello-zzz.zzz': dialect(
+    { zz: '>', '-zz': '<', z: '+', '-z': '-', zzz: '.', '-zzz': ',', 'z+z': '[', 'z-z': ']' }, 'word',
+  ),
+
+  // Zhang Lang
+  'hello-zhang-lang.zhang': source => dialect(
+    { 111: ',', 110: '.', 101: ']', 100: '[', '011': '>', '010': '<', '001': '-', '000': '+' }, 3,
+  )(source.replaceAll('Zhang', '1').replaceAll('Lu', '0')),
+
+  // ZTOALC L
+  'hello-ztoalc-l.ztoalc': source => {
+    const lines = ['', ...source.split('\n')];
+    let line = Number(lines[1]), out = '';
+    while (line !== 1) {
+      if (lines[line]) out += String.fromCharCode(Number(mustMatch(lines[line], /^print (\d+)$/)[1]));
+      line = line % 2 ? line * 3 + 1 : line / 2;
+    }
+    return out;
+  },
 };

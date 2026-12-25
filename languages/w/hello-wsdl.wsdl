@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions name="Hello" targetNamespace="urn:hello" xmlns="http://schemas.xmlsoap.org/wsdl/">
+  <documentation>Hello, world!</documentation>
+</definitions>

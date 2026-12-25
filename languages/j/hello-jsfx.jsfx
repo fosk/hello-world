@@ -1,0 +1,6 @@
+desc:Greeting
+
+@gfx 200 40
+gfx_x = 10;
+gfx_y = 10;
+gfx_drawstr("Hello, world!");
