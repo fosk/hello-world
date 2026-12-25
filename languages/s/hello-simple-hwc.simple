@@ -1,0 +1,10 @@
+[::PROGRAM:Hello
+A EQL @0
+MSG A
+END
+]
+{::DATA:Text
+@0:T
+Hello, world!$$M
+$$@
+}

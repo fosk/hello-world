@@ -224,4 +224,41 @@ module.exports = {
 
   // Where is my esolang?
   'hello-where-is-my-esolang.wimesolang': decimals(/I've forgot where I put my \w+ for the (\d+)(?:st|nd|rd|th) time!\nwait\. is my mobile here\?\n?/),
+
+  // Whirl: 1 turns the active ring, 0 reverses it and two zeros in a row run its command and activate the other ring
+  'hello-whirl.whirl': source => {
+    const program = source.replace(/[^01]/g, ''), memory = {}, rings = [0, 1].map(() => ({ at: 0, step: 1, value: 0 }));
+    const [operations, math] = rings;
+    let pointer = 0, next = 0, active = 0, ready = false, out = '', running = true;
+    const cell = () => memory[pointer] ?? 0;
+    const jump = () => { next += operations.value - 1; };
+    const commands = [[
+      () => {}, () => { running = false; }, () => { operations.value = 1; }, () => { operations.value = 0; },
+      () => { operations.value = cell(); }, () => { memory[pointer] = operations.value; }, jump, () => { pointer += operations.value; },
+      () => { operations.value = cell() ? operations.value & 1 : 0; }, () => { if (cell()) jump(); },
+      () => { if (operations.value) out += cell(); else memory[pointer] = 0; },
+      () => { if (operations.value) out += String.fromCharCode(cell()); else memory[pointer] = 0; },
+    ], [
+      () => {}, () => { math.value = cell(); }, () => { memory[pointer] = math.value; }, () => { math.value += cell(); },
+      () => { math.value *= cell(); }, () => { math.value = Math.trunc(math.value / cell()); }, () => { math.value = 0; },
+      () => { math.value = +(math.value < cell()); }, () => { math.value = +(math.value > cell()); },
+      () => { math.value = +(math.value === cell()); }, () => { math.value = +!math.value; }, () => { math.value = -math.value; },
+    ]];
+    for (let steps = 0; running && next >= 0 && next < program.length; steps++) {
+      if (steps > 1e6) throw Error('step limit');
+      const ring = rings[active];
+      if (program[next++] === '1') {
+        ring.at = (ring.at + ring.step + 12) % 12;
+        ready = false;
+      } else {
+        ring.step = -ring.step;
+        if (ready) {
+          commands[active][ring.at]();
+          active = 1 - active;
+        }
+        ready = !ready;
+      }
+    }
+    return out;
+  },
 };

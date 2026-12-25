@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · **C** · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-295 languages, 139 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+298 languages, 139 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -169,6 +169,7 @@
 | CMS EXEC | Shell | [hello-cms-exec.exec](../languages/c/hello-cms-exec.exec) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/CMS_EXEC) | |
 | CMS Pipelines | Shell | [hello-cms-pipelines.exec](../languages/c/hello-cms-pipelines.exec) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/CMS_Pipelines) | |
 | COBOL | General-purpose | [hello-cobol.cob](../languages/c/hello-cobol.cob) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/COBOL) | [en](https://en.wikipedia.org/wiki/COBOL) | |
+| COBOL (CICS) | General-purpose | [hello-cobol-cics.cbl](../languages/c/hello-cobol-cics.cbl) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Customer_Information_Control_System) | [en](https://en.wikipedia.org/wiki/CICS) | |
 | CobolScript | General-purpose | [hello-cobolscript.cbl](../languages/c/hello-cobolscript.cbl) | No | Yes | No | [it](https://it.wikipedia.org/wiki/CobolScript) | [en](https://en.wikipedia.org/wiki/CobolScript) | |
 | Cobra | General-purpose | [hello-cobra.cobra](../languages/c/hello-cobra.cobra) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Cobra_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Cobra_%28programming_language%29) | |
 | Coco | General-purpose | [hello-coco.co](../languages/c/hello-coco.co) | No | Yes | No | | | |
@@ -183,6 +184,7 @@
 | Codescript | Joke | [hello-codescript.code](../esolang/c/hello-codescript.code) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Codescript) · adapted |
 | Codesick | String rewriting | [hello-codesick.codesick](../esolang/c/hello-codesick.codesick) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Codesick) · copied |
 | Codon | General-purpose | [hello-codon.codon](../languages/c/hello-codon.codon) | No | Yes | No | | | |
+| CoDScript | Games and interactive fiction | [hello-codscript.gsc](../languages/c/hello-codscript.gsc) | No | Yes | No | | | |
 | CoffeeScript | General-purpose | [hello-coffeescript.coffee](../languages/c/hello-coffeescript.coffee) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/CoffeeScript) | [en](https://en.wikipedia.org/wiki/CoffeeScript) | |
 | Cog | Template | [hello-cog.cog](../languages/c/hello-cog.cog) | Yes | Yes | No | | | |
 | Cogc | Low-level | [hello-cogc.cogc](../esolang/c/hello-cogc.cogc) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Cogc) · adapted |
@@ -248,6 +250,7 @@
 | COW | Brainfuck family | [hello-cow.cow](../languages/c/hello-cow.cow) | Yes | Yes | Yes | [it](https://it.wikipedia.org/wiki/COW_%28linguaggio_di_programmazione%29) | | [Esolang](https://esolangs.org/wiki/COW) · adapted |
 | Cowgol | General-purpose | [hello-cowgol.cow](../languages/c/hello-cowgol.cow) | No | Yes | No | | | |
 | CPCL (Comtec) | Other | [hello-cpcl.cpcl](../languages/c/hello-cpcl.cpcl) | No | No | No | | | |
+| CPL (Warrex Centurion) | General-purpose | [hello-cpl-centurion.cpl](../languages/c/hello-cpl-centurion.cpl) | No | Yes | No | | | |
 | CQL (Cassandra) | Database | [hello-cassandra-cql.cql](../languages/c/hello-cassandra-cql.cql) | No | No | No | [it](https://it.wikipedia.org/wiki/Cassandra_%28database%29) | [en](https://en.wikipedia.org/wiki/Apache_Cassandra) | |
 | Crack | General-purpose | [hello-crack.crk](../languages/c/hello-crack.crk) | No | Yes | No | | | |
 | Craft Basic | BASIC | [hello-craft-basic.bas](../languages/c/hello-craft-basic.bas) | No | Yes | No | | | |

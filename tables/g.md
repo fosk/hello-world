@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · **G** · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-182 languages, 100 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+183 languages, 101 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -122,6 +122,7 @@
 | Goofy Ahh Esolang | Stack-based | [hello-goofy-ahh-esolang.goofyahhesolang](../esolang/g/hello-goofy-ahh-esolang.goofyahhesolang) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Goofy_Ahh_Esolang) · adapted |
 | Goog | Other esoteric | [hello-goog.goog](../esolang/g/hello-goog.goog) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Goog) · adapted |
 | Google Apps Script | General-purpose | [hello-google-apps-script.gs](../languages/g/hello-google-apps-script.gs) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Google_Apps_Script) | |
+| Google Gadgets | Markup and styling | [hello-google-gadget.gadget.xml](../languages/g/hello-google-gadget.gadget.xml) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Google_Gadgets) | |
 | GoogleSQL (BigQuery) | Database | [hello-googlesql.bqsql](../languages/g/hello-googlesql.bqsql) | No | Yes | No | [it](https://it.wikipedia.org/wiki/BigQuery) | [en](https://en.wikipedia.org/wiki/BigQuery) | |
 | Gopher (esolang) | Stack-based | [hello-gopher-esolang.gopheresolang](../esolang/g/hello-gopher-esolang.gopheresolang) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Gopher) · adapted |
 | Gophermap | Markup and styling | [hello-gophermap.gophermap](../languages/g/hello-gophermap.gophermap) | No | No | No | [it](https://it.wikipedia.org/wiki/Gopher_%28informatica%29) | [en](https://en.wikipedia.org/wiki/Gopher_%28protocol%29) | |

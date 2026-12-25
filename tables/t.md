@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · **T** · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-248 languages, 137 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+249 languages, 137 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -161,6 +161,7 @@
 | TorqueScript | Games and interactive fiction | [hello-torquescript.cs](../languages/t/hello-torquescript.cs) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Torque_%28game_engine%29) | |
 | tosh | Games and interactive fiction | [hello-tosh.tosh](../languages/t/hello-tosh.tosh) | No | Yes | No | | | |
 | Total LISTP | Functional | [hello-total-listp.listp](../esolang/t/hello-total-listp.listp) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Total_LISTP) · adapted |
+| Toy | General-purpose | [hello-toy.toy](../languages/t/hello-toy.toy) | No | | No | | | |
 | TP (FANUC) | Industrial and robotics | [hello-fanuc-tp.ls](../languages/f/hello-fanuc-tp.ls) | No | Yes | No | [it](https://it.wikipedia.org/wiki/FANUC) | [en](https://en.wikipedia.org/wiki/FANUC) | |
 | TPL | Other esoteric | [hello-tpl.tpl](../esolang/t/hello-tpl.tpl) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/TPL) · adapted |
 | TPP | Markup and styling | [hello-tpp.tpp](../languages/t/hello-tpp.tpp) | No | No | No | | | |

@@ -2,11 +2,12 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · **L** · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-157 languages, 88 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+160 languages, 88 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
 | L (esolang) | Other esoteric | [hello-l-esolang.lesolang](../esolang/l/hello-l-esolang.lesolang) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/L) · copied |
+| L (giantblob) | General-purpose | [hello-l-giantblob.l](../languages/l/hello-l-giantblob.l) | No | Yes | No | | | |
 | L.B. Stanza | General-purpose | [hello-stanza.stanza](../languages/s/hello-stanza.stanza) | No | Yes | No | | | |
 | L++ | Lisp | [hello-lpp.lpp](../languages/l/hello-lpp.lpp) | No | Yes | No | | | |
 | L00P | Brainfuck family | [hello-l00p.l00p](../esolang/l/hello-l00p.l00p) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/L00P) · adapted |
@@ -139,11 +140,13 @@
 | LotusScript | General-purpose | [hello-lotusscript.lss](../languages/l/hello-lotusscript.lss) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/LotusScript) | |
 | Loup | General-purpose | [hello-loup.loup](../languages/l/hello-loup.loup) | No | Yes | No | | | |
 | Lout | Markup and styling | [hello-lout.lt](../languages/l/hello-lout.lt) | Yes | Yes | No | | | |
+| LÖVE | Games and interactive fiction | [hello-love2d.love.lua](../languages/l/hello-love2d.love.lua) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/L%C3%B6ve_%28game_framework%29) | |
 | Lox | General-purpose | [hello-lox.lox](../languages/l/hello-lox.lox) | No | Yes | No | | | [Esolang](https://esolangs.org/wiki/Lox) · copied |
 | LPC | Games and interactive fiction | [hello-lpc.c](../languages/l/hello-lpc.c) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/LPMud) | |
 | LRC (lyrics) | Markup and styling | [hello-lrc.lrc](../languages/l/hello-lrc.lrc) | Yes | No | No | [it](https://it.wikipedia.org/wiki/LRC_%28formato_di_file%29) | [en](https://en.wikipedia.org/wiki/LRC_%28file_format%29) | |
 | LRIP | Stack-based | [hello-lrip.lrip](../esolang/l/hello-lrip.lrip) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/LRIP) · adapted |
 | LS Basic | Other esoteric | [hello-ls-basic.lsbasic](../esolang/l/hello-ls-basic.lsbasic) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/LS_Basic) · adapted |
+| LS-DYNA | Mathematics and statistics | [hello-ls-dyna.k](../languages/l/hello-ls-dyna.k) | No | No | No | | [en](https://en.wikipedia.org/wiki/LS-DYNA) | |
 | LSE | General-purpose | [hello-lse.lse](../languages/l/hello-lse.lse) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/LSE_%28programming_language%29) | |
 | LSE64 | General-purpose | [hello-lse64.lse](../languages/l/hello-lse64.lse) | No | Yes | No | | | |
 | lsFusion | Database | [hello-lsfusion.lsf](../languages/l/hello-lsfusion.lsf) | No | Yes | No | | | |

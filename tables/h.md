@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · **H** · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-129 languages, 79 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+130 languages, 79 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -115,6 +115,7 @@
 | HTPF | Brainfuck family | [hello-htpf.htpf](../esolang/h/hello-htpf.htpf) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/HTPF) · adapted |
 | HTPL | Markup and styling | [hello-htpl.htpl](../esolang/h/hello-htpl.htpl) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/HTPL) · adapted |
 | https&#58;//esolangs.org | Other esoteric | [hello-https-esolangs-org.esolangs](../esolang/h/hello-https-esolangs-org.esolangs) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Https://esolangs.org) · adapted |
+| Hubot script | General-purpose | [hello-hubot.coffee](../languages/h/hello-hubot.coffee) | No | Yes | No | | | |
 | huf | Output only | [hello-huf.huf](../esolang/h/hello-huf.huf) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Huf) · adapted |
 | HuffPuff | Brainfuck family | [hello-huffpuff.huffpuff](../esolang/h/hello-huffpuff.huffpuff) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/HuffPuff) · adapted |
 | Huginn | General-purpose | [hello-huginn.hgn](../languages/h/hello-huginn.hgn) | No | Yes | No | | | |

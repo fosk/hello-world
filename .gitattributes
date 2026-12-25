@@ -6,3 +6,4 @@ hello-whitespace.ws -text
 *.pdf -text
 esolang/** -text
 *.brotlipython binary
+*.bytesyze binary

@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · **D** · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-172 languages, 95 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+173 languages, 95 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -177,4 +177,5 @@
 | Dyalect | General-purpose | [hello-dyalect.dy](../languages/d/hello-dyalect.dy) | No | Yes | No | | | |
 | Dylan | General-purpose | [hello-dylan.dylan](../languages/d/hello-dylan.dylan) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Dylan_%28linguaggio%29) | [en](https://en.wikipedia.org/wiki/Dylan_%28programming_language%29) | |
 | Dylan.NET | General-purpose | [hello-dylan-net.dyl](../languages/d/hello-dylan-net.dyl) | No | Yes | No | | | |
+| DynaMorph | Template | [hello-dynamorph.dm](../languages/d/hello-dynamorph.dm) | No | | No | | | |
 | Dyvil | General-purpose | [hello-dyvil.dyv](../languages/d/hello-dyvil.dyv) | No | Yes | No | | | |

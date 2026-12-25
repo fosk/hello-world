@@ -1,0 +1,5 @@
+Fenster:Fenster
+Text:Textfeld
+
+Fenster.zeichne(Text)
+Text.zeileHinzufügen("Hello, world!")

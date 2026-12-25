@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · **P** · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-295 languages, 145 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+297 languages, 145 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -147,6 +147,7 @@
 | Plain English | General-purpose | [hello-plain-english.txt](../languages/p/hello-plain-english.txt) | No | Yes | No | | | |
 | PlainCore | High-level | [hello-plaincore.plaincore](../esolang/p/hello-plaincore.plaincore) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/PlainCore) · copied |
 | Planes | Two-dimensional | [hello-planes.planes](../esolang/p/hello-planes.planes) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Planes) · adapted |
+| Plankalkül | General-purpose | [hello-plankalkul.pk](../languages/p/hello-plankalkul.pk) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Plankalk%C3%BCl) | [en](https://en.wikipedia.org/wiki/Plankalk%C3%BCl) | |
 | PlantUML | Graphics, audio and diagrams | [hello-plantuml.puml](../languages/p/hello-plantuml.puml) | Yes | | No | | [en](https://en.wikipedia.org/wiki/PlantUML) | |
 | Platts | Low-level | [hello-platts.platts](../esolang/p/hello-platts.platts) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Platts) · adapted |
 | Playerlang | Two-dimensional | [hello-playerlang.playerlang](../esolang/p/hello-playerlang.playerlang) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Playerlang) · adapted |
@@ -236,6 +237,7 @@
 | Prisma schema | Database | [hello-prisma.prisma](../languages/p/hello-prisma.prisma) | No | No | No | | | |
 | Pro&#42;C | Database | [hello-pro-c.pc](../languages/p/hello-pro-c.pc) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Pro*C) | [en](https://en.wikipedia.org/wiki/Pro*C) | |
 | Problemang Sikat | Golfing | [hello-problemang-sikat.problemangsikat](../esolang/p/hello-problemang-sikat.problemangsikat) | No | No | Yes | | | [Esolang](https://esolangs.org/wiki/Problemang_Sikat) · copied |
+| PROC (Pick) | Database | [hello-proc-pick.proc](../languages/p/hello-proc-pick.proc) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Pick_operating_system) | |
 | Procedural Footnote Language | String rewriting | [hello-procedural-footnote-language.pfl](../esolang/p/hello-procedural-footnote-language.pfl) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Procedural_Footnote_Language) · copied |
 | Procedure | Pseudonatural | [hello-procedure.procedure](../esolang/p/hello-procedure.procedure) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Procedure) · adapted |
 | Processing | Graphics, audio and diagrams | [hello-processing.pde](../languages/p/hello-processing.pde) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Processing) | [en](https://en.wikipedia.org/wiki/Processing) | |

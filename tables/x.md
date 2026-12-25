@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · **X** · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-57 languages, 32 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+59 languages, 32 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -17,6 +17,7 @@
 | XAH | Other esoteric | [hello-xah.xah](../esolang/x/hello-xah.xah) | No | No | Yes | | | [Esolang](https://esolangs.org/wiki/XAH) · adapted |
 | XAML | Markup and styling | [hello-xaml.xaml](../languages/x/hello-xaml.xaml) | Yes | No | No | [it](https://it.wikipedia.org/wiki/XAML) | [en](https://en.wikipedia.org/wiki/Extensible_Application_Markup_Language) | |
 | Xanadu | General-purpose | [hello-xanadu.xan](../languages/x/hello-xanadu.xan) | No | Yes | No | | | |
+| Xbase++ | Database | [hello-xbase-plus-plus.prg](../languages/x/hello-xbase-plus-plus.prg) | No | Yes | No | | | |
 | XBasic | BASIC | [hello-xbasic.x](../languages/x/hello-xbasic.x) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/XBasic) | |
 | XBF | Brainfuck family | [hello-xbf.xbf](../esolang/x/hello-xbf.xbf) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/XBF) · adapted |
 | XBL | Markup and styling | [hello-xbl.xbl](../languages/x/hello-xbl.xbl) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/XML_User_Interface_Language) | [en](https://en.wikipedia.org/wiki/XUL) | |
@@ -37,6 +38,7 @@
 | XLIFF | Data format | [hello-xliff.xlf](../languages/x/hello-xliff.xlf) | No | No | No | [it](https://it.wikipedia.org/wiki/XLIFF) | [en](https://en.wikipedia.org/wiki/XLIFF) | |
 | XLISP | Lisp | [hello-xlisp.lsp](../languages/x/hello-xlisp.lsp) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/XLISP) | |
 | XLISP-STAT | Lisp | [hello-xlisp-stat.lsp](../languages/x/hello-xlisp-stat.lsp) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/XLispStat) | |
+| XLogo | General-purpose | [hello-xlogo.lgo](../languages/x/hello-xlogo.lgo) | No | Yes | No | | | |
 | xmake | Build and configuration | [hello-xmake.lua](../languages/x/hello-xmake.lua) | Yes | Yes | No | | | |
 | XML | Data format | [hello-xml.xml](../languages/x/hello-xml.xml) | Yes | No | No | [it](https://it.wikipedia.org/wiki/XML) | [en](https://en.wikipedia.org/wiki/XML) | |
 | XML Schema | Data format | [hello-xsd.xsd](../languages/x/hello-xsd.xsd) | Yes | No | No | [it](https://it.wikipedia.org/wiki/XML_Schema) | [en](https://en.wikipedia.org/wiki/XML_Schema_%28W3C%29) | |

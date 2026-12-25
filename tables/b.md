@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · **B** · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-279 languages, 185 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+284 languages, 187 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -53,6 +53,7 @@
 | BASIC-PLUS | BASIC | [hello-basic-plus.bas](../languages/b/hello-basic-plus.bas) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/BASIC-PLUS) | |
 | BASIC09 | BASIC | [hello-basic09.b09](../languages/b/hello-basic09.b09) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/BASIC09) | |
 | Batch (DOS/Windows) | Shell | [hello-batch.bat](../languages/b/hello-batch.bat) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/File_batch) | [en](https://en.wikipedia.org/wiki/Batch_file) | [Esolang](https://esolangs.org/wiki/Batch) · adapted |
+| Bato | General-purpose | [hello-bato.bt](../languages/b/hello-bato.bt) | No | Yes | No | | | |
 | Batsh | Shell | [hello-batsh.batsh](../languages/b/hello-batsh.batsh) | No | Yes | No | | | |
 | Battlestar | General-purpose | [hello-battlestar.bts](../languages/b/hello-battlestar.bts) | No | Yes | No | | | |
 | Battlethought | Joke | [hello-battlethought.battlethought](../esolang/b/hello-battlethought.battlethought) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Battlethought) · adapted |
@@ -141,6 +142,7 @@
 | BitShift | Other esoteric | [hello-bitshift.bitshift](../esolang/b/hello-bitshift.bitshift) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/BitShift) · adapted |
 | BittyLang | Brainfuck family | [hello-bittylang.bittylang](../esolang/b/hello-bittylang.bittylang) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/BittyLang) · adapted |
 | Bitwise Trance | String rewriting | [hello-bitwise-trance.txt](../esolang/b/hello-bitwise-trance.txt) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Bitwise_Trance) · adapted |
+| BitZ | Brainfuck family | [hello-bitz.bitz](../esolang/b/hello-bitz.bitz) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/BitZ) |
 | BizOffers | Other esoteric | [hello-bizoffers.bizoffers](../esolang/b/hello-bizoffers.bizoffers) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/BizOffers) · adapted |
 | Blablafuck | Brainfuck family | [hello-blablafuck.blablafuck](../esolang/b/hello-blablafuck.blablafuck) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Blablafuck) · adapted |
 | BlackSpace (block characters) | Low-level | [hello-blackspace-esolang.blackspaceuni](../esolang/b/hello-blackspace-esolang.blackspaceuni) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/BlackSpace) · adapted |
@@ -148,6 +150,7 @@
 | Blast | General-purpose | [hello-blast.blast](../languages/b/hello-blast.blast) | No | Yes | No | | | |
 | Blawn | General-purpose | [hello-blawn.blawn](../languages/b/hello-blawn.blawn) | No | Yes | No | | | |
 | Bleh | Functional | [hello-bleh.bleh](../esolang/b/hello-bleh.bleh) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Bleh) · adapted |
+| Blender Python (bpy) | Graphics, audio and diagrams | [hello-blender-python.py](../languages/b/hello-blender-python.py) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Blender_%28programma%29) | [en](https://en.wikipedia.org/wiki/Blender_%28software%29) | |
 | BLISS | General-purpose | [hello-bliss.b32](../languages/b/hello-bliss.b32) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/BLISS) | |
 | Blitz BASIC (Amiga) | BASIC | [hello-blitz-basic-2.bb2](../languages/b/hello-blitz-basic-2.bb2) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Blitz_BASIC) | [en](https://en.wikipedia.org/wiki/Blitz_BASIC) | |
 | Blitz3D | BASIC | [hello-blitz3d.bb](../languages/b/hello-blitz3d.bb) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Blitz_BASIC) | [en](https://en.wikipedia.org/wiki/Blitz_BASIC) | |
@@ -163,6 +166,7 @@
 | Blur | Other esoteric | [hello-blur.blur](../esolang/b/hello-blur.blur) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Blur) · adapted |
 | Blyx | General-purpose | [hello-blyx.blyx](../languages/b/hello-blyx.blyx) | No | Yes | No | | | |
 | blz | General-purpose | [hello-blz.blz](../languages/b/hello-blz.blz) | No | Yes | No | | | |
+| BMC Remedy (Action Request System) | Build and configuration | [hello-bmc-remedy.def](../languages/b/hello-bmc-remedy.def) | No | No | No | | [en](https://en.wikipedia.org/wiki/Remedy_Corporation) | |
 | BML | General-purpose | [hello-bml.bml](../languages/b/hello-bml.bml) | No | Yes | No | | | |
 | BogusForth | Stack-based | [hello-bogusforth.bogusforth](../esolang/b/hello-bogusforth.bogusforth) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/BogusForth) · copied |
 | Boi | Other esoteric | [hello-boi.boi](../esolang/b/hello-boi.boi) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Boi) · adapted |
@@ -281,6 +285,7 @@
 | Butterbrain | Other esoteric | [hello-butterbrain.butterbrain](../esolang/b/hello-butterbrain.butterbrain) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Butterbrain) · copied |
 | Buzz | General-purpose | [hello-buzz.buzz](../languages/b/hello-buzz.buzz) | No | Yes | No | | | |
 | ByT | Stack-based | [hello-byt.byt](../esolang/b/hello-byt.byt) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/ByT) · adapted |
+| Byte Syze | Low-level | [hello-byte-syze.bytesyze](../esolang/b/hello-byte-syze.bytesyze) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Byte_Syze) |
 | Byte-based Instruction Jumping | Cell-based | [hello-byte-based-instruction-jumping.bbij](../esolang/b/hello-byte-based-instruction-jumping.bbij) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Byte-based_Instruction_Jumping) · adapted |
 | Bytemap | Two-dimensional | [hello-bytemap.bytemap](../esolang/b/hello-bytemap.bytemap) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Bytemap) · adapted |
 | Byter | Two-dimensional | [hello-byter.byter](../esolang/b/hello-byter.byter) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Byter) · copied |

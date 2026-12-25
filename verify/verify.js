@@ -44,7 +44,7 @@ for (const folder of folders.filter(folder => folder.startsWith('esolang/'))) {
 // Returns how the program was checked, or stops at the first problem.
 const check = file => {
   const name = path.basename(file), content = fs.readFileSync(path.join(ROOT, file)), run = interpreters[file];
-  if (/\.(png|brotlipython)$/.test(name)) {
+  if (/\.(png|brotlipython|bytesyze)$/.test(name)) {
     if (!isRight(runWithLimit(run, content))) throw Error('wrong output');
     return 'run';
   }

@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · **E** · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-154 languages, 72 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+156 languages, 72 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -92,6 +92,7 @@
 | Envy | Brainfuck family | [hello-envy.envy](../esolang/e/hello-envy.envy) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Envy) · adapted |
 | EO | General-purpose | [hello-eo.eo](../languages/e/hello-eo.eo) | No | Yes | No | | | |
 | Eof | Other esoteric | [hello-eof.eof](../esolang/e/hello-eof.eof) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Eof) · adapted |
+| EOS 2 | General-purpose | [hello-eos2.eos](../languages/e/hello-eos2.eos) | No | Yes | No | | | |
 | EPL (Eltron) | Other | [hello-epl.epl](../languages/e/hello-epl.epl) | No | No | No | | | |
 | EPL Main | Other esoteric | [hello-epl-main.eplmain](../esolang/e/hello-epl-main.eplmain) | No | Yes | No | | | [Esolang](https://esolangs.org/wiki/EPL_Main) · adapted |
 | Epoxy | General-purpose | [hello-epoxy.epoxy](../languages/e/hello-epoxy.epoxy) | No | Yes | No | | | |
@@ -120,6 +121,7 @@
 | Español | Pseudonatural | [hello-espanol.espanol](../esolang/e/hello-espanol.espanol) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Espa%C3%B1ol) · adapted |
 | Estrita | High-level | [hello-estrita.est](../esolang/e/hello-estrita.est) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/User:Aadenboy/Estrita) |
 | ETA | Stack-based | [hello-eta.eta](../esolang/e/hello-eta.eta) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/ETA) · adapted |
+| Eta (JVM Haskell) | Functional | [hello-eta-jvm.hs](../languages/e/hello-eta-jvm.hs) | No | Yes | No | | | |
 | eTalk | Pseudonatural | [hello-etalk.etalk](../esolang/e/hello-etalk.etalk) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/ETalk) · adapted |
 | Ételp moc gniruttéy gnitir wérgnirts | String rewriting | [hello-etelp-moc-gniruttey-gnitir-wergnirts.emggw](../esolang/e/hello-etelp-moc-gniruttey-gnitir-wergnirts.emggw) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/%C3%89telp_moc_gnirutt%C3%A9y_gnitir_w%C3%A9rgnirts) · adapted |
 | EternalGolf | Golfing | [hello-eternalgolf.eternalgolf](../esolang/e/hello-eternalgolf.eternalgolf) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/EternalGolf) · copied |

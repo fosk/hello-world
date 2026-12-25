@@ -1,0 +1,17 @@
+system zhello (main,exp=d)
+;
+file crt:sysipt,class=0,seq
+;
+define m00:'Hello, world!'
+format f00:c13
+;
+entrypoint crt
+;
+entry
+;
+open io crt
+;
+write (crt, f00) m00
+stop 0
+;
+end

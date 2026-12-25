@@ -20,6 +20,7 @@ const petscii = source => {
 };
 
 const TEXTS = {
+  'hello-plankalkul.pk': collect(/'(.)'/g, m => m[1]),
   'hello-retro.retro': source => mustMatch(source, /^'(\S+) s:put nl\n$/)[1].replaceAll('_', ' '),
   'hello-2kwlang.2kwlang': strings,
   'hello-addsubjump.addsubjump': codes(/^\.data H: ([\d ]+) E:E/m),

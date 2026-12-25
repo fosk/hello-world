@@ -845,4 +845,9 @@ module.exports = {
     if (!/^[\d+*.@]+\n$/.test(source)) throw Error('unknown command');
     return befunge(source.replace(/\./g, ','), { funge98: true });
   },
+
+  // Anguish
+  'hello-anguish.anguish': dialect({
+    '\u2060': '>', '\u200b': '<', '\u2061': '+', '\u2062': '-', '\u2063': '.', '\ufeff': ',', '\u200c': '[', '\u200d': ']',
+  }),
 };

@@ -1560,4 +1560,38 @@ module.exports = {
 
   // Stapler
   'hello-stapler.stapler': decimals(/\$ \(1\) \((\d+)\)\n?/),
+
+  // Spiral: the pointer follows the characters of the program and always tries to turn. The labels are not supported
+  'hello-spiral.spi': source => {
+    const rows = source.split('\n'), directions = [[1, 0], [0, 1], [-1, 0], [0, -1]], deque = [];
+    let y = rows.findIndex(row => row.includes('0')), x = rows[y].indexOf('0');
+    let direction = 0, turn = 1, value = 0, out = '';
+    const pop = () => {
+      if (!deque.length) throw Error('empty deque');
+      return deque.shift();
+    };
+    const commands = {
+      '*': () => { value = (value + 1) & 255; }, '#': () => { value = (value - 1) & 255; }, '=': () => {},
+      '@': () => { turn = -turn; deque.reverse(); }, v: () => deque.unshift(value), '^': () => { value = deque[0]; },
+      '+': () => deque.unshift((pop() + pop()) & 255), '.': () => { out += String.fromCharCode(pop()); },
+    };
+    for (let steps = 0; steps < 1e5; steps++) {
+      direction = (direction + turn + 4) % 4;
+      let command = ' ', tries = 0;
+      for (; tries < 4; tries++) {
+        const [dx, dy] = directions[direction];
+        command = rows[y + dy]?.[x + dx] ?? ' ';
+        if (command !== ' ') break;
+        direction = (direction - turn + 4) % 4;
+      }
+      if (tries === 4) throw Error('no way out');
+      if (command === '!') return out;
+      if (!(command in commands)) throw Error('unknown command ' + command);
+      const [dx, dy] = directions[direction];
+      commands[command]();
+      x += dx;
+      y += dy;
+    }
+    throw Error('step limit');
+  },
 };

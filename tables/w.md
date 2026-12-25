@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · **W** · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-90 languages, 46 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+91 languages, 47 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -44,6 +44,7 @@
 | Whenever | Other esoteric | [hello-whenever.whenever](../languages/w/hello-whenever.whenever) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Whenever) · copied |
 | Where is my esolang? | Pseudonatural | [hello-where-is-my-esolang.wimesolang](../esolang/w/hello-where-is-my-esolang.wimesolang) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Where_is_my_esolang%3F) · adapted |
 | Whiley | General-purpose | [hello-whiley.whiley](../languages/w/hello-whiley.whiley) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Whiley_%28programming_language%29) | |
+| Whirl | Low-level | [hello-whirl.whirl](../esolang/w/hello-whirl.whirl) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Whirl) |
 | Whitespace | Stack-based | [hello-whitespace.ws](../languages/w/hello-whitespace.ws) | Yes | Yes | Yes | [it](https://it.wikipedia.org/wiki/Whitespace) | [en](https://en.wikipedia.org/wiki/Whitespace_%28programming_language%29) | [Esolang](https://esolangs.org/wiki/Whitespace) · adapted |
 | Whole | Other esoteric | [hello-whole.whole](../esolang/w/hello-whole.whole) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Whole) · adapted |
 | WholesomeFuck | Brainfuck family | [hello-wholesomefuck.wholesome](../esolang/w/hello-wholesomefuck.wholesome) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/WholesomeFuck) · adapted |

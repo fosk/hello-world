@@ -391,6 +391,7 @@ module.exports = {
     'hello-wml.wml': `xmllint --xpath "string(//*[local-name()='p'])" FILE`,
     'hello-xbl.xbl': 'xmllint --xpath "string(//@value)" FILE',
     'hello-xspf.xspf': `xmllint --xpath "string(//*[local-name()='title'])" FILE`,
+    'hello-google-gadget.gadget.xml': 'xmllint --xpath "string(//Content)" FILE',
   },
 
   // Homebrew on Linux, for the tools that Ubuntu lacks

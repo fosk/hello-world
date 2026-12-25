@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · **A** · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-325 languages, 172 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+330 languages, 173 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -147,6 +147,7 @@
 | Andrei Machine 9000 | Other esoteric | [hello-andrei-machine-9000.am9](../esolang/a/hello-andrei-machine-9000.am9) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Andrei_Machine_9000) · copied |
 | Android layout | Markup and styling | [hello-android-layout.xml](../languages/a/hello-android-layout.xml) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Android) | [en](https://en.wikipedia.org/wiki/Android_%28operating_system%29) | |
 | AngelScript | General-purpose | [hello-angelscript.as](../languages/a/hello-angelscript.as) | No | Yes | No | [it](https://it.wikipedia.org/wiki/AngelScript) | [en](https://en.wikipedia.org/wiki/AngelScript) | |
+| Anguish | Brainfuck family | [hello-anguish.anguish](../esolang/a/hello-anguish.anguish) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Anguish) |
 | Angular template | Template | [hello-angular.component.html](../languages/a/hello-angular.component.html) | No | No | No | [it](https://it.wikipedia.org/wiki/Angular) | [en](https://en.wikipedia.org/wiki/Angular_%28web_framework%29) | |
 | Anko | General-purpose | [hello-anko.ank](../languages/a/hello-anko.ank) | No | Yes | No | | | |
 | AnnoyingScript | High-level | [hello-annoyingscript.annoyingscript](../esolang/a/hello-annoyingscript.annoyingscript) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/AnnoyingScript) · adapted |
@@ -166,6 +167,7 @@
 | AOS/VS CLI | Shell | [hello-aos-vs-cli.cli](../languages/a/hello-aos-vs-cli.cli) | No | | No | | [en](https://en.wikipedia.org/wiki/Data_General_AOS) | |
 | Apache configuration | Build and configuration | [hello-apache.conf](../languages/a/hello-apache.conf) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Apache_HTTP_Server) | [en](https://en.wikipedia.org/wiki/Apache_HTTP_Server) | |
 | Apache Thrift IDL | Data format | [hello-thrift.thrift](../languages/t/hello-thrift.thrift) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Apache_Thrift) | [en](https://en.wikipedia.org/wiki/Apache_Thrift) | |
+| APC (Aprobe) | General-purpose | [hello-apc-aprobe.apc](../languages/a/hello-apc-aprobe.apc) | No | Yes | No | | | |
 | Apers Assembly | Low-level | [hello-apers-assembly.apersassembly](../esolang/a/hello-apers-assembly.apersassembly) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Apers_Assembly) · adapted |
 | Apex (Salesforce) | General-purpose | [hello-apex.apex](../languages/a/hello-apex.apex) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Salesforce#Cloud_computing) | |
 | API Blueprint | Data format | [hello-api-blueprint.apib](../languages/a/hello-api-blueprint.apib) | No | No | No | | | |
@@ -219,6 +221,7 @@
 | AsmFuck | Brainfuck family | [hello-asmfuck.asmfuck](../esolang/a/hello-asmfuck.asmfuck) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/AsmFuck) · adapted |
 | ASN.1 (value notation) | Data format | [hello-asn1.asn1](../languages/a/hello-asn1.asn1) | No | No | No | [it](https://it.wikipedia.org/wiki/ASN.1) | [en](https://en.wikipedia.org/wiki/ASN.1) | |
 | ASP (classic) | Template | [hello-asp.asp](../languages/a/hello-asp.asp) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Active_Server_Pages) | [en](https://en.wikipedia.org/wiki/Active_Server_Pages) | |
+| ASP.NET Web Forms | Template | [hello-asp-net-web-forms.aspx](../languages/a/hello-asp-net-web-forms.aspx) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/ASP.NET_Web_Forms) | |
 | AspectJ | General-purpose | [hello-aspectj.aj](../languages/a/hello-aspectj.aj) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/AspectJ) | [en](https://en.wikipedia.org/wiki/AspectJ) | |
 | AsPL | Brainfuck family | [hello-aspl.aspl](../esolang/a/hello-aspl.aspl) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/AsPL) · adapted |
 | Assemble | Low-level | [hello-assemble.assemble](../esolang/a/hello-assemble.assemble) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Assemble) · copied |
@@ -251,6 +254,7 @@
 | Assembly CASL II (COMET II) | Assembly and bytecode | [hello-casl2.cas](../languages/c/hello-casl2.cas) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/CASL) | |
 | Assembly Hexagon (Linux, LLVM) | Assembly and bytecode | [hello-hexagon.s](../languages/h/hello-hexagon.s) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Qualcomm_Hexagon) | |
 | Assembly HP-85 | Assembly and bytecode | [hello-assembly-hp-85.asm](../languages/a/hello-assembly-hp-85.asm) | No | Yes | No | | | |
+| Assembly Itanium (Linux, GNU as) | Assembly and bytecode | [hello-gas-itanium.s](../languages/g/hello-gas-itanium.s) | No | Yes | No | [it](https://it.wikipedia.org/wiki/IA-64) | [en](https://en.wikipedia.org/wiki/IA-64) | |
 | Assembly LC-3 | Assembly and bytecode | [hello-lc3.asm](../languages/l/hello-lc3.asm) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Little_Computer_3) | |
 | Assembly LoongArch (Linux, GNU as) | Assembly and bytecode | [hello-gas-loongarch64.s](../languages/g/hello-gas-loongarch64.s) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Loongson) | [en](https://en.wikipedia.org/wiki/Loongson) | |
 | Assembly MIPS (SPIM, MARS) | Assembly and bytecode | [hello-mips.asm](../languages/m/hello-mips.asm) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Architettura_MIPS) | [en](https://en.wikipedia.org/wiki/MIPS_architecture) | |
@@ -277,6 +281,7 @@
 | Assembly SPARC V8 (Linux, GNU as) | Assembly and bytecode | [hello-gas-sparc32.s](../languages/g/hello-gas-sparc32.s) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/SPARC) | [en](https://en.wikipedia.org/wiki/SPARC) | |
 | Assembly SPARC V9 | Assembly and bytecode | [hello-gas-sparc64.s](../languages/g/hello-gas-sparc64.s) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/SPARC) | [en](https://en.wikipedia.org/wiki/SPARC) | |
 | Assembly SuperH (Linux, GNU as) | Assembly and bytecode | [hello-gas-sh4.s](../languages/g/hello-gas-sh4.s) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/SuperH) | [en](https://en.wikipedia.org/wiki/SuperH) | |
+| Assembly TR 440 (TAS) | Assembly and bytecode | [hello-assembly-tr440.tas](../languages/a/hello-assembly-tr440.tas) | No | Yes | No | | | |
 | Assembly VAX (Ultrix) | Assembly and bytecode | [hello-vax-ultrix.s](../languages/v/hello-vax-ultrix.s) | No | Yes | No | [it](https://it.wikipedia.org/wiki/VAX) | [en](https://en.wikipedia.org/wiki/VAX) | |
 | Assembly VP (Tao intent) | Assembly and bytecode | [hello-vp-assembly.asm](../languages/v/hello-vp-assembly.asm) | No | Yes | No | | | |
 | Assembly x86 (boot sector) | Assembly and bytecode | [hello-boot-sector.asm](../languages/b/hello-boot-sector.asm) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Boot_sector) | [en](https://en.wikipedia.org/wiki/Boot_sector) | |

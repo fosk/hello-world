@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · **S** · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-403 languages, 213 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+408 languages, 214 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -11,6 +11,7 @@
 | S-algol | General-purpose | [hello-s-algol.salgol](../languages/s/hello-s-algol.salgol) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/S-algol) | |
 | S-BASIC | BASIC | [hello-s-basic.bas](../languages/s/hello-s-basic.bas) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/S-BASIC) | |
 | S-Lang | General-purpose | [hello-s-lang.sl](../languages/s/hello-s-lang.sl) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/S-Lang) | |
+| S-PLUS | Mathematics and statistics | [hello-s-plus.ssc](../languages/s/hello-s-plus.ssc) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/S-PLUS) | |
 | S.B.M.F.B | Brainfuck family | [hello-s-b-m-f-b.sbmfb](../esolang/s/hello-s-b-m-f-b.sbmfb) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/S.B.M.F.B) · adapted |
 | S&#42;n | Joke | [hello-s-star-n.sstarn](../esolang/s/hello-s-star-n.sstarn) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/S%2An) · adapted |
 | S2 (LiveJournal) | Template | [hello-s2.s2](../languages/s/hello-s2.s2) | No | Yes | No | [it](https://it.wikipedia.org/wiki/LiveJournal) | [en](https://en.wikipedia.org/wiki/LiveJournal) | |
@@ -148,6 +149,7 @@
 | SimpIe progranning language | Stack-based | [hello-simpie-progranning-language.simpie](../esolang/s/hello-simpie-progranning-language.simpie) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/SimpIe_progranning_language) · adapted |
 | Simpl (Cordership) | High-level | [hello-simpl.spl](../esolang/s/hello-simpl.spl) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Simpl_%28Cordership%29) · adapted |
 | SIMPL+ (Crestron) | Industrial and robotics | [hello-simpl-plus.usp](../languages/s/hello-simpl-plus.usp) | No | Yes | No | | | |
+| SIMPLE (HWC) | General-purpose | [hello-simple-hwc.simple](../languages/s/hello-simple-hwc.simple) | No | | No | | | |
 | SimpleCode | General-purpose | [hello-simplecode.simp](../languages/s/hello-simplecode.simp) | No | Yes | No | | | |
 | SimpleScript (esolang) | Stack-based | [hello-simplescript-esolang.simplescriptesolang](../esolang/s/hello-simplescript-esolang.simplescriptesolang) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/SimpleScript) · adapted |
 | Simplier | High-level | [hello-simplier.simplier](../esolang/s/hello-simplier.simplier) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Simplier) · adapted |
@@ -254,6 +256,7 @@
 | Spice | Output only | [hello-spice.spice](../esolang/s/hello-spice.spice) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Spice) · adapted |
 | Spider Giant | Brainfuck family | [hello-spider-giant.spidergiant](../esolang/s/hello-spider-giant.spidergiant) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Spider_Giant) · adapted |
 | Spin (Parallax Propeller) | Industrial and robotics | [hello-spin-propeller.spin](../languages/s/hello-spin-propeller.spin) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Parallax_Propeller) | |
+| Spiral | Two-dimensional | [hello-spiral.spi](../esolang/s/hello-spiral.spi) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Spiral) |
 | SPL | Brainfuck family | [hello-spl.spl](../esolang/s/hello-spl.spl) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/SPL) · adapted |
 | SPL (Splunk) | Database | [hello-splunk.spl](../languages/s/hello-splunk.spl) | No | No | No | | [en](https://en.wikipedia.org/wiki/Splunk) | |
 | SPL4 (Siemens) | General-purpose | [hello-spl4.spl4](../languages/s/hello-spl4.spl4) | No | Yes | No | | | |
@@ -358,6 +361,7 @@
 | Subtext | Other esoteric | [hello-subtext.subtext](../esolang/s/hello-subtext.subtext) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Subtext) · copied |
 | Subtract | Stack-based | [hello-subtract.subtract](../esolang/s/hello-subtract.subtract) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Subtract) · adapted |
 | SubViewer | Markup and styling | [hello-subviewer.sub](../languages/s/hello-subviewer.sub) | Yes | No | No | | | |
+| Sucro (Survo) | Mathematics and statistics | [hello-sucro.sucro](../languages/s/hello-sucro.sucro) | No | Yes | No | | | |
 | Suffolk | Other esoteric | [hello-suffolk.suffolk](../esolang/s/hello-suffolk.suffolk) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Suffolk) · adapted |
 | Suich | Two-dimensional | [hello-suich.suich](../esolang/s/hello-suich.suich) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Suich) · adapted |
 | SUL | Functional | [hello-sul.sul](../esolang/s/hello-sul.sul) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/SUL) · adapted |
@@ -409,3 +413,4 @@
 | systemd unit | Build and configuration | [hello-systemd.service](../languages/s/hello-systemd.service) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Systemd) | [en](https://en.wikipedia.org/wiki/Systemd) | |
 | SystemTap | General-purpose | [hello-systemtap.stp](../languages/s/hello-systemtap.stp) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/SystemTap) | |
 | SystemVerilog | Hardware and GPU | [hello-systemverilog.sv](../languages/s/hello-systemverilog.sv) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/SystemVerilog) | [en](https://en.wikipedia.org/wiki/SystemVerilog) | |
+| szl | General-purpose | [hello-szl-dimkr.szl](../languages/s/hello-szl-dimkr.szl) | No | Yes | No | | | |

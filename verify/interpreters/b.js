@@ -1816,4 +1816,34 @@ module.exports = {
     for (const line of steps.split('\n')) stack.push(variables[mustMatch(line, /^    place (\w+) on hi$/)[1]]);
     return String.fromCharCode(...stack.reverse());
   },
+
+  // BitZ: the number of zeros between two ones, modulo 8, gives the command
+  'hello-bitz.bitz': source => {
+    const gaps = mustMatch(source.replace(/\s/g, ''), /^0*1([01]*)10*$/)[1].split('1');
+    return brainfuck(gaps.map(gap => '><+-.,[]'[gap.length % 8]).join(''));
+  },
+
+  // Byte Syze: the registers are data, address, instruction and switch. The program ends after the instruction in the last cell
+  'hello-byte-syze.bytesyze': file => {
+    if (file.length > 256) throw Error('the program is too large');
+    const memory = new Uint8Array(256);
+    memory.set(file);
+    let dr = 0, ar = 0, ir = 0, sr = 0, out = '';
+    for (let steps = 0; steps < 1e5; steps++) {
+      const command = String.fromCharCode(memory[ir]), last = ir === 255;
+      ir = (ir + 1) % 256;
+      if (command === '<') dr = memory[ar];
+      else if (command === '>') memory[ar] = dr;
+      else if (command === '*') [dr, ar] = [ar, dr];
+      else if (command === '!') [ar, ir] = [ir, ar];
+      else if (command === '\\') [dr, sr] = [sr, dr];
+      else if (command === '+') dr = (dr + memory[ar]) % 256;
+      else if (command === '-') dr = (dr - memory[ar] + 256) % 256;
+      else if (command === '(') dr = 0;
+      else if (command === ')') out += String.fromCharCode(dr);
+      else if (command === '?' && !dr) ir = (ir + 1) % 256;
+      if (last) return out;
+    }
+    throw Error('step limit');
+  },
 };

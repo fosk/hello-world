@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · **M** · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-264 languages, 130 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+267 languages, 130 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -64,6 +64,7 @@
 | MATL | Golfing | [hello-matl.matl](../esolang/m/hello-matl.matl) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/MATL) · copied |
 | MATLAB / Octave | Mathematics and statistics | [hello-matlab.m](../languages/m/hello-matlab.m) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/MATLAB) | [en](https://en.wikipedia.org/wiki/MATLAB) | |
 | Matrexp | Other esoteric | [hello-matrexp.matrexp](../esolang/m/hello-matrexp.matrexp) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Matrexp) · adapted |
+| Matrix (Analysis Design Matrix) | General-purpose | [hello-matrix-adm.mtx](../languages/m/hello-matrix-adm.mtx) | No | | No | | | |
 | Matrixfuck | Brainfuck family | [hello-matrixfuck.matrixfuck](../esolang/m/hello-matrixfuck.matrixfuck) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Matrixfuck) · adapted |
 | MatrixLang | High-level | [hello-matrixlang.matrixlang](../esolang/m/hello-matrixlang.matrixlang) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Matrixlang) · adapted |
 | Maude | Logic and proofs | [hello-maude.maude](../languages/m/hello-maude.maude) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Maude_system) | |
@@ -179,6 +180,7 @@
 | mLang (Mihai Popa) | Output only | [hello-mlang.mlang](../esolang/m/hello-mlang.mlang) | No | No | Yes | | | [Esolang](https://esolangs.org/wiki/MLang_%28Mihai_Popa%29) · copied |
 | MLIR | Assembly and bytecode | [hello-mlir.mlir](../languages/m/hello-mlir.mlir) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/MLIR_%28software%29) | |
 | mLite | Functional | [hello-mlite.m](../languages/m/hello-mlite.m) | No | Yes | No | | | |
+| MML (Ericsson AXE) | Industrial and robotics | [hello-mml-axe.mml](../languages/m/hello-mml-axe.mml) | No | No | No | | [en](https://en.wikipedia.org/wiki/AXE_telephone_exchange) | |
 | mn | General-purpose | [hello-mn.mn](../languages/m/hello-mn.mn) | No | Yes | No | | | |
 | MNNBFSL | Brainfuck family | [hello-mnnbfsl.mnnbfsl](../esolang/m/hello-mnnbfsl.mnnbfsl) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/MNNBFSL) · adapted |
 | Moaiscript | Stack-based | [hello-moaiscript.moaiscript](../esolang/m/hello-moaiscript.moaiscript) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Moaiscript) · adapted |
@@ -242,6 +244,7 @@
 | MSG | Other esoteric | [hello-msg.msg](../esolang/m/hello-msg.msg) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/MSG) · copied |
 | MSX BASIC | BASIC | [hello-msx-basic.asc](../languages/m/hello-msx-basic.asc) | No | Yes | No | [it](https://it.wikipedia.org/wiki/MSX_BASIC) | [en](https://en.wikipedia.org/wiki/MSX_BASIC) | |
 | MUF (Multi-User Forth) | Games and interactive fiction | [hello-muf.muf](../languages/m/hello-muf.muf) | No | Yes | No | | | |
+| muLISP | Lisp | [hello-mulisp.lsp](../languages/m/hello-mulisp.lsp) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/MuMATH) | |
 | Multiline | Other esoteric | [hello-multiline.multiline](../esolang/m/hello-multiline.multiline) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Multiline) · adapted |
 | MultiMarkdown | Markup and styling | [hello-multimarkdown.mmd](../languages/m/hello-multimarkdown.mmd) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/MultiMarkdown) | |
 | MultiScript | High-level | [hello-multiscript.multiscript](../esolang/m/hello-multiscript.multiscript) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/MultiScript) · copied |
