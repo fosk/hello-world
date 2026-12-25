@@ -14,7 +14,7 @@ Each program gets one of these results:
 - **read**: the program was not run. The script only makes sure that the file holds the text, as it is, in pieces or as character codes. If the program also declares the length of the text and it is one of those listed in `lib/texts.js`, the script checks that too.
 - **skipped**: two Python programs written only with symbols, which have no interpreter here and no text to read.
 
-The script also checks the encoding of the files and the table in the main README.
+The script also checks the encoding of the files and the pages in `tables/`.
 
 ## Real compilers
 

@@ -65,19 +65,24 @@ const check = file => {
   return 'read';
 };
 
-// The table in the README must list each file once and mark as verified the programs that have an interpreter or a command for the real tool.
-const checkTable = () => {
-  const problems = [], listed = new Set();
-  for (const line of fs.readFileSync(path.join(ROOT, 'README.md'), 'utf8').split('\n')) {
-    const [, name, link, verified] = line.match(/^\| .* \| \[(hello-[^\]]+)\]\(([^)]+)\) \| (Yes|No) \|/) ?? [];
-    if (!name) continue;
-    const file = decodeURIComponent(link);
-    if (path.basename(file) !== name || !files.includes(file)) problems.push(`README.md: wrong link to ${file}`);
-    if (listed.has(file)) problems.push(`README.md: ${file} is listed twice`);
-    if ((interpreters[file] || commands[file]) && verified === 'No') problems.push(`README.md: ${file} is not marked as verified`);
-    listed.add(file);
+// The tables must list each file once and mark as verified the programs that have an interpreter or a command for the real tool.
+// The README must link each page of tables/.
+const checkTables = () => {
+  const problems = [], listed = new Set(), readme = fs.readFileSync(path.join(ROOT, 'README.md'), 'utf8');
+  for (const name of fs.readdirSync(path.join(ROOT, 'tables'))) {
+    const page = 'tables/' + name;
+    if (!readme.includes(`](${page})`)) problems.push(`README.md: no link to ${page}`);
+    for (const line of fs.readFileSync(path.join(ROOT, page), 'utf8').split('\n')) {
+      const [, name, link, verified] = line.match(/^\| .* \| \[(hello-[^\]]+)\]\(\.\.\/([^)]+)\) \| (Yes|No) \|/) ?? [];
+      if (!name) continue;
+      const file = decodeURIComponent(link);
+      if (path.basename(file) !== name || !files.includes(file)) problems.push(`${page}: wrong link to ${file}`);
+      if (listed.has(file)) problems.push(`${page}: ${file} is listed twice`);
+      if ((interpreters[file] || commands[file]) && verified === 'No') problems.push(`${page}: ${file} is not marked as verified`);
+      listed.add(file);
+    }
   }
-  for (const file of files) if (!listed.has(file)) problems.push(`README.md: ${file} is missing`);
+  for (const file of files) if (!listed.has(file)) problems.push(`tables: ${file} is missing`);
   return problems;
 };
 
@@ -92,7 +97,7 @@ for (const file of files.filter(file => !filter || file.includes(filter))) {
   }
 }
 if (!filter) {
-  problems.push(...checkTable());
+  problems.push(...checkTables());
   for (const file in { ...interpreters, ...commands }) if (!files.includes(file)) problems.push(`${file}: the program is missing`);
 }
 for (const problem of problems) console.log('PROBLEM ' + problem);
