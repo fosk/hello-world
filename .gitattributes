@@ -2,6 +2,8 @@
 *.bat text eol=crlf
 *.cmd text eol=crlf
 hello-u-boot.cmd text eol=lf
+hello-hscript-houdini.cmd text eol=lf
+hello-trumpet-winsock.cmd text eol=lf
 hello-whitespace.ws -text
 *.png binary
 *.pdf -text

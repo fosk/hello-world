@@ -542,7 +542,7 @@ module.exports = {
     'hello-rspec.spec.rb': `rspec FILE | grep -x 'Hello, world!'`,
     'hello-bats.bats': `bats FILE | grep -x 'Hello, world!'`,
     'hello-mix.mix.exs': 'cp FILE mix.exs && HOME=$PWD mix hello',
-    'hello-tintin.tt': 'tt++ -G FILE | tr -d "\r"',
+    'hello-tintin.tt': 'TERM=xterm script -qec "stty cols 80 rows 24; tt++ -G FILE" /dev/null < /dev/null | grep -o "Hello, world!" | head -1',
     'hello-ed-script.ed': 'ed -s < FILE',
     'hello-scheme48.scm': 'scheme48 -a batch < FILE | grep -o "Hello, world!"',
     'hello-sbcl.lisp': 'sbcl --script FILE',
