@@ -518,7 +518,7 @@ module.exports = {
     'hello-gas-i386-intel.s': 'as --32 -o hello.o FILE && ld -m elf_i386 -o hello hello.o && ./hello',
     'hello-yasm-i386.asm': 'yasm -f elf32 -o hello.o FILE && ld -m elf_i386 -o hello hello.o && ./hello',
     'hello-go-asm.s': 'mkdir g && cp FILE g/hello_amd64.s && echo "module hello" > g/go.mod && echo "package main; func hello(); func main() { hello() }" > g/main.go && cd g && go run .',
-    'hello-riscv-sbi.s': `riscv64-linux-gnu-as -o hello.o FILE && riscv64-linux-gnu-ld -N -Ttext=0x80200000 -o hello.elf hello.o && timeout 60 qemu-system-riscv64 -M virt -nic none -nographic -kernel hello.elf | tr -d '\r' | grep -x 'Hello, world!'`,
+    'hello-riscv-sbi.s': `riscv64-linux-gnu-as -o hello.o FILE && riscv64-linux-gnu-ld -N -Ttext=0x80200000 -o hello.elf hello.o && timeout 60 qemu-system-riscv64 -M virt -nic none -nographic -kernel hello.elf | tr -d '\r' | grep -a -x 'Hello, world!'`,
     'hello-cortex-m-semihosting.s': 'arm-linux-gnueabi-as -o hello.o FILE && arm-linux-gnueabi-ld --section-start=.vectors=0 -Ttext=0x100 -o hello.elf hello.o && timeout 60 qemu-system-arm -M lm3s6965evb -nographic -semihosting -kernel hello.elf 2>&1 | grep -x "Hello, world!"',
     'hello-arm64-bare-metal.s': 'aarch64-linux-gnu-as -o hello.o FILE && aarch64-linux-gnu-ld -Ttext=0x40080000 -o hello.elf hello.o && timeout 60 qemu-system-aarch64 -M virt -cpu cortex-a53 -nic none -nographic -kernel hello.elf',
     'hello-crm114.crm': 'crm FILE < /dev/null',
