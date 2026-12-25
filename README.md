@@ -42,7 +42,7 @@ The languages are in alphabetical order, with a page for each initial:
 |---|--:|--:|--:|
 | [Symbols](tables/symbols.md) | 117 | 89 | 108 |
 | [0-9](tables/0-9.md) | 71 | 53 | 69 |
-| [A](tables/a.md) | 426 | 191 | 124 |
+| [A](tables/a.md) | 426 | 190 | 124 |
 | [B](tables/b.md) | 301 | 191 | 205 |
 | [C](tables/c.md) | 340 | 151 | 127 |
 | [D](tables/d.md) | 184 | 98 | 94 |
@@ -60,16 +60,16 @@ The languages are in alphabetical order, with a page for each initial:
 | [P](tables/p.md) | 323 | 153 | 145 |
 | [Q](tables/q.md) | 55 | 28 | 31 |
 | [R](tables/r.md) | 191 | 109 | 86 |
-| [S](tables/s.md) | 454 | 225 | 219 |
+| [S](tables/s.md) | 454 | 223 | 219 |
 | [T](tables/t.md) | 265 | 143 | 132 |
 | [U](tables/u.md) | 85 | 45 | 42 |
 | [V](tables/v.md) | 89 | 35 | 29 |
 | [W](tables/w.md) | 105 | 52 | 51 |
-| [X](tables/x.md) | 79 | 45 | 17 |
+| [X](tables/x.md) | 79 | 44 | 17 |
 | [Y](tables/y.md) | 38 | 23 | 14 |
 | [Z](tables/z.md) | 39 | 14 | 12 |
 | [Other scripts](tables/other.md) | 66 | 47 | 65 |
-| **Total** | **5,000** | **2,575** | **2,329** |
+| **Total** | **5,000** | **2,571** | **2,329** |
 
 ## License
 

@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · **S** · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-454 languages, 225 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+454 languages, 223 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -69,7 +69,7 @@
 | SCHWift | General-purpose | [hello-schwift.schwift](../languages/s/hello-schwift.schwift) | No | Yes | No | | | |
 | Scilab | Mathematics and statistics | [hello-scilab.sci](../languages/s/hello-scilab.sci) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Scilab) | [en](https://en.wikipedia.org/wiki/Scilab) | |
 | Sclipting | Golfing | [hello-sclipting.sclipting](../esolang/s/hello-sclipting.sclipting) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Sclipting) · adapted |
-| SCM (Scheme) | Lisp | [hello-scm-scheme.scm](../languages/s/hello-scm-scheme.scm) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/SCM_%28Scheme_implementation%29) | |
+| SCM (Scheme) | Lisp | [hello-scm-scheme.scm](../languages/s/hello-scm-scheme.scm) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/SCM_%28Scheme_implementation%29) | |
 | SCons | Build and configuration | [hello-scons.scons](../languages/s/hello-scons.scons) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/SCons) | |
 | SCOOP | High-level | [hello-scoop.scoop](../esolang/s/hello-scoop.scoop) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/SCOOP) · adapted |
 | Scopes | General-purpose | [hello-scopes.sc](../languages/s/hello-scopes.sc) | No | Yes | No | | | |
@@ -358,7 +358,7 @@
 | Stck | Stack-based | [hello-stck.stck](../esolang/s/hello-stck.stck) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Stck) · adapted |
 | STEP (ISO 10303-21) | Data format | [hello-step.step](../languages/s/hello-step.step) | No | No | No | | [en](https://en.wikipedia.org/wiki/ISO_10303-21) | |
 | Steve's Lava Chicken Language | Themed | [hello-steves-lava-chicken-language.lavachicken](../esolang/s/hello-steves-lava-chicken-language.lavachicken) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Steve%27s_Lava_Chicken_Language) · copied |
-| STklos | Lisp | [hello-stklos.stk](../languages/s/hello-stklos.stk) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/STklos) | |
+| STklos | Lisp | [hello-stklos.stk](../languages/s/hello-stklos.stk) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/STklos) | |
 | STL (ASCII) | Graphics, audio and diagrams | [hello-stl.stl](../languages/s/hello-stl.stl) | No | No | No | [it](https://it.wikipedia.org/wiki/STL_%28formato_di_file%29) | [en](https://en.wikipedia.org/wiki/STL_%28file_format%29) | |
 | Stlang | Stack-based | [hello-stlang.stlang](../esolang/s/hello-stlang.stlang) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Stlang) · adapted |
 | Stlisp | Other esoteric | [hello-stlisp.stlisp](../esolang/s/hello-stlisp.stlisp) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Stlisp) · adapted |

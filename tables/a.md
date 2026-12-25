@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · **A** · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-426 languages, 191 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+426 languages, 190 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -349,7 +349,7 @@
 | Assembly SPARC V8 (Linux, GNU as) | Assembly and bytecode | [hello-gas-sparc32.s](../languages/g/hello-gas-sparc32.s) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/SPARC) | [en](https://en.wikipedia.org/wiki/SPARC) | |
 | Assembly SPARC V9 | Assembly and bytecode | [hello-gas-sparc64.s](../languages/g/hello-gas-sparc64.s) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/SPARC) | [en](https://en.wikipedia.org/wiki/SPARC) | |
 | Assembly SuperH (Linux, GNU as) | Assembly and bytecode | [hello-gas-sh4.s](../languages/g/hello-gas-sh4.s) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/SuperH) | [en](https://en.wikipedia.org/wiki/SuperH) | |
-| Assembly SuperH big-endian (Linux, GNU as) | Assembly and bytecode | [hello-gas-sh4eb.s](../languages/g/hello-gas-sh4eb.s) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/SuperH) | [en](https://en.wikipedia.org/wiki/SuperH) | |
+| Assembly SuperH big-endian (Linux, GNU as) | Assembly and bytecode | [hello-gas-sh4eb.s](../languages/g/hello-gas-sh4eb.s) | No | Yes | No | [it](https://it.wikipedia.org/wiki/SuperH) | [en](https://en.wikipedia.org/wiki/SuperH) | |
 | Assembly System/360 (OS/360, WTO) | Assembly and bytecode | [hello-os360.asm](../languages/o/hello-os360.asm) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/IBM_Basic_assembly_language_and_successors) | |
 | Assembly System/370 (DOS/VSE) | Assembly and bytecode | [hello-dos-vse.asm](../languages/d/hello-dos-vse.asm) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/VSE_%28operating_system%29) | |
 | Assembly System/370 (VM/CMS) | Assembly and bytecode | [hello-vm-cms.assemble](../languages/v/hello-vm-cms.assemble) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Conversational_Monitor_System) | |

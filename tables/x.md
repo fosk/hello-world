@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · **X** · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-79 languages, 45 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+79 languages, 44 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -18,7 +18,7 @@
 | X3D | Graphics, audio and diagrams | [hello-x3d.x3d](../languages/x/hello-x3d.x3d) | No | | No | [it](https://it.wikipedia.org/wiki/X3D) | [en](https://en.wikipedia.org/wiki/X3D) | |
 | XACML | Logic and proofs | [hello-xacml.xacml](../languages/x/hello-xacml.xacml) | Yes | No | No | [it](https://it.wikipedia.org/wiki/XACML) | [en](https://en.wikipedia.org/wiki/XACML) | |
 | XAH | Other esoteric | [hello-xah.xah](../esolang/x/hello-xah.xah) | No | No | Yes | | | [Esolang](https://esolangs.org/wiki/XAH) · adapted |
-| XAML | Markup and styling | [hello-xaml.xaml](../languages/x/hello-xaml.xaml) | Yes | No | No | [it](https://it.wikipedia.org/wiki/XAML) | [en](https://en.wikipedia.org/wiki/Extensible_Application_Markup_Language) | |
+| XAML | Markup and styling | [hello-xaml.xaml](../languages/x/hello-xaml.xaml) | No | No | No | [it](https://it.wikipedia.org/wiki/XAML) | [en](https://en.wikipedia.org/wiki/Extensible_Application_Markup_Language) | |
 | Xanadu | General-purpose | [hello-xanadu.xan](../languages/x/hello-xanadu.xan) | No | Yes | No | | | |
 | Xbase++ | Database | [hello-xbase-plus-plus.prg](../languages/x/hello-xbase-plus-plus.prg) | No | Yes | No | | | |
 | XBasic | BASIC | [hello-xbasic.x](../languages/x/hello-xbasic.x) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/XBasic) | |
