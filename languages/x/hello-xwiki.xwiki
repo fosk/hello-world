@@ -1,0 +1,4 @@
+{{velocity}}
+#set ($greeting = "Hello, world!")
+$greeting
+{{/velocity}}

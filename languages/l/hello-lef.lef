@@ -1,0 +1,5 @@
+# Hello, world!
+VERSION 5.8 ;
+BUSBITCHARS "[]" ;
+DIVIDERCHAR "/" ;
+END LIBRARY

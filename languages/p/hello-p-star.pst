@@ -1,0 +1,5 @@
+#!/usr/bin/wpl -f
+SCENE main
+{
+    echo "Hello, world!";
+}

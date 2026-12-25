@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · **S** · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-408 languages, 214 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+454 languages, 225 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -18,16 +18,21 @@
 | S3C (sssc) | Other esoteric | [hello-s3c.s3c](../esolang/s/hello-s3c.s3c) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/S3C_%28sssc%29) · copied |
 | Sabdt | Other esoteric | [hello-sabdt.sabdt](../esolang/s/hello-sabdt.sabdt) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Sabdt) · adapted |
 | SADOL | Functional | [hello-sadol.sadol](../esolang/s/hello-sadol.sadol) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/SADOL) · adapted |
+| Sage (programming language) | General-purpose | [hello-sage-lang.sg](../languages/s/hello-sage-lang.sg) | No | Yes | No | | | |
 | SageMath | Mathematics and statistics | [hello-sagemath.sage](../languages/s/hello-sagemath.sage) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Sage_%28software%29) | [en](https://en.wikipedia.org/wiki/SageMath) | |
 | SAIL | General-purpose | [hello-sail.sai](../languages/s/hello-sail.sai) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/SAIL_%28programming_language%29) | |
 | Sal (SAL debugger) | General-purpose | [hello-sal.sal](../languages/s/hello-sal.sal) | No | Yes | No | | | |
 | Salmon | General-purpose | [hello-salmon.salm](../languages/s/hello-salmon.salm) | No | Yes | No | | | |
+| SALSA | General-purpose | [hello-salsa.salsa](../languages/s/hello-salsa.salsa) | No | Yes | No | | | |
 | Salt state (SLS) | Build and configuration | [hello-salt.sls](../languages/s/hello-salt.sls) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Salt_%28software%29) | |
+| SAM (Sequence Alignment Map) | Data format | [hello-sam.sam](../languages/s/hello-sam.sam) | No | No | No | | [en](https://en.wikipedia.org/wiki/SAM_%28file_format%29) | |
 | SAM BASIC | BASIC | [hello-sam-basic.bas](../languages/s/hello-sam-basic.bas) | No | Yes | No | [it](https://it.wikipedia.org/wiki/SAM_Coup%C3%A9) | [en](https://en.wikipedia.org/wiki/SAM_Coup%C3%A9) | |
 | SAMI | Markup and styling | [hello-sami.smi](../languages/s/hello-sami.smi) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/SAMI) | |
+| SAML | Data format | [hello-saml.saml](../languages/s/hello-saml.saml) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Security_Assertion_Markup_Language) | [en](https://en.wikipedia.org/wiki/SAML) | |
 | SANTA | Joke | [hello-santa.santa](../esolang/s/hello-santa.santa) | No | No | Yes | | | [Esolang](https://esolangs.org/wiki/SANTA) · adapted |
 | SapbotVM | Assembly and bytecode | [hello-sapbotvm.sapbotvm](../languages/s/hello-sapbotvm.sapbotvm) | No | | No | | | |
 | SApp | General-purpose | [hello-sapp.sapp](../languages/s/hello-sapp.sapp) | No | Yes | No | | | |
+| SARIF | Data format | [hello-sarif.sarif](../languages/s/hello-sarif.sarif) | Yes | No | No | | | |
 | SAS | Database | [hello-sas.sas](../languages/s/hello-sas.sas) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/SAS_language) | |
 | SAS (esolang) | Other esoteric | [hello-sas-esolang.sas](../esolang/s/hello-sas-esolang.sas) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/SAS) · adapted |
 | SaSH (esolang) | Stack-based | [hello-sash-esolang.sashlang](../esolang/s/hello-sash-esolang.sashlang) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/SaSH) · adapted |
@@ -51,16 +56,20 @@
 | sbt | Build and configuration | [hello-sbt.sbt](../languages/s/hello-sbt.sbt) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Sbt_%28software%29) | |
 | SBV (YouTube) | Markup and styling | [hello-sbv.sbv](../languages/s/hello-sbv.sbv) | No | No | No | | | |
 | Scala | General-purpose | [hello-scala.scala](../languages/s/hello-scala.scala) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Scala_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Scala_%28programming_language%29) | |
+| Scala CLI script | General-purpose | [hello-scala-cli.sc](../languages/s/hello-scala-cli.sc) | No | Yes | No | | | |
+| Scala.js | General-purpose | [hello-scala-js.scala](../languages/s/hello-scala-js.scala) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Scala_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Scala_%28programming_language%29) | |
 | Sceql | Queue-based | [hello-sceql.sceql](../languages/s/hello-sceql.sceql) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Sceql) · copied |
 | Schacalic | Other esoteric | [hello-schacalic.schacalic](../esolang/s/hello-schacalic.schacalic) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Schacalic) · copied |
 | Schaftenstein | Other esoteric | [hello-schaftenstein.schaftenstein](../esolang/s/hello-schaftenstein.schaftenstein) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Schaftenstein) · adapted |
 | Schematron | Data format | [hello-schematron.sch](../languages/s/hello-schematron.sch) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Schematron) | |
 | Scheme | Lisp | [hello-scheme.scm](../languages/s/hello-scheme.scm) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Scheme) | [en](https://en.wikipedia.org/wiki/Scheme_%28programming_language%29) | |
+| Scheme 9 from Empty Space | Lisp | [hello-s9fes.s9](../languages/s/hello-s9fes.s9) | Yes | Yes | No | | | |
 | Schmuu | Pseudonatural | [hello-schmuu.sch](../esolang/s/hello-schmuu.sch) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Schmuu) · copied |
 | School | Other esoteric | [hello-school.school](../esolang/s/hello-school.school) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/School) · copied |
 | SCHWift | General-purpose | [hello-schwift.schwift](../languages/s/hello-schwift.schwift) | No | Yes | No | | | |
 | Scilab | Mathematics and statistics | [hello-scilab.sci](../languages/s/hello-scilab.sci) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Scilab) | [en](https://en.wikipedia.org/wiki/Scilab) | |
 | Sclipting | Golfing | [hello-sclipting.sclipting](../esolang/s/hello-sclipting.sclipting) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Sclipting) · adapted |
+| SCM (Scheme) | Lisp | [hello-scm-scheme.scm](../languages/s/hello-scm-scheme.scm) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/SCM_%28Scheme_implementation%29) | |
 | SCons | Build and configuration | [hello-scons.scons](../languages/s/hello-scons.scons) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/SCons) | |
 | SCOOP | High-level | [hello-scoop.scoop](../esolang/s/hello-scoop.scoop) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/SCOOP) · adapted |
 | Scopes | General-purpose | [hello-scopes.sc](../languages/s/hello-scopes.sc) | No | Yes | No | | | |
@@ -72,21 +81,25 @@
 | Scriban | Template | [hello-scriban.sbn](../languages/s/hello-scriban.sbn) | No | Yes | No | | | |
 | Scribble | Markup and styling | [hello-scribble.scrbl](../languages/s/hello-scribble.scrbl) | Yes | Yes | No | | | |
 | Scrip7 | Other esoteric | [hello-scrip7.scrip7](../esolang/s/hello-scrip7.scrip7) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Scrip7) · adapted |
+| SCRIPT (markup) | Markup and styling | [hello-script-markup.script](../languages/s/hello-script-markup.script) | No | No | No | | [en](https://en.wikipedia.org/wiki/SCRIPT_%28markup%29) | |
 | Script-Fu (GIMP) | Lisp | [hello-script-fu.scm](../languages/s/hello-script-fu.scm) | No | Yes | No | [it](https://it.wikipedia.org/wiki/GIMP) | [en](https://en.wikipedia.org/wiki/GIMP) | |
 | ScriptJava | High-level | [hello-scriptjava.scriptjava](../esolang/s/hello-scriptjava.scriptjava) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/ScriptJava) · copied |
 | ScripTur | Other esoteric | [hello-scriptur.scriptur](../esolang/s/hello-scriptur.scriptur) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/ScripTur) · adapted |
 | Scroll | String rewriting | [hello-scroll.scroll](../esolang/s/hello-scroll.scroll) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Scroll) · adapted |
 | SCRUBS4U | Other esoteric | [hello-scrubs4u.cyka](../esolang/s/hello-scrubs4u.cyka) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/SCRUBS4U) · adapted |
 | Scrum | Pseudonatural | [hello-scrum.scrum](../esolang/s/hello-scrum.scrum) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Scrum) · adapted |
+| Scsh | Lisp | [hello-scsh.scm](../languages/s/hello-scsh.scm) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Scsh) | |
 | SCSS | Markup and styling | [hello-scss.scss](../languages/s/hello-scss.scss) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Sass) | [en](https://en.wikipedia.org/wiki/Sass_%28style_sheet_language%29) | |
 | SCXML | Markup and styling | [hello-scxml.scxml](../languages/s/hello-scxml.scxml) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/SCXML) | |
 | Sd | Low-level | [hello-sd.sd](../esolang/s/hello-sd.sd) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Sd) · adapted |
 | SDLang | Data format | [hello-sdlang.sdl](../languages/s/hello-sdlang.sdl) | No | No | No | | | |
+| sdlBasic | BASIC | [hello-sdlbasic.sdlbas](../languages/s/hello-sdlbasic.sdlbas) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/SdlBasic) | |
 | SDOTOS | Other esoteric | [hello-sdotos.sdotos](../esolang/s/hello-sdotos.sdotos) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/SDOTOS) · adapted |
 | searchfuck | Brainfuck family | [hello-searchfuck.searchfuck](../esolang/s/hello-searchfuck.searchfuck) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Searchfuck) · adapted |
 | Seclusion | Other esoteric | [hello-seclusion.txt](../esolang/s/hello-seclusion.txt) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Seclusion) · adapted |
 | Secretiv | High-level | [hello-secretiv.secretiv](../esolang/s/hello-secretiv.secretiv) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Secretiv) · adapted |
 | SecretLang | Other esoteric | [hello-secretlang.secretlang](../esolang/s/hello-secretlang.secretlang) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/SecretLang) · adapted |
+| security.txt | Data format | [hello-security.txt](../languages/s/hello-security.txt) | No | No | No | | [en](https://en.wikipedia.org/wiki/Security.txt) | |
 | sed | Text processing and editors | [hello-sed.sed](../languages/s/hello-sed.sed) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Sed_%28Unix%29) | [en](https://en.wikipedia.org/wiki/Sed) | [Esolang](https://esolangs.org/wiki/Sed) · adapted |
 | Seed7 | General-purpose | [hello-seed7.sd7](../languages/s/hello-seed7.sd7) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Seed7) | [en](https://en.wikipedia.org/wiki/Seed7) | |
 | Seeker | High-level | [hello-seeker.seeker](../esolang/s/hello-seeker.seeker) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Seeker) · adapted |
@@ -120,8 +133,11 @@
 | SGA | Stack-based | [hello-sga.sga](../esolang/s/hello-sga.sga) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/SGA) · adapted |
 | SGMJQFuck | Brainfuck family | [hello-sgmjqfuck.sgmjqfuck](../esolang/s/hello-sgmjqfuck.sgmjqfuck) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/SGMJQFuck) · adapted |
 | SGML | Markup and styling | [hello-sgml.sgml](../languages/s/hello-sgml.sgml) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Standard_Generalized_Markup_Language) | [en](https://en.wikipedia.org/wiki/Standard_Generalized_Markup_Language) | |
+| SHACL | Logic and proofs | [hello-shacl.shaclc.ttl](../languages/s/hello-shacl.shaclc.ttl) | No | No | No | | [en](https://en.wikipedia.org/wiki/SHACL) | |
+| ShaderLab (Unity) | Hardware and GPU | [hello-shaderlab.shader](../languages/s/hello-shaderlab.shader) | No | No | No | | | |
 | Shakespeare | Pseudonatural | [hello-shakespeare.spl](../languages/s/hello-shakespeare.spl) | Yes | Yes | Yes | [it](https://it.wikipedia.org/wiki/Shakespeare_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Shakespeare_Programming_Language) | [Esolang](https://esolangs.org/wiki/Shakespeare) · adapted |
 | Shale | General-purpose | [hello-shale.shale](../languages/s/hello-shale.shale) | No | Yes | No | | | |
+| Shape Expressions (ShEx) | Logic and proofs | [hello-shex.shex](../languages/s/hello-shex.shex) | No | No | No | | [en](https://en.wikipedia.org/wiki/ShEx) | |
 | SheerPower 4GL | BASIC | [hello-sheerpower.spsrc](../languages/s/hello-sheerpower.spsrc) | No | Yes | No | | | |
 | Shen | Lisp | [hello-shen.shen](../languages/s/hello-shen.shen) | No | Yes | No | | | |
 | ShiftbB | Cell-based | [hello-shiftbb.shiftbb](../esolang/s/hello-shiftbb.shiftbb) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/ShiftbB) · adapted |
@@ -143,9 +159,11 @@
 | Sigq | Low-level | [hello-sigq.sigq](../esolang/s/hello-sigq.sigq) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Sigq) · adapted |
 | SIL (Rosetta) | General-purpose | [hello-sil-lang.sil](../languages/s/hello-sil-lang.sil) | No | Yes | No | | | |
 | SILE | Markup and styling | [hello-sile.sil](../languages/s/hello-sile.sil) | Yes | Yes | No | | | |
+| Silk | General-purpose | [hello-silk.slk](../languages/s/hello-silk.slk) | No | Yes | No | | | |
 | SilverBasic | BASIC | [hello-silverbasic.sb](../languages/s/hello-silverbasic.sb) | No | Yes | No | | | |
 | Silverstripe template | Template | [hello-silverstripe.ss](../languages/s/hello-silverstripe.ss) | No | No | No | | | |
 | Simon says brainfuck | Brainfuck family | [hello-simon-says-brainfuck.simonbf](../esolang/s/hello-simon-says-brainfuck.simonbf) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Simon_says_brainfuck) · adapted |
+| Simons' BASIC | BASIC | [hello-simons-basic.sb.bas](../languages/s/hello-simons-basic.sb.bas) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Simons'_BASIC) | [en](https://en.wikipedia.org/wiki/Simons%27_BASIC) | |
 | SimpIe progranning language | Stack-based | [hello-simpie-progranning-language.simpie](../esolang/s/hello-simpie-progranning-language.simpie) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/SimpIe_progranning_language) · adapted |
 | Simpl (Cordership) | High-level | [hello-simpl.spl](../esolang/s/hello-simpl.spl) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Simpl_%28Cordership%29) · adapted |
 | SIMPL+ (Crestron) | Industrial and robotics | [hello-simpl-plus.usp](../languages/s/hello-simpl-plus.usp) | No | Yes | No | | | |
@@ -164,6 +182,7 @@
 | Sinumerik | Industrial and robotics | [hello-sinumerik.mpf](../languages/s/hello-sinumerik.mpf) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Sinumerik) | |
 | Sipes | Other esoteric | [hello-sipes.sipes](../esolang/s/hello-sipes.sipes) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Sipes) · adapted |
 | SISAL | General-purpose | [hello-sisal.sis](../languages/s/hello-sisal.sis) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/SISAL) | |
+| Sitemap XML | Data format | [hello-sitemap.sitemap.xml](../languages/s/hello-sitemap.sitemap.xml) | No | No | No | | [en](https://en.wikipedia.org/wiki/Sitemaps) | |
 | six seven | Other esoteric | [hello-six-seven.sixseven](../esolang/s/hello-six-seven.sixseven) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Six_seven) · adapted |
 | Skew | General-purpose | [hello-skew.sk](../languages/s/hello-skew.sk) | No | Yes | No | | | |
 | Skewedbrain | Brainfuck family | [hello-skewedbrain.skewedbrain](../esolang/s/hello-skewedbrain.skewedbrain) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Skewedbrain) · adapted |
@@ -175,12 +194,15 @@
 | Skript+ | High-level | [hello-skriptplus.skriptp](../esolang/s/hello-skriptplus.skriptp) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Skript%2B) · copied |
 | Skull | Other esoteric | [hello-skull.skull](../esolang/s/hello-skull.skull) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Skull) · adapted |
 | Skull+ | Cell-based | [hello-skullplus.skullp](../esolang/s/hello-skullplus.skullp) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Skull%2B) · adapted |
+| Slack Block Kit | Markup and styling | [hello-block-kit.blocks.json](../languages/b/hello-block-kit.blocks.json) | Yes | No | No | | | |
 | Slang | Hardware and GPU | [hello-slang.slang](../languages/s/hello-slang.slang) | No | Yes | No | | | |
 | Slash | Template | [hello-slash.sl](../languages/s/hello-slash.sl) | No | Yes | No | | | |
 | Slate | General-purpose | [hello-slate.slate](../languages/s/hello-slate.slate) | No | Yes | No | | | |
 | Sleep | General-purpose | [hello-sleep.sl](../languages/s/hello-sleep.sl) | No | Yes | No | | | |
 | SLet 3 | High-level | [hello-slet-3.slet3](../esolang/s/hello-slet-3.slet3) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/SLet_3) · copied |
 | Slice (Ice) | Data format | [hello-ice-slice.ice](../languages/i/hello-ice-slice.ice) | No | No | No | | [en](https://en.wikipedia.org/wiki/Internet_Communications_Engine) | |
+| Slick | General-purpose | [hello-slick.slick](../languages/s/hello-slick.slick) | No | Yes | No | | | |
+| Slidev | Markup and styling | [hello-slidev.slides.md](../languages/s/hello-slidev.slides.md) | No | No | No | | | |
 | Slim | Stack-based | [hello-slim.slim](../esolang/s/hello-slim.slim) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Slim) · adapted |
 | Slim (template) | Template | [hello-slim-template.slim](../languages/s/hello-slim-template.slim) | Yes | Yes | No | | | |
 | Slink | Stack-based | [hello-slink.slink](../esolang/s/hello-slink.slink) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Slink) · adapted |
@@ -201,6 +223,7 @@
 | SMIL | Markup and styling | [hello-smil-w3c.smil](../languages/s/hello-smil-w3c.smil) | No | No | No | [it](https://it.wikipedia.org/wiki/Synchronized_Multimedia_Integration_Language) | [en](https://en.wikipedia.org/wiki/Synchronized_Multimedia_Integration_Language) | |
 | SMIL (Structured and Methodic and Innovative Language) | Themed | [hello-smil-esolang.smileys](../esolang/s/hello-smil-esolang.smileys) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/SMIL) · copied |
 | SmileBASIC | BASIC | [hello-smilebasic.prg](../languages/s/hello-smilebasic.prg) | No | Yes | No | | | |
+| SMILES | Data format | [hello-smiles.smi](../languages/s/hello-smiles.smi) | No | No | No | [it](https://it.wikipedia.org/wiki/SMILES) | [en](https://en.wikipedia.org/wiki/Simplified_Molecular_Input_Line_Entry_System) | |
 | SMISC | Other esoteric | [hello-smisc.sm](../esolang/s/hello-smisc.sm) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/SMISC) · adapted |
 | SMITHb | Stack-based | [hello-smithb.smithb](../esolang/s/hello-smithb.smithb) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/SMITHb) · adapted |
 | Smithy | Data format | [hello-smithy.smithy](../languages/s/hello-smithy.smithy) | No | No | No | | | |
@@ -223,6 +246,7 @@
 | So is your face. | Output only | [hello-so-is-your-face.soisyourface](../esolang/s/hello-so-is-your-face.soisyourface) | No | No | Yes | | | [Esolang](https://esolangs.org/wiki/So_is_your_face.) · adapted |
 | Soallang | Stack-based | [hello-soallang.sl](../esolang/s/hello-soallang.sl) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Soallang) · copied |
 | SOAP | Other esoteric | [hello-soap.soap](../esolang/s/hello-soap.soap) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/SOAP) · adapted |
+| SOAP (XML protocol) | Data format | [hello-soap-xml.soap](../languages/s/hello-soap-xml.soap) | Yes | No | No | [it](https://it.wikipedia.org/wiki/SOAP) | [en](https://en.wikipedia.org/wiki/SOAP) | |
 | Soar | Logic and proofs | [hello-soar.soar](../languages/s/hello-soar.soar) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Soar_%28cognitive_architecture%29) | |
 | Soda | General-purpose | [hello-soda.soda](../languages/s/hello-soda.soda) | No | Yes | No | | | |
 | Sokolang | Stack-based | [hello-sokolang.sokolang](../esolang/s/hello-sokolang.sokolang) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Sokolang) · copied |
@@ -249,21 +273,27 @@
 | Spark SQL | Database | [hello-spark-sql.sql](../languages/s/hello-spark-sql.sql) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Apache_Spark) | [en](https://en.wikipedia.org/wiki/Apache_Spark) | |
 | Sparkling | General-purpose | [hello-sparkling.spn](../languages/s/hello-sparkling.spn) | No | Yes | No | | | |
 | SPARQL | Database | [hello-sparql.rq](../languages/s/hello-sparql.rq) | Yes | No | No | [it](https://it.wikipedia.org/wiki/SPARQL) | [en](https://en.wikipedia.org/wiki/SPARQL) | |
+| Spatial | Hardware and GPU | [hello-spatial.scala](../languages/s/hello-spatial.scala) | No | Yes | No | | | |
 | Spec# | General-purpose | [hello-spec-sharp.ssc](../languages/s/hello-spec-sharp.ssc) | No | Yes | No | | | |
+| Speedie | General-purpose | [hello-speedie.spd](../languages/s/hello-speedie.spd) | No | Yes | No | | | |
 | SpEL (Spring) | High-level | [hello-spel.spel](../languages/s/hello-spel.spel) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Spring_Framework) | [en](https://en.wikipedia.org/wiki/Spring_Framework) | |
 | SPEL+ (Epson) | Industrial and robotics | [hello-spel-plus.spelprg](../languages/s/hello-spel-plus.spelprg) | No | Yes | No | | | |
 | SpellCast | Themed | [hello-spellcast.spellcast](../esolang/s/hello-spellcast.spellcast) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/SpellCast) · adapted |
 | Spice | Output only | [hello-spice.spice](../esolang/s/hello-spice.spice) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Spice) · adapted |
+| SPICE netlist | Hardware and GPU | [hello-spice-netlist.sp](../languages/s/hello-spice-netlist.sp) | No | No | No | [it](https://it.wikipedia.org/wiki/SPICE) | [en](https://en.wikipedia.org/wiki/SPICE) | |
 | Spider Giant | Brainfuck family | [hello-spider-giant.spidergiant](../esolang/s/hello-spider-giant.spidergiant) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Spider_Giant) · adapted |
+| SpiderBasic | BASIC | [hello-spiderbasic.sb](../languages/s/hello-spiderbasic.sb) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/PureBasic) | |
 | Spin (Parallax Propeller) | Industrial and robotics | [hello-spin-propeller.spin](../languages/s/hello-spin-propeller.spin) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Parallax_Propeller) | |
 | Spiral | Two-dimensional | [hello-spiral.spi](../esolang/s/hello-spiral.spi) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Spiral) |
 | SPL | Brainfuck family | [hello-spl.spl](../esolang/s/hello-spl.spl) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/SPL) · adapted |
 | SPL (Splunk) | Database | [hello-splunk.spl](../languages/s/hello-splunk.spl) | No | No | No | | [en](https://en.wikipedia.org/wiki/Splunk) | |
 | SPL4 (Siemens) | General-purpose | [hello-spl4.spl4](../languages/s/hello-spl4.spl4) | No | Yes | No | | | |
 | Splaytime | Low-level | [hello-splaytime.txt](../esolang/s/hello-splaytime.txt) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Splaytime) · adapted |
+| Spline Font Database (FontForge) | Graphics, audio and diagrams | [hello-sfd.sfd](../languages/s/hello-sfd.sfd) | No | No | No | [it](https://it.wikipedia.org/wiki/FontForge) | [en](https://en.wikipedia.org/wiki/FontForge) | |
 | splitreverse | String rewriting | [hello-splitreverse.splitreverse](../esolang/s/hello-splitreverse.splitreverse) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Splitreverse) · adapted |
 | Spoon | Brainfuck family | [hello-spoon.spoon](../languages/s/hello-spoon.spoon) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Spoon) · adapted |
 | SPRH | Other esoteric | [hello-sprh.sprh](../esolang/s/hello-sprh.sprh) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Sprh) · adapted |
+| Spring XML configuration | Build and configuration | [hello-spring-beans.xml](../languages/s/hello-spring-beans.xml) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Spring_Framework) | [en](https://en.wikipedia.org/wiki/Spring_Framework) | |
 | Springboard | Brainfuck family | [hello-springboard.springboard](../esolang/s/hello-springboard.springboard) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Springboard) |
 | Spruce Subtitle | Markup and styling | [hello-spruce-subtitle.stl](../languages/s/hello-spruce-subtitle.stl) | Yes | No | No | | | |
 | Spry | General-purpose | [hello-spry.sy](../languages/s/hello-spry.sy) | No | Yes | No | | | |
@@ -278,15 +308,18 @@
 | SQLite shell | Database | [hello-sqlite-shell.sqlite](../languages/s/hello-sqlite-shell.sqlite) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/SQLite) | [en](https://en.wikipedia.org/wiki/SQLite) | |
 | SQR | Database | [hello-sqr.sqr](../languages/s/hello-sqr.sqr) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/SQR) | |
 | SQRT | Other esoteric | [hello-sqrt.sqrt](../esolang/s/hello-sqrt.sqrt) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/SQRT) · adapted |
+| Squeak | General-purpose | [hello-squeak.st](../languages/s/hello-squeak.st) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Squeak) | |
 | Squint | Lisp | [hello-squint.cljs](../languages/s/hello-squint.cljs) | No | Yes | No | | | |
 | Squirrel | General-purpose | [hello-squirrel.nut](../languages/s/hello-squirrel.nut) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Squirrel_%28programming_language%29) | |
 | SR | General-purpose | [hello-sr.sr](../languages/s/hello-sr.sr) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/SR_%28programming_language%29) | |
+| SRGS (Speech Recognition Grammar) | Parser generator | [hello-srgs.grxml](../languages/s/hello-srgs.grxml) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Speech_Recognition_Grammar_Specification) | |
 | SRlang | Themed | [hello-srlang.srlang](../esolang/s/hello-srlang.srlang) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/SRlang) · adapted |
 | SSBPL | Other esoteric | [hello-ssbpl.ssbpl](../esolang/s/hello-ssbpl.ssbpl) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/SSBPL) · copied |
 | SSH client configuration | Build and configuration | [hello-ssh-config.ssh_config](../languages/s/hello-ssh-config.ssh_config) | Yes | No | No | [it](https://it.wikipedia.org/wiki/OpenSSH) | [en](https://en.wikipedia.org/wiki/OpenSSH) | |
 | SSML | Markup and styling | [hello-ssml.ssml](../languages/s/hello-ssml.ssml) | Yes | No | No | [it](https://it.wikipedia.org/wiki/SSML) | [en](https://en.wikipedia.org/wiki/Speech_Synthesis_Markup_Language) | |
 | SStak | Stack-based | [hello-sstak.sstak](../esolang/s/hello-sstak.sstak) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/SStak) · adapted |
 | ST-Guide | Markup and styling | [hello-st-guide.stg](../languages/s/hello-st-guide.stg) | No | No | No | | | |
+| STAC (SpatioTemporal Asset Catalog) | Data format | [hello-stac.stac.json](../languages/s/hello-stac.stac.json) | Yes | No | No | | | |
 | Staccues | Stack-based | [hello-staccues.staccues](../esolang/s/hello-staccues.staccues) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Staccues) · adapted |
 | Stack Up | Stack-based | [hello-stack-up.stackup](../esolang/s/hello-stack-up.stackup) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Stack_Up) · adapted |
 | Stack-based | Stack-based | [hello-stack-based.stb](../esolang/s/hello-stack-based.stb) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Stack-based) · adapted |
@@ -316,6 +349,7 @@
 | Staq | Stack-based | [hello-staq.staq](../esolang/s/hello-staq.staq) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Staq) · copied |
 | StarC | General-purpose | [hello-starc.starc](../languages/s/hello-starc.starc) | No | Yes | No | | | |
 | Starlark | Build and configuration | [hello-starlark.star](../languages/s/hello-starlark.star) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Starlark) | |
+| StarOffice Basic | BASIC | [hello-staroffice.sbl](../languages/s/hello-staroffice.sbl) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/OpenOffice_Basic) | |
 | StarPL | Other esoteric | [hello-starpl.starpl](../esolang/s/hello-starpl.starpl) | No | Yes | No | | | [Esolang](https://esolangs.org/wiki/StarPL) · copied |
 | Starry | Stack-based | [hello-starry.starry](../esolang/s/hello-starry.starry) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Starry) · copied |
 | Stata | Mathematics and statistics | [hello-stata.do](../languages/s/hello-stata.do) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Stata) | |
@@ -324,8 +358,11 @@
 | Stck | Stack-based | [hello-stck.stck](../esolang/s/hello-stck.stck) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Stck) · adapted |
 | STEP (ISO 10303-21) | Data format | [hello-step.step](../languages/s/hello-step.step) | No | No | No | | [en](https://en.wikipedia.org/wiki/ISO_10303-21) | |
 | Steve's Lava Chicken Language | Themed | [hello-steves-lava-chicken-language.lavachicken](../esolang/s/hello-steves-lava-chicken-language.lavachicken) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Steve%27s_Lava_Chicken_Language) · copied |
+| STklos | Lisp | [hello-stklos.stk](../languages/s/hello-stklos.stk) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/STklos) | |
+| STL (ASCII) | Graphics, audio and diagrams | [hello-stl.stl](../languages/s/hello-stl.stl) | No | No | No | [it](https://it.wikipedia.org/wiki/STL_%28formato_di_file%29) | [en](https://en.wikipedia.org/wiki/STL_%28file_format%29) | |
 | Stlang | Stack-based | [hello-stlang.stlang](../esolang/s/hello-stlang.stlang) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Stlang) · adapted |
 | Stlisp | Other esoteric | [hello-stlisp.stlisp](../esolang/s/hello-stlisp.stlisp) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Stlisp) · adapted |
+| Stockholm format | Data format | [hello-stockholm.sto](../languages/s/hello-stockholm.sto) | No | No | No | | [en](https://en.wikipedia.org/wiki/Stockholm_format) | |
 | STOD | Brainfuck family | [hello-stod.stod](../esolang/s/hello-stod.stod) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/STOD) · copied |
 | STON | Data format | [hello-ston.ston](../languages/s/hello-ston.ston) | No | No | No | | | |
 | Stone | General-purpose | [hello-stone.stone](../languages/s/hello-stone.stone) | No | Yes | No | | | |
@@ -340,6 +377,7 @@
 | StringTemplate | Template | [hello-stringtemplate.st](../languages/s/hello-stringtemplate.st) | Yes | No | No | | | |
 | STRong | String rewriting | [hello-strong.strong](../esolang/s/hello-strong.strong) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/STRong) · adapted |
 | STRTRAN | String rewriting | [hello-strtran.strtran](../esolang/s/hello-strtran.strtran) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/STRTRAN) · adapted |
+| Structure-data file (SDF) | Data format | [hello-sdf-chem.sdf](../languages/s/hello-sdf-chem.sdf) | No | No | No | | [en](https://en.wikipedia.org/wiki/Chemical_table_file#SDF) | |
 | Structured Text (IEC 61131-3) | Industrial and robotics | [hello-structured-text.st](../languages/s/hello-structured-text.st) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Structured_text) | |
 | Structurizr DSL | Graphics, audio and diagrams | [hello-structurizr.dsl](../languages/s/hello-structurizr.dsl) | No | No | No | | [en](https://en.wikipedia.org/wiki/C4_model) | |
 | Strvar | Output only | [hello-strvar.strvar](../esolang/s/hello-strvar.strvar) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Strvar) · adapted |
@@ -353,6 +391,7 @@
 | STXTRM | Stack-based | [hello-stxtrm.stxtrm](../esolang/s/hello-stxtrm.stxtrm) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/STXTRM) · copied |
 | Stylus | Markup and styling | [hello-stylus.styl](../languages/s/hello-stylus.styl) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Stylus_%28style_sheet_language%29) | |
 | Subleq | Cell-based | [hello-subleq.subleq](../esolang/s/hello-subleq.subleq) | Yes | Yes | Yes | [it](https://it.wikipedia.org/wiki/One_instruction_set_computer#Sottrai_e_salta_se...) | [en](https://en.wikipedia.org/wiki/One-instruction_set_computer#Subtract_and_branch_if_less_than_or_equal_to_zero) | [Esolang](https://esolangs.org/wiki/Subleq) · adapted |
+| Sublime syntax | Parser generator | [hello-sublime-syntax.sublime-syntax](../languages/s/hello-sublime-syntax.sublime-syntax) | No | No | No | [it](https://it.wikipedia.org/wiki/Sublime_Text) | [en](https://en.wikipedia.org/wiki/Sublime_Text) | |
 | Sublime Text snippet | Text processing and editors | [hello-sublime-snippet.sublime-snippet](../languages/s/hello-sublime-snippet.sublime-snippet) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Sublime_Text) | [en](https://en.wikipedia.org/wiki/Sublime_Text) | |
 | SubRip | Markup and styling | [hello-subrip.srt](../languages/s/hello-subrip.srt) | Yes | No | No | [it](https://it.wikipedia.org/wiki/SubRip) | [en](https://en.wikipedia.org/wiki/SubRip) | |
 | Subskin | Low-level | [hello-subskin.subskin](../esolang/s/hello-subskin.subskin) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Subskin) · copied |
@@ -362,6 +401,7 @@
 | Subtract | Stack-based | [hello-subtract.subtract](../esolang/s/hello-subtract.subtract) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Subtract) · adapted |
 | SubViewer | Markup and styling | [hello-subviewer.sub](../languages/s/hello-subviewer.sub) | Yes | No | No | | | |
 | Sucro (Survo) | Mathematics and statistics | [hello-sucro.sucro](../languages/s/hello-sucro.sucro) | No | Yes | No | | | |
+| sudoers | Build and configuration | [hello-sudoers.sudoers](../languages/s/hello-sudoers.sudoers) | No | No | No | [it](https://it.wikipedia.org/wiki/Sudo) | [en](https://en.wikipedia.org/wiki/Sudo) | |
 | Suffolk | Other esoteric | [hello-suffolk.suffolk](../esolang/s/hello-suffolk.suffolk) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Suffolk) · adapted |
 | Suich | Two-dimensional | [hello-suich.suich](../esolang/s/hello-suich.suich) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Suich) · adapted |
 | SUL | Functional | [hello-sul.sul](../esolang/s/hello-sul.sul) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/SUL) · adapted |
@@ -393,9 +433,13 @@
 | Sway (Fuel) | High-level | [hello-sway.sw](../languages/s/hello-sway.sw) | No | Yes | No | | | |
 | Sweave | Template | [hello-sweave.rnw](../languages/s/hello-sweave.rnw) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Sweave) | |
 | Swift | General-purpose | [hello-swift.swift](../languages/s/hello-swift.swift) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Swift_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Swift_%28programming_language%29) | |
+| Swift Package manifest | Build and configuration | [hello-swift-package.package.swift](../languages/s/hello-swift-package.package.swift) | No | Yes | No | | | |
 | SWIG | Build and configuration | [hello-swig.i](../languages/s/hello-swig.i) | Yes | No | No | [it](https://it.wikipedia.org/wiki/SWIG) | [en](https://en.wikipedia.org/wiki/SWIG) | |
 | SWING | Low-level | [hello-swing.swing](../esolang/s/hello-swing.swing) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/SWING) · adapted |
 | SwitchCase | Other esoteric | [hello-switchcase.switchcase](../esolang/s/hello-switchcase.switchcase) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/SwitchCase) · adapted |
+| SWRL | Logic and proofs | [hello-swrl.swrl](../languages/s/hello-swrl.swrl) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Semantic_Web_Rule_Language) | |
+| SXML | Data format | [hello-sxml.sxml](../languages/s/hello-sxml.sxml) | No | No | No | | [en](https://en.wikipedia.org/wiki/SXML) | |
+| Sybase ASE SQL | Database | [hello-sybase.isql](../languages/s/hello-sybase.isql) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Adaptive_Server_Enterprise) | [en](https://en.wikipedia.org/wiki/Adaptive_Server_Enterprise) | |
 | SYCL | Hardware and GPU | [hello-sycl.cpp](../languages/s/hello-sycl.cpp) | No | Yes | No | [it](https://it.wikipedia.org/wiki/SYCL) | [en](https://en.wikipedia.org/wiki/SYCL) | |
 | SyMAL | General-purpose | [hello-symal.symal](../languages/s/hello-symal.symal) | No | Yes | No | | | |
 | Symball | Other esoteric | [hello-symball.symball](../esolang/s/hello-symball.symball) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Symball) · adapted |
@@ -408,6 +452,8 @@
 | Symsyn | General-purpose | [hello-symsyn.sym](../languages/s/hello-symsyn.sym) | No | Yes | No | | | |
 | Synced | Cell-based | [hello-synced.sync](../esolang/s/hello-synced.sync) | No | No | Yes | | | [Esolang](https://esolangs.org/wiki/Synced) · adapted |
 | syncin | Other esoteric | [hello-syncin.syncin](../esolang/s/hello-syncin.syncin) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Syncin) · adapted |
+| Syslinux configuration | Build and configuration | [hello-syslinux.syslinux.cfg](../languages/s/hello-syslinux.syslinux.cfg) | No | No | No | [it](https://it.wikipedia.org/wiki/SYSLINUX) | [en](https://en.wikipedia.org/wiki/SYSLINUX) | |
+| Syslog message (RFC 5424) | Data format | [hello-syslog.syslog](../languages/s/hello-syslog.syslog) | No | No | No | [it](https://it.wikipedia.org/wiki/SysLog) | [en](https://en.wikipedia.org/wiki/Syslog) | |
 | SysML v2 | Build and configuration | [hello-sysml.sysml](../languages/s/hello-sysml.sysml) | No | | No | | [en](https://en.wikipedia.org/wiki/Systems_modeling_language) | |
 | SystemC | Hardware and GPU | [hello-systemc.cpp](../languages/s/hello-systemc.cpp) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/SystemC) | [en](https://en.wikipedia.org/wiki/SystemC) | |
 | systemd unit | Build and configuration | [hello-systemd.service](../languages/s/hello-systemd.service) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Systemd) | [en](https://en.wikipedia.org/wiki/Systemd) | |

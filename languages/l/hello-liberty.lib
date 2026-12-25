@@ -1,0 +1,5 @@
+library (hello) {
+  comment : "Hello, world!";
+  delay_model : table_lookup;
+  time_unit : "1ns";
+}

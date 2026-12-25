@@ -1,0 +1,6 @@
+program "hello"
+dcl i%
+segment 0
+	print=1:tabv(1),(w13),"Hello, world!"
+eseg 0
+end

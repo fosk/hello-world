@@ -1,0 +1,11 @@
+From: hello@example.com
+To: world@example.com
+Subject: Hello
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="frontier"
+
+--frontier
+Content-Type: text/plain; charset="us-ascii"
+
+Hello, world!
+--frontier--

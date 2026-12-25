@@ -1,0 +1,3 @@
+Sub App_Start
+	Msgbox("Hello, world!")
+End Sub

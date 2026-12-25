@@ -1,0 +1,28 @@
+//
+// Hello, world! from the GPU, through the vprintf function of the driver
+//
+.version 7.0
+.target sm_70
+.address_size 64
+
+.extern .func (.param .b32 ret) vprintf (.param .b64 format, .param .b64 args);
+.global .align 1 .b8 msg[15] = {72, 101, 108, 108, 111, 44, 32, 119, 111, 114, 108, 100, 33, 10, 0};
+
+.visible .entry hello()
+{
+    .reg .b64 %rd<3>;
+    .reg .b32 %r<2>;
+
+    mov.u64 %rd1, msg;
+    cvta.global.u64 %rd2, %rd1;
+    {
+        .param .b64 format;
+        .param .b64 args;
+        .param .b32 ret;
+        st.param.b64 [format], %rd2;
+        st.param.b64 [args], 0;
+        call.uni (ret), vprintf, (format, args);
+        ld.param.b32 %r1, [ret];
+    }
+    ret;
+}

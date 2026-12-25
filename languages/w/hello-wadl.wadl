@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<application xmlns="http://wadl.dev.java.net/2009/02">
+  <doc title="Hello, world!"/>
+  <resources base="http://example.com/">
+    <resource path="hello">
+      <method name="GET"/>
+    </resource>
+  </resources>
+</application>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<molecule xmlns="http://www.xml-cml.org/schema" id="water">
+  <name>Hello, world!</name>
+  <atomArray>
+    <atom id="a1" elementType="O" hydrogenCount="2"/>
+  </atomArray>
+</molecule>

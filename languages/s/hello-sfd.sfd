@@ -1,0 +1,16 @@
+SplineFontDB: 3.2
+FontName: Hello
+FullName: Hello
+FamilyName: Hello
+Weight: Regular
+Copyright: Hello, world!
+Version: 001.000
+ItalicAngle: 0
+UnderlinePosition: -100
+UnderlineWidth: 50
+Ascent: 800
+Descent: 200
+Encoding: ISO8859-1
+BeginChars: 256 0
+EndChars
+EndSplineFont

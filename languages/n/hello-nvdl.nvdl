@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules xmlns="http://purl.oclc.org/dsdl/nvdl/ns/structure/1.0">
+  <namespace ns="http://example.com/hello">
+    <message>Hello, world!</message>
+    <validate schema="hello.rng"/>
+  </namespace>
+  <anyNamespace><reject/></anyNamespace>
+</rules>

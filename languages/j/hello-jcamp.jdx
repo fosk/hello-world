@@ -1,0 +1,16 @@
+##TITLE= Hello, world!
+##JCAMP-DX= 4.24
+##DATA TYPE= INFRARED SPECTRUM
+##ORIGIN= hello-world
+##OWNER= public domain
+##XUNITS= 1/CM
+##YUNITS= ABSORBANCE
+##XFACTOR= 1
+##YFACTOR= 1
+##FIRSTX= 1
+##LASTX= 1
+##NPOINTS= 1
+##FIRSTY= 0
+##XYDATA= (X++(Y..Y))
+1 0
+##END=

@@ -1,0 +1,25 @@
+head	1.1;
+access;
+symbols;
+locks; strict;
+comment	@# @;
+
+
+1.1
+date	2026.12.25.00.00.00;	author hello;	state Exp;
+branches;
+next	;
+
+
+desc
+@The greeting
+@
+
+
+1.1
+log
+@Initial revision
+@
+text
+@Hello, world!
+@

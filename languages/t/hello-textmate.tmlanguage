@@ -1,0 +1,9 @@
+{
+  scopeName = 'source.hello';
+  fileTypes = ( 'hello' );
+  patterns = (
+    { name = 'string.unquoted.hello';
+      match = 'Hello, world!';
+    }
+  );
+}

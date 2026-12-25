@@ -1,0 +1,10 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix ex: <http://example.com/> .
+
+ex:GreetingShape
+    a sh:NodeShape ;
+    sh:targetClass ex:Greeting ;
+    sh:property [
+        sh:path ex:text ;
+        sh:hasValue "Hello, world!" ;
+    ] .

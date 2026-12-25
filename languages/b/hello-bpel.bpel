@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<process name="Hello" targetNamespace="http://example.com/hello"
+         xmlns="http://docs.oasis-open.org/wsbpel/2.0/process/executable"
+         xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <variables>
+    <variable name="greeting" type="xsd:string"/>
+  </variables>
+  <sequence>
+    <assign>
+      <copy>
+        <from><literal>Hello, world!</literal></from>
+        <to variable="greeting"/>
+      </copy>
+    </assign>
+  </sequence>
+</process>

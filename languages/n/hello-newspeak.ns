@@ -1,0 +1,8 @@
+class Hello usingPlatform: platform = (
+|
+	transcript = platform Transcript.
+|
+	transcript open show: 'Hello, world!'.
+)
+(
+)

@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · **Q** · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-52 languages, 27 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+55 languages, 28 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -29,6 +29,7 @@
 | QuakeC | Games and interactive fiction | [hello-quakec.qc](../languages/q/hello-quakec.qc) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/QuakeC) | |
 | QuakeScript | High-level | [hello-quakescript.quakescript](../esolang/q/hello-quakescript.quakescript) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/QuakeScript) · adapted |
 | qualm | Cell-based | [hello-qualm.qualm](../esolang/q/hello-qualm.qualm) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Qualm) · copied |
+| Quarto | Markup and styling | [hello-quarto.qmd](../languages/q/hello-quarto.qmd) | No | Yes | No | | | |
 | Quassaunt | Stack-based | [hello-quassaunt.quassaunt](../esolang/q/hello-quassaunt.quassaunt) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Quassaunt) · adapted |
 | Queen | Queue-based | [hello-queen.queen](../esolang/q/hello-queen.queen) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Queen) · copied |
 | QUEL | Database | [hello-quel.quel](../languages/q/hello-quel.quel) | No | No | No | | [en](https://en.wikipedia.org/wiki/QUEL_query_languages) | |
@@ -39,8 +40,10 @@
 | queue-based esolang | Queue-based | [hello-queue-based-esolang.queueesolang](../esolang/q/hello-queue-based-esolang.queueesolang) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Queue-based_esolang) · adapted |
 | Queueue | Queue-based | [hello-queueue.queueue](../esolang/q/hello-queueue.queueue) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Queueue) · copied |
 | QuickBASIC | BASIC | [hello-quickbasic.bas](../languages/q/hello-quickbasic.bas) | No | Yes | No | [it](https://it.wikipedia.org/wiki/QuickBASIC) | [en](https://en.wikipedia.org/wiki/QuickBASIC) | |
+| Quicken Interchange Format | Data format | [hello-qif.qif](../languages/q/hello-qif.qif) | No | No | No | | [en](https://en.wikipedia.org/wiki/Quicken_Interchange_Format) | |
 | QuickLang | Other esoteric | [hello-quicklang.quicklang](../esolang/q/hello-quicklang.quicklang) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/QuickLang) · adapted |
 | Quill | General-purpose | [hello-quill.quill](../languages/q/hello-quill.quill) | No | Yes | No | | | |
+| Quill Delta | Markup and styling | [hello-quill-delta.delta.json](../languages/q/hello-quill-delta.delta.json) | Yes | No | No | | | |
 | QuineFuck | Brainfuck family | [hello-quinefuck.quinefuck](../esolang/q/hello-quinefuck.quinefuck) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/QuineFuck) |
 | Quiner | Queue-based | [hello-quiner.quiner](../esolang/q/hello-quiner.quiner) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Quiner) · adapted |
 | Quinish | Joke | [hello-quinish.quinish](../esolang/q/hello-quinish.quinish) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Quinish) · adapted |

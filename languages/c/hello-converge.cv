@@ -1,0 +1,4 @@
+import Sys
+
+func main():
+    Sys::println("Hello, world!")

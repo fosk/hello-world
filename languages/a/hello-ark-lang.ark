@@ -1,0 +1,6 @@
+[c] func printf(fmt: ^u8, ...);
+
+pub func main(argc: int, argv: ^^u8) -> int {
+    C::printf(c"Hello, world!\n");
+    return 0;
+}

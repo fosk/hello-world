@@ -1,0 +1,4 @@
+drawCLEAR 0 0 0
+color white
+text "Hello, world!"@crlf
+waitKEY

@@ -1,0 +1,13 @@
+.version 49 0
+.class public super Hello
+.super java/lang/Object
+
+.method public static main : ([Ljava/lang/String;)V
+    .code stack 2 locals 1
+        getstatic Field java/lang/System out Ljava/io/PrintStream;
+        ldc "Hello, world!"
+        invokevirtual Method java/io/PrintStream println (Ljava/lang/String;)V
+        return
+    .end code
+.end method
+.end class

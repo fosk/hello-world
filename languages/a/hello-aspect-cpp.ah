@@ -1,0 +1,7 @@
+#include <iostream>
+
+aspect Hello {
+    advice execution("% main(...)") : before() {
+        std::cout << "Hello, world!" << std::endl;
+    }
+};

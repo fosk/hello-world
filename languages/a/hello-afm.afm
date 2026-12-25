@@ -1,0 +1,13 @@
+StartFontMetrics 4.1
+Comment Hello, world!
+FontName Hello
+FullName Hello
+FamilyName Hello
+Weight Regular
+ItalicAngle 0
+IsFixedPitch false
+FontBBox 0 0 500 700
+StartCharMetrics 1
+C 33 ; WX 333 ; N exclam ; B 130 -9 238 676 ;
+EndCharMetrics
+EndFontMetrics

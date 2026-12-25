@@ -1,0 +1,5 @@
+/* Hello, world! */
+#define hi_width 8
+#define hi_height 5
+static unsigned char hi_bits[] = {
+   0xe9, 0x49, 0x4f, 0x49, 0xe9 };

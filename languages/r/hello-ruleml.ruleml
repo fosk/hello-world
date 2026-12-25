@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RuleML xmlns="http://ruleml.org/spec">
+  <Assert>
+    <Atom>
+      <Rel>greeting</Rel>
+      <Data>Hello, world!</Data>
+    </Atom>
+  </Assert>
+</RuleML>

@@ -1,0 +1,2 @@
+check program hello with path "/bin/echo 'Hello, world!'"
+  if status != 0 then alert

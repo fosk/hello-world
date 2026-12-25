@@ -1,0 +1,9 @@
+%YAML 1.2
+---
+name: Hello
+file_extensions: [hello]
+scope: source.hello
+contexts:
+  main:
+    - match: 'Hello, world!'
+      scope: string.unquoted.hello

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<domain type="kvm">
+  <name>hello</name>
+  <description>Hello, world!</description>
+  <memory unit="MiB">64</memory>
+  <os><type arch="x86_64">hvm</type></os>
+</domain>

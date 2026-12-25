@@ -1,0 +1,15 @@
+begin TOOL Hello;
+includes Framework;
+
+class HelloClass inherits from Object
+has public
+  method Init;
+end class;
+
+method HelloClass.Init
+begin
+  super.Init();
+  task.lgr.putline('Hello, world!');
+end method;
+
+end Hello;

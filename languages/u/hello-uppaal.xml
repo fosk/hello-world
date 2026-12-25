@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nta>
+  <declaration>const string greeting = "Hello, world!";</declaration>
+  <template>
+    <name>Hello</name>
+    <location id="id0"/>
+    <init ref="id0"/>
+  </template>
+  <system>system Hello;</system>
+</nta>

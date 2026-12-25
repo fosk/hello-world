@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ldml>
+  <identity>
+    <version number="1"/>
+    <language type="en"/>
+  </identity>
+  <localeDisplayNames>
+    <keys><key type="greeting">Hello, world!</key></keys>
+  </localeDisplayNames>
+</ldml>

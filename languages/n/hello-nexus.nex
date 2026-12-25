@@ -1,0 +1,9 @@
+#NEXUS
+[Hello, world!]
+BEGIN TAXA;
+  DIMENSIONS NTAX=2;
+  TAXLABELS Hello World;
+END;
+BEGIN TREES;
+  TREE hello = (Hello, World);
+END;

@@ -1,0 +1,4 @@
+function main()
+{
+    std::out.printf("Hello, world!\n");
+}

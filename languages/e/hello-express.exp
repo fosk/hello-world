@@ -1,0 +1,7 @@
+SCHEMA hello;
+
+CONSTANT
+  greeting : STRING := 'Hello, world!';
+END_CONSTANT;
+
+END_SCHEMA;

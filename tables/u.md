@@ -2,22 +2,27 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · **U** · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-75 languages, 44 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+85 languages, 45 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
+| U-Boot script | Shell | [hello-u-boot.cmd](../languages/u/hello-u-boot.cmd) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Das_U-Boot) | [en](https://en.wikipedia.org/wiki/Das_U-Boot) | |
 | uBasic/4tH | BASIC | [hello-ubasic-4th.bas](../languages/u/hello-ubasic-4th.bas) | No | Yes | No | | | |
 | Ubercode | General-purpose | [hello-ubercode.cls](../languages/u/hello-ubercode.cls) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Ubercode) | |
 | UberGenes | Low-level | [hello-ubergenes.ug](../esolang/u/hello-ubergenes.ug) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/UberGenes) · adapted |
 | Ubiquity (Mozilla) | General-purpose | [hello-ubiquity.ubiquity](../languages/u/hello-ubiquity.ubiquity) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Ubiquity_%28Firefox%29) | |
 | UCanCode | Other esoteric | [hello-ucancode.ucancode](../esolang/u/hello-ucancode.ucancode) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/UCanCode) · adapted |
 | UCI (OpenWrt) | Build and configuration | [hello-uci.uci](../languages/u/hello-uci.uci) | No | No | No | | | |
+| UCL (Universal Configuration Language) | Build and configuration | [hello-ucl.ucl](../languages/u/hello-ucl.ucl) | No | No | No | | | |
 | UClang&#42; | Low-level | [hello-uclang-star.uclang](../esolang/u/hello-uclang-star.uclang) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/UClang%2A) · adapted |
 | ucode | General-purpose | [hello-ucode.uc](../languages/u/hello-ucode.uc) | No | Yes | No | | | |
 | UCSD Pascal | General-purpose | [hello-ucsd-pascal.text](../languages/u/hello-ucsd-pascal.text) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/UCSD_Pascal) | [en](https://en.wikipedia.org/wiki/UCSD_Pascal) | |
+| udev rules | Build and configuration | [hello-udev.rules](../languages/u/hello-udev.rules) | No | No | No | [it](https://it.wikipedia.org/wiki/Udev) | [en](https://en.wikipedia.org/wiki/Udev) | |
 | Udymts | Joke | [hello-udymts.udymts](../esolang/u/hello-udymts.udymts) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Udymts) · adapted |
 | Ueck | Other esoteric | [hello-ueck.ueck](../esolang/u/hello-ueck.ueck) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Ueck) · adapted |
+| UEFI Shell script | Shell | [hello-uefi-shell.nsh](../languages/u/hello-uefi-shell.nsh) | No | Yes | No | [it](https://it.wikipedia.org/wiki/UEFI) | [en](https://en.wikipedia.org/wiki/UEFI#UEFI shell) | |
 | UFSA | Other esoteric | [hello-ufsa.ufsa](../esolang/u/hello-ufsa.ufsa) | No | No | Yes | | | [Esolang](https://esolangs.org/wiki/UFSA) · adapted |
+| ugBASIC | BASIC | [hello-ugbasic.ugb](../languages/u/hello-ugbasic.ugb) | No | Yes | No | | | |
 | UGGA | Cell-based | [hello-ugga.ugga](../esolang/u/hello-ugga.ugga) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/UGGA) · adapted |
 | Uhidklol | Low-level | [hello-uhidklol.uhidklol](../esolang/u/hello-uhidklol.uhidklol) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Uhidklol) · adapted |
 | UIML | Markup and styling | [hello-uiml.uiml](../languages/u/hello-uiml.uiml) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/UIML) | |
@@ -29,6 +34,7 @@
 | Umajin | General-purpose | [hello-umajin.u](../languages/u/hello-umajin.u) | No | Yes | No | | | |
 | Umka | General-purpose | [hello-umka.um](../languages/u/hello-umka.um) | Yes | Yes | No | | | |
 | Umple | General-purpose | [hello-umple.ump](../languages/u/hello-umple.ump) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Umple) | |
+| UN/EDIFACT | Data format | [hello-edifact.edi](../languages/e/hello-edifact.edi) | No | No | No | [it](https://it.wikipedia.org/wiki/EDIFACT) | [en](https://en.wikipedia.org/wiki/EDIFACT) | |
 | Unasm | Joke | [hello-unasm.unasm](../esolang/u/hello-unasm.unasm) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Unasm) · adapted |
 | UNBABTIZED | Output only | [hello-unbabtized.unbabtized](../esolang/u/hello-unbabtized.unbabtized) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/UNBABTIZED) · adapted |
 | unc | Low-level | [hello-unc.unc](../esolang/u/hello-unc.unc) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Unc) · adapted |
@@ -49,6 +55,8 @@
 | Unique | Other esoteric | [hello-unique.unique](../esolang/u/hello-unique.unique) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Unique) · adapted |
 | Unison | General-purpose | [hello-unison.u](../languages/u/hello-unison.u) | No | Yes | No | | | |
 | UNITE | Other esoteric | [hello-unite.unite](../esolang/u/hello-unite.unite) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/UNITE) · adapted |
+| Universal Business Language | Data format | [hello-ubl.xml](../languages/u/hello-ubl.xml) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Universal_Business_Language) | |
+| Universal Scene Description | Graphics, audio and diagrams | [hello-usd.usda](../languages/u/hello-usd.usda) | No | No | No | | [en](https://en.wikipedia.org/wiki/Universal_Scene_Description) | |
 | Unlambda | Functional | [hello-unlambda.unl](../languages/u/hello-unlambda.unl) | Yes | Yes | Yes | | [en](https://en.wikipedia.org/wiki/Unlambda) | [Esolang](https://esolangs.org/wiki/Unlambda) · copied |
 | UnnumericJS | Output only | [hello-unnumericjs.unnumericjs](../esolang/u/hello-unnumericjs.unnumericjs) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/UnnumericJS) · adapted |
 | UnnumericPy | High-level | [hello-unnumericpy.unnumericpy](../esolang/u/hello-unnumericpy.unnumericpy) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/UnnumericPy) · adapted |
@@ -58,6 +66,8 @@
 | Unsquare | Stack-based | [hello-unsquare.unsquare](../esolang/u/hello-unsquare.unsquare) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Unsquare) · adapted |
 | Untitled | Two-dimensional | [hello-untitled.untitled](../esolang/u/hello-untitled.untitled) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Untitled) · adapted |
 | UpDown | Low-level | [hello-updown.updown](../esolang/u/hello-updown.updown) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/UpDown) · adapted |
+| UPPAAL model | Logic and proofs | [hello-uppaal.xml](../languages/u/hello-uppaal.xml) | No | No | No | [it](https://it.wikipedia.org/wiki/UPPAAL) | [en](https://en.wikipedia.org/wiki/Uppaal_Model_Checker) | |
+| Upstart job | Build and configuration | [hello-upstart.conf](../languages/u/hello-upstart.conf) | No | No | No | [it](https://it.wikipedia.org/wiki/Upstart) | [en](https://en.wikipedia.org/wiki/Upstart_%28software%29) | |
 | Ur/Web | Functional | [hello-urweb.ur](../languages/u/hello-urweb.ur) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Ur_%28programming_language%29) | |
 | Uranium-235 | Functional | [hello-uranium-235.uranium235](../esolang/u/hello-uranium-235.uranium235) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Uranium-235) · adapted |
 | urbiscript | Industrial and robotics | [hello-urbiscript.u](../languages/u/hello-urbiscript.u) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/URBI) | |

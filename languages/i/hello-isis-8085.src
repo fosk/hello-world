@@ -1,0 +1,19 @@
+; Intel MDS with ISIS-II: WRITE is system call 4, EXIT is 9
+        NAME    HELLO
+        EXTRN   ISIS
+        CSEG
+START:  MVI     C,4
+        LXI     D,WBLK
+        CALL    ISIS
+        MVI     C,9
+        LXI     D,XBLK
+        CALL    ISIS
+        DSEG
+WBLK:   DW      0               ; console output
+        DW      MSG
+        DW      15
+        DW      STAT
+XBLK:   DW      STAT
+STAT:   DS      2
+MSG:    DB      'Hello, world!',13,10
+        END     START

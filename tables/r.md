@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · **R** · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-178 languages, 102 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+191 languages, 109 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -45,11 +45,15 @@
 | RBS | Data format | [hello-rbs.rbs](../languages/r/hello-rbs.rbs) | No | No | No | [it](https://it.wikipedia.org/wiki/Ruby_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Ruby_%28programming_language%29) | |
 | rc (Plan 9) | Shell | [hello-rc.rc](../languages/r/hello-rc.rc) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Rc_%28Unix_shell%29) | |
 | Rchdcgmfxrnhejwk | Joke | [hello-rchdcgmfxrnhejwk.rchdcg](../esolang/r/hello-rchdcgmfxrnhejwk.rchdcg) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Rchdcgmfxrnhejwk) · adapted |
+| RCS file | Data format | [hello-rcs.rcsfile](../languages/r/hello-rcs.rcsfile) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Revision_Control_System) | |
 | Rd (R documentation) | Markup and styling | [hello-rd.rd](../languages/r/hello-rd.rd) | Yes | No | No | | | |
+| RDF Schema | Data format | [hello-rdfs.rdfs](../languages/r/hello-rdfs.rdfs) | No | No | No | [it](https://it.wikipedia.org/wiki/RDF_Schema) | [en](https://en.wikipedia.org/wiki/RDF_Schema) | |
 | RDF/XML | Data format | [hello-rdf-xml.rdf](../languages/r/hello-rdf-xml.rdf) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/RDF/XML) | |
+| RDFa | Markup and styling | [hello-rdfa.html](../languages/r/hello-rdfa.html) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/RDFa) | |
 | RDoc | Markup and styling | [hello-rdoc.rdoc](../languages/r/hello-rdoc.rdoc) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/RDoc) | |
 | Re&#58;direction | Two-dimensional | [hello-redirection.redirection](../esolang/r/hello-redirection.redirection) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Re:direction) · copied |
 | re2c | Parser generator | [hello-re2c.re](../languages/r/hello-re2c.re) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Re2c) | |
+| React Native | General-purpose | [hello-react-native.native.jsx](../languages/r/hello-react-native.native.jsx) | No | Yes | No | [it](https://it.wikipedia.org/wiki/React_Native) | [en](https://en.wikipedia.org/wiki/React_Native) | |
 | Readable | Cell-based | [hello-readable.rdb](../esolang/r/hello-readable.rdb) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Readable) · copied |
 | Readable Brainfuck | Brainfuck family | [hello-readable-brainfuck.rbf](../esolang/r/hello-readable-brainfuck.rbf) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Readable_Brainfuck) · adapted |
 | Readline configuration | Build and configuration | [hello-readline.inputrc](../languages/r/hello-readline.inputrc) | No | No | No | | [en](https://en.wikipedia.org/wiki/GNU_Readline) | |
@@ -61,6 +65,7 @@
 | Rebmu | Golfing | [hello-rebmu.rebmu](../esolang/r/hello-rebmu.rebmu) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Rebmu) · adapted |
 | Rebol | General-purpose | [hello-rebol.r3](../languages/r/hello-rebol.r3) | No | Yes | No | [it](https://it.wikipedia.org/wiki/REBOL) | [en](https://en.wikipedia.org/wiki/Rebol) | |
 | Recall | Stack-based | [hello-recall.recall](../esolang/r/hello-recall.recall) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Recall) · copied |
+| Recfiles (GNU recutils) | Data format | [hello-recfiles.rec](../languages/r/hello-recfiles.rec) | Yes | No | No | | | |
 | Record | Other esoteric | [hello-record.record](../esolang/r/hello-record.record) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Record) · adapted |
 | Recurl | Other esoteric | [hello-recurl.recurl](../esolang/r/hello-recurl.recurl) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Recurl) · copied |
 | Recurse | Two-dimensional | [hello-recurse.recurse](../esolang/r/hello-recurse.recurse) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Recurse) · adapted |
@@ -87,14 +92,17 @@
 | Reia | General-purpose | [hello-reia.re](../languages/r/hello-reia.re) | No | Yes | No | | | |
 | Relation | Database | [hello-relation.rel](../languages/r/hello-relation.rel) | No | Yes | No | | | |
 | RELATIONS | Joke | [hello-relations.relations](../esolang/r/hello-relations.relations) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/RELATIONS) · adapted |
+| RELAX Core | Logic and proofs | [hello-relax-core.rxm](../languages/r/hello-relax-core.rxm) | Yes | No | No | | | |
 | RELAX NG | Data format | [hello-relax-ng.rng](../languages/r/hello-relax-ng.rng) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/RELAX_NG) | |
 | RELAX NG Compact | Data format | [hello-relax-ng-compact.rnc](../languages/r/hello-relax-ng-compact.rnc) | No | No | No | | [en](https://en.wikipedia.org/wiki/RELAX_NG) | |
 | Remove Line Numbers | Other esoteric | [hello-remove-line-numbers.removelinenumbers](../esolang/r/hello-remove-line-numbers.removelinenumbers) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Remove_Line_Numbers) · adapted |
 | Remove n' Check | String rewriting | [hello-remove-n-check.rnc](../esolang/r/hello-remove-n-check.rnc) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Remove_n%27_Check) · adapted |
 | Ren'Py | Games and interactive fiction | [hello-renpy.rpy](../languages/r/hello-renpy.rpy) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Ren%27Py) | [en](https://en.wikipedia.org/wiki/Ren%27Py) | |
 | RenderMan Shading Language | Hardware and GPU | [hello-renderman-sl.sl](../languages/r/hello-renderman-sl.sl) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/RenderMan_Shading_Language) | |
+| RenderScript | Hardware and GPU | [hello-renderscript.rs](../languages/r/hello-renderscript.rs) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/RenderScript) | |
 | Renumbering | Other esoteric | [hello-renumbering.renumbering](../esolang/r/hello-renumbering.renumbering) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Renumbering) · copied |
 | Replace | Other esoteric | [hello-replace.replace](../esolang/r/hello-replace.replace) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Replace) · adapted |
+| Report Definition Language | Markup and styling | [hello-rdl.rdl](../languages/r/hello-rdl.rdl) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/SQL_Server_Reporting_Services) | |
 | ReScript | General-purpose | [hello-rescript.res](../languages/r/hello-rescript.res) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/ReScript) | |
 | Reset | Other esoteric | [hello-reset.reset](../esolang/r/hello-reset.reset) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Reset) · adapted |
 | ResPlicate | Queue-based | [hello-resplicate.res](../esolang/r/hello-resplicate.res) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/ResPlicate) · adapted |
@@ -116,10 +124,12 @@
 | Rhapsody | Graphics, audio and diagrams | [hello-rhapsody.rhapsody](../esolang/r/hello-rhapsody.rhapsody) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Rhapsody) · adapted |
 | rhine | Lisp | [hello-rhine.rh](../languages/r/hello-rhine.rh) | No | Yes | No | | | |
 | rhokell | Functional | [hello-rhokell.rhk](../esolang/r/hello-rhokell.rhk) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Rhokell) · copied |
+| Rholang | General-purpose | [hello-rholang.rho](../languages/r/hello-rholang.rho) | No | Yes | No | | | |
 | Rhombus | General-purpose | [hello-rhombus.rhm](../languages/r/hello-rhombus.rhm) | No | Yes | No | | | |
 | Rhope | General-purpose | [hello-rhope.rhope](../languages/r/hello-rhope.rhope) | No | Yes | No | | | |
 | Rhovas | General-purpose | [hello-rhovas.rhovas](../languages/r/hello-rhovas.rhovas) | No | Yes | No | | | |
 | RHOVL | Other esoteric | [hello-rhovl.txt](../esolang/r/hello-rhovl.txt) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/RHOVL) · adapted |
+| RHTML (Ruby on Rails) | Template | [hello-rhtml.rhtml](../languages/r/hello-rhtml.rhtml) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/ERuby) | |
 | Rhymolang | Joke | [hello-rhymolang.rhymolang](../esolang/r/hello-rhymolang.rhymolang) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Rhymolang) · adapted |
 | Rich text (enriched) | Markup and styling | [hello-enriched-text.etf](../languages/e/hello-enriched-text.etf) | No | No | No | | [en](https://en.wikipedia.org/wiki/Enriched_text) | |
 | Rick Roll | General-purpose | [hello-rick-roll.rickroll](../languages/r/hello-rick-roll.rickroll) | No | Yes | Yes | | | |
@@ -139,6 +149,7 @@
 | Roadrunner | Brainfuck family | [hello-roadrunner.roadrunner](../languages/r/hello-roadrunner.roadrunner) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Roadrunner) · adapted |
 | Robot Framework | General-purpose | [hello-robot-framework.robot](../languages/r/hello-robot-framework.robot) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Robot_Framework) | |
 | Robotic (MegaZeux) | Games and interactive fiction | [hello-robotic.robotic](../languages/r/hello-robotic.robotic) | No | Yes | No | [it](https://it.wikipedia.org/wiki/ZZT_%28videogioco%29) | [en](https://en.wikipedia.org/wiki/ZZT) | |
+| robots.txt | Data format | [hello-robots.txt](../languages/r/hello-robots.txt) | No | No | No | [it](https://it.wikipedia.org/wiki/Protocollo_di_esclusione_robot) | [en](https://en.wikipedia.org/wiki/Robots.txt) | |
 | Roc | Functional | [hello-roc.roc](../languages/r/hello-roc.roc) | No | Yes | No | | | |
 | Rockstar | Pseudonatural | [hello-rockstar.rock](../languages/r/hello-rockstar.rock) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Rockstar) · adapted |
 | Rocky Mountain BASIC (HP) | BASIC | [hello-rocky-mountain-basic.bas](../languages/r/hello-rocky-mountain-basic.bas) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Rocky_Mountain_BASIC) | |
@@ -168,6 +179,7 @@
 | RPM spec | Build and configuration | [hello-rpm-spec.spec](../languages/r/hello-rpm-spec.spec) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/RPM_Package_Manager) | [en](https://en.wikipedia.org/wiki/RPM_Package_Manager) | |
 | rrreplace | Functional | [hello-rrreplace.rrreplace](../esolang/r/hello-rrreplace.rrreplace) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Rrreplace) · adapted |
 | RSL (RS-Bank) | Database | [hello-rsl.mac](../languages/r/hello-rsl.mac) | No | Yes | No | | | |
+| RSpec | Build and configuration | [hello-rspec.spec.rb](../languages/r/hello-rspec.spec.rb) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/RSpec) | |
 | RSS | Data format | [hello-rss.rss](../languages/r/hello-rss.rss) | Yes | No | No | [it](https://it.wikipedia.org/wiki/RSS) | [en](https://en.wikipedia.org/wiki/RSS) | |
 | RSSB | Low-level | [hello-rssb.rssb](../esolang/r/hello-rssb.rssb) | Yes | Yes | Yes | [it](https://it.wikipedia.org/wiki/One_instruction_set_computer#Sottrai_e_salta_se_c%27%C3%A8_riporto_%28RSSB%29) | [en](https://en.wikipedia.org/wiki/One-instruction_set_computer#Reverse_subtract_and_skip_if_borrow) | [Esolang](https://esolangs.org/wiki/RSSB) · adapted |
 | RTF | Markup and styling | [hello-rtf.rtf](../languages/r/hello-rtf.rtf) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Rich_Text_Format) | [en](https://en.wikipedia.org/wiki/Rich_Text_Format) | |
@@ -177,6 +189,7 @@
 | Ruck | Brainfuck family | [hello-ruck.ruck](../esolang/r/hello-ruck.ruck) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Ruck) · adapted |
 | Ruckfish | Brainfuck family | [hello-ruckfish.ruckfish](../esolang/r/hello-ruckfish.ruckfish) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Ruckfish) · adapted |
 | ruiebce | Markup and styling | [hello-ruiebce.ruiebce](../esolang/r/hello-ruiebce.ruiebce) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Ruiebce) · adapted |
+| RuleML | Logic and proofs | [hello-ruleml.ruleml](../languages/r/hello-ruleml.ruleml) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/RuleML) | |
 | RUM | Brainfuck family | [hello-rum.rum](../esolang/r/hello-rum.rum) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/RUM) · copied |
 | Run BASIC | BASIC | [hello-run-basic.bas](../languages/r/hello-run-basic.bas) | No | Yes | No | | | |
 | Rune | General-purpose | [hello-rune.rn](../languages/r/hello-rune.rn) | No | Yes | No | | | |

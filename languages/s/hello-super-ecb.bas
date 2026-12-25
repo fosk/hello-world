@@ -1,0 +1,3 @@
+10 WIDTH 80
+20 LOCATE 0,0
+30 PRINT "Hello, world!"

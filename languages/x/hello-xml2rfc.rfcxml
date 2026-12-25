@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rfc xmlns:xi="http://www.w3.org/2001/XInclude" category="info" docName="draft-hello-world-00" ipr="trust200902" submissionType="independent" version="3">
+  <front>
+    <title>Hello</title>
+    <author fullname="Hello World"/>
+    <date year="2026" month="December"/>
+  </front>
+  <middle>
+    <section><name>Greeting</name><t>Hello, world!</t></section>
+  </middle>
+</rfc>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nitf>
+  <head>
+    <title>Hello</title>
+  </head>
+  <body>
+    <body.head>
+      <hedline><hl1>Hello, world!</hl1></hedline>
+    </body.head>
+  </body>
+</nitf>

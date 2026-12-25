@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="http://www.omg.org/spec/CMMN/20151109/MODEL" id="hello" targetNamespace="http://example.com/hello">
+  <case id="greeting">
+    <casePlanModel id="plan" name="Hello">
+      <planItem id="item" definitionRef="task"/>
+      <humanTask id="task" name="Hello, world!"/>
+    </casePlanModel>
+  </case>
+</definitions>

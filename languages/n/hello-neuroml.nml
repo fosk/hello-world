@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" id="hello">
+  <notes>Hello, world!</notes>
+</neuroml>

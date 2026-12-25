@@ -1,0 +1,33 @@
+{
+  "type": "Program",
+  "sourceType": "script",
+  "body": [
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "optional": false,
+        "callee": {
+          "type": "MemberExpression",
+          "computed": false,
+          "optional": false,
+          "object": {
+            "type": "Identifier",
+            "name": "console"
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "log"
+          }
+        },
+        "arguments": [
+          {
+            "type": "Literal",
+            "value": "Hello, world!",
+            "raw": "\"Hello, world!\""
+          }
+        ]
+      }
+    }
+  ]
+}

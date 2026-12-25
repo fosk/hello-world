@@ -1,0 +1,6 @@
+-- Hello, world!
+entity HELLO is
+  generic (PHYSICAL_PIN_MAP : string := "DIP");
+  port (TCK, TDI, TMS : in bit; TDO : out bit);
+  use STD_1149_1_2001.all;
+end HELLO;

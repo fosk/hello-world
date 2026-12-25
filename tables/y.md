@@ -2,13 +2,14 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · **Y** · [Z](z.md) · [Other scripts](other.md)
 
-36 languages, 23 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+38 languages, 23 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
 | YAASEL | Stack-based | [hello-yaasel.yaasel](../esolang/y/hello-yaasel.yaasel) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/YAASEL) · adapted |
 | Yabasic | BASIC | [hello-yabasic.yab](../languages/y/hello-yabasic.yab) | Yes | Yes | No | | | |
 | Yacas | Mathematics and statistics | [hello-yacas.ys](../languages/y/hello-yacas.ys) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Yacas) | [en](https://en.wikipedia.org/wiki/Yacas) | |
+| Yacc | Parser generator | [hello-yacc.y](../languages/y/hello-yacc.y) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Yacc) | [en](https://en.wikipedia.org/wiki/Yacc) | |
 | Yael | Low-level | [hello-yael.yael](../esolang/y/hello-yael.yael) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Yael) · adapted |
 | YAML | Data format | [hello-yaml.yaml](../languages/y/hello-yaml.yaml) | Yes | No | No | [it](https://it.wikipedia.org/wiki/YAML) | [en](https://en.wikipedia.org/wiki/YAML) | |
 | YAMLScript | Build and configuration | [hello-yamlscript.ys](../languages/y/hello-yamlscript.ys) | No | Yes | No | | | |
@@ -26,6 +27,7 @@
 | Yecc | Parser generator | [hello-yecc.yrl](../languages/y/hello-yecc.yrl) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Yacc) | [en](https://en.wikipedia.org/wiki/Yacc) | |
 | YEOOIIOOIOA | Functional | [hello-yeooiiooioa.yeooiiooioa](../esolang/y/hello-yeooiiooioa.yeooiiooioa) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/YEOOIIOOIOA) · copied |
 | Yes/No | Other esoteric | [hello-yes-no.yesno](../esolang/y/hello-yes-no.yesno) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Yes/No) · adapted |
+| Yet Another Scripting Language (YASL) | General-purpose | [hello-yasl.yasl](../languages/y/hello-yasl.yasl) | No | Yes | No | | | |
 | Yeti | Functional | [hello-yeti.yeti](../languages/y/hello-yeti.yeti) | No | Yes | No | | | |
 | Yo | Pseudonatural | [hello-yo.yo](../esolang/y/hello-yo.yo) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Yo) · adapted |
 | Yodl | Markup and styling | [hello-yodl.yo](../languages/y/hello-yodl.yo) | Yes | Yes | No | | | |

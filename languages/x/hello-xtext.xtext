@@ -1,0 +1,6 @@
+grammar org.example.Hello with org.eclipse.xtext.common.Terminals
+
+generate hello "http://www.example.org/hello"
+
+Greeting:
+    text='Hello, world!';

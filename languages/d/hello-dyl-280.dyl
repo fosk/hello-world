@@ -1,0 +1,6 @@
+FILE INFILE INPUT FB
+REPORT 80 WIDE
+LIST 'Hello, world!'
+STOP
+FIN
+/*

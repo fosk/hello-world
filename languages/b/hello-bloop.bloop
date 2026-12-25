@@ -1,0 +1,4 @@
+DEFINE PROCEDURE "HELLO" [N]:
+BLOCK 0: BEGIN
+     PRINT ["Hello, world!"]
+BLOCK 0: END.

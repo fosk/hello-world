@@ -1,0 +1,11 @@
+HELLO    CSECT
+         USING HELLO,15
+         LR    2,14
+         DROP  15
+         BALR  12,0
+         USING *,12
+         WRTERM 'Hello, world!'
+         LR    14,2
+         SR    15,15
+         BR    14
+         END   HELLO

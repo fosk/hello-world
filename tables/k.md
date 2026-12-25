@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · **K** · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-72 languages, 25 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+78 languages, 25 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -16,12 +16,14 @@
 | Kakoune script | Text processing and editors | [hello-kakoune.kak](../languages/k/hello-kakoune.kak) | Yes | Yes | No | | | |
 | Kal | General-purpose | [hello-kal.kal](../languages/k/hello-kal.kal) | No | Yes | No | | | |
 | Kalgarn | Other esoteric | [hello-kalgarn.kalgarn](../esolang/k/hello-kalgarn.kalgarn) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Kalgarn) · adapted |
+| Kalyn | Functional | [hello-kalyn.kalyn](../languages/k/hello-kalyn.kalyn) | No | Yes | No | | | |
 | Kamailio configuration | Build and configuration | [hello-kamailio.cfg](../languages/k/hello-kamailio.cfg) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Kamailio) | |
 | KanjiCode | Other esoteric | [hello-kanjicode.kanjicode](../esolang/k/hello-kanjicode.kanjicode) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/KanjiCode) · copied |
 | KAP | General-purpose | [hello-kap.kap](../languages/k/hello-kap.kap) | No | Yes | No | | | |
 | Karel (FANUC) | Industrial and robotics | [hello-karel-fanuc.kl](../languages/k/hello-karel-fanuc.kl) | No | Yes | No | | | |
 | Kate | Joke | [hello-kate.kate](../esolang/k/hello-kate.kate) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Kate) · adapted |
 | Kava | Other esoteric | [hello-kava.kava](../esolang/k/hello-kava.kava) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Kava) · copied |
+| Kawa | Lisp | [hello-kawa.scm](../languages/k/hello-kawa.scm) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Kawa_%28Scheme_implementation%29) | |
 | Kaya | General-purpose | [hello-kaya.k](../languages/k/hello-kaya.k) | No | Yes | No | | | |
 | KCL | Build and configuration | [hello-kcl.kcl](../languages/k/hello-kcl.kcl) | No | Yes | No | | | |
 | Kcufniarb (Buckets) | Brainfuck family | [hello-kcufniarb-buckets.kcufbuckets](../esolang/k/hello-kcufniarb-buckets.kcufbuckets) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Kcufniarb_%28Buckets%29) · adapted |
@@ -35,8 +37,10 @@
 | KerfScript | General-purpose | [hello-kerfscript.kerf](../languages/k/hello-kerfscript.kerf) | No | Yes | No | | | |
 | Kex | General-purpose | [hello-kex.kex](../languages/k/hello-kex.kex) | No | Yes | No | | | |
 | KeyStar | Low-level | [hello-keystar.ksr](../esolang/k/hello-keystar.ksr) | No | No | No | | | [Esolang](https://esolangs.org/wiki/KeyStar) · adapted |
+| KiCad PCB | Hardware and GPU | [hello-kicad-pcb.kicad_pcb](../languages/k/hello-kicad-pcb.kicad_pcb) | No | No | No | [it](https://it.wikipedia.org/wiki/KiCad) | [en](https://en.wikipedia.org/wiki/KiCad) | |
 | KiCad schematic | Hardware and GPU | [hello-kicad-schematic.kicad_sch](../languages/k/hello-kicad-schematic.kicad_sch) | No | No | No | [it](https://it.wikipedia.org/wiki/KiCad) | [en](https://en.wikipedia.org/wiki/KiCad) | |
 | Kickstart (Anaconda) | Build and configuration | [hello-kickstart.ks.cfg](../languages/k/hello-kickstart.ks.cfg) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Kickstart_%28Linux%29) | [en](https://en.wikipedia.org/wiki/Kickstart_%28Linux%29) | |
+| Kid | Template | [hello-kid.kid](../languages/k/hello-kid.kid) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Comparison_of_web_template_engines) | |
 | KimL | Other esoteric | [hello-kiml.kiml](../esolang/k/hello-kiml.kiml) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/KimL) · adapted |
 | Kinx | General-purpose | [hello-kinx.kx](../languages/k/hello-kinx.kx) | No | Yes | No | | | |
 | Kipple | Stack-based | [hello-kipple.kipple](../languages/k/hello-kipple.kipple) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Kipple) · adapted |
@@ -68,6 +72,7 @@
 | Kotlin Script | General-purpose | [hello-kotlin-script.kts](../languages/k/hello-kotlin-script.kts) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Kotlin_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Kotlin) | |
 | Koto | General-purpose | [hello-koto.koto](../languages/k/hello-koto.koto) | No | Yes | No | | | |
 | Kpcaaeths | Other esoteric | [hello-kpcaaeths.kpcaaeths](../esolang/k/hello-kpcaaeths.kpcaaeths) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Kpcaaeths) · adapted |
+| Krakatau assembler | Assembly and bytecode | [hello-krakatau.kj](../languages/k/hello-krakatau.kj) | No | Yes | No | | | |
 | KRL (KUKA) | Industrial and robotics | [hello-krl.src](../languages/k/hello-krl.src) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/KUKA_Robot_Language) | |
 | kS | Other esoteric | [hello-ks.ks](../esolang/k/hello-ks.ks) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/KS) · adapted |
 | KSI | General-purpose | [hello-ksi.ksi](../languages/k/hello-ksi.ksi) | No | Yes | No | | | |
@@ -75,6 +80,7 @@
 | Kubernetes manifest | Build and configuration | [hello-kubernetes.yaml](../languages/k/hello-kubernetes.yaml) | No | No | No | [it](https://it.wikipedia.org/wiki/Kubernetes) | [en](https://en.wikipedia.org/wiki/Kubernetes) | |
 | Kuin | General-purpose | [hello-kuin.kn](../languages/k/hello-kuin.kn) | No | Yes | No | | | |
 | KuMir | General-purpose | [hello-kumir.kum](../languages/k/hello-kumir.kum) | No | Yes | No | | | |
+| Kuroko | General-purpose | [hello-kuroko.krk](../languages/k/hello-kuroko.krk) | No | Yes | No | | | |
 | Kusto (KQL) | Database | [hello-kql.kql](../languages/k/hello-kql.kql) | No | No | No | | [en](https://en.wikipedia.org/wiki/Azure_Data_Explorer) | |
 | Kv (Kivy) | Markup and styling | [hello-kv.kv](../languages/k/hello-kv.kv) | No | | No | [it](https://it.wikipedia.org/wiki/Kivy_%28framework%29) | [en](https://en.wikipedia.org/wiki/Kivy_%28framework%29) | |
 | Kylin | High-level | [hello-kylin.kylin](../esolang/k/hello-kylin.kylin) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Kylin) · copied |

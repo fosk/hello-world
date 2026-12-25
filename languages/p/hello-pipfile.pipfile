@@ -1,0 +1,4 @@
+[packages]
+
+[scripts]
+hello = "echo Hello, world!"

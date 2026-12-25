@@ -1,0 +1,4 @@
+data_hello
+_entry.id        hello
+_struct.entry_id hello
+_struct.title    'Hello, world!'

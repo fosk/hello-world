@@ -1,0 +1,9 @@
+---
+title: Hello
+format: html
+---
+
+```{python}
+#| echo: false
+print("Hello, world!")
+```

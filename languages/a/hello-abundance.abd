@@ -1,0 +1,4 @@
+<<< Greet
+   WRITE
+   " Hello, world!" NL
+>>>

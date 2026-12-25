@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · **J** · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-106 languages, 56 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+119 languages, 62 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -29,6 +29,8 @@
 | JAR manifest | Build and configuration | [hello-jar-manifest.mf](../languages/j/hello-jar-manifest.mf) | No | No | No | [it](https://it.wikipedia.org/wiki/JAR_%28formato_di_file%29) | [en](https://en.wikipedia.org/wiki/JAR_%28file_format%29) | |
 | Jasmin (JVM bytecode) | Assembly and bytecode | [hello-jasmin.j](../languages/j/hello-jasmin.j) | Yes | Yes | No | | | |
 | Jason | Logic and proofs | [hello-jason.asl](../languages/j/hello-jason.asl) | No | Yes | No | | | |
+| Jasper | Lisp | [hello-jasper-lisp.jpr](../languages/j/hello-jasper-lisp.jpr) | No | Yes | No | | | |
+| JasperReports (JRXML) | Markup and styling | [hello-jrxml.jrxml](../languages/j/hello-jrxml.jrxml) | Yes | No | No | [it](https://it.wikipedia.org/wiki/JasperReports) | [en](https://en.wikipedia.org/wiki/JasperReports) | |
 | JASS (Warcraft III) | Games and interactive fiction | [hello-jass.j](../languages/j/hello-jass.j) | No | Yes | No | | | |
 | JATS | Markup and styling | [hello-jats.jats](../languages/j/hello-jats.jats) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Journal_Article_Tag_Suite) | |
 | Jav | Output only | [hello-jav.jav](../esolang/j/hello-jav.jav) | No | No | Yes | | | [Esolang](https://esolangs.org/wiki/Jav) · adapted |
@@ -40,6 +42,9 @@
 | JavaScript (esolang) | High-level | [hello-javascript-esolang.javascriptesolang](../esolang/j/hello-javascript-esolang.javascriptesolang) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/JavaScript) · copied |
 | Javascular | High-level | [hello-javascular.javascular](../esolang/j/hello-javascular.javascular) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Javascular) · adapted |
 | JC-0715 | Brainfuck family | [hello-jc-0715.jc0715](../esolang/j/hello-jc-0715.jc0715) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/JC-0715) · adapted |
+| jCal | Data format | [hello-jcal.jcal](../languages/j/hello-jcal.jcal) | Yes | No | No | [it](https://it.wikipedia.org/wiki/ICalendar) | [en](https://en.wikipedia.org/wiki/ICalendar) | |
+| JCAMP-DX | Data format | [hello-jcamp.jdx](../languages/j/hello-jcamp.jdx) | No | No | No | | [en](https://en.wikipedia.org/wiki/JCAMP-DX) | |
+| jCard | Data format | [hello-jcard.jcard](../languages/j/hello-jcard.jcard) | Yes | No | No | [it](https://it.wikipedia.org/wiki/VCard) | [en](https://en.wikipedia.org/wiki/VCard) | |
 | JCL | Shell | [hello-jcl.jcl](../languages/j/hello-jcl.jcl) | No | No | No | [it](https://it.wikipedia.org/wiki/Job_Control_Language) | [en](https://en.wikipedia.org/wiki/Job_Control_Language) | |
 | Jeb | High-level | [hello-jeb.jeb](../esolang/j/hello-jeb.jeb) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Jeb) · adapted |
 | Jelly | Golfing | [hello-jelly.jelly](../languages/j/hello-jelly.jelly) | No | Yes | Yes | | [en](https://en.wikipedia.org/wiki/Code_golf#Dedicated_golfing_languages) | [Esolang](https://esolangs.org/wiki/Jelly) |
@@ -50,9 +55,12 @@
 | JEXL | High-level | [hello-jexl.jexl](../languages/j/hello-jexl.jexl) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Apache_Commons) | |
 | JFlex | Parser generator | [hello-jflex.flex](../languages/j/hello-jflex.flex) | Yes | Yes | No | | | |
 | JHYY | General-purpose | [hello-jhyy.jhyy](../languages/j/hello-jhyy.jhyy) | No | Yes | No | | | |
+| Jill | General-purpose | [hello-jill.jill](../languages/j/hello-jill.jill) | No | Yes | No | | | |
 | Jim Tcl | General-purpose | [hello-jim-tcl.jim](../languages/j/hello-jim-tcl.jim) | Yes | Yes | No | | | |
 | Jinja | Template | [hello-jinja.j2](../languages/j/hello-jinja.j2) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Jinja_%28software%29) | [en](https://en.wikipedia.org/wiki/Jinja_%28template_engine%29) | |
 | Jira wiki markup | Markup and styling | [hello-jira.jira](../languages/j/hello-jira.jira) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Jira) | [en](https://en.wikipedia.org/wiki/Jira_%28software%29) | |
+| Jison | Parser generator | [hello-jison.jison](../languages/j/hello-jison.jison) | No | Yes | No | | | |
+| Jiyu | General-purpose | [hello-jiyu.jyu](../languages/j/hello-jiyu.jyu) | No | Yes | No | | | |
 | jLOS | Two-dimensional | [hello-jlos.jlos](../esolang/j/hello-jlos.jlos) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/JLOS) · adapted |
 | JMESPath | Database | [hello-jmespath.jmespath](../languages/j/hello-jmespath.jmespath) | Yes | No | No | | | |
 | Jmol script | Graphics, audio and diagrams | [hello-jmol.spt](../languages/j/hello-jmol.spt) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Jmol) | [en](https://en.wikipedia.org/wiki/Jmol) | |
@@ -68,7 +76,10 @@
 | JOVIAL | General-purpose | [hello-jovial.jov](../languages/j/hello-jovial.jov) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/JOVIAL) | |
 | Joy | General-purpose | [hello-joy.joy](../languages/j/hello-joy.joy) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Joy_%28programming_language%29) | [Esolang](https://esolangs.org/wiki/Joy) |
 | jq | Database | [hello-jq.jq](../languages/j/hello-jq.jq) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Jq_%28programming_language%29) | [Esolang](https://esolangs.org/wiki/Jq) |
+| jQuery | Markup and styling | [hello-jquery.html](../languages/j/hello-jquery.html) | No | Yes | No | [it](https://it.wikipedia.org/wiki/JQuery) | [en](https://en.wikipedia.org/wiki/JQuery) | |
 | JR | Output only | [hello-jr.jr](../esolang/j/hello-jr.jr) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/JR) · adapted |
+| JRuby | General-purpose | [hello-jruby.jrb](../languages/j/hello-jruby.jrb) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/JRuby) | |
+| JS++ | General-purpose | [hello-js-plusplus.jspp](../languages/j/hello-js-plusplus.jspp) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/JS%2B%2B) | |
 | JScript .NET | General-purpose | [hello-jscript-net.js](../languages/j/hello-jscript-net.js) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/JScript_.NET) | |
 | JScript (Windows Script Host) | Shell | [hello-jscript.js](../languages/j/hello-jscript.js) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/JScript) | [en](https://en.wikipedia.org/wiki/JScript) | |
 | JSE | General-purpose | [hello-jse.jse](../languages/j/hello-jse.jse) | No | Yes | No | | | |
@@ -81,10 +92,12 @@
 | JSMeth | Brainfuck family | [hello-jsmeth.jsmeth](../esolang/j/hello-jsmeth.jsmeth) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/JSMeth) · adapted |
 | JSON | Data format | [hello-json.json](../languages/j/hello-json.json) | Yes | No | No | [it](https://it.wikipedia.org/wiki/JavaScript_Object_Notation) | [en](https://en.wikipedia.org/wiki/JSON) | |
 | JSON Feed | Data format | [hello-json-feed.feed.json](../languages/j/hello-json-feed.feed.json) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/JSON_Feed) | |
+| JSON Graph Format | Data format | [hello-json-graph.jgf](../languages/j/hello-json-graph.jgf) | Yes | No | No | | | |
 | JSON Lines | Data format | [hello-json-lines.jsonl](../languages/j/hello-json-lines.jsonl) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/JSON_streaming) | |
 | JSON Schema | Data format | [hello-json-schema.json](../languages/j/hello-json-schema.json) | Yes | No | No | [it](https://it.wikipedia.org/wiki/JavaScript_Object_Notation) | [en](https://en.wikipedia.org/wiki/JSON#Metadata and schema) | |
 | JSON with Comments | Data format | [hello-jsonc.jsonc](../languages/j/hello-jsonc.jsonc) | No | No | No | [it](https://it.wikipedia.org/wiki/JavaScript_Object_Notation) | [en](https://en.wikipedia.org/wiki/JSON#Unsupported native data types) | |
 | JSON-LD | Data format | [hello-json-ld.jsonld](../languages/j/hello-json-ld.jsonld) | Yes | No | No | [it](https://it.wikipedia.org/wiki/JSON-LD) | [en](https://en.wikipedia.org/wiki/JSON-LD) | |
+| JSON-stat | Data format | [hello-json-stat.json-stat](../languages/j/hello-json-stat.json-stat) | Yes | No | No | | | |
 | JSON&#58;API | Data format | [hello-json-api.jsonapi](../languages/j/hello-json-api.jsonapi) | Yes | No | No | | | |
 | JSON.lang | High-level | [hello-json-lang.jsonlang](../esolang/j/hello-json-lang.jsonlang) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/JSON.lang) · adapted |
 | JSON5 | Data format | [hello-json5.json5](../languages/j/hello-json5.json5) | Yes | No | No | [it](https://it.wikipedia.org/wiki/JavaScript_Object_Notation) | [en](https://en.wikipedia.org/wiki/JSON) | |

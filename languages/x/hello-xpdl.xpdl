@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://www.wfmc.org/2008/XPDL2.1" Id="hello" Name="Hello">
+  <PackageHeader>
+    <XPDLVersion>2.1</XPDLVersion>
+    <Vendor>hello-world</Vendor>
+    <Created>2026-12-25</Created>
+    <Description>Hello, world!</Description>
+  </PackageHeader>
+</Package>

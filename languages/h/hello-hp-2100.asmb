@@ -1,0 +1,18 @@
+ASMB,R,L
+      NAM HELLO,3
+      EXT EXEC
+HELLO JSB EXEC
+      DEF RTN
+      DEF ICODE
+      DEF ICNWD
+      DEF MSG
+      DEF LEN
+RTN   JSB EXEC
+      DEF *+2
+      DEF I6
+ICODE DEC 2
+ICNWD DEC 1
+MSG   ASC 7,Hello, world!
+LEN   DEC 7
+I6    DEC 6
+      END HELLO

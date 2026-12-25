@@ -1,0 +1,4 @@
+"Name" = 'Hello'
+"Start Symbol" = <Greeting>
+
+<Greeting> ::= 'Hello, world!'

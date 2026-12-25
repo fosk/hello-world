@@ -1,0 +1,13 @@
+* TI-99/4A with the Editor/Assembler: VMBW copies the text to the screen
+       DEF  START
+       REF  VMBW,VWTR
+START  LIMI 0
+       LWPI >8300
+       LI   R0,32*11+9          * row 12, column 10
+       LI   R1,MSG
+       LI   R2,13
+       BLWP @VMBW
+LOOP   LIMI 2
+       JMP  LOOP
+MSG    TEXT 'Hello, world!'
+       END  START

@@ -1,0 +1,3 @@
+(define (main args)
+  (format #t "Hello, world!~%")
+  0)

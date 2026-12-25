@@ -1,0 +1,7 @@
+#clang_import """
+#include <stdio.h>
+""";
+
+func @metaprogram main(argc: int32, argv: **uint8) {
+    printf("Hello, world!\n");
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" name="hello" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20">
+  <title>
+    <band height="30">
+      <staticText>
+        <reportElement x="0" y="0" width="200" height="20"/>
+        <text><![CDATA[Hello, world!]]></text>
+      </staticText>
+    </band>
+  </title>
+</jasperReport>

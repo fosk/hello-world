@@ -1,0 +1,3 @@
+macro:post ShiftF4 $text "hello.txt" Enter
+$text "Hello, world!"
+Enter

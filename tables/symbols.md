@@ -2,7 +2,7 @@
 
 **Symbols** · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-116 languages, 89 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+117 languages, 89 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -54,6 +54,7 @@
 | (script()) | Other esoteric | [hello-script-parentheses.scriptp](../esolang/s/hello-script-parentheses.scriptp) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/%28script%28%29%29) · adapted |
 | (Un)computable | Stack-based | [hello-un-computable.uncomputable](../esolang/u/hello-un-computable.uncomputable) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/%28Un%29computable) · adapted |
 | &#91; &#93; | Output only | [hello-praces.praces](../esolang/p/hello-praces.praces) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/%28_%29) · adapted |
+| &#91;x&#93;it! | Data format | [hello-xit.xit](../languages/x/hello-xit.xit) | No | No | No | | | |
 | {}&#91;&#93;()1,0 | Other esoteric | [hello-brackets-1-0.brackets10](../esolang/b/hello-brackets-1-0.brackets10) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/%28%291,0) · adapted |
 | &#64;everyone | Themed | [hello-at-everyone.ateveryone](../esolang/a/hello-at-everyone.ateveryone) | No | No | Yes | | | [Esolang](https://esolangs.org/wiki/%40everyone) · adapted |
 | &#64;tention! | Queue-based | [hello-at-tention.attention](../esolang/a/hello-at-tention.attention) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/%40tention!) · copied |

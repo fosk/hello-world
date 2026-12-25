@@ -1,0 +1,8 @@
+	SIMULATE 1
+*
+	GENERATE ,,,1
+	PRINT	'Hello, world!'
+	TERMINATE 1
+*
+	START	1
+	END

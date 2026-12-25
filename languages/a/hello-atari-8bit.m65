@@ -1,0 +1,22 @@
+; Atari 8-bit: put a record on channel 0 through CIO
+ICCOM   = $0342
+ICBAL   = $0344
+ICBAH   = $0345
+ICBLL   = $0348
+ICBLH   = $0349
+CIOV    = $E456
+        *= $0600
+        LDX #0
+        LDA #9          ; PUT RECORD
+        STA ICCOM,X
+        LDA #<MSG
+        STA ICBAL,X
+        LDA #>MSG
+        STA ICBAH,X
+        LDA #$7F
+        STA ICBLL,X
+        LDA #0
+        STA ICBLH,X
+        JSR CIOV
+DONE    JMP DONE
+MSG     .BYTE "Hello, world!",$9B

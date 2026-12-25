@@ -1,0 +1,5 @@
+AT_INIT([hello])
+AT_SETUP([Hello, world!])
+AT_CHECK([echo 'Hello, world!'], [0], [Hello, world!
+])
+AT_CLEANUP

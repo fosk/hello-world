@@ -1,0 +1,7 @@
+/var/log/hello.log {
+  weekly
+  rotate 4
+  prerotate
+    echo 'Hello, world!'
+  endscript
+}

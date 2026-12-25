@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ruleml:imp xmlns:ruleml="http://www.w3.org/2003/11/ruleml" xmlns:swrlx="http://www.w3.org/2003/11/swrlx" xmlns:owlx="http://www.w3.org/2003/05/owl-xml">
+  <ruleml:_rlab ruleml:href="#hello"/>
+  <ruleml:_body>
+    <swrlx:classAtom>
+      <owlx:Class owlx:name="World"/>
+      <ruleml:var>x</ruleml:var>
+    </swrlx:classAtom>
+  </ruleml:_body>
+  <ruleml:_head>
+    <swrlx:datavaluedPropertyAtom swrlx:property="greeting">
+      <ruleml:var>x</ruleml:var>
+      <owlx:DataValue owlx:datatype="http://www.w3.org/2001/XMLSchema#string">Hello, world!</owlx:DataValue>
+    </swrlx:datavaluedPropertyAtom>
+  </ruleml:_head>
+</ruleml:imp>

@@ -1,0 +1,1 @@
+(chain console (log "Hello, world!"))

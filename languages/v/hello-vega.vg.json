@@ -1,0 +1,23 @@
+{
+  "$schema": "https://vega.github.io/schema/vega/v5.json",
+  "width": 200,
+  "height": 50,
+  "marks": [
+    {
+      "type": "text",
+      "encode": {
+        "enter": {
+          "x": {
+            "value": 10
+          },
+          "y": {
+            "value": 25
+          },
+          "text": {
+            "value": "Hello, world!"
+          }
+        }
+      }
+    }
+  ]
+}

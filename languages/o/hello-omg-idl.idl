@@ -1,0 +1,7 @@
+module Hello {
+  const string GREETING = "Hello, world!";
+
+  interface Greeter {
+    string greet();
+  };
+};

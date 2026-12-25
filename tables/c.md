@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · **C** · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-298 languages, 139 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+340 languages, 151 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -17,6 +17,7 @@
 | C-Kermit | Other | [hello-c-kermit.ksc](../languages/c/hello-c-kermit.ksc) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Kermit_%28informatica%29) | [en](https://en.wikipedia.org/wiki/Kermit_%28protocol%29) | |
 | C-like language | High-level | [hello-c-like-language.clike](../esolang/c/hello-c-like-language.clike) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/C-like_language) · copied |
 | C-Shop | Pseudonatural | [hello-c-shop.cshop](../esolang/c/hello-c-shop.cshop) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/C-Shop) · adapted |
+| C-smile | General-purpose | [hello-c-smile.csp](../languages/c/hello-c-smile.csp) | No | Yes | No | | | |
 | C! | High-level | [hello-c-bang.cbang](../esolang/c/hello-c-bang.cbang) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/C%21) · adapted |
 | C&#64; | Other esoteric | [hello-c-at.cat-esolang](../esolang/c/hello-c-at.cat-esolang) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/C%40) · adapted |
 | C&#64;++ | Stack-based | [hello-c-at-plusplus.catpp](../esolang/c/hello-c-at-plusplus.catpp) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/C%40%2B%2B) · copied |
@@ -44,9 +45,11 @@
 | Cake (C# Make) | Build and configuration | [hello-cake.cake](../languages/c/hello-cake.cake) | Yes | Yes | No | | | |
 | Caker | Low-level | [hello-caker.caker](../esolang/c/hello-caker.caker) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Caker) · adapted |
 | calc (apcalc) | Mathematics and statistics | [hello-calc.cal](../languages/c/hello-calc.cal) | Yes | Yes | No | | | |
+| Calcit | Lisp | [hello-calcit.cirru](../languages/c/hello-calcit.cirru) | No | Yes | No | | | |
 | Calcscript | Lisp | [hello-calcscript.calc](../languages/c/hello-calcscript.calc) | No | Yes | No | | | |
 | Calculator | Stack-based | [hello-calculator.calculator](../esolang/c/hello-calculator.calculator) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Calculator) · adapted |
 | Calcutape | Stack-based | [hello-calcutape.calcutape](../esolang/c/hello-calcutape.calcutape) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Calcutape) · adapted |
+| Cali | General-purpose | [hello-cali.ca](../languages/c/hello-cali.ca) | No | Yes | No | | | |
 | Calibre (scripting) | General-purpose | [hello-calibre-lang.cal](../languages/c/hello-calibre-lang.cal) | No | Yes | No | | | |
 | Callable | Other esoteric | [hello-callable.callable](../esolang/c/hello-callable.callable) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Callable) · copied |
 | CalScript | Stack-based | [hello-calscript.calscript](../esolang/c/hello-calscript.calscript) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/CalScript) · adapted |
@@ -57,6 +60,7 @@
 | CAP CDS | Database | [hello-cap-cds.cds](../languages/c/hello-cap-cds.cds) | No | | No | | | |
 | Cap'n Proto | Data format | [hello-capnproto.capnp](../languages/c/hello-capnproto.capnp) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Cap'n_Proto) | |
 | CAPI | High-level | [hello-capi.capi](../esolang/c/hello-capi.capi) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/CAPI) · adapted |
+| Capistrano | Build and configuration | [hello-capistrano.cap](../languages/c/hello-capistrano.cap) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Capistrano_%28software%29) | |
 | Cappuccino | High-level | [hello-cappuccino.cappuccino](../esolang/c/hello-cappuccino.cappuccino) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Cappuccino) · copied |
 | Caps | Cell-based | [hello-caps.cps](../esolang/c/hello-caps.cps) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Caps) · adapted |
 | CAPscript | Other esoteric | [hello-capscript.capscript](../esolang/c/hello-capscript.capscript) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/CAPscript) · adapted |
@@ -66,6 +70,7 @@
 | Cardinal | Two-dimensional | [hello-cardinal.cardinal](../esolang/c/hello-cardinal.cardinal) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Cardinal) · copied |
 | Cark | Markup and styling | [hello-cark.cark](../esolang/c/hello-cark.cark) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Cark) · adapted |
 | Carp | Lisp | [hello-carp.carp](../languages/c/hello-carp.carp) | No | Yes | No | | | |
+| Carth | Functional | [hello-carth.carth](../languages/c/hello-carth.carth) | No | Yes | No | | | |
 | CartoCSS | Markup and styling | [hello-cartocss.mss](../languages/c/hello-cartocss.mss) | No | No | No | | | |
 | Casio BASIC | BASIC | [hello-casio-basic.cat](../languages/c/hello-casio-basic.cat) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Casio_BASIC) | |
 | Cat | General-purpose | [hello-cat.cat](../languages/c/hello-cat.cat) | No | Yes | No | | | |
@@ -75,6 +80,7 @@
 | CBASIC | BASIC | [hello-cbasic.bas](../languages/c/hello-cbasic.bas) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/CBASIC) | |
 | cbrain | Brainfuck family | [hello-cbrain.cb](../esolang/c/hello-cbrain.cb) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Cbrain) |
 | CCXML | Markup and styling | [hello-ccxml.ccxml](../languages/c/hello-ccxml.ccxml) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Call_Control_eXtensible_Markup_Language) | |
+| CDDL | Parser generator | [hello-cddl.cddl](../languages/c/hello-cddl.cddl) | No | No | No | | | |
 | CDE2+ | Brainfuck family | [hello-cde2-plus.cde2](../esolang/c/hello-cde2-plus.cde2) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/CDE2%2B) · adapted |
 | CDL (netCDF) | Data format | [hello-netcdf.cdl](../languages/n/hello-netcdf.cdl) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/NetCDF) | |
 | CDuce | General-purpose | [hello-cduce.cd](../languages/c/hello-cduce.cd) | No | Yes | No | | | |
@@ -83,6 +89,7 @@
 | Cedar | Logic and proofs | [hello-cedar.cedar](../languages/c/hello-cedar.cedar) | No | No | No | | | |
 | Cedar-- | High-level | [hello-cedar-minus-minus.cedarmm](../esolang/c/hello-cedar-minus-minus.cedarmm) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Cedar--) · adapted |
 | Cell | Brainfuck family | [hello-cell.cell](../esolang/c/hello-cell.cell) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Cell) · adapted |
+| CellML | Mathematics and statistics | [hello-cellml.cellml](../languages/c/hello-cellml.cellml) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/CellML) | |
 | Cello | High-level | [hello-cello.cello](../esolang/c/hello-cello.cello) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Cello) · adapted |
 | Cells | Output only | [hello-cells.cells](../esolang/c/hello-cells.cells) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Cells) · adapted |
 | Celltail | Other esoteric | [hello-celltail.celltail](../esolang/c/hello-celltail.celltail) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Celltail) · adapted |
@@ -92,6 +99,7 @@
 | Céu | General-purpose | [hello-ceu.ceu](../languages/c/hello-ceu.ceu) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/C%C3%A9u_%28programming_language%29) | |
 | Ceylon | General-purpose | [hello-ceylon.ceylon](../languages/c/hello-ceylon.ceylon) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Ceylon_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Ceylon_%28programming_language%29) | |
 | CFEngine | Build and configuration | [hello-cfengine.cf](../languages/c/hello-cfengine.cf) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/CFEngine) | |
+| CFScript | General-purpose | [hello-cfscript.cfs](../languages/c/hello-cfscript.cfs) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/CFScript) | |
 | CFuck | Brainfuck family | [hello-cfuck.cfuck](../esolang/c/hello-cfuck.cfuck) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/CFuck) · adapted |
 | CG | Two-dimensional | [hello-cg.cg](../esolang/c/hello-cg.cg) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/CG) · adapted |
 | Chair | Themed | [hello-chair.chair](../esolang/c/hello-chair.chair) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Chair) · adapted |
@@ -111,10 +119,14 @@
 | Cheese++ | Themed | [hello-cheese-plus-plus.cheesepp](../esolang/c/hello-cheese-plus-plus.cheesepp) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Cheese%2B%2B) · adapted |
 | Cheetah | Template | [hello-cheetah.cheetah](../languages/c/hello-cheetah.cheetah) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/CheetahTemplate) | |
 | Chef | Pseudonatural | [hello-chef.chef](../languages/c/hello-chef.chef) | Yes | Yes | Yes | | [en](https://en.wikipedia.org/wiki/Esoteric_programming_language#Chef) | [Esolang](https://esolangs.org/wiki/Chef) · adapted |
+| Chef recipe | Build and configuration | [hello-chef.recipe.rb](../languages/c/hello-chef.recipe.rb) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Progress_Chef) | |
 | Chefs Kiss | Output only | [hello-chefs-kiss.chefskiss](../esolang/c/hello-chefs-kiss.chefskiss) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Chefs_Kiss) · adapted |
+| Chemical Markup Language | Data format | [hello-cml.cml](../languages/c/hello-cml.cml) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Chemical_Markup_Language) | [en](https://en.wikipedia.org/wiki/Chemical_Markup_Language) | |
 | Chespirito | Brainfuck family | [hello-chespirito.chespirito](../esolang/c/hello-chespirito.chespirito) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Chespirito) · adapted |
 | Chez Scheme | Lisp | [hello-chez-scheme.ss](../languages/c/hello-chez-scheme.ss) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Chez_Scheme) | |
+| Chibi-Scheme | Lisp | [hello-chibi.scm](../languages/c/hello-chibi.scm) | No | Yes | No | | | |
 | Chicken | Joke | [hello-chicken.chn](../languages/c/hello-chicken.chn) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Chicken) · adapted |
+| CHICKEN Scheme | Lisp | [hello-chicken-scheme.scm](../languages/c/hello-chicken-scheme.scm) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Chicken_%28Scheme_implementation%29) | |
 | Chicken you too beautiful | Brainfuck family | [hello-chicken-you-too-beautiful.cytb](../esolang/c/hello-chicken-you-too-beautiful.cytb) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Chicken_you_too_beautiful) · adapted |
 | CHILL | General-purpose | [hello-chill.ch](../languages/c/hello-chill.ch) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/CHILL) | |
 | ChinaScript | Pseudonatural | [hello-chinascript.chinascript](../esolang/c/hello-chinascript.chinascript) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/ChinaScript) · copied |
@@ -137,7 +149,11 @@
 | CircleCI | Build and configuration | [hello-circleci.yml](../languages/c/hello-circleci.yml) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/CircleCI) | |
 | Circom | High-level | [hello-circom.circom](../languages/c/hello-circom.circom) | No | No | No | | | |
 | Circuit | Other esoteric | [hello-circuit.circuit](../esolang/c/hello-circuit.circuit) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Circuit) · adapted |
+| CircuitPython | General-purpose | [hello-circuitpython.py](../languages/c/hello-circuitpython.py) | No | Yes | No | [it](https://it.wikipedia.org/wiki/CircuitPython) | [en](https://en.wikipedia.org/wiki/CircuitPython) | |
 | Cirru | Lisp | [hello-cirru.cirru](../languages/c/hello-cirru.cirru) | No | Yes | No | | | |
+| Citrine | General-purpose | [hello-citrine.ctr](../languages/c/hello-citrine.ctr) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Citrine_%28programming_language%29) | |
+| CityGML | Data format | [hello-citygml.citygml](../languages/c/hello-citygml.citygml) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/CityGML) | |
+| CityJSON | Data format | [hello-cityjson.city.json](../languages/c/hello-cityjson.city.json) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/CityGML) | |
 | Civet | General-purpose | [hello-civet.civet](../languages/c/hello-civet.civet) | No | Yes | No | | | |
 | CJam | Golfing | [hello-cjam.cjam](../languages/c/hello-cjam.cjam) | No | Yes | Yes | | [en](https://en.wikipedia.org/wiki/Code_golf#Dedicated_golfing_languages) | [Esolang](https://esolangs.org/wiki/CJam) · copied |
 | CJProg | High-level | [hello-cjprog.cjprog](../esolang/c/hello-cjprog.cjprog) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/CJProg) · copied |
@@ -155,6 +171,7 @@
 | Clio | General-purpose | [hello-clio.clio](../languages/c/hello-clio.clio) | No | Yes | No | | | |
 | Clipper | Database | [hello-clipper.prg](../languages/c/hello-clipper.prg) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Clipper_%28linguaggio%29) | [en](https://en.wikipedia.org/wiki/Clipper_%28programming_language%29) | |
 | CLIPS | Logic and proofs | [hello-clips.clp](../languages/c/hello-clips.clp) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/CLIPS) | [en](https://en.wikipedia.org/wiki/CLIPS) | |
+| CLISP | Lisp | [hello-clisp.clisp](../languages/c/hello-clisp.clisp) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/CLISP) | |
 | CLIST (TSO) | Shell | [hello-clist.clist](../languages/c/hello-clist.clist) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/CLIST) | |
 | Clockwise | Two-dimensional | [hello-clockwise.clockwise](../esolang/c/hello-clockwise.clockwise) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Clockwise) · adapted |
 | Clojure | Lisp | [hello-clojure.clj](../languages/c/hello-clojure.clj) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Clojure) | [en](https://en.wikipedia.org/wiki/Clojure) | |
@@ -166,31 +183,38 @@
 | Clue | General-purpose | [hello-clue.clue](../languages/c/hello-clue.clue) | No | Yes | No | | | |
 | ㎠ | Brainfuck family | [hello-cm2.cm2](../esolang/c/hello-cm2.cm2) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/%E3%8E%A0) · copied |
 | CMake | Build and configuration | [hello-cmake.cmake](../languages/c/hello-cmake.cmake) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/CMake) | [en](https://en.wikipedia.org/wiki/CMake) | |
+| CMMN | Build and configuration | [hello-cmmn.cmmn](../languages/c/hello-cmmn.cmmn) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/CMMN) | |
 | CMS EXEC | Shell | [hello-cms-exec.exec](../languages/c/hello-cms-exec.exec) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/CMS_EXEC) | |
 | CMS Pipelines | Shell | [hello-cms-pipelines.exec](../languages/c/hello-cms-pipelines.exec) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/CMS_Pipelines) | |
+| CMU Common Lisp | Lisp | [hello-cmucl.cmucl](../languages/c/hello-cmucl.cmucl) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/CMU_Common_Lisp) | |
 | COBOL | General-purpose | [hello-cobol.cob](../languages/c/hello-cobol.cob) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/COBOL) | [en](https://en.wikipedia.org/wiki/COBOL) | |
 | COBOL (CICS) | General-purpose | [hello-cobol-cics.cbl](../languages/c/hello-cobol-cics.cbl) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Customer_Information_Control_System) | [en](https://en.wikipedia.org/wiki/CICS) | |
 | CobolScript | General-purpose | [hello-cobolscript.cbl](../languages/c/hello-cobolscript.cbl) | No | Yes | No | [it](https://it.wikipedia.org/wiki/CobolScript) | [en](https://en.wikipedia.org/wiki/CobolScript) | |
 | Cobra | General-purpose | [hello-cobra.cobra](../languages/c/hello-cobra.cobra) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Cobra_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Cobra_%28programming_language%29) | |
 | Coco | General-purpose | [hello-coco.co](../languages/c/hello-coco.co) | No | Yes | No | | | |
 | CoCoA | Mathematics and statistics | [hello-cocoa.cocoa5](../languages/c/hello-cocoa.cocoa5) | No | Yes | No | [it](https://it.wikipedia.org/wiki/CoCoA) | [en](https://en.wikipedia.org/wiki/CoCoA) | |
+| CocoaPods Podfile | Build and configuration | [hello-podfile.podfile](../languages/p/hello-podfile.podfile) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/CocoaPods) | |
 | Cocomelon | Pseudonatural | [hello-cocomelon.cocomelon](../esolang/c/hello-cocomelon.cocomelon) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Cocomelon) · copied |
 | Coconut | General-purpose | [hello-coconut.coco](../languages/c/hello-coconut.coco) | Yes | Yes | No | | | |
 | CodeFuck | Brainfuck family | [hello-codefuck.codefuck](../esolang/c/hello-codefuck.codefuck) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/CodeFuck) · adapted |
 | Codeglass | Other esoteric | [hello-codeglass.codeglass](../esolang/c/hello-codeglass.codeglass) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Codeglass) · adapted |
 | CodemaoC++ | Other esoteric | [hello-codemao-cpp.codemaocpp](../esolang/c/hello-codemao-cpp.codemaocpp) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/CodemaoC%2B%2B) · adapted |
+| CODEOWNERS | Build and configuration | [hello-codeowners.codeowners](../languages/c/hello-codeowners.codeowners) | No | No | No | | | |
 | CodeQL | Database | [hello-codeql.ql](../languages/c/hello-codeql.ql) | No | Yes | No | | | |
 | Coders Coding Coders | High-level | [hello-coders-coding-coders.ccc](../esolang/c/hello-coders-coding-coders.ccc) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Coders_Coding_Coders) · adapted |
 | Codescript | Joke | [hello-codescript.code](../esolang/c/hello-codescript.code) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Codescript) · adapted |
 | Codesick | String rewriting | [hello-codesick.codesick](../esolang/c/hello-codesick.codesick) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Codesick) · copied |
 | Codon | General-purpose | [hello-codon.codon](../languages/c/hello-codon.codon) | No | Yes | No | | | |
 | CoDScript | Games and interactive fiction | [hello-codscript.gsc](../languages/c/hello-codscript.gsc) | No | Yes | No | | | |
+| Coffee (dingo) | General-purpose | [hello-coffee-lang.cof](../languages/c/hello-coffee-lang.cof) | No | Yes | No | | | |
+| CoffeeKup | Template | [hello-coffeekup.coffeekup](../languages/c/hello-coffeekup.coffeekup) | No | Yes | No | | | |
 | CoffeeScript | General-purpose | [hello-coffeescript.coffee](../languages/c/hello-coffeescript.coffee) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/CoffeeScript) | [en](https://en.wikipedia.org/wiki/CoffeeScript) | |
 | Cog | Template | [hello-cog.cog](../languages/c/hello-cog.cog) | Yes | Yes | No | | | |
 | Cogc | Low-level | [hello-cogc.cogc](../esolang/c/hello-cogc.cogc) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Cogc) · adapted |
 | Cognate | General-purpose | [hello-cognate.cog](../languages/c/hello-cognate.cog) | No | Yes | No | | | |
 | Coin | Other esoteric | [hello-coin.coin](../esolang/c/hello-coin.coin) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Coin) · copied |
 | ColdFusion | General-purpose | [hello-coldfusion.cfm](../languages/c/hello-coldfusion.cfm) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Adobe_ColdFusion) | [en](https://en.wikipedia.org/wiki/Adobe_ColdFusion) | |
+| ColdFusion Component | General-purpose | [hello-cfc.cfc](../languages/c/hello-cfc.cfc) | No | Yes | No | [it](https://it.wikipedia.org/wiki/CFML) | [en](https://en.wikipedia.org/wiki/ColdFusion_Markup_Language) | |
 | Collab | Other esoteric | [hello-collab.collab](../esolang/c/hello-collab.collab) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Collab) · adapted |
 | Collabi | High-level | [hello-collabi.collabi](../esolang/c/hello-collabi.collabi) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Collabi) · adapted |
 | COLLADA | Data format | [hello-collada.dae](../languages/c/hello-collada.dae) | Yes | No | No | [it](https://it.wikipedia.org/wiki/COLLADA) | [en](https://en.wikipedia.org/wiki/COLLADA) | |
@@ -205,8 +229,11 @@
 | CommandScript | Shell | [hello-commandscript.commandscript](../languages/c/hello-commandscript.commandscript) | No | Yes | No | | | |
 | Commercial | Pseudonatural | [hello-commercial.commercial](../esolang/c/hello-commercial.commercial) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Commercial) · copied |
 | Commodore 64 BASIC | BASIC | [hello-c64-basic.bas](../languages/c/hello-c64-basic.bas) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Commodore_BASIC) | [en](https://en.wikipedia.org/wiki/Commodore_BASIC) | |
+| Commodore BASIC 7.0 (C128) | BASIC | [hello-commodore-128.bas](../languages/c/hello-commodore-128.bas) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Commodore_BASIC) | [en](https://en.wikipedia.org/wiki/Commodore_BASIC) | |
+| Common Alerting Protocol | Data format | [hello-cap.cap](../languages/c/hello-cap.cap) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Common_Alerting_Protocol) | |
 | Common Expression Language | High-level | [hello-cel.cel](../languages/c/hello-cel.cel) | No | No | No | | | |
 | Common Lisp | Lisp | [hello-common-lisp.lisp](../languages/c/hello-common-lisp.lisp) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Common_LISP) | [en](https://en.wikipedia.org/wiki/Common_Lisp) | [Esolang](https://esolangs.org/wiki/Lisp) |
+| Common Log Format | Data format | [hello-common-log.log](../languages/c/hello-common-log.log) | No | No | No | | [en](https://en.wikipedia.org/wiki/Common_Log_Format) | |
 | Common Workflow Language | Build and configuration | [hello-cwl.cwl](../languages/c/hello-cwl.cwl) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Common_Workflow_Language) | |
 | Common-S3C | Other esoteric | [hello-common-s3c.commons3c](../esolang/c/hello-common-s3c.commons3c) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Common-S3C) · copied |
 | CommonMark | Markup and styling | [hello-commonmark.md](../languages/c/hello-commonmark.md) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Markdown) | [en](https://en.wikipedia.org/wiki/Markdown) | |
@@ -215,18 +242,24 @@
 | Component Pascal | General-purpose | [hello-component-pascal.cp](../languages/c/hello-component-pascal.cp) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Component_Pascal) | [en](https://en.wikipedia.org/wiki/Component_Pascal) | |
 | Computerdeutsch | Pseudonatural | [hello-computerdeutsch.computerdeutsch](../esolang/c/hello-computerdeutsch.computerdeutsch) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Computerdeutsch) · adapted |
 | Comun | Stack-based | [hello-comun.comun](../esolang/c/hello-comun.comun) | No | No | Yes | | | [Esolang](https://esolangs.org/wiki/Comun) · adapted |
+| ComWic | Shell | [hello-comwic.cwx](../languages/c/hello-comwic.cwx) | No | Yes | No | | | |
+| coNCePTuaL | General-purpose | [hello-conceptual.ncptl](../languages/c/hello-conceptual.ncptl) | No | Yes | No | | | |
 | Concourse | Build and configuration | [hello-concourse.yml](../languages/c/hello-concourse.yml) | Yes | Yes | No | | | |
 | Concurnas | General-purpose | [hello-concurnas.conc](../languages/c/hello-concurnas.conc) | No | Yes | No | | | |
 | Concurrent Euclid | General-purpose | [hello-concurrent-euclid.e](../languages/c/hello-concurrent-euclid.e) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Euclid_%28programming_language%29) | |
 | Condit | Other esoteric | [hello-condit.condit](../esolang/c/hello-condit.condit) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Condit) · copied |
 | Cone | General-purpose | [hello-cone.cone](../languages/c/hello-cone.cone) | No | Yes | No | | | |
+| CONFIG.SYS | Build and configuration | [hello-config-sys.sys](../languages/c/hello-config-sys.sys) | No | No | No | [it](https://it.wikipedia.org/wiki/CONFIG.SYS) | [en](https://en.wikipedia.org/wiki/CONFIG.SYS) | |
 | Config+ | Other esoteric | [hello-configplus.configp](../esolang/c/hello-configplus.configp) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Config%2B) · adapted |
+| Confluence storage format | Markup and styling | [hello-confluence.storage.xml](../languages/c/hello-confluence.storage.xml) | No | No | No | [it](https://it.wikipedia.org/wiki/Confluence_%28software%29) | [en](https://en.wikipedia.org/wiki/Confluence_%28software%29) | |
 | Conky | Build and configuration | [hello-conky.conf](../languages/c/hello-conky.conf) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Conky) | [en](https://en.wikipedia.org/wiki/Conky_%28software%29) | |
 | CoNLL-U | Data format | [hello-conll-u.conllu](../languages/c/hello-conll-u.conllu) | No | No | No | | [en](https://en.wikipedia.org/wiki/Universal_Dependencies) | |
 | Connery | Themed | [hello-connery.connery](../esolang/c/hello-connery.connery) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Connery) · adapted |
 | ConstantLanguage() | Joke | [hello-constantlanguage.constantlanguage](../esolang/c/hello-constantlanguage.constantlanguage) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/ConstantLanguage%28%29) · copied |
 | ConTeXt | Markup and styling | [hello-context.mkiv](../languages/c/hello-context.mkiv) | No | Yes | No | [it](https://it.wikipedia.org/wiki/ConTeXt) | [en](https://en.wikipedia.org/wiki/ConTeXt) | |
+| Context diff | Data format | [hello-context-diff.cdiff](../languages/c/hello-context-diff.cdiff) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Diff) | [en](https://en.wikipedia.org/wiki/Diff#Context format) | |
 | ContinuousEquation | Other esoteric | [hello-continuousequation.continuousequation](../esolang/c/hello-continuousequation.continuousequation) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/ContinuousEquation) · copied |
+| Converge | General-purpose | [hello-converge.cv](../languages/c/hello-converge.cv) | No | Yes | No | | | |
 | Convex | General-purpose | [hello-convex.convex](../languages/c/hello-convex.convex) | No | Yes | No | | | |
 | Cood | Brainfuck family | [hello-cood.cood](../languages/c/hello-cood.cood) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Cood) · adapted |
 | Cookie | Themed | [hello-cookie.cookie](../esolang/c/hello-cookie.cookie) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Cookie) · adapted |
@@ -242,8 +275,10 @@
 | Cor | General-purpose | [hello-cor.cor](../languages/c/hello-cor.cor) | No | Yes | No | | | |
 | CORAL 66 | General-purpose | [hello-coral-66.cor](../languages/c/hello-coral-66.cor) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/CORAL) | |
 | Core Erlang | General-purpose | [hello-core-erlang.core](../languages/c/hello-core-erlang.core) | Yes | Yes | No | | | |
+| CoreASM | Logic and proofs | [hello-coreasm.casm](../languages/c/hello-coreasm.casm) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Abstract_state_machine) | [en](https://en.wikipedia.org/wiki/Abstract_state_machine) | |
 | Corescript | General-purpose | [hello-corescript.core](../languages/c/hello-corescript.core) | No | Yes | No | | | |
 | Cortex language 3A | Cell-based | [hello-cortex-language-3a.cortex3a](../esolang/c/hello-cortex-language-3a.cortex3a) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Cortex_language_3A) · adapted |
+| CorVu | Database | [hello-corvu.corvu](../languages/c/hello-corvu.corvu) | No | Yes | No | | | |
 | COSOL | Stack-based | [hello-cosol.cos](../esolang/c/hello-cosol.cos) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/COSOL) · adapted |
 | Cotowali | Shell | [hello-cotowali.li](../languages/c/hello-cotowali.li) | No | Yes | No | | | |
 | Counting | High-level | [hello-counting.counting](../esolang/c/hello-counting.counting) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Counting) · adapted |
@@ -260,6 +295,8 @@
 | CreativeScript | Output only | [hello-creativescript.creativescript](../esolang/c/hello-creativescript.creativescript) | No | No | Yes | | | [Esolang](https://esolangs.org/wiki/CreativeScript) · copied |
 | CreativeScript v2 | High-level | [hello-creativescript-v2.creativescript2](../esolang/c/hello-creativescript-v2.creativescript2) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/CreativeScript_v2) · adapted |
 | Creole | Markup and styling | [hello-creole.creole](../languages/c/hello-creole.creole) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Creole_%28markup%29) | |
+| CRM114 | Text processing and editors | [hello-crm114.crm](../languages/c/hello-crm114.crm) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/CRM114_%28program%29) | |
+| Croc | General-purpose | [hello-croc.croc](../languages/c/hello-croc.croc) | No | Yes | No | | | |
 | Cron table | Build and configuration | [hello-crontab.crontab](../languages/c/hello-crontab.crontab) | No | No | No | | [en](https://en.wikipedia.org/wiki/Cron) | |
 | Crow | General-purpose | [hello-crow.crow](../languages/c/hello-crow.crow) | No | Yes | No | | | |
 | CRTL | Other esoteric | [hello-crtl.crtl](../esolang/c/hello-crtl.crtl) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/CRTL) · copied |
@@ -267,15 +304,18 @@
 | Cryn | Other esoteric | [hello-cryn.cryn](../esolang/c/hello-cryn.cryn) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Cryn) · copied |
 | Cryptol | Functional | [hello-cryptol.cry](../languages/c/hello-cryptol.cry) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Cryptol) | |
 | Crystal | General-purpose | [hello-crystal.cr](../languages/c/hello-crystal.cr) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Crystal_%28programming_language%29) | |
+| CSC4 | General-purpose | [hello-csc4.csc4](../languages/c/hello-csc4.csc4) | No | Yes | No | | | |
 | Cscalls | Pseudonatural | [hello-cscalls.cscalls](../esolang/c/hello-cscalls.cscalls) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Cscalls) · adapted |
 | CSL JSON | Data format | [hello-csl-json.csljson](../languages/c/hello-csl-json.csljson) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Citation_Style_Language) | |
 | CSON | Data format | [hello-cson.cson](../languages/c/hello-cson.cson) | Yes | No | No | | | |
 | CSOT | Output only | [hello-csot.csot](../esolang/c/hello-csot.csot) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/CSOT) · copied |
 | Csound | Graphics, audio and diagrams | [hello-csound.csd](../languages/c/hello-csound.csd) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Csound) | [en](https://en.wikipedia.org/wiki/Csound) | |
+| CSpydr | General-purpose | [hello-cspydr.csp](../languages/c/hello-cspydr.csp) | No | Yes | No | | | |
 | CSS | Markup and styling | [hello-css.css](../languages/c/hello-css.css) | Yes | | No | [it](https://it.wikipedia.org/wiki/CSS) | [en](https://en.wikipedia.org/wiki/CSS) | |
 | Csub | High-level | [hello-csub.csub](../esolang/c/hello-csub.csub) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Csub) · adapted |
 | CSV | Data format | [hello-csv.csv](../languages/c/hello-csv.csv) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Comma-separated_values) | [en](https://en.wikipedia.org/wiki/Comma-separated_values) | |
 | csvq | Database | [hello-csvq.csvq](../languages/c/hello-csvq.csvq) | Yes | Yes | No | | | |
+| CSVW metadata | Data format | [hello-csvw.csv-metadata.json](../languages/c/hello-csvw.csv-metadata.json) | Yes | No | No | | | |
 | CTBASIC | High-level | [hello-ctbasic.ctbasic](../esolang/c/hello-ctbasic.ctbasic) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/CTBASIC) · adapted |
 | CTFuck | Queue-based | [hello-ctfuck.ctfuck](../esolang/c/hello-ctfuck.ctfuck) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/CTFuck) · copied |
 | Ctonia | Stack-based | [hello-ctonia.ctonia](../esolang/c/hello-ctonia.ctonia) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Ctonia) · adapted |
@@ -293,12 +333,14 @@
 | Curry | General-purpose | [hello-curry.curry](../languages/c/hello-curry.curry) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Curry_%28informatica%29) | [en](https://en.wikipedia.org/wiki/Curry_%28programming_language%29) | |
 | Curto | General-purpose | [hello-curto.fcurto](../languages/c/hello-curto.fcurto) | No | Yes | No | | | |
 | CWEB | Text processing and editors | [hello-cweb.w](../languages/c/hello-cweb.w) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/WEB_%28linguaggio%29) | [en](https://en.wikipedia.org/wiki/Web_%28programming_system%29) | |
+| Cwerg | General-purpose | [hello-cwerg.cw](../languages/c/hello-cwerg.cw) | No | Yes | No | | | |
 | Cxc | General-purpose | [hello-cxc.cxc](../languages/c/hello-cxc.cxc) | No | Yes | No | | | |
 | Cyber | General-purpose | [hello-cyber.cy](../languages/c/hello-cyber.cy) | No | Yes | No | | | |
 | CYBOL | General-purpose | [hello-cybol.cybol](../languages/c/hello-cybol.cybol) | No | Yes | No | | | |
 | Cyclic Clockwise Rotating Contraption | Cell-based | [hello-cyclic-clockwise-rotating-contraption.ccrc](../esolang/c/hello-cyclic-clockwise-rotating-contraption.ccrc) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Cyclic_Clockwise_Rotating_Contraption) · copied |
 | Cyclical | Other esoteric | [hello-cyclical.cyclical](../esolang/c/hello-cyclical.cyclical) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Cyclical) · adapted |
 | Cyclone | General-purpose | [hello-cyclone.cyc](../languages/c/hello-cyclone.cyc) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Cyclone_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Cyclone_%28programming_language%29) | |
+| CycloneDX | Data format | [hello-cyclonedx.cdx.json](../languages/c/hello-cyclonedx.cdx.json) | Yes | No | No | | | |
 | Cycript | General-purpose | [hello-cycript.cy](../languages/c/hello-cycript.cy) | No | Yes | No | | | |
 | Cylc | Build and configuration | [hello-cylc.cylc](../languages/c/hello-cylc.cylc) | No | Yes | No | | | |
 | Cypher (Neo4j) | Database | [hello-cypher.cypher](../languages/c/hello-cypher.cypher) | Yes | | No | | [en](https://en.wikipedia.org/wiki/Cypher_%28query_language%29) | |

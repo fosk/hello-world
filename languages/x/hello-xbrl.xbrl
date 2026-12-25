@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbrli:xbrl xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:ex="http://example.com/hello">
+  <xbrli:context id="c1">
+    <xbrli:entity>
+      <xbrli:identifier scheme="http://example.com">hello</xbrli:identifier>
+    </xbrli:entity>
+    <xbrli:period>
+      <xbrli:instant>2026-12-25</xbrli:instant>
+    </xbrli:period>
+  </xbrli:context>
+  <ex:Greeting contextRef="c1">Hello, world!</ex:Greeting>
+</xbrli:xbrl>

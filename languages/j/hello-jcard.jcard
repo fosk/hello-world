@@ -1,0 +1,17 @@
+[
+  "vcard",
+  [
+    [
+      "version",
+      {},
+      "text",
+      "4.0"
+    ],
+    [
+      "fn",
+      {},
+      "text",
+      "Hello, world!"
+    ]
+  ]
+]

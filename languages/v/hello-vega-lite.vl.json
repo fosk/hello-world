@@ -1,0 +1,16 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "values": [
+      {
+        "greeting": "Hello, world!"
+      }
+    ]
+  },
+  "mark": "text",
+  "encoding": {
+    "text": {
+      "field": "greeting"
+    }
+  }
+}

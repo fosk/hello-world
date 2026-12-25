@@ -1,0 +1,10 @@
+{
+  "graph": {
+    "label": "Hello",
+    "nodes": {
+      "hello": {
+        "label": "Hello, world!"
+      }
+    }
+  }
+}

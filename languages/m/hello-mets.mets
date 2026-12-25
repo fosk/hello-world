@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mets xmlns="http://www.loc.gov/METS/" LABEL="Hello, world!">
+  <structMap>
+    <div/>
+  </structMap>
+</mets>

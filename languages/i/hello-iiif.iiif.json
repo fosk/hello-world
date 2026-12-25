@@ -1,0 +1,11 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://example.com/hello/manifest",
+  "type": "Manifest",
+  "label": {
+    "en": [
+      "Hello, world!"
+    ]
+  },
+  "items": []
+}

@@ -1,0 +1,6 @@
+extern func printf(s *i8) void;
+
+func main() i32 {
+  printf("Hello, world!\n");
+  return 0;
+}

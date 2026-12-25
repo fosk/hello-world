@@ -1,0 +1,13 @@
+{
+  "@context": "http://www.w3.org/ns/csvw",
+  "url": "hello.csv",
+  "dc:title": "Hello, world!",
+  "tableSchema": {
+    "columns": [
+      {
+        "name": "greeting",
+        "titles": "greeting"
+      }
+    ]
+  }
+}

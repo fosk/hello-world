@@ -1,0 +1,4 @@
+<wddxPacket version="1.0">
+  <header/>
+  <data><string>Hello, world!</string></data>
+</wddxPacket>

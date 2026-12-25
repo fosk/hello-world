@@ -1,0 +1,5 @@
+PREFIX ex: <http://example.com/>
+
+ex:Greeting {
+  ex:text ["Hello, world!"]
+}

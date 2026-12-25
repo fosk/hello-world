@@ -1,0 +1,7 @@
+include console;
+
+class hello {
+    public main(args) {
+        console.println('Hello, world!');
+    }
+}

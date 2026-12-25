@@ -1,0 +1,4 @@
+(import (lone) (linux system-call))
+
+(system-call 'write 1 "Hello, world!
+" 14)

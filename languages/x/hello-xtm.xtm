@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<topicMap xmlns="http://www.topicmaps.org/xtm/" version="2.0">
+  <topic id="hello">
+    <name><value>Hello, world!</value></name>
+  </topic>
+</topicMap>

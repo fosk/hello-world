@@ -1,0 +1,2 @@
+# Hello, world!
+ACTION=="add", SUBSYSTEM=="usb", RUN+="/usr/bin/logger 'Hello, world!'"

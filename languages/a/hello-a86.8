@@ -1,0 +1,7 @@
+; MS-DOS, A86: no directives are needed for a .COM file
+        jmp start
+msg     db 'Hello, world!', 13, 10, '$'
+start:  mov dx, msg
+        mov ah, 9
+        int 21h
+        int 20h

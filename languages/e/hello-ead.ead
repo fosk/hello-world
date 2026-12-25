@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ead xmlns="http://ead3.archivists.org/schema/">
+  <control>
+    <recordid>hello</recordid>
+    <filedesc>
+      <titlestmt><titleproper>Hello, world!</titleproper></titlestmt>
+    </filedesc>
+    <maintenancestatus value="new"/>
+    <maintenanceagency><agencyname>hello-world</agencyname></maintenanceagency>
+    <maintenancehistory>
+      <maintenanceevent>
+        <eventtype value="created"/>
+        <eventdatetime>2026-12-25</eventdatetime>
+        <agenttype value="human"/>
+        <agent>hello-world</agent>
+      </maintenanceevent>
+    </maintenancehistory>
+  </control>
+  <archdesc level="collection">
+    <did><unittitle>Hello</unittitle></did>
+  </archdesc>
+</ead>

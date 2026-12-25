@@ -1,0 +1,5 @@
+(run 1 (q)
+  (fresh (a b)
+    (== a 'greeting)
+    (== b "Hello, world!")
+    (== q (list a b))))

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DirectedGraph xmlns="http://schemas.microsoft.com/vs/2009/dgml">
+  <Nodes>
+    <Node Id="hello" Label="Hello, world!"/>
+  </Nodes>
+</DirectedGraph>

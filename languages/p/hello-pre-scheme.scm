@@ -1,0 +1,5 @@
+(define (main argc argv)
+  (let ((out (current-output-port)))
+    (write-string "Hello, world!" out)
+    (newline out)
+    0))

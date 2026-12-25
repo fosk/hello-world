@@ -1,0 +1,9 @@
+LOCUS       HELLO                      7 bp    DNA     linear   UNA 25-DEC-2026
+DEFINITION  Hello, world!
+ACCESSION   HELLO
+VERSION     HELLO.1
+FEATURES             Location/Qualifiers
+     source          1..7
+ORIGIN
+        1 gattaca
+//

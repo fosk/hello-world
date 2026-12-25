@@ -1,0 +1,6 @@
+import "io.csp";
+
+fn main(): i32 {
+    std::io::printf("Hello, world!\n");
+    <- 0;
+}

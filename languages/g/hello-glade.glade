@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE glade-interface SYSTEM "http://glade.gnome.org/glade-2.0.dtd">
+<glade-interface>
+  <widget class="GtkWindow" id="window">
+    <child>
+      <widget class="GtkLabel" id="label">
+        <property name="label">Hello, world!</property>
+      </widget>
+    </child>
+  </widget>
+</glade-interface>

@@ -1,0 +1,12 @@
+; TI-83 Plus, 84 Plus: system calls go through RST 28h
+#define bcall(label) RST 28h \ .dw label
+_PutS       .EQU 450Ah
+_NewLine    .EQU 452Eh
+            .ORG 9D93h
+            .DB 0BBh, 6Dh
+            LD HL, msg
+            bcall(_PutS)
+            bcall(_NewLine)
+            RET
+msg:        .DB "Hello, world!", 0
+            .END

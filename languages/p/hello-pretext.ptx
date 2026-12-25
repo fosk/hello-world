@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pretext>
+  <article xml:id="hello">
+    <title>Hello</title>
+    <p>Hello, world!</p>
+  </article>
+</pretext>

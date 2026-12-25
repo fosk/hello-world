@@ -1,0 +1,4 @@
+10 PRINT CHR$(14)
+20 DO
+30 PRINT "Hello, world!"
+40 LOOP WHILE 0

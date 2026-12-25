@@ -1,0 +1,13 @@
+<pre class='metadata'>
+Title: Hello
+Shortname: hello
+Level: none
+Status: LS
+Editor: Hello, https://example.com/
+Abstract: A greeting.
+</pre>
+
+Greeting {#greeting}
+========
+
+Hello, world!

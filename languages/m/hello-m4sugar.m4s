@@ -1,0 +1,4 @@
+m4_init
+m4_divert_push([])dnl
+Hello, world!
+m4_divert_pop([])dnl

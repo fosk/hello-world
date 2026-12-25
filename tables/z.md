@@ -2,11 +2,12 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · **Z** · [Other scripts](other.md)
 
-36 languages, 13 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+39 languages, 14 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
 | z++ | High-level | [hello-zplusplus.zpp](../esolang/z/hello-zplusplus.zpp) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Z%2B%2B) · copied |
+| z2 | General-purpose | [hello-z2.z2](../languages/z/hello-z2.z2) | No | Yes | No | | | |
 | Zalgo | Stack-based | [hello-zalgo.zalgo](../esolang/z/hello-zalgo.zalgo) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Zalgo) · copied |
 | ZecZec | Other esoteric | [hello-zeczec.zeczec](../esolang/z/hello-zeczec.zeczec) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/ZecZec) · copied |
 | Zeek | General-purpose | [hello-zeek.zeek](../languages/z/hello-zeek.zeek) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Zeek) | |
@@ -15,6 +16,7 @@
 | Zephir | General-purpose | [hello-zephir.zep](../languages/z/hello-zephir.zep) | No | Yes | No | [it](https://it.wikipedia.org/wiki/PHP) | [en](https://en.wikipedia.org/wiki/PHP) | |
 | Zepto | Lisp | [hello-zepto.zp](../languages/z/hello-zepto.zp) | No | Yes | No | | | |
 | ZeptoBasic | High-level | [hello-zeptobasic.zeptobasic](../esolang/z/hello-zeptobasic.zeptobasic) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/ZeptoBasic) · copied |
+| Zeroconf service (Avahi) | Build and configuration | [hello-avahi.service](../languages/a/hello-avahi.service) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Avahi_%28software%29) | |
 | Zetaplex | Two-dimensional | [hello-zetaplex.zetaplex](../esolang/z/hello-zetaplex.zetaplex) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Zetaplex) · adapted |
 | Zhang Lang | Brainfuck family | [hello-zhang-lang.zhang](../esolang/z/hello-zhang-lang.zhang) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Zhang_Lang) · adapted |
 | Zhpy | General-purpose | [hello-zhpy.py](../languages/z/hello-zhpy.py) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Linguaggi_di_programmazione_non_basati_sull'inglese) | [en](https://en.wikipedia.org/wiki/Non-English-based_programming_languages) | |
@@ -40,5 +42,6 @@
 | ZUML (ZK) | Markup and styling | [hello-zuml.zul](../languages/z/hello-zuml.zul) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/ZK_%28framework%29) | |
 | ZX Spectrum BASIC | BASIC | [hello-zx-spectrum-basic.bas](../languages/z/hello-zx-spectrum-basic.bas) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Sinclair_BASIC) | [en](https://en.wikipedia.org/wiki/Sinclair_BASIC) | |
 | ZYXBasic | Other esoteric | [hello-zyxbasic.txt](../esolang/z/hello-zyxbasic.txt) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/ZYXBasic) · copied |
+| Zz | General-purpose | [hello-zz.zz](../languages/z/hello-zz.zz) | No | Yes | No | | | |
 | ZZT-OOP | Games and interactive fiction | [hello-zzt-oop.zztoop](../languages/z/hello-zzt-oop.zztoop) | No | Yes | No | [it](https://it.wikipedia.org/wiki/ZZT_%28videogioco%29) | [en](https://en.wikipedia.org/wiki/ZZT) | |
 | zzz | Brainfuck family | [hello-zzz.zzz](../esolang/z/hello-zzz.zzz) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Zzz) · adapted |

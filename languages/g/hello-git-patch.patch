@@ -1,0 +1,19 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Hello <hello@example.com>
+Date: Fri, 25 Dec 2026 00:00:00 +0000
+Subject: [PATCH] Add the greeting
+
+---
+ hello.txt | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 hello.txt
+
+diff --git a/hello.txt b/hello.txt
+new file mode 100644
+index 0000000..af5626b
+--- /dev/null
++++ b/hello.txt
+@@ -0,0 +1 @@
++Hello, world!
+-- 
+2.43.0

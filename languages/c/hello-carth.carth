@@ -1,0 +1,2 @@
+(define (start _)
+  (display "Hello, world!"))

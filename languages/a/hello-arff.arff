@@ -1,0 +1,4 @@
+@relation hello
+@attribute greeting string
+@data
+'Hello, world!'

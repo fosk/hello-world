@@ -1,0 +1,12 @@
+{
+  "@context": "http://www.w3.org/ns/odrl.jsonld",
+  "uid": "http://example.com/policy:1",
+  "@type": "Set",
+  "dct:description": "Hello, world!",
+  "permission": [
+    {
+      "target": "http://example.com/hello",
+      "action": "read"
+    }
+  ]
+}

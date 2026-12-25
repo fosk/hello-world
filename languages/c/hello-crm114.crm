@@ -1,0 +1,4 @@
+#! /usr/bin/crm
+{
+   output /Hello, world!:*:_nl:/
+}

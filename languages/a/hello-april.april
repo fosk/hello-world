@@ -1,0 +1,6 @@
+program {
+  main() {
+    "Hello, world!\n" >> stdout;
+    fflush(stdout)
+  }
+} execute main;

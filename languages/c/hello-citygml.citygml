@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CityModel xmlns="http://www.opengis.net/citygml/2.0" xmlns:gml="http://www.opengis.net/gml">
+  <gml:name>Hello, world!</gml:name>
+</CityModel>

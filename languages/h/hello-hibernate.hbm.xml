@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hibernate-mapping>
+  <class name="com.example.Greeting" table="greetings">
+    <comment>Hello, world!</comment>
+    <id name="id"/>
+    <property name="text"/>
+  </class>
+</hibernate-mapping>

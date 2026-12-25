@@ -3,7 +3,7 @@
 //
 //   node verify/compilers.js <group> [filter]
 //
-// The groups are apt, apt2, brew, brew2, brew3, macos and windows: see .github/workflows/verify.yml for the tools they need.
+// The groups are apt, apt2, apt3, apt4, brew, brew2, brew3, brew4, macos and windows: see .github/workflows/verify.yml for the tools they need.
 // The exit code is 1 if a program doesn't print the text or its tool is missing.
 const fs = require('node:fs');
 const os = require('node:os');

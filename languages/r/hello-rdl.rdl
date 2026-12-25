@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition">
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <ReportItems>
+          <Textbox Name="Hello">
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun><Value>Hello, world!</Value><Style/></TextRun>
+                </TextRuns>
+              </Paragraph>
+            </Paragraphs>
+            <Height>1cm</Height>
+            <Width>5cm</Width>
+          </Textbox>
+        </ReportItems>
+        <Height>2cm</Height>
+      </Body>
+      <Width>10cm</Width>
+      <Page/>
+    </ReportSection>
+  </ReportSections>
+</Report>

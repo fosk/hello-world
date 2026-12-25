@@ -2,11 +2,12 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · **D** · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-173 languages, 95 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+184 languages, 98 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
 | D | General-purpose | [hello-d.d](../languages/d/hello-d.d) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/D_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/D_%28programming_language%29) | |
+| D-Bus introspection | Data format | [hello-dbus-introspection.xml](../languages/d/hello-dbus-introspection.xml) | Yes | No | No | [it](https://it.wikipedia.org/wiki/D-Bus) | [en](https://en.wikipedia.org/wiki/D-Bus) | |
 | D.U.C.K. | Other esoteric | [hello-d-u-c-k.duck](../esolang/d/hello-d-u-c-k.duck) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/D.U.C.K.) · adapted |
 | D♭♭ | High-level | [hello-d-double-flat.dflatflat](../esolang/d/hello-d-double-flat.dflatflat) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/D%E2%99%AD%E2%99%AD) · adapted |
 | D2 | Graphics, audio and diagrams | [hello-d2.d2](../languages/d/hello-d2.d2) | Yes | No | No | | | |
@@ -20,6 +21,7 @@
 | Dao | General-purpose | [hello-dao.dao](../languages/d/hello-dao.dao) | No | Yes | No | | | |
 | Dark | Themed | [hello-dark.dark](../esolang/d/hello-dark.dark) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Dark) · copied |
 | DarkBASIC | BASIC | [hello-darkbasic.dba](../languages/d/hello-darkbasic.dba) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/The_Game_Creators) | |
+| DarkBASIC Professional | BASIC | [hello-darkbasic-pro.dba](../languages/d/hello-darkbasic-pro.dba) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/The_Game_Creators) | |
 | Dart | General-purpose | [hello-dart.dart](../languages/d/hello-dart.dart) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Dart_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Dart_%28programming_language%29) | |
 | Dartmouth BASIC | BASIC | [hello-dartmouth-basic.bas](../languages/d/hello-dartmouth-basic.bas) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Dartmouth_BASIC) | [en](https://en.wikipedia.org/wiki/Dartmouth_BASIC) | |
 | Darwin (computational biology) | Mathematics and statistics | [hello-darwin.drw](../languages/d/hello-darwin.drw) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Darwin_%28programming_language%29) | |
@@ -29,6 +31,7 @@
 | Datalog | Database | [hello-datalog.rkt](../languages/d/hello-datalog.rkt) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Datalog) | [en](https://en.wikipedia.org/wiki/Datalog) | |
 | DataWeave | Database | [hello-dataweave.dwl](../languages/d/hello-dataweave.dwl) | No | Yes | No | | | |
 | DateTri | Other esoteric | [hello-datetri.datetri](../esolang/d/hello-datetri.datetri) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/DateTri) · adapted |
+| Datomic query | Database | [hello-datomic.datomic.edn](../languages/d/hello-datomic.datomic.edn) | No | Yes | No | | | |
 | Datums | Other esoteric | [hello-datums.datums](../esolang/d/hello-datums.datums) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Datums) · copied |
 | DAX | Database | [hello-dax.dax](../languages/d/hello-dax.dax) | No | No | No | [it](https://it.wikipedia.org/wiki/Data_Analysis_Expressions) | [en](https://en.wikipedia.org/wiki/Data_Analysis_Expressions) | |
 | dBase, Clipper, FoxPro | Database | [hello-dbase.prg](../languages/d/hello-dbase.prg) | No | Yes | No | [it](https://it.wikipedia.org/wiki/DBase) | [en](https://en.wikipedia.org/wiki/DBase) | |
@@ -60,6 +63,7 @@
 | Decimal | Stack-based | [hello-decimal.decimal](../esolang/d/hello-decimal.decimal) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Decimal) · adapted |
 | Deep🕳️ | Joke | [hello-deep-hole.deephole](../esolang/d/hello-deep-hole.deephole) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Deep%F0%9F%95%B3%EF%B8%8F) · copied |
 | Definer | Other esoteric | [hello-definer.definer](../esolang/d/hello-definer.definer) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Definer) · adapted |
+| Definite clause grammar (Prolog) | Parser generator | [hello-dcg.pl](../languages/d/hello-dcg.pl) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Definite_clause_grammar) | |
 | definition | High-level | [hello-definition.definition](../esolang/d/hello-definition.definition) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Definition) · adapted |
 | DefLang | Brainfuck family | [hello-deflang.deflang](../esolang/d/hello-deflang.deflang) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/DefLang) · adapted |
 | Déjà Vu | General-purpose | [hello-deja-vu.deja](../languages/d/hello-deja-vu.deja) | No | Yes | No | | | |
@@ -69,6 +73,7 @@
 | DeltaLang | Other esoteric | [hello-deltalang.deltalang](../esolang/d/hello-deltalang.deltalang) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/DeltaLang) · copied |
 | Deluge | Database | [hello-deluge.dg](../languages/d/hello-deluge.dg) | No | Yes | No | | | |
 | DenizenScript | Games and interactive fiction | [hello-denizenscript.dsc](../languages/d/hello-denizenscript.dsc) | No | Yes | No | | | |
+| Deno | General-purpose | [hello-deno.deno.ts](../languages/d/hello-deno.deno.ts) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Deno) | [en](https://en.wikipedia.org/wiki/Deno_%28software%29) | |
 | Derby ij | Database | [hello-derby.ij](../languages/d/hello-derby.ij) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Apache_Derby) | [en](https://en.wikipedia.org/wiki/Apache_Derby) | |
 | derpcode | Themed | [hello-derpcode.derpcode](../esolang/d/hello-derpcode.derpcode) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Derpcode) · adapted |
 | derplang | Other esoteric | [hello-derplang.derplang](../esolang/d/hello-derplang.derplang) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Derplang) · adapted |
@@ -81,6 +86,7 @@
 | DFA-er | Other esoteric | [hello-dfa-er.dfaer](../esolang/d/hello-dfa-er.dfaer) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/DFA-er) · copied |
 | DFS | Other esoteric | [hello-dfs.dfs](../esolang/d/hello-dfs.dfs) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/DFS) · copied |
 | dg | Functional | [hello-dg.dg](../languages/d/hello-dg.dg) | No | Yes | No | | | |
+| DGML | Graphics, audio and diagrams | [hello-dgml.dgml](../languages/d/hello-dgml.dgml) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/DGML) | |
 | Dhall | Build and configuration | [hello-dhall.dhall](../languages/d/hello-dhall.dhall) | Yes | No | No | | | |
 | Diabetes mellitus | Stack-based | [hello-diabetes-mellitus.diabetesm](../esolang/d/hello-diabetes-mellitus.diabetesm) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Diabetes_mellitus) · copied |
 | Dialect | General-purpose | [hello-dialect.dialect](../languages/d/hello-dialect.dialect) | No | Yes | No | | | |
@@ -91,6 +97,7 @@
 | DigFill | Cell-based | [hello-digfill.digfill](../esolang/d/hello-digfill.digfill) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/DigFill) · adapted |
 | DigitalMicrograph Script | Mathematics and statistics | [hello-digitalmicrograph.s](../languages/d/hello-digitalmicrograph.s) | No | Yes | No | | | |
 | DigitLang | Output only | [hello-digitlang.digitlang](../esolang/d/hello-digitlang.digitlang) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/DigitLang) · copied |
+| DIMACS CNF | Logic and proofs | [hello-dimacs.cnf](../languages/d/hello-dimacs.cnf) | No | No | No | | | |
 | Dimensions | Brainfuck family | [hello-dimensions.dimensions](../esolang/d/hello-dimensions.dimensions) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Dimensions) · adapted |
 | DINAC | Other esoteric | [hello-dinac.dinac](../esolang/d/hello-dinac.dinac) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/DINAC) · adapted |
 | Diner | Pseudonatural | [hello-diner.diner](../esolang/d/hello-diner.diner) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Diner) · adapted |
@@ -110,6 +117,7 @@
 | Djot | Markup and styling | [hello-djot.dj](../languages/d/hello-djot.dj) | Yes | No | No | | | |
 | DL | High-level | [hello-dl.dl](../esolang/d/hello-dl.dl) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/DL) · adapted |
 | DM (BYOND) | Games and interactive fiction | [hello-dm.dm](../languages/d/hello-dm.dm) | No | Yes | No | | | |
+| DMN | Build and configuration | [hello-dmn.dmn](../languages/d/hello-dmn.dmn) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Decision_Model_and_Notation) | |
 | DNA# | Other esoteric | [hello-dna-sharp.dna](../languages/d/hello-dna-sharp.dna) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/DNA-Sharp) · adapted |
 | DNCL | General-purpose | [hello-dncl.dncl](../languages/d/hello-dncl.dncl) | No | Yes | No | | | |
 | DNS zone file | Data format | [hello-dns-zone.zone](../languages/d/hello-dns-zone.zone) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Zone_file) | |
@@ -137,6 +145,7 @@
 | doT | Template | [hello-dot-js.jst](../languages/d/hello-dot-js.jst) | Yes | Yes | No | | | |
 | Dotenv | Data format | [hello-dotenv.env](../languages/d/hello-dotenv.env) | Yes | No | No | | | |
 | Dotlang | Two-dimensional | [hello-dotlang.dotlang](../esolang/d/hello-dotlang.dotlang) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Dotlang) · copied |
+| DotLisp | Lisp | [hello-dotlisp.dotlisp](../languages/d/hello-dotlisp.dotlisp) | No | Yes | No | | | |
 | DotNetOISC | Other esoteric | [hello-dotnetoisc.dotnetoisc](../esolang/d/hello-dotnetoisc.dotnetoisc) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/DotNetOISC) · copied |
 | Dots | Other esoteric | [hello-dots.dotslang](../esolang/d/hello-dots.dotslang) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Dots) · adapted |
 | DotSF | Stack-based | [hello-dotsf.dotsf](../esolang/d/hello-dotsf.dotsf) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/DotSF) · adapted |
@@ -157,6 +166,7 @@
 | DStack | Stack-based | [hello-dstack.dstack](../esolang/d/hello-dstack.dstack) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/DStack) · copied |
 | dt | General-purpose | [hello-dt.dt](../languages/d/hello-dt.dt) | No | Yes | No | | | |
 | DTD | Data format | [hello-dtd.dtd](../languages/d/hello-dtd.dtd) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Document_Type_Definition) | [en](https://en.wikipedia.org/wiki/Document_type_definition) | |
+| DTML (Zope) | Template | [hello-dtml.dtml](../languages/d/hello-dtml.dtml) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Zope_3) | [en](https://en.wikipedia.org/wiki/Zope#Document Template Markup Language) | |
 | DTrace (D language) | Other | [hello-dtrace.d](../languages/d/hello-dtrace.d) | Yes | No | No | [it](https://it.wikipedia.org/wiki/DTrace) | [en](https://en.wikipedia.org/wiki/DTrace) | |
 | dual tape | Cell-based | [hello-dual-tape.dualtape](../esolang/d/hello-dual-tape.dualtape) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Dual_tape) · adapted |
 | dual tape ez | Cell-based | [hello-dual-tape-ez.dualtapeez](../esolang/d/hello-dual-tape-ez.dualtapeez) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Dual_tape_ez) · adapted |
@@ -175,6 +185,7 @@
 | Duzitdo? | Other esoteric | [hello-duzitdo.duzitdo](../esolang/d/hello-duzitdo.duzitdo) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Duzitdo%3F) · adapted |
 | DWScript | General-purpose | [hello-dwscript.dws](../languages/d/hello-dwscript.dws) | No | Yes | No | | | |
 | Dyalect | General-purpose | [hello-dyalect.dy](../languages/d/hello-dyalect.dy) | No | Yes | No | | | |
+| DYL-280 | Database | [hello-dyl-280.dyl](../languages/d/hello-dyl-280.dyl) | No | Yes | No | | | |
 | Dylan | General-purpose | [hello-dylan.dylan](../languages/d/hello-dylan.dylan) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Dylan_%28linguaggio%29) | [en](https://en.wikipedia.org/wiki/Dylan_%28programming_language%29) | |
 | Dylan.NET | General-purpose | [hello-dylan-net.dyl](../languages/d/hello-dylan-net.dyl) | No | Yes | No | | | |
 | DynaMorph | Template | [hello-dynamorph.dm](../languages/d/hello-dynamorph.dm) | No | | No | | | |

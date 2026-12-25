@@ -1,0 +1,3 @@
+<dtml-let greeting="'Hello, world!'">
+<dtml-var greeting>
+</dtml-let>

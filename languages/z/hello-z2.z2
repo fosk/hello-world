@@ -1,0 +1,7 @@
+namespace org.z2legacy.samples.ut;
+
+    class Hello {
+        def @main() {
+            System.Out << "Hello, world!\n";
+        }
+    }

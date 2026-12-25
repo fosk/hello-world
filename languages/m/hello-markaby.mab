@@ -1,0 +1,4 @@
+html do
+  head { title "Hello" }
+  body { p "Hello, world!" }
+end

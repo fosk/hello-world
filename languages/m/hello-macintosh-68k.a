@@ -1,0 +1,13 @@
+; Classic Mac OS, MPW Asm, as an MPW tool: writes through the C library
+        CASE    ON
+        IMPORT  (printf):CODE
+
+main    PROC    EXPORT
+        PEA     msg
+        JSR     printf
+        ADDQ.L  #4,SP
+        MOVEQ   #0,D0
+        RTS
+msg     DC.B    'Hello, world!',13,0
+        ENDP
+        END

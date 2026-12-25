@@ -1,0 +1,3 @@
+startcode {
+  print_txt ( "Hello, world!" );
+}

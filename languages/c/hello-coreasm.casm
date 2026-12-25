@@ -1,0 +1,9 @@
+CoreASM Hello
+use Standard
+
+init InitRule
+
+rule InitRule = {
+	print "Hello, world!"
+	program(self) := undef
+}

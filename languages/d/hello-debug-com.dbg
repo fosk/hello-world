@@ -1,0 +1,9 @@
+a 100
+mov dx,109
+mov ah,9
+int 21
+int 20
+db 'Hello, world!',0d,0a,'$'
+
+g
+q

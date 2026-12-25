@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<grammar xmlns="http://www.w3.org/2001/06/grammar" version="1.0" xml:lang="en" mode="voice" root="hello">
+  <rule id="hello" scope="public">Hello, world!</rule>
+</grammar>

@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · **H** · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-130 languages, 79 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+143 languages, 82 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -12,6 +12,7 @@
 | H🌍+ | Joke | [hello-h-world-plus.hworldplus](../esolang/h/hello-h-world-plus.hworldplus) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/H%F0%9F%8C%8D%2B) · copied |
 | H2 SQL | Database | [hello-h2.sql](../languages/h/hello-h2.sql) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/H2_%28DBMS%29) | [en](https://en.wikipedia.org/wiki/H2_Database_Engine) | |
 | Hack | General-purpose | [hello-hack.hack](../languages/h/hello-hack.hack) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Hack_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Hack_%28programming_language%29) | |
+| Hackett | Functional | [hello-hackett.rkt](../languages/h/hello-hackett.rkt) | No | Yes | No | | | |
 | Haddock markup | Markup and styling | [hello-haddock.haddock](../languages/h/hello-haddock.haddock) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Haddock_%28software%29) | |
 | Haggis | General-purpose | [hello-haggis.haggis](../languages/h/hello-haggis.haggis) | No | Yes | No | | | |
 | HakerScript | High-level | [hello-hakerscript.hakerscript](../esolang/h/hello-hakerscript.hakerscript) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/HakerScript) · adapted |
@@ -45,6 +46,8 @@
 | Haskell | General-purpose | [hello-haskell.hs](../languages/h/hello-haskell.hs) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Haskell_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Haskell) | [Esolang](https://esolangs.org/wiki/Haskell) |
 | Have | General-purpose | [hello-have.hav](../languages/h/hello-have.hav) | No | Yes | No | | | |
 | Haxe | General-purpose | [hello-haxe.hx](../languages/h/hello-haxe.hx) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Haxe) | [en](https://en.wikipedia.org/wiki/Haxe) | |
+| Hazel | Functional | [hello-hazel.hazel](../languages/h/hello-hazel.hazel) | No | Yes | No | | | |
+| hCard (microformats) | Markup and styling | [hello-hcard.html](../languages/h/hello-hcard.html) | Yes | No | No | [it](https://it.wikipedia.org/wiki/HCard) | [en](https://en.wikipedia.org/wiki/HCard) | |
 | HeacunQ9+× | Other esoteric | [hello-heacunq9plus-times.heacunq9px](../esolang/h/hello-heacunq9plus-times.heacunq9px) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/HeacunQ9%2B%C3%97) |
 | Headache | High-level | [hello-headache.ha](../esolang/h/hello-headache.ha) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Headache_%28lang_that_compiles_to_brainfuck%29) · adapted |
 | Headsecks | Brainfuck family | [hello-headsecks.headsecks](../esolang/h/hello-headsecks.headsecks) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Headsecks) · adapted |
@@ -68,6 +71,7 @@
 | hexiscript | General-purpose | [hello-hexiscript.hexi](../languages/h/hello-hexiscript.hexi) | No | Yes | No | | | |
 | Hexssembly | Low-level | [hello-hexssembly.hexssembly](../esolang/h/hello-hexssembly.hexssembly) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Hexssembly) · adapted |
 | HI35 | Stack-based | [hello-hi35.hi35](../esolang/h/hello-hi35.hi35) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/HI35) · adapted |
+| Hibernate mapping | Database | [hello-hibernate.hbm.xml](../languages/h/hello-hibernate.hbm.xml) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Hibernate) | [en](https://en.wikipedia.org/wiki/Hibernate_%28framework%29) | |
 | Hica | Functional | [hello-hica.hc](../languages/h/hello-hica.hc) | No | Yes | No | | | |
 | HicEst | Mathematics and statistics | [hello-hicest.hic](../languages/h/hello-hicest.hic) | No | Yes | No | | | |
 | High ASM | High-level | [hello-high-asm.highasm](../esolang/h/hello-high-asm.highasm) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/High_ASM) · adapted |
@@ -79,8 +83,10 @@
 | HiveQL | Database | [hello-hiveql.hql](../languages/h/hello-hiveql.hql) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Apache_Hive) | [en](https://en.wikipedia.org/wiki/Apache_Hive) | |
 | Hixgred | Joke | [hello-hixgred.hixgred](../esolang/h/hello-hixgred.hixgred) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Hixgred) · adapted |
 | Hjson | Data format | [hello-hjson.hjson](../languages/h/hello-hjson.hjson) | Yes | No | No | | | |
+| HL7 v2 | Data format | [hello-hl7.hl7](../languages/h/hello-hl7.hl7) | No | No | No | [it](https://it.wikipedia.org/wiki/Health_Level_7) | [en](https://en.wikipedia.org/wiki/HL7) | |
 | HLA | Assembly and bytecode | [hello-hla.hla](../languages/h/hello-hla.hla) | No | Yes | No | [it](https://it.wikipedia.org/wiki/High_Level_Assembly) | [en](https://en.wikipedia.org/wiki/High_Level_Assembly) | |
 | HLASM (IBM z) | Assembly and bytecode | [hello-hlasm.hlasm](../languages/h/hello-hlasm.hlasm) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/IBM_Basic_assembly_language_and_successors#High_Level_Assembler) | |
+| hledger journal | Data format | [hello-hledger.journal](../languages/h/hello-hledger.journal) | Yes | No | No | | | |
 | HLSL | Hardware and GPU | [hello-hlsl.hlsl](../languages/h/hello-hlsl.hlsl) | No | Yes | No | [it](https://it.wikipedia.org/wiki/High_Level_Shader_Language) | [en](https://en.wikipedia.org/wiki/High-Level_Shader_Language) | |
 | Hobbes | General-purpose | [hello-hobbes.hob](../languages/h/hello-hobbes.hob) | No | Yes | No | | | |
 | HOCON | Data format | [hello-hocon.conf](../languages/h/hello-hocon.conf) | Yes | No | No | | | |
@@ -96,10 +102,14 @@
 | Hopper (6502) | General-purpose | [hello-hopper.hs](../languages/h/hello-hopper.hs) | No | Yes | No | | | |
 | Horizontally spinning fish | Brainfuck family | [hello-horizontally-spinning-fish.spinningfish](../esolang/h/hello-horizontally-spinning-fish.spinningfish) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Horizontally_spinning_fish) · adapted |
 | Horse | Other esoteric | [hello-horse.horse](../esolang/h/hello-horse.horse) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Horse) · adapted |
+| Horse64 | General-purpose | [hello-horse64.h64](../languages/h/hello-horse64.h64) | No | Yes | No | | | |
+| hosts file | Build and configuration | [hello-hosts.hosts](../languages/h/hello-hosts.hosts) | No | No | No | [it](https://it.wikipedia.org/wiki/Hosts) | [en](https://en.wikipedia.org/wiki/Hosts_%28file%29) | |
 | Hot Soup Processor | General-purpose | [hello-hot-soup-processor.hsp](../languages/h/hello-hot-soup-processor.hsp) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Hot_soup_processor) | [en](https://en.wikipedia.org/wiki/Hot_Soup_Processor) | |
 | hoverfly | Other esoteric | [hello-hoverfly.hoverfly](../esolang/h/hello-hoverfly.hoverfly) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Hoverfly) · adapted |
+| HP BASIC for OpenVMS | BASIC | [hello-hp-basic-vms.bas](../languages/h/hello-hp-basic-vms.bas) | No | Yes | No | | | |
 | HP PPL (HP Prime) | Mathematics and statistics | [hello-hpppl.hpprgm](../languages/h/hello-hpppl.hpprgm) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/HP_Prime) | |
 | HP-GL | Graphics, audio and diagrams | [hello-hpgl.plt](../languages/h/hello-hpgl.plt) | No | No | No | [it](https://it.wikipedia.org/wiki/HPGL) | [en](https://en.wikipedia.org/wiki/HP-GL) | |
+| HPL (HP 9825) | Mathematics and statistics | [hello-hp-9825.hpl](../languages/h/hello-hp-9825.hpl) | No | Yes | No | [it](https://it.wikipedia.org/wiki/HP_9800) | [en](https://en.wikipedia.org/wiki/HP_9800_series) | |
 | HQ9+ | Joke | [hello-hq9plus.hq9p](../languages/h/hello-hq9plus.hq9p) | Yes | No | Yes | [it](https://it.wikipedia.org/wiki/HQ9%2B) | | [Esolang](https://esolangs.org/wiki/HQ9%2B) · copied |
 | hq9+ (lowercase) | Joke | [hello-hq9-plus-lowercase.hq9p](../esolang/h/hello-hq9-plus-lowercase.hq9p) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Hq9%2B) · copied |
 | HQ9+ with headers | Other esoteric | [hello-hq9plus-with-headers.hq9ph](../esolang/h/hello-hq9plus-with-headers.hq9ph) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/HQ9%2B_with_headers) · adapted |
@@ -109,6 +119,8 @@
 | HQ9+2D | Joke | [hello-hq9plus-2d.hq9p2d](../languages/h/hello-hq9plus-2d.hq9p2d) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/HQ9%2B2D) |
 | HQ9+B | Joke | [hello-hq9plus-b.hq9pb](../languages/h/hello-hq9plus-b.hq9pb) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/HQ9%2BB) |
 | HQCF | Joke | [hello-hqcf.hqcf](../esolang/h/hello-hqcf.hqcf) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/HQCF) · adapted |
+| HSQLDB SQL | Database | [hello-hsqldb.sql](../languages/h/hello-hsqldb.sql) | No | Yes | No | [it](https://it.wikipedia.org/wiki/HSQLDB) | [en](https://en.wikipedia.org/wiki/HSQLDB) | |
+| HTL (HTML Template Language) | Template | [hello-htl.htl.html](../languages/h/hello-htl.htl.html) | No | No | No | | | |
 | HTML | Markup and styling | [hello-html.html](../languages/h/hello-html.html) | Yes | No | No | [it](https://it.wikipedia.org/wiki/HTML) | [en](https://en.wikipedia.org/wiki/HTML) | |
 | HTML Application | General-purpose | [hello-hta.hta](../languages/h/hello-hta.hta) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Applicazione_HTML) | [en](https://en.wikipedia.org/wiki/HTML_Application) | |
 | HTML&#58;&#58;Template (Perl) | Markup and styling | [hello-html-template.tmpl](../languages/h/hello-html-template.tmpl) | Yes | No | No | | | |
@@ -123,6 +135,7 @@
 | Huit | Queue-based | [hello-huit.huit](../esolang/h/hello-huit.huit) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Huit) · adapted |
 | Human textlang | Pseudonatural | [hello-human-textlang.humantextlang](../esolang/h/hello-human-textlang.humantextlang) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Human_textlang) · adapted |
 | Human Words | Joke | [hello-human-words.humanwords](../esolang/h/hello-human-words.humanwords) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Human_Words) · copied |
+| Hummingbird Basic | BASIC | [hello-hummingbird.ebs](../languages/h/hello-hummingbird.ebs) | No | Yes | No | | | |
 | Hummingmusic | Stack-based | [hello-hummingmusic.hummingmusic](../esolang/h/hello-hummingmusic.hummingmusic) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Hummingmusic) · copied |
 | Hurl | Other | [hello-hurl.hurl](../languages/h/hello-hurl.hurl) | Yes | No | No | | | |
 | HXML (Haxe build) | Build and configuration | [hello-hxml.hxml](../languages/h/hello-hxml.hxml) | No | No | No | [it](https://it.wikipedia.org/wiki/Haxe) | [en](https://en.wikipedia.org/wiki/Haxe) | |

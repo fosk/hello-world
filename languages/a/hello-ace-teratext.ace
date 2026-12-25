@@ -1,0 +1,6 @@
+import ConsoleAccess;
+begin
+    cout << "Hello, world!\n";
+    cout.flush();
+    return null;
+end

@@ -1,0 +1,6 @@
+using <stdio.h>::{printf}
+
+export fn main() -> int {
+    printf("Hello, world!\n");
+    return 0;
+}

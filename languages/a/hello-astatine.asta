@@ -1,0 +1,8 @@
+module Main where
+import * from IO
+
+main :: (args [String]) -> Int32
+    = do
+        IO::puts("Hello, world!")
+        0
+    end

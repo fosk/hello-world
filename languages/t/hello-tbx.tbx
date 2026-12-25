@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dca" type="TBX-Basic" xml:lang="en">
+  <tbxHeader>
+    <fileDesc><sourceDesc><p>hello-world</p></sourceDesc></fileDesc>
+  </tbxHeader>
+  <text>
+    <body>
+      <conceptEntry id="c1">
+        <langSec xml:lang="en">
+          <termSec><term>Hello, world!</term></termSec>
+        </langSec>
+      </conceptEntry>
+    </body>
+  </text>
+</tbx>

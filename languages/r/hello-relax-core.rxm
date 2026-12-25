@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module moduleVersion="1.0" relaxCoreVersion="1.0" targetNamespace="" xmlns="http://www.xml.gr.jp/xmlns/relaxCore">
+  <interface>
+    <export label="greeting"/>
+  </interface>
+  <elementRule role="greeting" type="string">
+    <enumeration value="Hello, world!"/>
+  </elementRule>
+  <tag name="greeting"/>
+</module>

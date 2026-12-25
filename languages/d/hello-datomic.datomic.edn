@@ -1,0 +1,2 @@
+[:find ?greeting .
+ :where [(ground "Hello, world!") ?greeting]]

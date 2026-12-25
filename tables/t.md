@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · **T** · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-249 languages, 137 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+265 languages, 143 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -32,6 +32,7 @@
 | TapeFuck | Brainfuck family | [hello-tapefuck.tapefuck](../esolang/t/hello-tapefuck.tapefuck) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/TapeFuck) · adapted |
 | Tarski | Functional | [hello-tarski.tarski](../esolang/t/hello-tarski.tarski) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Tarski) · copied |
 | Taskfile | Build and configuration | [hello-taskfile.yml](../languages/t/hello-taskfile.yml) | Yes | | No | | | |
+| TaskPaper | Data format | [hello-taskpaper.taskpaper](../languages/t/hello-taskpaper.taskpaper) | No | No | No | | | |
 | Tau-Alpha-Upsilon | Other esoteric | [hello-tau-alpha-upsilon.taualphaupsilon](../esolang/t/hello-tau-alpha-upsilon.taualphaupsilon) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Tau-Alpha-Upsilon) · copied |
 | TAV | General-purpose | [hello-tav.tav](../languages/t/hello-tav.tav) | No | Yes | No | | | |
 | Taxi | Pseudonatural | [hello-taxi.taxi](../languages/t/hello-taxi.taxi) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Taxi) · adapted |
@@ -66,6 +67,7 @@
 | TEPCS | Output only | [hello-tepcs.tepcs](../esolang/t/hello-tepcs.tepcs) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/TEPCS) · adapted |
 | Tera | Template | [hello-tera.tera](../languages/t/hello-tera.tera) | No | Yes | No | | | |
 | Tercet | Cell-based | [hello-tercet.trc](../esolang/t/hello-tercet.trc) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Tercet) · adapted |
+| TermBase eXchange | Data format | [hello-tbx.tbx](../languages/t/hello-tbx.tbx) | Yes | No | No | [it](https://it.wikipedia.org/wiki/TermBase_eXchange) | [en](https://en.wikipedia.org/wiki/TermBase_eXchange) | |
 | Tern | General-purpose | [hello-tern.tern](../languages/t/hello-tern.tern) | No | Yes | No | | | |
 | Ternary | Brainfuck family | [hello-ternary.ternary](../languages/t/hello-ternary.ternary) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Ternary) · adapted |
 | TernLSB | Graphics, audio and diagrams | [hello-ternlsb.png](../esolang/t/hello-ternlsb.png) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/TernLSB) · adapted |
@@ -73,18 +75,21 @@
 | Terraform (HCL) | Build and configuration | [hello-terraform.tf](../languages/t/hello-terraform.tf) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Terraform_%28software%29) | [en](https://en.wikipedia.org/wiki/Terraform_%28software%29) | |
 | tError | Stack-based | [hello-terror.terror](../esolang/t/hello-terror.terror) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/TError) · adapted |
 | Terse | Other esoteric | [hello-terse.terse](../esolang/t/hello-terse.terse) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Terse) · adapted |
+| Test Anything Protocol | Data format | [hello-tap.tap](../languages/t/hello-tap.tap) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Test_Anything_Protocol) | |
 | TestML | General-purpose | [hello-testml.tml](../languages/t/hello-testml.tml) | No | Yes | No | | | |
 | Testnamefornow | Other esoteric | [hello-testnamefornow.testnamefornow](../esolang/t/hello-testnamefornow.testnamefornow) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Testnamefornow) · adapted |
 | Tetanus | String rewriting | [hello-tetanus.tet](../esolang/t/hello-tetanus.tet) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Tetanus) · copied |
 | TeX | Markup and styling | [hello-tex.tex](../languages/t/hello-tex.tex) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/TeX) | [en](https://en.wikipedia.org/wiki/TeX) | |
 | Texinfo | Markup and styling | [hello-texinfo.texi](../languages/t/hello-texinfo.texi) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Texinfo) | [en](https://en.wikipedia.org/wiki/Texinfo) | |
 | Text | Other esoteric | [hello-text.txt](../languages/t/hello-text.txt) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Text) · adapted |
+| Text&#58;&#58;MicroTemplate (Perl) | Template | [hello-text-microtemplate.mt](../languages/t/hello-text-microtemplate.mt) | Yes | Yes | No | | | |
 | Text&#58;&#58;Template (Perl) | Template | [hello-text-template.tmpl](../languages/t/hello-text-template.tmpl) | Yes | Yes | No | | | |
 | Texter | String rewriting | [hello-texter.texter](../esolang/t/hello-texter.texter) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Texter) · adapted |
 | TextGarbage | Other esoteric | [hello-textgarbage.textgarbage](../esolang/t/hello-textgarbage.textgarbage) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/TextGarbage) · adapted |
 | TextGrid (Praat) | Data format | [hello-textgrid.textgrid](../languages/t/hello-textgrid.textgrid) | No | No | No | [it](https://it.wikipedia.org/wiki/Praat) | [en](https://en.wikipedia.org/wiki/Praat) | |
 | Textile | Markup and styling | [hello-textile.textile](../languages/t/hello-textile.textile) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Textile_%28markup_language%29) | |
 | Textile (HQ9+) | Markup and styling | [hello-textile-hq9.textilehq9](../esolang/t/hello-textile-hq9.textilehq9) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Textile_%28HQ9%2B%29) · adapted |
+| TextMate grammar | Parser generator | [hello-textmate.tmlanguage](../languages/t/hello-textmate.tmlanguage) | No | No | No | | [en](https://en.wikipedia.org/wiki/TextMate) | |
 | Texy! | Markup and styling | [hello-texy.texy](../languages/t/hello-texy.texy) | No | No | No | | [en](https://en.wikipedia.org/wiki/Texy!) | |
 | Tg | Other esoteric | [hello-tg.tg](../esolang/t/hello-tg.tg) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Tg) · adapted |
 | Th | Functional | [hello-th.th](../esolang/t/hello-th.th) | No | No | Yes | | | [Esolang](https://esolangs.org/wiki/Th) · adapted |
@@ -116,6 +121,7 @@
 | TI-BASIC | BASIC | [hello-ti-basic.txt](../languages/t/hello-ti-basic.txt) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/TI-BASIC) | |
 | Tick | Cell-based | [hello-tick.tick](../esolang/t/hello-tick.tick) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Tick) · adapted |
 | tictactoe | Brainfuck family | [hello-tictactoe.tictactoe](../esolang/t/hello-tictactoe.tictactoe) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Tictactoe) · adapted |
+| TiddlyWiki (WikiText) | Markup and styling | [hello-tiddlywiki.tid](../languages/t/hello-tiddlywiki.tid) | No | No | No | [it](https://it.wikipedia.org/wiki/TiddlyWiki) | [en](https://en.wikipedia.org/wiki/TiddlyWiki) | |
 | Tier | Two-dimensional | [hello-tier.tier](../esolang/t/hello-tier.tier) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Tier) · adapted |
 | TikiWiki syntax | Markup and styling | [hello-tikiwiki.tiki](../languages/t/hello-tikiwiki.tiki) | Yes | No | No | [it](https://it.wikipedia.org/wiki/TikiWiki) | [en](https://en.wikipedia.org/wiki/Tiki_Wiki_CMS_Groupware) | |
 | Tiko | BASIC | [hello-tiko.tiko](../languages/t/hello-tiko.tiko) | No | Yes | No | | | |
@@ -130,6 +136,7 @@
 | tinyBF | Brainfuck family | [hello-tinybf.tinybf](../esolang/t/hello-tinybf.tinybf) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/TinyBF) · adapted |
 | TinyF | Cell-based | [hello-tinyf.tinyf](../esolang/t/hello-tinyf.tinyf) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/TinyF) · adapted |
 | TinyFugue | Games and interactive fiction | [hello-tinyfugue.tf](../languages/t/hello-tinyfugue.tf) | No | Yes | No | | | |
+| TinyScheme | Lisp | [hello-tinyscheme.scm](../languages/t/hello-tinyscheme.scm) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/TinyScheme) | |
 | TIScript | General-purpose | [hello-tiscript.tis](../languages/t/hello-tiscript.tis) | No | Yes | No | | | |
 | TISolang | Other esoteric | [hello-tisolang.tisolang](../esolang/t/hello-tisolang.tisolang) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/TISolang) · adapted |
 | Titanium | General-purpose | [hello-titanium.ti](../languages/t/hello-titanium.ti) | No | Yes | No | | | |
@@ -141,12 +148,14 @@
 | TMG | Parser generator | [hello-tmg.t](../languages/t/hello-tmg.t) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/TMG_%28language%29) | |
 | tmux configuration | Build and configuration | [hello-tmux.conf](../languages/t/hello-tmux.conf) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Tmux) | |
 | Toadskin | Stack-based | [hello-toadskin.toadskin](../esolang/t/hello-toadskin.toadskin) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Toadskin) · adapted |
+| todo.txt | Data format | [hello-todo-txt.todo.txt](../languages/t/hello-todo-txt.todo.txt) | No | No | No | | | |
 | ToffeeScript | General-purpose | [hello-toffeescript.toffee](../languages/t/hello-toffeescript.toffee) | No | Yes | No | | | |
 | ToFunction | String rewriting | [hello-tofunction.tofunction](../esolang/t/hello-tofunction.tofunction) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/ToFunction) · adapted |
 | Toit | General-purpose | [hello-toit.toit](../languages/t/hello-toit.toit) | Yes | Yes | No | | | |
 | Toka | General-purpose | [hello-toka.toka](../languages/t/hello-toka.toka) | No | Yes | No | | | |
 | Tokay | Parser generator | [hello-tokay.tok](../languages/t/hello-tokay.tok) | No | Yes | No | | | |
 | Tolk | General-purpose | [hello-tolk.tolk](../languages/t/hello-tolk.tolk) | No | Yes | No | | | |
+| TOM | General-purpose | [hello-tom-lang.t](../languages/t/hello-tom-lang.t) | No | Yes | No | | | |
 | Tome | Pseudonatural | [hello-tome.tome](../esolang/t/hello-tome.tome) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Tome) · adapted |
 | TOML | Data format | [hello-toml.toml](../languages/t/hello-toml.toml) | Yes | No | No | [it](https://it.wikipedia.org/wiki/TOML) | [en](https://en.wikipedia.org/wiki/TOML) | |
 | Tonnyi | Cell-based | [hello-tonnyi.ton](../esolang/t/hello-tonnyi.ton) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Tonnyi) · adapted |
@@ -165,11 +174,13 @@
 | TP (FANUC) | Industrial and robotics | [hello-fanuc-tp.ls](../languages/f/hello-fanuc-tp.ls) | No | Yes | No | [it](https://it.wikipedia.org/wiki/FANUC) | [en](https://en.wikipedia.org/wiki/FANUC) | |
 | TPL | Other esoteric | [hello-tpl.tpl](../esolang/t/hello-tpl.tpl) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/TPL) · adapted |
 | TPP | Markup and styling | [hello-tpp.tpp](../languages/t/hello-tpp.tpp) | No | No | No | | | |
+| TPTP | Logic and proofs | [hello-tptp.p](../languages/t/hello-tptp.p) | No | No | No | | [en](https://en.wikipedia.org/wiki/TPTP) | |
 | tq | Golfing | [hello-tq.tq](../esolang/t/hello-tq.tq) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Tq) · adapted |
 | Tr (esolang) | Joke | [hello-tr-esolang.tiro](../esolang/t/hello-tr-esolang.tiro) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Tr) · copied |
 | TRAC | Text processing and editors | [hello-trac.trac](../languages/t/hello-trac.trac) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/TRAC_%28programming_language%29) | |
 | Tracery | Template | [hello-tracery.json](../languages/t/hello-tracery.json) | Yes | Yes | No | | | |
 | Trail | Other esoteric | [hello-trail.trail](../esolang/t/hello-trail.trail) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Trail) · adapted |
+| Training Center XML | Data format | [hello-tcx.tcx](../languages/t/hello-tcx.tcx) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Training_Center_XML) | |
 | Trajedy | Two-dimensional | [hello-trajedy.trajedy](../esolang/t/hello-trajedy.trajedy) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Trajedy) · copied |
 | Trampolines | Two-dimensional | [hello-trampolines.tramp](../esolang/t/hello-trampolines.tramp) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Trampolines) · adapted |
 | Trans (Transmuter) | General-purpose | [hello-transmuter.trans](../languages/t/hello-transmuter.trans) | No | Yes | No | | | |
@@ -183,6 +194,7 @@
 | Treadnil | Two-dimensional | [hello-treadnil.treadnil](../esolang/t/hello-treadnil.treadnil) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Treadnil) · adapted |
 | Tree | Two-dimensional | [hello-tree.tree](../esolang/t/hello-tree.tree) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Tree) |
 | Treetop | Parser generator | [hello-treetop.treetop](../languages/t/hello-treetop.treetop) | No | Yes | No | | | |
+| TREX | Logic and proofs | [hello-trex.trex](../languages/t/hello-trex.trex) | Yes | No | No | | | |
 | Tri | Cell-based | [hello-tri.tri](../esolang/t/hello-tri.tri) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Tri) · adapted |
 | Tri-Tru-Eso | High-level | [hello-tri-tru-eso.trueso](../esolang/t/hello-tri-tru-eso.trueso) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Tri-Tru-Eso) · adapted |
 | Triangularity | Functional | [hello-triangularity.triangularity](../esolang/t/hello-triangularity.triangularity) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Triangularity) · adapted |
@@ -192,6 +204,7 @@
 | TriG | Data format | [hello-trig.trig](../languages/t/hello-trig.trig) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/TriG_%28syntax%29) | |
 | Trigbf | Brainfuck family | [hello-trigbf.tbf](../esolang/t/hello-trigbf.tbf) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Trigbf) · copied |
 | Trilangle | Two-dimensional | [hello-trilangle.trilangle](../esolang/t/hello-trilangle.trilangle) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Trilangle) · adapted |
+| Trino SQL (Presto) | Database | [hello-trino.sql](../languages/t/hello-trino.sql) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Trino_%28SQL_query_engine%29) | |
 | Triple Threat | Stack-based | [hello-triple-threat.tt](../esolang/t/hello-triple-threat.tt) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Triple_Threat) · adapted |
 | Triplet | Brainfuck family | [hello-triplet.triplet](../languages/t/hello-triplet.triplet) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Triplet) · adapted |
 | Trith | General-purpose | [hello-trith.3th](../languages/t/hello-trith.3th) | No | Yes | No | | | |
@@ -237,6 +250,7 @@
 | TurtleScript | Other esoteric | [hello-turtlescript.ts](../esolang/t/hello-turtlescript.ts) | No | Yes | No | | | [Esolang](https://esolangs.org/wiki/TurtleScript) · adapted |
 | TUSCRIPT | General-purpose | [hello-tuscript.tus](../languages/t/hello-tuscript.tus) | No | Yes | No | | | |
 | TUTOR | General-purpose | [hello-tutor.tutor](../languages/t/hello-tutor.tutor) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/TUTOR) | |
+| Tutorial D (Rel) | Database | [hello-tutorial-d.rel](../languages/t/hello-tutorial-d.rel) | No | Yes | No | | | |
 | TVM&#38;OBJECT | High-level | [hello-tvm-and-object.tvmobject](../esolang/t/hello-tvm-and-object.tvmobject) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/TVM%26OBJECT) · adapted |
 | Twee (Twine) | Games and interactive fiction | [hello-twee.twee](../languages/t/hello-twee.twee) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Twine) | [en](https://en.wikipedia.org/wiki/Twine_%28software%29) | |
 | Twig | Template | [hello-twig.twig](../languages/t/hello-twig.twig) | Yes | | No | | [en](https://en.wikipedia.org/wiki/Twig_%28template_engine%29) | |
@@ -246,6 +260,7 @@
 | Twoee | String rewriting | [hello-twoee.twoee](../esolang/t/hello-twoee.twoee) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Twoee) · adapted |
 | TwoFiftyFive | Other esoteric | [hello-twofiftyfive.twofiftyfive](../esolang/t/hello-twofiftyfive.twofiftyfive) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/TwoFiftyFive) · adapted |
 | TwoStep | Other esoteric | [hello-twostep.twostep](../esolang/t/hello-twostep.twostep) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/TwoStep) · adapted |
+| TXL | Parser generator | [hello-txl.txl](../languages/t/hello-txl.txl) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/TXL_%28programming_language%29) | |
 | TXR Lisp | Lisp | [hello-txr.tl](../languages/t/hello-txr.tl) | Yes | Yes | No | | | |
 | txt2tags | Markup and styling | [hello-txt2tags.t2t](../languages/t/hello-txt2tags.t2t) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Txt2tags) | |
 | Tyit | Brainfuck family | [hello-tyit.tyit](../esolang/t/hello-tyit.tyit) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Tyit) · adapted |
@@ -254,4 +269,5 @@
 | TypeScript | General-purpose | [hello-typescript.ts](../languages/t/hello-typescript.ts) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/TypeScript) | [en](https://en.wikipedia.org/wiki/TypeScript) | |
 | Typespam | Cell-based | [hello-typespam.typespam](../esolang/t/hello-typespam.typespam) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Typespam) · adapted |
 | TypeSpec | Data format | [hello-typespec.tsp](../languages/t/hello-typespec.tsp) | No | No | No | | | |
+| TypoScript | Build and configuration | [hello-typoscript.typoscript](../languages/t/hello-typoscript.typoscript) | No | No | No | [it](https://it.wikipedia.org/wiki/TYPO3) | [en](https://en.wikipedia.org/wiki/TYPO3) | |
 | Typst | Markup and styling | [hello-typst.typ](../languages/t/hello-typst.typ) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Typst) | |

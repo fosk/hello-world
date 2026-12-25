@@ -1,0 +1,17 @@
+; No operating system: writes to the console registers directly
+XCSR	=	177564
+XBUF	=	177566
+	.ASECT
+	.	=	1000
+START:	MOV	#1000,SP
+	MOV	#MSG,R1
+1$:	TSTB	@#XCSR		; transmitter ready?
+	BPL	1$
+	MOVB	(R1)+,R0
+	BEQ	2$
+	MOVB	R0,@#XBUF
+	BR	1$
+2$:	HALT
+MSG:	.ASCIZ	/Hello, world!/<15><12>
+	.EVEN
+	.END	START

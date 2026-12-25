@@ -1,0 +1,6 @@
+2026-01-01 open Assets:Greetings
+2026-01-01 open Equity:Opening
+
+2026-12-25 * "Hello, world!"
+  Assets:Greetings   1 HELLO
+  Equity:Opening    -1 HELLO

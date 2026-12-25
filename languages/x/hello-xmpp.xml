@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<message xmlns="jabber:client" from="alice@example.com" to="bob@example.com" type="chat">
+  <body>Hello, world!</body>
+</message>
