@@ -1,0 +1,12 @@
+#include <stdio.h>
+
+class Greeter {
+    + void greet() {        // class method
+        printf("Hello, world!\n");
+    }
+}
+
+int main() {
+    Greeter->greet();
+    return 0;
+}

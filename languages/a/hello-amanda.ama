@@ -1,0 +1,2 @@
+greeting :: [char]
+greeting = "Hello, world!\n"

@@ -1,0 +1,2 @@
+$ NEWLIB command procedure for the TSO environment
+SHOW 'Hello, world!'

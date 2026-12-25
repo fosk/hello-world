@@ -1,0 +1,5 @@
+// Typing hello makes the character greet
+"hello"
+{
+	"Hello, world!\r"
+}

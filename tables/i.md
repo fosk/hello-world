@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · **I** · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-110 languages, 46 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+122 languages, 46 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -11,8 +11,10 @@
 | I use Arch btw | Brainfuck family | [hello-i-use-arch-btw.archbtw](../esolang/i/hello-i-use-arch-btw.archbtw) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/I_use_Arch_btw) · adapted |
 | I'm lime | Joke | [hello-im-lime.imlime](../esolang/i/hello-im-lime.imlime) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/I%27m_lime) · adapted |
 | i3 configuration | Build and configuration | [hello-i3.i3config](../languages/i/hello-i3.i3config) | No | No | No | | [en](https://en.wikipedia.org/wiki/I3_%28window_manager%29) | |
+| IBasic | BASIC | [hello-ibasic.iba](../languages/i/hello-ibasic.iba) | No | Yes | No | | | |
 | IBM 4680 BASIC | BASIC | [hello-ibm-4680.bas](../languages/i/hello-ibm-4680.bas) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/4690_Operating_System) | |
 | IBM GML (Generalized Markup Language) | Markup and styling | [hello-ibm-gml.gml](../languages/i/hello-ibm-gml.gml) | No | No | No | [it](https://it.wikipedia.org/wiki/Linguaggio_di_markup_generalizzato_IBM) | [en](https://en.wikipedia.org/wiki/IBM_Generalized_Markup_Language) | |
+| IBM HATS macro | Shell | [hello-ibm-hats-macro.hma](../languages/i/hello-ibm-hats-macro.hma) | No | | No | | | |
 | IBM Information Presentation Facility | Markup and styling | [hello-ipf.ipf](../languages/i/hello-ipf.ipf) | No | No | No | | [en](https://en.wikipedia.org/wiki/Information_Presentation_Facility) | |
 | iCalendar | Data format | [hello-icalendar.ics](../languages/i/hello-icalendar.ics) | Yes | No | No | [it](https://it.wikipedia.org/wiki/ICalendar) | [en](https://en.wikipedia.org/wiki/ICalendar) | |
 | Icarus (SRS) | Database | [hello-icarus-srs.is](../languages/i/hello-icarus-srs.is) | No | Yes | No | | | |
@@ -29,6 +31,7 @@
 | IDL | Mathematics and statistics | [hello-idl.pro](../languages/i/hello-idl.pro) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Interactive_Data_Language) | [en](https://en.wikipedia.org/wiki/IDL_%28programming_language%29) | |
 | IdocScript | Template | [hello-idocscript.idoc](../languages/i/hello-idocscript.idoc) | No | Yes | No | | | |
 | Idris | Logic and proofs | [hello-idris.idr](../languages/i/hello-idris.idr) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Idris_%28programming_language%29) | |
+| Idyll | Markup and styling | [hello-idyll.idyll](../languages/i/hello-idyll.idyll) | No | | No | | | |
 | IFC | Data format | [hello-ifc.ifc](../languages/i/hello-ifc.ifc) | No | No | No | | [en](https://en.wikipedia.org/wiki/Industry_Foundation_Classes) | |
 | Ifthen | Joke | [hello-ifthen.ifthen](../esolang/i/hello-ifthen.ifthen) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Ifthen) · adapted |
 | ifunge | Two-dimensional | [hello-ifunge.png](../esolang/i/hello-ifunge.png) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Ifunge) · adapted |
@@ -36,6 +39,8 @@
 | Ignition | Other esoteric | [hello-ignition.ignition](../esolang/i/hello-ignition.ignition) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Ignition) · adapted |
 | Igor Pro | Mathematics and statistics | [hello-igor-pro.ipf](../languages/i/hello-igor-pro.ipf) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/IGOR_Pro) | |
 | IIIF Presentation manifest | Data format | [hello-iiif.iiif.json](../languages/i/hello-iiif.iiif.json) | Yes | No | No | [it](https://it.wikipedia.org/wiki/International_Image_Interoperability_Framework) | [en](https://en.wikipedia.org/wiki/International_Image_Interoperability_Framework) | |
+| IJVM | Assembly and bytecode | [hello-ijvm.jas](../languages/i/hello-ijvm.jas) | No | Yes | No | [it](https://it.wikipedia.org/wiki/IJVM) | [en](https://en.wikipedia.org/wiki/IJVM) | |
+| Ikarus Scheme | Lisp | [hello-ikarus.ss](../languages/i/hello-ikarus.ss) | No | Yes | No | | | |
 | ilc | General-purpose | [hello-ilc.ilc](../languages/i/hello-ilc.ilc) | No | Yes | No | | | |
 | Ilı | Low-level | [hello-ili.ili](../esolang/i/hello-ili.ili) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Il%C4%B1) · adapted |
 | ImageJ macro | Graphics, audio and diagrams | [hello-imagej-macro.ijm](../languages/i/hello-imagej-macro.ijm) | No | Yes | No | | | |
@@ -53,6 +58,7 @@
 | ImTooLazyToMakeAnActuallyGoodEsolang | Output only | [hello-imtoolazytomakeanactuallygoodesolang.imtoolazy](../esolang/i/hello-imtoolazytomakeanactuallygoodesolang.imtoolazy) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/ImTooLazyToMakeAnActuallyGoodEsolang) · adapted |
 | INCAL | Low-level | [hello-incal.incal](../esolang/i/hello-incal.incal) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/INCAL) · adapted |
 | incr Tcl | General-purpose | [hello-incr-tcl.itcl](../languages/i/hello-incr-tcl.itcl) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Incr_Tcl) | |
+| Indental | Data format | [hello-indental.ndtl](../languages/i/hello-indental.ndtl) | No | No | No | | | |
 | Indicode | Other esoteric | [hello-indicode.indicode](../esolang/i/hello-indicode.indicode) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Indicode) · copied |
 | Indirect Regular Gobbledegook | High-level | [hello-indirect-regular-gobbledegook.irg](../esolang/i/hello-indirect-regular-gobbledegook.irg) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Indirect_Regular_Gobbledegook) · adapted |
 | Infbf | Brainfuck family | [hello-infbf.infbf](../esolang/i/hello-infbf.infbf) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Infbf) · adapted |
@@ -98,17 +104,22 @@
 | Invisible XML | Parser generator | [hello-ixml.ixml](../languages/i/hello-ixml.ixml) | No | No | No | | | |
 | Io | General-purpose | [hello-io.io](../languages/i/hello-io.io) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Io_%28programming_language%29) | |
 | Ioke | General-purpose | [hello-ioke.ik](../languages/i/hello-ioke.ik) | No | Yes | No | | | |
+| Ion Schema | Data format | [hello-ion-schema.isl](../languages/i/hello-ion-schema.isl) | No | No | No | | | |
 | IPAfuck | Joke | [hello-ipafuck.ipafuck](../esolang/i/hello-ipafuck.ipafuck) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/IPAfuck) · copied |
 | Iptscrae | Games and interactive fiction | [hello-iptscrae.ipt](../languages/i/hello-iptscrae.ipt) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/IPTSCRAE) | |
 | iPXE script | Build and configuration | [hello-ipxe.ipxe](../languages/i/hello-ipxe.ipxe) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/IPXE) | |
+| ircII script | Shell | [hello-ircii.irc](../languages/i/hello-ircii.irc) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/IrcII) | |
 | IRCIS | Two-dimensional | [hello-ircis.ircis](../esolang/i/hello-ircis.ircis) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/IRCIS) · adapted |
+| Irie Pascal | General-purpose | [hello-irie-pascal.pas](../languages/i/hello-irie-pascal.pas) | No | Yes | No | | | |
 | IS-BASIC (Enterprise) | BASIC | [hello-is-basic.bas](../languages/i/hello-is-basic.bas) | No | Yes | No | | | |
 | Isabelle | Logic and proofs | [hello-isabelle.thy](../languages/i/hello-isabelle.thy) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Isabelle_%28proof_assistant%29) | |
 | ISCOM | Cell-based | [hello-iscom.iscom](../esolang/i/hello-iscom.iscom) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/ISCOM) · copied |
 | ISETL | Mathematics and statistics | [hello-isetl.isetl](../languages/i/hello-isetl.isetl) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/SETL) | |
 | ISLISP | Lisp | [hello-islisp.lsp](../languages/i/hello-islisp.lsp) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/ISLISP) | |
+| ISM/SML | Lisp | [hello-ism-sml.sml](../languages/i/hello-ism-sml.sml) | No | Yes | No | | | |
 | Isomorphism | Pseudonatural | [hello-isomorphism.ism](../esolang/i/hello-isomorphism.ism) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Isomorphism) · copied |
 | ISPC | Hardware and GPU | [hello-ispc.ispc](../languages/i/hello-ispc.ispc) | Yes | Yes | No | | | |
+| ISWIM | Functional | [hello-iswim.iswim](../languages/i/hello-iswim.iswim) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/ISWIM) | |
 | Iterate | Low-level | [hello-iterate.it](../esolang/i/hello-iterate.it) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Iterate) · copied |
 | ITMR | Brainfuck family | [hello-itmr.itmr](../esolang/i/hello-itmr.itmr) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/ITMR) · adapted |
 | Ivory | Brainfuck family | [hello-ivory.ivory](../esolang/i/hello-ivory.ivory) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Ivory) · adapted |
@@ -116,3 +127,4 @@
 | IWBASIC | BASIC | [hello-iwbasic.iwb](../languages/i/hello-iwbasic.iwb) | No | Yes | No | | | |
 | ix | Other esoteric | [hello-ix.ix](../esolang/i/hello-ix.ix) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Ix) · adapted |
 | Ixux | Other esoteric | [hello-ixux.ixux](../esolang/i/hello-ixux.ixux) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Ixux) · copied |
+| IziBasic | BASIC | [hello-izibasic.ibas](../languages/i/hello-izibasic.ibas) | No | Yes | No | | | |

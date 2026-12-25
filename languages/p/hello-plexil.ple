@@ -1,0 +1,7 @@
+// Plan execution language by NASA
+Command pprint(...);
+
+Hello:
+{
+  pprint("Hello, world!");
+}

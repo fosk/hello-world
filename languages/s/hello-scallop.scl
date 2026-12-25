@@ -1,0 +1,3 @@
+rel greeting = {("Hello, world!")}
+
+query greeting

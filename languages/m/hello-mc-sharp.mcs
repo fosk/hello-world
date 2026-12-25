@@ -1,0 +1,18 @@
+using System;
+
+public class Greeter {
+  // Chord: the handler joins a message with the asynchronous call
+  public handler Receive string() & channel Send( string text ) {
+    return text;
+  }
+
+  public static void Main() {
+    Greeter g = new Greeter();
+    g.Say( g.Send );
+    Console.WriteLine( g.Receive ? () );
+  }
+
+  public movable Say( channel(string) c ) {
+    c ! ( "Hello, world!" );
+  }
+}

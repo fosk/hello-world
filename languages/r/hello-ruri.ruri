@@ -1,0 +1,5 @@
+// Compiles to IJVM bytecode
+main {
+  out "Hello, world!\n";
+  halt;
+}

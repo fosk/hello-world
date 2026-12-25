@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · **X** · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-79 languages, 44 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+86 languages, 44 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -15,6 +15,7 @@
 | X# | General-purpose | [hello-xsharp.prg](../languages/x/hello-xsharp.prg) | No | Yes | No | | | |
 | X++ | General-purpose | [hello-xpp.xpp](../languages/x/hello-xpp.xpp) | No | Yes | No | | | |
 | X10 | General-purpose | [hello-x10.x10](../languages/x/hello-x10.x10) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/X10_%28programming_language%29) | |
+| X11-Basic | BASIC | [hello-x11-basic.bas](../languages/x/hello-x11-basic.bas) | No | Yes | No | | | |
 | X3D | Graphics, audio and diagrams | [hello-x3d.x3d](../languages/x/hello-x3d.x3d) | No | | No | [it](https://it.wikipedia.org/wiki/X3D) | [en](https://en.wikipedia.org/wiki/X3D) | |
 | XACML | Logic and proofs | [hello-xacml.xacml](../languages/x/hello-xacml.xacml) | Yes | No | No | [it](https://it.wikipedia.org/wiki/XACML) | [en](https://en.wikipedia.org/wiki/XACML) | |
 | XAH | Other esoteric | [hello-xah.xah](../esolang/x/hello-xah.xah) | No | No | Yes | | | [Esolang](https://esolangs.org/wiki/XAH) · adapted |
@@ -35,13 +36,17 @@
 | XDev | Database | [hello-xdev.prg](../languages/x/hello-xdev.prg) | No | Yes | No | | | |
 | xEec | General-purpose | [hello-xeec.xeec](../languages/x/hello-xeec.xeec) | Yes | Yes | Yes | | | |
 | XENBLN | Golfing | [hello-xenbln.xenbln](../esolang/x/hello-xenbln.xenbln) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/XENBLN) |
+| XeTeX | Markup and styling | [hello-xetex.tex](../languages/x/hello-xetex.tex) | No | Yes | No | [it](https://it.wikipedia.org/wiki/XeTeX) | [en](https://en.wikipedia.org/wiki/XeTeX) | |
 | XEXPR | General-purpose | [hello-xexpr.xml](../languages/x/hello-xexpr.xml) | No | Yes | No | | | |
 | XFDF | Data format | [hello-xfdf.xfdf](../languages/x/hello-xfdf.xfdf) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Portable_Document_Format) | [en](https://en.wikipedia.org/wiki/PDF) | |
 | XForms | Markup and styling | [hello-xforms.xhtml](../languages/x/hello-xforms.xhtml) | Yes | | No | [it](https://it.wikipedia.org/wiki/XForms) | [en](https://en.wikipedia.org/wiki/XForms) | |
 | XFuck | Brainfuck family | [hello-xfuck.xfuck](../esolang/x/hello-xfuck.xfuck) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/XFuck) · adapted |
+| XGMML | Data format | [hello-xgmml.xgmml](../languages/x/hello-xgmml.xgmml) | No | No | No | | [en](https://en.wikipedia.org/wiki/XGMML) | |
 | XGo (Go+) | General-purpose | [hello-xgo.xgo](../languages/x/hello-xgo.xgo) | Yes | Yes | No | | | |
 | XHTML | Markup and styling | [hello-xhtml.xhtml](../languages/x/hello-xhtml.xhtml) | Yes | No | No | [it](https://it.wikipedia.org/wiki/XHTML) | [en](https://en.wikipedia.org/wiki/XHTML) | |
+| XiDoc | Markup and styling | [hello-xidoc.xd](../languages/x/hello-xidoc.xd) | No | | No | | | |
 | XInclude | Markup and styling | [hello-xinclude.xml](../languages/x/hello-xinclude.xml) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/XInclude) | |
+| XION | General-purpose | [hello-xion.xion](../languages/x/hello-xion.xion) | No | Yes | No | | | |
 | Xjansk | Stack-based | [hello-xjansk.xjansk](../esolang/x/hello-xjansk.xjansk) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Xjansk) · adapted |
 | XL | General-purpose | [hello-xl.xl](../languages/x/hello-xl.xl) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Christophe_de_Dinechin) | |
 | XLIFF | Data format | [hello-xliff.xlf](../languages/x/hello-xliff.xlf) | No | No | No | [it](https://it.wikipedia.org/wiki/XLIFF) | [en](https://en.wikipedia.org/wiki/XLIFF) | |
@@ -74,6 +79,7 @@
 | XRC (wxWidgets) | Markup and styling | [hello-xrc.xrc](../languages/x/hello-xrc.xrc) | Yes | No | No | | | |
 | XS (Perl) | General-purpose | [hello-perl-xs.xs](../languages/p/hello-perl-xs.xs) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/XS_%28Perl%29) | |
 | XSB | Logic and proofs | [hello-xsb.xsb](../languages/x/hello-xsb.xsb) | No | Yes | No | [it](https://it.wikipedia.org/wiki/XSB) | [en](https://en.wikipedia.org/wiki/XSB) | |
+| xScript | BASIC | [hello-xscript.xs](../languages/x/hello-xscript.xs) | No | Yes | No | | | |
 | XSL-FO | Markup and styling | [hello-xsl-fo.fo](../languages/x/hello-xsl-fo.fo) | Yes | No | No | [it](https://it.wikipedia.org/wiki/XSL-FO) | [en](https://en.wikipedia.org/wiki/XSL_Formatting_Objects) | |
 | XSLT | Template | [hello-xslt.xsl](../languages/x/hello-xslt.xsl) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/XSL_Transformations) | [en](https://en.wikipedia.org/wiki/XSLT) | |
 | XSPF | Data format | [hello-xspf.xspf](../languages/x/hello-xspf.xspf) | Yes | No | No | | | |
@@ -83,5 +89,6 @@
 | Xtend | General-purpose | [hello-xtend.xtend](../languages/x/hello-xtend.xtend) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Xtend) | |
 | Xtext | Parser generator | [hello-xtext.xtext](../languages/x/hello-xtext.xtext) | No | No | No | | [en](https://en.wikipedia.org/wiki/Xtext) | |
 | XUL | Markup and styling | [hello-xul.xul](../languages/x/hello-xul.xul) | Yes | | No | [it](https://it.wikipedia.org/wiki/XML_User_Interface_Language) | [en](https://en.wikipedia.org/wiki/XUL) | |
+| XUpdate | Data format | [hello-xupdate.xml](../languages/x/hello-xupdate.xml) | No | No | No | | [en](https://en.wikipedia.org/wiki/XUpdate) | |
 | XWiki syntax | Markup and styling | [hello-xwiki.xwiki](../languages/x/hello-xwiki.xwiki) | No | No | No | | [en](https://en.wikipedia.org/wiki/XWiki) | |
 | XYZ (molecular file) | Data format | [hello-xyz.xyz](../languages/x/hello-xyz.xyz) | No | No | No | | [en](https://en.wikipedia.org/wiki/XYZ_file_format) | |

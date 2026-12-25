@@ -1,0 +1,4 @@
+/* Interpreter for 8-bit microcomputers
+hello [
+  pl "Hello, world!"
+]

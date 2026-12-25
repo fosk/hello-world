@@ -1,0 +1,3 @@
+Scenario "Greeting"
+    Print "Hello, world!"
+End Scenario

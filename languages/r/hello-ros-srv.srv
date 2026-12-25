@@ -1,0 +1,5 @@
+# Request: empty
+---
+# Response constant: everything after the equals sign
+string GREETING=Hello, world!
+string text

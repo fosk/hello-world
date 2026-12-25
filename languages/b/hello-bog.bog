@@ -1,0 +1,3 @@
+let {print} = import "std.io"
+
+print("Hello, world!")

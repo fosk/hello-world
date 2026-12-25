@@ -1,0 +1,5 @@
+procedure main
+begin
+  create channel sysout
+  write("Hello, world!")
+end

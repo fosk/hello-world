@@ -1,0 +1,10 @@
+DATA_BLOCK "Greeting"
+TITLE = Text of the greeting
+VERSION : 0.1
+
+  STRUCT
+    Message : STRING [ 13 ] := 'Hello, world!';
+  END_STRUCT ;
+BEGIN
+  Message := 'Hello, world!';
+END_DATA_BLOCK

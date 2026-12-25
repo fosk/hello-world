@@ -1,0 +1,4 @@
+#lang zuo
+
+(define out (fd-open-output 'stdout (hash)))
+(fd-write out "Hello, world!\n")

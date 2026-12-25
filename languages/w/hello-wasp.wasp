@@ -1,0 +1,11 @@
+app hello {
+  wasp: {
+    version: "^0.13.0"
+  },
+  title: "Hello, world!"
+}
+
+route RootRoute { path: "/", to: MainPage }
+page MainPage {
+  component: import { MainPage } from "@src/MainPage"
+}

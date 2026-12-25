@@ -1,0 +1,4 @@
+Rem NS Basic/App Studio
+Sub Main()
+  NSB.MsgBox("Hello, world!")
+End Sub

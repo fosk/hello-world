@@ -1,0 +1,2 @@
+-- Eiffel-like language for the Parrot virtual machine
+print_line("Hello, world!")

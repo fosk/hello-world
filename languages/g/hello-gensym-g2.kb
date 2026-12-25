@@ -1,0 +1,4 @@
+hello()
+begin
+  post "Hello, world!";
+end

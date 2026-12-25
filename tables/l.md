@@ -2,13 +2,14 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · **L** · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-176 languages, 92 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+189 languages, 92 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
 | L (esolang) | Other esoteric | [hello-l-esolang.lesolang](../esolang/l/hello-l-esolang.lesolang) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/L) · copied |
 | L (giantblob) | General-purpose | [hello-l-giantblob.l](../languages/l/hello-l-giantblob.l) | No | Yes | No | | | |
 | L.B. Stanza | General-purpose | [hello-stanza.stanza](../languages/s/hello-stanza.stanza) | No | Yes | No | | | |
+| L# (UI language) | General-purpose | [hello-lsharp-ui.ls](../languages/l/hello-lsharp-ui.ls) | No | | No | | | |
 | L++ | Lisp | [hello-lpp.lpp](../languages/l/hello-lpp.lpp) | No | Yes | No | | | |
 | L00P | Brainfuck family | [hello-l00p.l00p](../esolang/l/hello-l00p.l00p) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/L00P) · adapted |
 | l33t | Joke | [hello-l33t.l33t](../languages/l/hello-l33t.l33t) | Yes | Yes | Yes | | [en](https://en.wikipedia.org/wiki/Leet_%28programming_language%29) | [Esolang](https://esolangs.org/wiki/L33t) |
@@ -19,6 +20,7 @@
 | Lack | Other esoteric | [hello-lack.lack](../esolang/l/hello-lack.lack) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Lack) · adapted |
 | LAIN | Other esoteric | [hello-lain.lain](../esolang/l/hello-lain.lain) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/LAIN) · adapted |
 | Laiyes | Low-level | [hello-laiyes.txt](../esolang/l/hello-laiyes.txt) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Laiyes) · adapted |
+| Lakota | Shell | [hello-lakota.lak](../languages/l/hello-lakota.lak) | No | Yes | No | | | |
 | Lakshayati | Output only | [hello-lakshayati.lakshayati](../esolang/l/hello-lakshayati.lakshayati) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Lakshayati) · adapted |
 | Lamb | Functional | [hello-lamb.lamb](../esolang/l/hello-lamb.lamb) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Lamb) · adapted |
 | Lambdatalk | General-purpose | [hello-lambdatalk.lt](../languages/l/hello-lambdatalk.lt) | No | Yes | No | | | |
@@ -27,10 +29,13 @@
 | LAMPA | Other esoteric | [hello-lampa.lampa](../esolang/l/hello-lampa.lampa) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/LAMPA) · adapted |
 | Lang5 | General-purpose | [hello-lang5.5](../languages/l/hello-lang5.5) | No | Yes | No | | | |
 | langlang | Pseudonatural | [hello-langlang.langlang](../esolang/l/hello-langlang.langlang) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Langlang) · adapted |
+| LANguard Script | Shell | [hello-languard.lss](../languages/l/hello-languard.lss) | No | Yes | No | | | |
 | langur | General-purpose | [hello-langur.langur](../languages/l/hello-langur.langur) | No | Yes | No | | | |
+| Larceny | Lisp | [hello-larceny.sps](../languages/l/hello-larceny.sps) | No | Yes | No | | | |
 | Lark | Parser generator | [hello-lark.lark](../languages/l/hello-lark.lark) | No | No | No | | | |
 | LARP | General-purpose | [hello-larp.larp](../languages/l/hello-larp.larp) | No | Yes | No | | | |
 | Lasso | General-purpose | [hello-lasso.lasso](../languages/l/hello-lasso.lasso) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Lasso_%28programming_language%29) | |
+| Lateralus | General-purpose | [hello-lateralus.lat](../languages/l/hello-lateralus.lat) | No | Yes | No | | | |
 | LaTeX | Markup and styling | [hello-latex.tex](../languages/l/hello-latex.tex) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/LaTeX) | [en](https://en.wikipedia.org/wiki/LaTeX) | |
 | Latino | General-purpose | [hello-latino.lat](../languages/l/hello-latino.lat) | Yes | Yes | No | | | |
 | Latitude | General-purpose | [hello-latitude.lats](../languages/l/hello-latitude.lats) | No | Yes | No | | | |
@@ -66,6 +71,7 @@
 | Letterfuck | Stack-based | [hello-letterfuck.letterfuck](../esolang/l/hello-letterfuck.letterfuck) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Letterfuck) · adapted |
 | Level II BASIC (TRS-80) | BASIC | [hello-level-2-basic.bas](../languages/l/hello-level-2-basic.bas) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Microsoft_BASIC) | [en](https://en.wikipedia.org/wiki/Microsoft_BASIC) | |
 | Lex | Parser generator | [hello-lex.l](../languages/l/hello-lex.l) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Lex_%28software%29) | |
+| Lexika | General-purpose | [hello-leksika.lex](../languages/l/hello-leksika.lex) | No | Yes | No | | | |
 | LFE (Lisp Flavoured Erlang) | Lisp | [hello-lfe.lfe](../languages/l/hello-lfe.lfe) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/LFE_%28programming_language%29) | |
 | lftp | Shell | [hello-lftp.lftp](../languages/l/hello-lftp.lftp) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Lftp) | |
 | Lhogho | Lisp | [hello-lhogho.lgo](../languages/l/hello-lhogho.lgo) | No | Yes | No | | | |
@@ -83,6 +89,7 @@
 | LIGO (JsLIGO) | Functional | [hello-jsligo.jsligo](../languages/j/hello-jsligo.jsligo) | No | Yes | No | | | |
 | Lii | Output only | [hello-lii.lii](../esolang/l/hello-lii.lii) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Lii) · copied |
 | LIL | General-purpose | [hello-lil.lil](../languages/l/hello-lil.lil) | No | Yes | No | | | |
+| Lil (Decker) | Graphics, audio and diagrams | [hello-lil-decker.lil](../languages/l/hello-lil-decker.lil) | No | Yes | No | | | |
 | Lily | General-purpose | [hello-lily.lily](../languages/l/hello-lily.lily) | No | Yes | No | | | |
 | LilyPond | Graphics, audio and diagrams | [hello-lilypond.ly](../languages/l/hello-lilypond.ly) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/GNU_LilyPond) | [en](https://en.wikipedia.org/wiki/LilyPond) | |
 | Limbo | General-purpose | [hello-limbo.b](../languages/l/hello-limbo.b) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Limbo_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Limbo_%28programming_language%29) | |
@@ -93,6 +100,7 @@
 | LINGO (LINDO) | Logic and proofs | [hello-lingo-solver.lng](../languages/l/hello-lingo-solver.lng) | No | Yes | No | | | |
 | Linguine | Other esoteric | [hello-linguine.linguine](../esolang/l/hello-linguine.linguine) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Linguine) · adapted |
 | Linker script (GNU ld) | Build and configuration | [hello-linker-script.ld](../languages/l/hello-linker-script.ld) | Yes | | No | [it](https://it.wikipedia.org/wiki/Linking) | [en](https://en.wikipedia.org/wiki/Linker_%28computing%29) | |
+| LinkML | Data format | [hello-linkml.yaml](../languages/l/hello-linkml.yaml) | No | No | No | | | |
 | Links | Functional | [hello-links.links](../languages/l/hello-links.links) | No | Yes | No | | | |
 | Linotte | General-purpose | [hello-linotte.liv](../languages/l/hello-linotte.liv) | No | Yes | No | | | |
 | LINQ | Database | [hello-linq.linq](../languages/l/hello-linq.linq) | No | Yes | No | [it](https://it.wikipedia.org/wiki/LINQ) | [en](https://en.wikipedia.org/wiki/Language_Integrated_Query) | |
@@ -104,6 +112,8 @@
 | Lisette | General-purpose | [hello-lisette.lis](../languages/l/hello-lisette.lis) | Yes | Yes | No | | | |
 | Lisp Machine Lisp (Zetalisp) | Lisp | [hello-zetalisp.lisp](../languages/z/hello-zetalisp.lisp) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Lisp_Machine_Lisp) | |
 | LISPS | Joke | [hello-lisps.lisps](../esolang/l/hello-lisps.lisps) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/LISPS) · adapted |
+| LispWorks | Lisp | [hello-lispworks.lisp](../languages/l/hello-lispworks.lisp) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/LispWorks) | |
+| LispyScript | Lisp | [hello-lispyscript.ls](../languages/l/hello-lispyscript.ls) | No | Yes | No | | | |
 | ListLang | Stack-based | [hello-listlang.ll](../esolang/l/hello-listlang.ll) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/ListLang) · adapted |
 | Lite-C | Games and interactive fiction | [hello-lite-c.c](../languages/l/hello-lite-c.c) | No | Yes | No | | | |
 | Literate Agda | Logic and proofs | [hello-literate-agda.lagda](../languages/l/hello-literate-agda.lagda) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Agda_%28programming_language%29) | |
@@ -111,6 +121,7 @@
 | Literate Haskell | General-purpose | [hello-literate-haskell.lhs](../languages/l/hello-literate-haskell.lhs) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Haskell_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Haskell) | |
 | Little | General-purpose | [hello-little.l](../languages/l/hello-little.l) | No | Yes | No | | | |
 | Little Man Computer | Assembly and bytecode | [hello-little-man-computer.lmc](../languages/l/hello-little-man-computer.lmc) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Little_man_computer) | [en](https://en.wikipedia.org/wiki/Little_Man_Computer) | |
+| Little Smalltalk | General-purpose | [hello-little-smalltalk.st](../languages/l/hello-little-smalltalk.st) | No | Yes | No | | | |
 | LiveCode | General-purpose | [hello-livecode.lc](../languages/l/hello-livecode.lc) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Livecode) | [en](https://en.wikipedia.org/wiki/LiveCode) | |
 | LiveScript | General-purpose | [hello-livescript.ls](../languages/l/hello-livescript.ls) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/LiveScript_%28programming_language%29) | |
 | LLL | Two-dimensional | [hello-lll.lll](../esolang/l/hello-lll.lll) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/LLL) · adapted |
@@ -126,6 +137,7 @@
 | LOCK | Other esoteric | [hello-lock.lock](../esolang/l/hello-lock.lock) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/LOCK) · copied |
 | Locomotive BASIC | BASIC | [hello-locomotive-basic.bas](../languages/l/hello-locomotive-basic.bas) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Locomotive_BASIC) | [en](https://en.wikipedia.org/wiki/Locomotive_BASIC) | |
 | logfmt | Data format | [hello-logfmt.logfmt](../languages/l/hello-logfmt.logfmt) | No | No | No | | | |
+| Logica | Logic and proofs | [hello-logica.l](../languages/l/hello-logica.l) | No | | No | | | |
 | LogicGate | Other esoteric | [hello-logicgate.lgeso](../esolang/l/hello-logicgate.lgeso) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/LogicGate) · adapted |
 | Loglan '82 | General-purpose | [hello-loglan-82.log](../languages/l/hello-loglan-82.log) | No | Yes | No | | | |
 | Logo | General-purpose | [hello-logo.logo](../languages/l/hello-logo.logo) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Logo_%28informatica%29) | [en](https://en.wikipedia.org/wiki/Logo_%28programming_language%29) | |
@@ -174,6 +186,7 @@
 | LuaTeX | Markup and styling | [hello-luatex.tex](../languages/l/hello-luatex.tex) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/LuaTeX) | [en](https://en.wikipedia.org/wiki/LuaTeX) | |
 | Luathon | High-level | [hello-luathon.luathon](../esolang/l/hello-luathon.luathon) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Luathon) · adapted |
 | Luau | General-purpose | [hello-luau.luau](../languages/l/hello-luau.luau) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Luau_%28programming_language%29) | [Esolang](https://esolangs.org/wiki/Luau) |
+| Lucid (Haskell HTML) | Template | [hello-lucid-html.hs](../languages/l/hello-lucid-html.hs) | No | Yes | No | | | |
 | Luke's Box Pseudocode | High-level | [hello-lukes-box-pseudocode.lbp2](../esolang/l/hello-lukes-box-pseudocode.lbp2) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Luke%27s_Box_Pseudocode) · copied |
 | Luminol | High-level | [hello-luminol.luminol](../esolang/l/hello-luminol.luminol) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Luminol) · adapted |
 | Luna | General-purpose | [hello-luna.luna](../languages/l/hello-luna.luna) | No | Yes | No | | | |

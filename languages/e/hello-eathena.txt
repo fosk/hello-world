@@ -1,0 +1,5 @@
+prontera,150,150,4	script	Greeter	100,{
+	mes "[Greeter]";
+	mes "Hello, world!";
+	close;
+}

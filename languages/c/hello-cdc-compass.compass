@@ -1,0 +1,8 @@
+          IDENT  HELLO
+          ENTRY  HELLO
+          SYSCOM B1
+ HELLO    SB1    1
+          MESSAGE  TEXT
+          ENDRUN
+ TEXT     DATA   C* Hello, world!*
+          END    HELLO

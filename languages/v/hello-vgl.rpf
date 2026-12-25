@@ -1,0 +1,4 @@
+{ Vax Graphics Language, report language of SampleManager LIMS }
+LITERAL
+Hello, world!
+$ENDLITERAL

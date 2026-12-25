@@ -1,0 +1,6 @@
+{
+  "@odata.context": "http://localhost/service/$metadata#Greetings",
+  "value": [
+    { "ID": 1, "Text": "Hello, world!" }
+  ]
+}

@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · **N** · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-153 languages, 84 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+163 languages, 84 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -36,8 +36,10 @@
 | Neko | General-purpose | [hello-neko.neko](../languages/n/hello-neko.neko) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/NekoVM) | |
 | Nelua | General-purpose | [hello-nelua.nelua](../languages/n/hello-nelua.nelua) | No | Yes | No | | | |
 | Nemerle | General-purpose | [hello-nemerle.n](../languages/n/hello-nemerle.n) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Nemerle) | |
+| NeoBook | Graphics, audio and diagrams | [hello-neobook.neo](../languages/n/hello-neobook.neo) | No | Yes | No | | | |
 | Neoff | High-level | [hello-neoff.neoff](../esolang/n/hello-neoff.neoff) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Neoff) · adapted |
 | NEON | Data format | [hello-neon.neon](../languages/n/hello-neon.neon) | No | No | No | | | |
+| Nepal | General-purpose | [hello-nepal.nep](../languages/n/hello-nepal.nep) | No | Yes | No | | | |
 | nesC | General-purpose | [hello-nesc.nc](../languages/n/hello-nesc.nc) | No | Yes | No | [it](https://it.wikipedia.org/wiki/NesC) | [en](https://en.wikipedia.org/wiki/NesC) | |
 | NESL | Functional | [hello-nesl.nesl](../languages/n/hello-nesl.nesl) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/NESL) | |
 | NestedText | Data format | [hello-nestedtext.nt](../languages/n/hello-nestedtext.nt) | No | No | No | | | |
@@ -57,10 +59,12 @@
 | Nevermind | Other esoteric | [hello-nevermind.neverm](../esolang/n/hello-nevermind.neverm) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Nevermind) · adapted |
 | New Hampshire X format | Data format | [hello-nhx.nhx](../languages/n/hello-nhx.nhx) | No | No | No | | [en](https://en.wikipedia.org/wiki/Newick_format#New Hampshire X format) | |
 | Newick | Data format | [hello-newick.nwk](../languages/n/hello-newick.nwk) | No | No | No | | [en](https://en.wikipedia.org/wiki/Newick_format) | |
+| NEWLIB (TSO) | Shell | [hello-newlib-tso.clist](../languages/n/hello-newlib-tso.clist) | No | Yes | No | | | |
 | newLISP | Lisp | [hello-newlisp.nl](../languages/n/hello-newlisp.nl) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/NewLISP) | [en](https://en.wikipedia.org/wiki/NewLISP) | |
 | NEWS | Pseudonatural | [hello-news.news](../esolang/n/hello-news.news) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/NEWS) · adapted |
 | NewsML-G2 | Data format | [hello-newsml.xml](../languages/n/hello-newsml.xml) | Yes | No | No | [it](https://it.wikipedia.org/wiki/International_Press_Telecommunications_Council) | [en](https://en.wikipedia.org/wiki/International_Press_Telecommunications_Council) | |
 | Newspeak | General-purpose | [hello-newspeak.ns](../languages/n/hello-newspeak.ns) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Newspeak_%28programming_language%29) | |
+| Newsqueak | General-purpose | [hello-newsqueak.nq](../languages/n/hello-newsqueak.nq) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Newsqueak) | |
 | NewtonScript | General-purpose | [hello-newtonscript.nwt](../languages/n/hello-newtonscript.nwt) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/NewtonScript) | |
 | Nextflow | Build and configuration | [hello-nextflow.nf](../languages/n/hello-nextflow.nf) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Nextflow) | |
 | NEXUS | Data format | [hello-nexus.nex](../languages/n/hello-nexus.nex) | No | No | No | | [en](https://en.wikipedia.org/wiki/Nexus_file) | |
@@ -101,10 +105,12 @@
 | Noir | High-level | [hello-noir.nr](../languages/n/hello-noir.nr) | No | No | No | | | |
 | Nom | Text processing and editors | [hello-nom.nom](../languages/n/hello-nom.nom) | No | Yes | No | | | |
 | Nomad | Functional | [hello-nomad.nomad](../esolang/n/hello-nomad.nomad) | No | Yes | No | | | [Esolang](https://esolangs.org/wiki/Nomad) · adapted |
+| nomnoml | Graphics, audio and diagrams | [hello-nomnoml.nomnoml](../languages/n/hello-nomnoml.nomnoml) | No | No | No | | | |
 | NONAME2 | Other esoteric | [hello-noname2.noname2](../esolang/n/hello-noname2.noname2) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/NONAME2) · adapted |
 | Nondescript | Stack-based | [hello-nondescript.ndsc](../esolang/n/hello-nondescript.ndsc) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Nondescript) · adapted |
 | NONE | Other esoteric | [hello-none.none](../esolang/n/hello-none.none) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/NONE) · adapted |
 | Nonstraightforward | High-level | [hello-nonstraightforward.nstrfwd](../esolang/n/hello-nonstraightforward.nstrfwd) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Nonstraightforward) · copied |
+| noon | Data format | [hello-noon.noon](../languages/n/hello-noon.noon) | No | No | No | | | |
 | Noor | General-purpose | [hello-noor.noor](../languages/n/hello-noor.noor) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Linguaggi_di_programmazione_non_basati_sull'inglese) | [en](https://en.wikipedia.org/wiki/Non-English-based_programming_languages) | |
 | nope | Output only | [hello-nope.nope](../esolang/n/hello-nope.nope) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Nope) · adapted |
 | Nope! | Brainfuck family | [hello-nope-bang.nopebang](../esolang/n/hello-nope-bang.nopebang) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Nope%21) · adapted |
@@ -119,10 +125,13 @@
 | Notation3 | Data format | [hello-notation3.n3](../languages/n/hello-notation3.n3) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Notation3) | [en](https://en.wikipedia.org/wiki/Notation3) | |
 | NOTE | Other esoteric | [hello-note.note](../esolang/n/hello-note.note) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/NOTE) · copied |
 | NotMarkup | Markup and styling | [hello-notmarkup.notmarkup](../esolang/n/hello-notmarkup.notmarkup) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/NotMarkup) · adapted |
+| Noulith | General-purpose | [hello-noulith.n](../languages/n/hello-noulith.n) | No | Yes | No | | | |
+| Nova (99 Bottles) | General-purpose | [hello-nova-app.nova](../languages/n/hello-nova-app.nova) | No | Yes | No | | | |
 | Novar | Other esoteric | [hello-novar.novar](../esolang/n/hello-novar.novar) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Novar) · copied |
 | noweb | Text processing and editors | [hello-noweb.nw](../languages/n/hello-noweb.nw) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Noweb) | |
 | NQP | General-purpose | [hello-nqp.nqp](../languages/n/hello-nqp.nqp) | Yes | Yes | No | | | |
 | Nqubl | Queue-based | [hello-nqubl.nqubl](../esolang/n/hello-nqubl.nqubl) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Nqubl) · copied |
+| NS Basic | BASIC | [hello-ns-basic.nsb](../languages/n/hello-ns-basic.nsb) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/NS_Basic) | |
 | NScripter | Games and interactive fiction | [hello-nscripter.nscript](../languages/n/hello-nscripter.nscript) | No | Yes | No | [it](https://it.wikipedia.org/wiki/NScripter) | [en](https://en.wikipedia.org/wiki/NScripter) | |
 | NSE (Nmap Scripting Engine) | Text processing and editors | [hello-nse.nse](../languages/n/hello-nse.nse) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Nmap) | [en](https://en.wikipedia.org/wiki/Nmap) | |
 | NSIS | Build and configuration | [hello-nsis.nsi](../languages/n/hello-nsis.nsi) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Nullsoft#Nullsoft_Scriptable_Install_System) | |
@@ -158,4 +167,5 @@
 | Nybble v2 | Low-level | [hello-nybble-v2.nybblev2](../esolang/n/hello-nybble-v2.nybblev2) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Nybble_v2) · adapted |
 | Nybbleist | Other esoteric | [hello-nybbleist.nybbleist](../esolang/n/hello-nybbleist.nybbleist) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Nybbleist) · adapted |
 | Nymal | Joke | [hello-nymal.nymal](../esolang/n/hello-nymal.nymal) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Nymal) · adapted |
+| Nymph | General-purpose | [hello-nymph.n](../languages/n/hello-nymph.n) | No | Yes | No | | | |
 | Nyquist | Lisp | [hello-nyquist.lsp](../languages/n/hello-nyquist.lsp) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Nyquist_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Nyquist_%28programming_language%29) | |

@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · **O** · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-124 languages, 59 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+139 languages, 59 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -16,6 +16,7 @@
 | Oberon (1987) | General-purpose | [hello-oberon.mod](../languages/o/hello-oberon.mod) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Oberon_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Oberon_%28programming_language%29) | |
 | Oberon-07 | General-purpose | [hello-oberon-07.obn](../languages/o/hello-oberon-07.obn) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Oberon_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Oberon_%28programming_language%29) | |
 | Oberon-2 | General-purpose | [hello-oberon-2.ob2](../languages/o/hello-oberon-2.ob2) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Oberon-2) | |
+| Obfuna | General-purpose | [hello-obfuna.obf](../languages/o/hello-obfuna.obf) | No | Yes | Yes | | | |
 | ObfuscatedFuck | Brainfuck family | [hello-obfuscatedfuck.obfuck](../esolang/o/hello-obfuscatedfuck.obfuck) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/ObfuscatedFuck) · adapted |
 | Obix | General-purpose | [hello-obix.osc](../languages/o/hello-obix.osc) | No | Yes | No | | | |
 | Objeck | General-purpose | [hello-objeck.obs](../languages/o/hello-objeck.obs) | No | Yes | No | | | |
@@ -27,12 +28,17 @@
 | Objective-J | General-purpose | [hello-objective-j.j](../languages/o/hello-objective-j.j) | No | Yes | No | | | |
 | Objects | Joke | [hello-objects.objects](../esolang/o/hello-objects.objects) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Objects) · adapted |
 | ObjLang | Functional | [hello-objlang.objlang](../esolang/o/hello-objlang.objlang) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/ObjLang) · adapted |
+| Obliq | General-purpose | [hello-obliq.obl](../languages/o/hello-obliq.obl) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Obliq) | |
 | OBLIVIA | High-level | [hello-oblivia.oblivia](../esolang/o/hello-oblivia.oblivia) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/OBLIVIA) · adapted |
+| Observable JavaScript | General-purpose | [hello-observable.ojs](../languages/o/hello-observable.ojs) | No | Yes | No | | | |
 | OCaml | General-purpose | [hello-ocaml.ml](../languages/o/hello-ocaml.ml) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/OCaml) | [en](https://en.wikipedia.org/wiki/OCaml) | |
 | ocamllex | Parser generator | [hello-ocamllex.mll](../languages/o/hello-ocamllex.mll) | Yes | Yes | No | | | |
 | ocamlyacc | Parser generator | [hello-ocamlyacc.mly](../languages/o/hello-ocamlyacc.mly) | Yes | Yes | No | | | |
 | occam | General-purpose | [hello-occam.occ](../languages/o/hello-occam.occ) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Occam_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Occam_%28programming_language%29) | |
+| occam-pi | General-purpose | [hello-occam-pi.occ](../languages/o/hello-occam-pi.occ) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Occam_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Occam_%28programming_language%29) | |
 | Oceanfunge | Two-dimensional | [hello-oceanfunge.oceanfunge](../esolang/o/hello-oceanfunge.oceanfunge) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Oceanfunge) · adapted |
+| OCL | Logic and proofs | [hello-ocl.ocl](../languages/o/hello-ocl.ocl) | No | No | No | [it](https://it.wikipedia.org/wiki/Object_Constraint_Language) | [en](https://en.wikipedia.org/wiki/Object_Constraint_Language) | |
+| OData JSON | Data format | [hello-odata.json](../languages/o/hello-odata.json) | No | No | No | [it](https://it.wikipedia.org/wiki/Protocollo_Open_Data) | [en](https://en.wikipedia.org/wiki/Open_Data_Protocol) | |
 | Odin | General-purpose | [hello-odin.odin](../languages/o/hello-odin.odin) | Yes | Yes | No | | | |
 | ODRL | Logic and proofs | [hello-odrl.odrl](../languages/o/hello-odrl.odrl) | Yes | No | No | [it](https://it.wikipedia.org/wiki/ODRL) | [en](https://en.wikipedia.org/wiki/ODRL) | |
 | OFF (Object File Format) | Graphics, audio and diagrams | [hello-off.off](../languages/o/hello-off.off) | No | No | No | | [en](https://en.wikipedia.org/wiki/OFF_%28file_format%29) | |
@@ -45,6 +51,7 @@
 | OHE | Joke | [hello-ohe.ohe](../esolang/o/hello-ohe.ohe) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/OHE) · adapted |
 | Ohm | Parser generator | [hello-ohm.ohm](../languages/o/hello-ohm.ohm) | No | No | No | | | |
 | OIL | Cell-based | [hello-oil.oil](../esolang/o/hello-oil.oil) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/OIL) · adapted |
+| OK (Duffield) | General-purpose | [hello-ok-lang.ok](../languages/o/hello-ok-lang.ok) | No | Yes | No | | | |
 | oksh | Shell | [hello-oksh.ksh](../languages/o/hello-oksh.ksh) | Yes | Yes | No | | | |
 | Ol (Otus Lisp) | Lisp | [hello-ol.ol](../languages/o/hello-ol.ol) | Yes | Yes | No | | | |
 | Old GammaScript | High-level | [hello-old-gammascript.oldgamma](../esolang/o/hello-old-gammascript.oldgamma) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Old_GammaScript) · adapted |
@@ -56,9 +63,11 @@
 | OMG IDL (CORBA) | Data format | [hello-omg-idl.idl](../languages/o/hello-omg-idl.idl) | No | No | No | [it](https://it.wikipedia.org/wiki/Interface_Description_Language) | [en](https://en.wikipedia.org/wiki/Interface_description_language) | |
 | Omgrofl | Joke | [hello-omgrofl.omgrofl](../languages/o/hello-omgrofl.omgrofl) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Omgrofl) · adapted |
 | Omicron | Cell-based | [hello-omicron.omi](../esolang/o/hello-omicron.omi) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Omicron) · adapted |
+| Omikron.BASIC | BASIC | [hello-omikron-basic.bas](../languages/o/hello-omikron-basic.bas) | No | Yes | No | | | |
 | OMNeT++ NED | Build and configuration | [hello-omnetpp-ned.ned](../languages/o/hello-omnetpp-ned.ned) | No | | No | | [en](https://en.wikipedia.org/wiki/OMNeT%2B%2B) | |
 | OmniMark | Text processing and editors | [hello-omnimark.xom](../languages/o/hello-omnimark.xom) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/OmniMark) | |
 | Omnis Clocha Clochabilis in Clocherio Clochando Clochans Clochativo Clochare facit Clochabiliter Clochantes | Brainfuck family | [hello-omnis-clocha-clochabilis.oc9](../esolang/o/hello-omnis-clocha-clochabilis.oc9) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Omnis_Clocha_Clochabilis_in_Clocherio_Clochando_Clochans_Clochativo_Clochare_facit_Clochabiliter_Clochantes) · adapted |
+| Omnis Studio | Database | [hello-omnis-studio.omnis](../languages/o/hello-omnis-studio.omnis) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Omnis_Studio) | [en](https://en.wikipedia.org/wiki/Omnis_Studio) | |
 | One Command Programming Language(OCPL) | Other esoteric | [hello-one-command-programming-language.ocpl](../esolang/o/hello-one-command-programming-language.ocpl) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/One_Command_Programming_Language%28OCPL%29) · adapted |
 | ONE WAY | Other esoteric | [hello-one-way.oneway](../esolang/o/hello-one-way.oneway) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/ONE_WAY) · copied |
 | OneFuck | Brainfuck family | [hello-onefuck.onefuck](../esolang/o/hello-onefuck.onefuck) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/OneFuck) · adapted |
@@ -77,6 +86,7 @@
 | OOTPL | High-level | [hello-ootpl.ootpl](../esolang/o/hello-ootpl.ootpl) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/OOTPL) · adapted |
 | Op | Low-level | [hello-op.op](../esolang/o/hello-op.op) | No | No | Yes | | | [Esolang](https://esolangs.org/wiki/Op) · adapted |
 | Opa | General-purpose | [hello-opa.opa](../languages/o/hello-opa.opa) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Opa_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Opa_%28programming_language%29) | |
+| Opal | Functional | [hello-opal-lang.impl](../languages/o/hello-opal-lang.impl) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Opal_%28programming_language%29) | |
 | Opcode | Brainfuck family | [hello-opcode.opcode](../esolang/o/hello-opcode.opcode) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Opcode) · adapted |
 | Open Firmware Forth | General-purpose | [hello-open-firmware.of](../languages/o/hello-open-firmware.of) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Open_Firmware) | [en](https://en.wikipedia.org/wiki/Open_Firmware) | |
 | Open Graph protocol | Markup and styling | [hello-open-graph.html](../languages/o/hello-open-graph.html) | No | No | No | | [en](https://en.wikipedia.org/wiki/Facebook_Platform#Open Graph protocol) | |
@@ -92,11 +102,14 @@
 | OpenLisp | Lisp | [hello-openlisp.lsp](../languages/o/hello-openlisp.lsp) | No | Yes | No | | | |
 | OpenModelica Script | Mathematics and statistics | [hello-openmodelica-script.mos](../languages/o/hello-openmodelica-script.mos) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/OpenModelica) | |
 | OpenRC script | Shell | [hello-openrc.initd](../languages/o/hello-openrc.initd) | No | Yes | No | [it](https://it.wikipedia.org/wiki/OpenRC) | [en](https://en.wikipedia.org/wiki/OpenRC) | |
+| OpenROAD (Ingres) | Database | [hello-openroad.osc](../languages/o/hello-openroad.osc) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/OpenROAD) | |
 | OpenRPC | Build and configuration | [hello-openrpc.openrpc.json](../languages/o/hello-openrpc.openrpc.json) | Yes | No | No | | | |
 | OpenSCAD | Graphics, audio and diagrams | [hello-openscad.scad](../languages/o/hello-openscad.scad) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/OpenSCAD) | [en](https://en.wikipedia.org/wiki/OpenSCAD) | |
+| OpenScript (ToolBook) | Graphics, audio and diagrams | [hello-openscript.tbk.txt](../languages/o/hello-openscript.tbk.txt) | No | Yes | No | | | |
 | OpenSearch description | Data format | [hello-opensearch.osdx](../languages/o/hello-opensearch.osdx) | Yes | No | No | [it](https://it.wikipedia.org/wiki/OpenSearch) | [en](https://en.wikipedia.org/wiki/OpenSearch_%28specification%29) | |
 | OpenStreetMap XML | Data format | [hello-osm.osm](../languages/o/hello-osm.osm) | Yes | No | No | [it](https://it.wikipedia.org/wiki/OpenStreetMap) | [en](https://en.wikipedia.org/wiki/OpenStreetMap) | |
 | OpenType feature file | Data format | [hello-opentype-feature.fea](../languages/o/hello-opentype-feature.fea) | No | No | No | [it](https://it.wikipedia.org/wiki/OpenType) | [en](https://en.wikipedia.org/wiki/OpenType) | |
+| OpenVera | Hardware and GPU | [hello-openvera.vr](../languages/o/hello-openvera.vr) | No | Yes | No | | | |
 | Opf | Golfing | [hello-opf.opf](../esolang/o/hello-opf.opf) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Opf) · adapted |
 | OPL | General-purpose | [hello-opl.opl](../languages/o/hello-opl.opl) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Open_Programming_Language) | |
 | OPL (CPLEX) | Logic and proofs | [hello-opl-cplex.mod](../languages/o/hello-opl-cplex.mod) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Optimization_Programming_Language) | |
@@ -112,6 +125,7 @@
 | ORK | Pseudonatural | [hello-ork.ork](../esolang/o/hello-ork.ork) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/ORK) · copied |
 | ORS | High-level | [hello-ors.ors](../esolang/o/hello-ors.ors) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/ORS) · copied |
 | Orthagonal | Two-dimensional | [hello-orthagonal.orthagonal](../esolang/o/hello-orthagonal.orthagonal) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Orthagonal) · adapted |
+| OScript (Livelink) | General-purpose | [hello-oscript.osc](../languages/o/hello-oscript.osc) | No | Yes | No | | | |
 | OSE | Other esoteric | [hello-ose.ose](../esolang/o/hello-ose.ose) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/OSE) · adapted |
 | OSTRAJava | General-purpose | [hello-ostrajava.cyp](../languages/o/hello-ostrajava.cyp) | No | Yes | Yes | | | |
 | OUI | Other esoteric | [hello-oui.oui](../esolang/o/hello-oui.oui) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/OUI) · adapted |
@@ -124,6 +138,7 @@
 | Overpass QL | Database | [hello-overpass-ql.overpassql](../languages/o/hello-overpass-ql.overpassql) | No | | No | | | |
 | OverPy | Games and interactive fiction | [hello-overpy.opy](../languages/o/hello-overpy.opy) | No | Yes | No | | | |
 | Owen | General-purpose | [hello-owen.owen](../languages/o/hello-owen.owen) | No | Yes | No | | | |
+| Owen-lang | General-purpose | [hello-owen-lang.owen](../languages/o/hello-owen-lang.owen) | No | Yes | No | | | |
 | Owl Lisp | Lisp | [hello-owl-lisp.scm](../languages/o/hello-owl-lisp.scm) | No | Yes | No | | | |
 | Ox | Mathematics and statistics | [hello-ox.ox](../languages/o/hello-ox.ox) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Ox_%28programming_language%29) | |
 | OxygenBasic | BASIC | [hello-oxygenbasic.o2bas](../languages/o/hello-oxygenbasic.o2bas) | No | Yes | No | | | |

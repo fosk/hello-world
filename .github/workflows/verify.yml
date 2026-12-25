@@ -88,10 +88,10 @@ jobs:
               chezscheme conky-cli gambc python3-dnspython tcl-itcl4 xotcl
           - group: apt4
             packages: >-
-              autoconf bats binutils-aarch64-linux-gnu binutils-arm-linux-gnueabi binutils-mips-linux-gnu binutils-mips64-linux-gnuabi64
-              binutils-riscv64-linux-gnu busybox chicken-bin clisp crm114 ecl elixir gawk gcl gforth git
-              golang-go gprolog hledger jruby ledger libtext-microtemplate-perl mawk mit-scheme mksh opensbi posh qemu-system-arm
-              qemu-system-misc qemu-user rcs recutils ruby ruby-builder ruby-rspec scheme9 tinyscheme yasm
+              abcl autoconf bats binutils-aarch64-linux-gnu binutils-arm-linux-gnueabi binutils-mips-linux-gnu binutils-mips64-linux-gnuabi64
+              binutils-riscv64-linux-gnu busybox chicken-bin clisp crm114 ecl ed elixir gawk gcl gforth git
+              golang-go gprolog hledger jruby ledger libtext-microtemplate-perl mawk mit-scheme mksh mp4h opensbi posh qemu-system-arm
+              qemu-system-misc qemu-user rcs recutils ruby ruby-builder ruby-rspec sbcl scheme48 scheme9 sisc tcllib tinyscheme tintin++ yasm
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7

@@ -1,0 +1,4 @@
+; Observer procedure
+to hello
+  print [Hello, world!]
+end

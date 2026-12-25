@@ -1,0 +1,11 @@
+{
+    // Run with: /usr/lib/YaST2/bin/y2base hello.ycp ncurses
+    UI::OpenDialog (
+        `VBox (
+            `Label ("Hello, world!"),
+            `PushButton (`id (`ok), "OK")
+        )
+    );
+    UI::UserInput ();
+    UI::CloseDialog ();
+}

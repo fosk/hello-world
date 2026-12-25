@@ -1,0 +1,2 @@
+; Paul Graham's Lisp dialect
+(prn "Hello, world!")

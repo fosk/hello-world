@@ -1,0 +1,3 @@
+*       Compiled SNOBOL4
+        TERMINAL = "Hello, world!"
+END

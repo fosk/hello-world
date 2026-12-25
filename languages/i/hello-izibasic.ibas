@@ -1,0 +1,5 @@
+' BASIC compiler for Palm OS
+BEGIN
+PRINT "Hello, world!"
+WAIT
+END

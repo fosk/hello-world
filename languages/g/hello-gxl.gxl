@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gxl xmlns:xlink="http://www.w3.org/1999/xlink">
+  <graph id="hello" edgemode="directed">
+    <node id="greeting">
+      <attr name="text">
+        <string>Hello, world!</string>
+      </attr>
+    </node>
+  </graph>
+</gxl>

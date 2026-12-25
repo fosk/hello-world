@@ -1,0 +1,12 @@
+<HAScript name="hello" description="" timeout="60000" pausetime="300" promptall="true" author="" creationdate="" supressclearevents="false" usevars="false" ignorepauseforenhancedtn="false" delayifnotenhancedtn="0">
+  <screen name="Screen1" entryscreen="true" exitscreen="true" transient="false">
+    <description>
+      <oia status="NOTINHIBITED" optional="false" invertmatch="false" />
+    </description>
+    <actions>
+      <message title="Greeting" value="Hello, world!" />
+    </actions>
+    <nextscreens timeout="0">
+    </nextscreens>
+  </screen>
+</HAScript>

@@ -1,0 +1,3 @@
+// WordPerfect macro
+Application (WordPerfect; "WordPerfect"; Default!; "EN")
+Type (Text: "Hello, world!")

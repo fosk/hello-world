@@ -1,0 +1,13 @@
+-- JALv2 for PIC microcontrollers, output on the serial port
+include 16f877a
+pragma target clock 20_000_000
+enable_digital_io()
+
+const serial_hw_baudrate = 9600
+include serial_hardware
+serial_hw_init()
+
+include print
+const byte greeting[] = "Hello, world!"
+print_string(serial_hw_data, greeting)
+print_crlf(serial_hw_data)

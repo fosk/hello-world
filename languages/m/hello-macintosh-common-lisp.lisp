@@ -1,0 +1,1 @@
+(message-dialog "Hello, world!")

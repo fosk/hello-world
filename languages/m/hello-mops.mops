@@ -1,0 +1,10 @@
+:class GREETER  super{ object }
+
+:m print:
+   ." Hello, world!" cr
+;m
+
+;class
+
+greeter g
+print: g

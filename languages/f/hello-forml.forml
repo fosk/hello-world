@@ -1,0 +1,1 @@
+hello_world = do! `console.log("Hello, world!")`

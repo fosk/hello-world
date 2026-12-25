@@ -1,0 +1,7 @@
+' IBasic console program
+OPENCONSOLE
+PRINT "Hello, world!"
+PRINT "Press any key"
+DO:UNTIL INKEY$ <> ""
+CLOSECONSOLE
+END

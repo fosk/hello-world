@@ -1,0 +1,4 @@
+PROGRAM HELLO;
+BEGIN
+  WRITELN('Hello, world!')
+END.

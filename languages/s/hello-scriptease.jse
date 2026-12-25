@@ -1,0 +1,2 @@
+// Nombas ScriptEase, JavaScript with the C library
+Clib.puts("Hello, world!");

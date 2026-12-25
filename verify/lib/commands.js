@@ -500,6 +500,7 @@ module.exports = {
     'hello-openbox-menu.menu.xml': `xmllint --xpath "string(//*[local-name()='item']/@label)" FILE`,
     'hello-launchd.launchd.plist': 'xmllint --nonet --xpath "string(//array/string[2])" FILE',
     'hello-node.node.js': 'node FILE',
+    'hello-gnu-find.sh': 'sh FILE',
   },
   apt4: {
     'hello-git-patch.patch': 'git init -q . && git -c user.name=x -c user.email=x@example.com am -q FILE && cat hello.txt',
@@ -541,6 +542,14 @@ module.exports = {
     'hello-rspec.spec.rb': `rspec FILE | grep -x 'Hello, world!'`,
     'hello-bats.bats': `bats FILE | grep -x 'Hello, world!'`,
     'hello-mix.mix.exs': 'cp FILE mix.exs && HOME=$PWD mix hello',
+    'hello-tintin.tt': 'tt++ -G FILE | tr -d "\r"',
+    'hello-ed-script.ed': 'ed -s < FILE',
+    'hello-scheme48.scm': 'scheme48 -a batch < FILE | grep -o "Hello, world!"',
+    'hello-sbcl.lisp': 'sbcl --script FILE',
+    'hello-abcl.lisp': 'abcl --noinform --batch --load FILE',
+    'hello-sisc.scm': 'sisc --no-repl FILE',
+    'hello-snit.tcl': 'tclsh FILE',
+    'hello-mp4h.mp4h': 'mp4h FILE | grep .',
   },
 
   // Homebrew on Linux, for the tools that Ubuntu lacks

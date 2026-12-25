@@ -1,0 +1,2 @@
+/* Language of Appel's "Modern Compiler Implementation" */
+print("Hello, world!\n")

@@ -1,0 +1,5 @@
+begin |-- PL360 for the IBM System/360 --|
+   array 132 byte line = 132(" ");
+   line := "Hello, world!";
+   r0 := @line; write;
+end.

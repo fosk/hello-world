@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · **P** · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-323 languages, 153 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+353 languages, 153 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -21,9 +21,11 @@
 | Pair | Functional | [hello-pair.txt](../esolang/p/hello-pair.txt) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Pair) · adapted |
 | Pairpointing | Low-level | [hello-pairpointing.pairpointing](../esolang/p/hello-pairpointing.pairpointing) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Pairpointing) · copied |
 | Pakhi | General-purpose | [hello-pakhi.pakhi](../languages/p/hello-pakhi.pakhi) | No | Yes | No | | | |
+| PALASM | Hardware and GPU | [hello-palasm.pds](../languages/p/hello-palasm.pds) | No | | No | | [en](https://en.wikipedia.org/wiki/Programmable_Array_Logic) | |
 | Palette | Other esoteric | [hello-palette.palette](../esolang/p/hello-palette.palette) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Palette) · adapted |
 | Palindrome (language) | Joke | [hello-palindrome.palindrome](../esolang/p/hello-palindrome.palindrome) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Palindrome_%28language%29) · adapted |
 | Palo Alto Tiny BASIC | BASIC | [hello-palo-alto-tiny-basic.bas](../languages/p/hello-palo-alto-tiny-basic.bas) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Tiny_BASIC) | [en](https://en.wikipedia.org/wiki/Tiny_BASIC) | |
+| Pan (Quattor) | Build and configuration | [hello-pan-quattor.pan](../languages/p/hello-pan-quattor.pan) | No | | No | | | |
 | Pancake | Themed | [hello-pancake.pancake](../esolang/p/hello-pancake.pancake) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Pancake) · adapted |
 | Pancake Stack | Pseudonatural | [hello-pancake-stack.pancakestack](../esolang/p/hello-pancake-stack.pancakestack) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Pancake_Stack) · adapted |
 | Pancakes | Stack-based | [hello-pancakes.pancakes](../esolang/p/hello-pancakes.pancakes) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Pancakes) · adapted |
@@ -40,6 +42,7 @@
 | Parenthetic | Functional | [hello-parenthetic.p](../esolang/p/hello-parenthetic.p) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Parenthetic) · adapted |
 | PARI/GP | Mathematics and statistics | [hello-pari-gp.gp](../languages/p/hello-pari-gp.gp) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/PARI%2FGP) | |
 | Parking lot | Themed | [hello-parking-lot.parkinglot](../esolang/p/hello-parking-lot.parkinglot) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Parking_lot) · adapted |
+| Parlog | Logic and proofs | [hello-parlog.par](../languages/p/hello-parlog.par) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Parlog) | |
 | Parnassus | Other esoteric | [hello-parnassus.parnassus](../esolang/p/hello-parnassus.parnassus) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Parnassus) · adapted |
 | ParrBF | Brainfuck family | [hello-parrbf.parrbf](../esolang/p/hello-parrbf.parrbf) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/ParrBF) · adapted |
 | Parrot PIR | Assembly and bytecode | [hello-parrot-pir.pir](../languages/p/hello-parrot-pir.pir) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Parrot_intermediate_representation) | |
@@ -50,8 +53,11 @@
 | Partitioned | Golfing | [hello-partitioned.partitioned](../esolang/p/hello-partitioned.partitioned) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Partitioned) · adapted |
 | Pascal | General-purpose | [hello-pascal.pas](../languages/p/hello-pascal.pas) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Pascal_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Pascal_%28programming_language%29) | |
 | Pascal Script | General-purpose | [hello-pascal-script.rops](../languages/p/hello-pascal-script.rops) | No | Yes | No | | | |
+| Pascal/MT+ | General-purpose | [hello-pascal-mt.pas](../languages/p/hello-pascal-mt.pas) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Pascal/MT%2B) | |
 | PascalABC.NET | General-purpose | [hello-pascalabc-net.pas](../languages/p/hello-pascalabc-net.pas) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/PascalABC.NET) | |
+| PascalX | General-purpose | [hello-pascalx.pas](../languages/p/hello-pascalx.pas) | No | Yes | No | | | |
 | PASM (Parrot assembly) | Assembly and bytecode | [hello-pasm.pasm](../languages/p/hello-pasm.pasm) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Parrot_assembly_language) | |
+| PasScript | General-purpose | [hello-passcript.pas](../languages/p/hello-passcript.pas) | No | Yes | No | | | |
 | Passerine | Functional | [hello-passerine.pn](../languages/p/hello-passerine.pn) | No | Yes | No | | | |
 | Passet | High-level | [hello-passet.passet](../esolang/p/hello-passet.passet) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Passet) · adapted |
 | Past Tense | Other esoteric | [hello-past-tense.pasttense](../esolang/p/hello-past-tense.pasttense) | No | No | Yes | | | [Esolang](https://esolangs.org/wiki/Past_Tense) · adapted |
@@ -77,10 +83,12 @@
 | Pepsi in a Coca-Cola Glass | Other esoteric | [hello-pepsi-in-a-coca-cola-glass.piaccg](../esolang/p/hello-pepsi-in-a-coca-cola-glass.piaccg) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Pepsi_in_a_Coca-Cola_Glass) · adapted |
 | PepsiScript | General-purpose | [hello-pepsiscript.pepsi](../languages/p/hello-pepsiscript.pepsi) | No | Yes | No | | | |
 | Peregrine | General-purpose | [hello-peregrine.pe](../languages/p/hello-peregrine.pe) | No | Yes | No | | | |
+| PerfectScript | Text processing and editors | [hello-perfectscript.wcm](../languages/p/hello-perfectscript.wcm) | No | Yes | No | | | |
 | Perfume | General-purpose | [hello-perfume.prfm](../languages/p/hello-perfume.prfm) | No | Yes | No | | | |
 | Peri | General-purpose | [hello-peri.upu](../languages/p/hello-peri.upu) | No | Yes | No | | | |
 | Perl | General-purpose | [hello-perl.pl](../languages/p/hello-perl.pl) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Perl) | [en](https://en.wikipedia.org/wiki/Perl) | [Esolang](https://esolangs.org/wiki/Perl) |
 | perl5i | General-purpose | [hello-perl5i.pl](../languages/p/hello-perl5i.pl) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Perl) | [en](https://en.wikipedia.org/wiki/Perl) | |
+| Perligata | General-purpose | [hello-perligata.pl](../languages/p/hello-perligata.pl) | No | Yes | Yes | | | |
 | PERPLEX | High-level | [hello-perplex.perplex](../esolang/p/hello-perplex.perplex) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/PERPLEX) · copied |
 | Perseus | General-purpose | [hello-perseus.ppp](../languages/p/hello-perseus.ppp) | No | Yes | No | | | |
 | Persistent brainfuck | Brainfuck family | [hello-persistent-brainfuck.persistentbf](../esolang/p/hello-persistent-brainfuck.persistentbf) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Persistent_brainfuck) · adapted |
@@ -92,6 +100,7 @@
 | Peyo | High-level | [hello-peyo.peyo](../esolang/p/hello-peyo.peyo) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Peyo) · adapted |
 | pForth | General-purpose | [hello-pforth.pfth](../languages/p/hello-pforth.pfth) | No | Yes | No | | | |
 | PhantomPL | Other esoteric | [hello-phantompl.phantompl](../esolang/p/hello-phantompl.phantompl) | No | Yes | No | | | [Esolang](https://esolangs.org/wiki/PhantomPL) · adapted |
+| Pharen | Lisp | [hello-pharen.phn](../languages/p/hello-pharen.phn) | No | Yes | No | | | |
 | Pharo | General-purpose | [hello-pharo.st](../languages/p/hello-pharo.st) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Pharo) | |
 | PhD | Other esoteric | [hello-phd.txt](../esolang/p/hello-phd.txt) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/PhD) · adapted |
 | Phel | Lisp | [hello-phel.phel](../languages/p/hello-phel.phel) | No | Yes | No | | | |
@@ -102,14 +111,17 @@
 | Phixmonti | General-purpose | [hello-phixmonti.pmt](../languages/p/hello-phixmonti.pmt) | No | Yes | No | | | |
 | PHL | General-purpose | [hello-phl.phl](../languages/p/hello-phl.phl) | No | Yes | No | | | |
 | PHL 1.0 | Other esoteric | [hello-phl-1-0.phl](../esolang/p/hello-phl-1-0.phl) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/PHL_1.0) · adapted |
+| Phoenix Object Basic | BASIC | [hello-phoenix-object-basic.pob](../languages/p/hello-phoenix-object-basic.pob) | No | Yes | No | | | |
 | Phoenix Subtitle | Markup and styling | [hello-phoenix-subtitle.pjs](../languages/p/hello-phoenix-subtitle.pjs) | Yes | No | No | | | |
 | PHP | General-purpose | [hello-php.php](../languages/p/hello-php.php) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/PHP) | [en](https://en.wikipedia.org/wiki/PHP) | |
+| Phrogram | General-purpose | [hello-phrogram.phr](../languages/p/hello-phrogram.phr) | No | Yes | No | | | |
 | Phurb | Joke | [hello-phurb.phurb](../esolang/p/hello-phurb.phurb) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Phurb) · adapted |
 | PhyloXML | Data format | [hello-phyloxml.phyloxml](../languages/p/hello-phyloxml.phyloxml) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/PhyloXML) | |
 | PIC | Graphics, audio and diagrams | [hello-pic.pic](../languages/p/hello-pic.pic) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/PIC_%28markup_language%29) | |
 | Picat | Logic and proofs | [hello-picat.pi](../languages/p/hello-picat.pi) | Yes | Yes | No | | | |
 | PICAXE BASIC | BASIC | [hello-picaxe-basic.bas](../languages/p/hello-picaxe-basic.bas) | No | Yes | No | [it](https://it.wikipedia.org/wiki/PICAXE) | [en](https://en.wikipedia.org/wiki/PICAXE) | |
 | Pick BASIC | Database | [hello-pick-basic.bp](../languages/p/hello-pick-basic.bp) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Pick_operating_system) | |
+| Pick PROC | Database | [hello-pick-proc.proc](../languages/p/hello-pick-proc.proc) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Pick_operating_system) | |
 | Pico | Brainfuck family | [hello-pico.pico](../esolang/p/hello-pico.pico) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Pico) · adapted |
 | Pico (VUB) | General-purpose | [hello-pico-vub.pco](../languages/p/hello-pico-vub.pco) | No | Yes | No | | | |
 | Pico Scheme | Functional | [hello-pico-scheme.picoscheme](../esolang/p/hello-pico-scheme.picoscheme) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Pico_Scheme) · adapted |
@@ -124,8 +136,10 @@
 | Pikchr | Graphics, audio and diagrams | [hello-pikchr.pikchr](../languages/p/hello-pikchr.pikchr) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/PIC_%28markup_language%29) | |
 | Pike | General-purpose | [hello-pike.pike](../languages/p/hello-pike.pike) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Pike_%28programming_language%29) | |
 | PIKOlang | Stack-based | [hello-pikolang.pikolang](../esolang/p/hello-pikolang.pikolang) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/PIKOlang) · adapted |
+| PIL (PIRCH) | Shell | [hello-pil-pirch.pil](../languages/p/hello-pil-pirch.pil) | No | Yes | No | | | |
 | Pile | Stack-based | [hello-pile.pile](../esolang/p/hello-pile.pile) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Pile) · adapted |
 | PILOT | General-purpose | [hello-pilot.pilot](../languages/p/hello-pilot.pilot) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/PILOT) | |
+| Pine (99 Bottles) | General-purpose | [hello-pine.pine](../languages/p/hello-pine.pine) | No | Yes | No | | | |
 | Pineapple | General-purpose | [hello-pineapple.pine](../languages/p/hello-pineapple.pine) | No | Yes | No | | | |
 | Pineapple on Pizza | Other esoteric | [hello-pineapple-on-pizza.pineappleonpizza](../esolang/p/hello-pineapple-on-pizza.pineappleonpizza) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Pineapple_on_Pizza) · adapted |
 | Pinecone | General-purpose | [hello-pinecone.pn](../languages/p/hello-pinecone.pn) | No | Yes | No | | | |
@@ -137,6 +151,7 @@
 | PISW | String rewriting | [hello-pisw.pisw](../esolang/p/hello-pisw.pisw) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/PISW) · adapted |
 | Pit | Low-level | [hello-pit.pit](../esolang/p/hello-pit.pit) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Pit) · copied |
 | pith | Stack-based | [hello-pith.ph](../esolang/p/hello-pith.ph) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Pith) · adapted |
+| PiXCL | Graphics, audio and diagrams | [hello-pixcl.pxl](../languages/p/hello-pixcl.pxl) | No | Yes | No | | | |
 | Pixilang | Graphics, audio and diagrams | [hello-pixilang.pixi](../languages/p/hello-pixilang.pixi) | No | Yes | No | | | |
 | Pizza | Functional | [hello-pizza.pizza](../languages/p/hello-pizza.pizza) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Pizza_%28programming_language%29) | |
 | Pizza Delivery | Themed | [hello-pizza-delivery.pizzadelivery](../esolang/p/hello-pizza-delivery.pizzadelivery) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Pizza_Delivery) · adapted |
@@ -152,8 +167,10 @@
 | PL/Python | Database | [hello-plpython.sql](../languages/p/hello-plpython.sql) | No | Yes | No | | | |
 | PL/SQL | Database | [hello-plsql.pls](../languages/p/hello-plsql.pls) | No | Yes | No | [it](https://it.wikipedia.org/wiki/PL%2FSQL) | [en](https://en.wikipedia.org/wiki/PL%2FSQL) | |
 | PL/Tcl | Database | [hello-pltcl.sql](../languages/p/hello-pltcl.sql) | No | Yes | No | | | |
+| PL360 | Assembly and bytecode | [hello-pl360.pl360](../languages/p/hello-pl360.pl360) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/PL360) | |
 | Plain English | General-purpose | [hello-plain-english.txt](../languages/p/hello-plain-english.txt) | No | Yes | No | | | |
 | PlainCore | High-level | [hello-plaincore.plaincore](../esolang/p/hello-plaincore.plaincore) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/PlainCore) · copied |
+| Planc | General-purpose | [hello-planc.planc](../languages/p/hello-planc.planc) | No | Yes | No | | | |
 | Planes | Two-dimensional | [hello-planes.planes](../esolang/p/hello-planes.planes) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Planes) · adapted |
 | PLang | General-purpose | [hello-plang.goal](../languages/p/hello-plang.goal) | No | Yes | No | | | |
 | Plankalkül | General-purpose | [hello-plankalkul.pk](../languages/p/hello-plankalkul.pk) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Plankalk%C3%BCl) | [en](https://en.wikipedia.org/wiki/Plankalk%C3%BCl) | |
@@ -162,8 +179,11 @@
 | Platts | Low-level | [hello-platts.platts](../esolang/p/hello-platts.platts) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Platts) · adapted |
 | Playerlang | Two-dimensional | [hello-playerlang.playerlang](../esolang/p/hello-playerlang.playerlang) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Playerlang) · adapted |
 | Plea | High-level | [hello-plea.plea](../esolang/p/hello-plea.plea) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Plea) · adapted |
+| Please BUILD | Build and configuration | [hello-please.build](../languages/p/hello-please.build) | No | | No | | | |
+| PLEXIL | Industrial and robotics | [hello-plexil.ple](../languages/p/hello-plexil.ple) | No | | No | | [en](https://en.wikipedia.org/wiki/PLEXIL) | |
 | Pliant | General-purpose | [hello-pliant.pli](../languages/p/hello-pliant.pli) | No | Yes | No | | | |
 | Plis | Other esoteric | [hello-plis.plis](../esolang/p/hello-plis.plis) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Plis) · adapted |
+| Plot (Swift) | Template | [hello-plot-swift.swift](../languages/p/hello-plot-swift.swift) | No | Yes | No | | | |
 | PLS (playlist) | Data format | [hello-pls.pls](../languages/p/hello-pls.pls) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/PLS_%28file_format%29) | |
 | plts | Output only | [hello-plts.plts](../esolang/p/hello-plts.plts) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Plts) · adapted |
 | Plumlang | General-purpose | [hello-plumlang.plum](../languages/p/hello-plumlang.plum) | No | Yes | No | | | |
@@ -174,15 +194,19 @@
 | Plutus Core | Functional | [hello-plutus-core.uplc](../languages/p/hello-plutus-core.uplc) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Cardano_%28criptovaluta%29) | [en](https://en.wikipedia.org/wiki/Cardano_%28blockchain_platform%29) | |
 | Pluvo | General-purpose | [hello-pluvo.pvo](../languages/p/hello-pluvo.pvo) | No | Yes | No | | | |
 | PLY (Polygon File Format) | Graphics, audio and diagrams | [hello-ply.ply](../languages/p/hello-ply.ply) | No | No | No | [it](https://it.wikipedia.org/wiki/PLY_%28formato_di_file%29) | [en](https://en.wikipedia.org/wiki/PLY_%28file_format%29) | |
+| PLZ/SYS | General-purpose | [hello-plz-sys.plz](../languages/p/hello-plz-sys.plz) | No | Yes | No | | | |
+| PML (Practical Markup Language) | Markup and styling | [hello-pml-markup.pml](../languages/p/hello-pml-markup.pml) | No | | No | | | |
 | PMML | Data format | [hello-pmml.pmml](../languages/p/hello-pmml.pmml) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Predictive_Model_Markup_Language) | [en](https://en.wikipedia.org/wiki/Predictive_Model_Markup_Language) | |
 | PmWiki markup | Markup and styling | [hello-pmwiki.pmwiki](../languages/p/hello-pmwiki.pmwiki) | No | No | No | [it](https://it.wikipedia.org/wiki/PmWiki) | [en](https://en.wikipedia.org/wiki/PmWiki) | |
 | PNID | Brainfuck family | [hello-pnid.pnid](../esolang/p/hello-pnid.pnid) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/PNID) · adapted |
 | PNPL | Brainfuck family | [hello-pnpl.pnpl](../esolang/p/hello-pnpl.pnpl) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/PNPL) · adapted |
 | Pnuts | General-purpose | [hello-pnuts.pnut](../languages/p/hello-pnuts.pnut) | No | Yes | No | | | |
 | PocketBF | Brainfuck family | [hello-pocketbf.pocketbf](../esolang/p/hello-pocketbf.pocketbf) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/PocketBF) · adapted |
+| PocketC | General-purpose | [hello-pocketc.pc](../languages/p/hello-pocketc.pc) | No | Yes | No | | | |
 | PocketFuck | Brainfuck family | [hello-pocketfuck.png](../esolang/p/hello-pocketfuck.png) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/PocketFuck) · adapted |
 | Pod | Markup and styling | [hello-pod.pod](../languages/p/hello-pod.pod) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Plain_Old_Documentation) | |
 | Pod 6 (Raku) | Markup and styling | [hello-pod-6.pod6](../languages/p/hello-pod-6.pod6) | No | No | No | [it](https://it.wikipedia.org/wiki/Raku_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Raku_%28programming_language%29) | |
+| Podlite | Markup and styling | [hello-podlite.podlite](../languages/p/hello-podlite.podlite) | No | No | No | | | |
 | Poetic | Brainfuck family | [hello-poetic-esolang.ptc](../esolang/p/hello-poetic-esolang.ptc) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Poetic_%28esolang%29) · adapted |
 | POGAACK | Brainfuck family | [hello-pogaack.pogaack](../languages/p/hello-pogaack.pogaack) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/POGAACK) |
 | PoGo | Two-dimensional | [hello-pogo.pogo](../esolang/p/hello-pogo.pogo) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/PoGo) · copied |
@@ -202,6 +226,8 @@
 | Policy-compliant Ordinary Shell (posh) | Shell | [hello-posh.posh](../languages/p/hello-posh.posh) | Yes | Yes | No | | | |
 | polkit policy | Build and configuration | [hello-polkit.policy](../languages/p/hello-polkit.policy) | Yes | No | No | [it](https://it.wikipedia.org/wiki/PolicyKit) | [en](https://en.wikipedia.org/wiki/Polkit) | |
 | Polynomix | High-level | [hello-polynomix.plx](../esolang/p/hello-polynomix.plx) | No | Yes | No | | | [Esolang](https://esolangs.org/wiki/Polynomix) · copied |
+| Polyphonic C# | General-purpose | [hello-polyphonic-csharp.cs](../languages/p/hello-polyphonic-csharp.cs) | No | Yes | No | | | |
+| Pomsky | Text processing and editors | [hello-pomsky.pomsky](../languages/p/hello-pomsky.pomsky) | No | No | No | | | |
 | Pony | General-purpose | [hello-pony.pony](../languages/p/hello-pony.pony) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Pony_%28programming_language%29) | |
 | Poohbear | Cell-based | [hello-poohbear.pb](../esolang/p/hello-poohbear.pb) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Poohbear) · adapted |
 | POP-11 | General-purpose | [hello-pop-11.p](../languages/p/hello-pop-11.p) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/POP-11) | |
@@ -257,6 +283,7 @@
 | Printscript | High-level | [hello-printscript.printscript](../esolang/p/hello-printscript.printscript) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Printscript) · copied |
 | Prisma schema | Database | [hello-prisma.prisma](../languages/p/hello-prisma.prisma) | No | No | No | | | |
 | Pro&#42;C | Database | [hello-pro-c.pc](../languages/p/hello-pro-c.pc) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Pro*C) | [en](https://en.wikipedia.org/wiki/Pro*C) | |
+| ProbeVue (Vue) | Other | [hello-probevue.e](../languages/p/hello-probevue.e) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/ProbeVue) | |
 | Problemang Sikat | Golfing | [hello-problemang-sikat.problemangsikat](../esolang/p/hello-problemang-sikat.problemangsikat) | No | No | Yes | | | [Esolang](https://esolangs.org/wiki/Problemang_Sikat) · copied |
 | PROC (Pick) | Database | [hello-proc-pick.proc](../languages/p/hello-proc-pick.proc) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Pick_operating_system) | |
 | Procedural Footnote Language | String rewriting | [hello-procedural-footnote-language.pfl](../esolang/p/hello-procedural-footnote-language.pfl) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Procedural_Footnote_Language) · copied |
@@ -283,10 +310,12 @@
 | Protogen | Low-level | [hello-protogen.protogen](../esolang/p/hello-protogen.protogen) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Protogen) · adapted |
 | ProvideX | BASIC | [hello-providex.pvx](../languages/p/hello-providex.pvx) | No | Yes | No | | | |
 | PRQL | Database | [hello-prql.prql](../languages/p/hello-prql.prql) | Yes | No | No | | | |
+| PS-algol | General-purpose | [hello-ps-algol.ps-algol](../languages/p/hello-ps-algol.ps-algol) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/PS-algol) | |
 | PSake | Build and configuration | [hello-psake.psake.ps1](../languages/p/hello-psake.psake.ps1) | No | Yes | No | | | |
 | PSeInt | General-purpose | [hello-pseint.psc](../languages/p/hello-pseint.psc) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/PSeInt) | |
 | psql | Database | [hello-psql.psql](../languages/p/hello-psql.psql) | No | Yes | No | [it](https://it.wikipedia.org/wiki/PostgreSQL) | [en](https://en.wikipedia.org/wiki/PostgreSQL) | |
 | PSTF | Other esoteric | [hello-pstf.pstf](../esolang/p/hello-pstf.pstf) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/PSTF) · adapted |
+| PSVG | Graphics, audio and diagrams | [hello-psvg.psvg](../languages/p/hello-psvg.psvg) | No | Yes | No | | | |
 | Psychopaths | Joke | [hello-psychopaths.psychopaths](../esolang/p/hello-psychopaths.psychopaths) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Psychopaths) · adapted |
 | PTotE | Themed | [hello-ptote.ptote](../esolang/p/hello-ptote.ptote) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/PTotE) · adapted |
 | PTSL | Stack-based | [hello-ptsl.ptsl](../esolang/p/hello-ptsl.ptsl) | No | No | Yes | | | [Esolang](https://esolangs.org/wiki/PTSL) · adapted |
@@ -317,6 +346,7 @@
 | Pylongolf | Golfing | [hello-pylongolf.pylongolf](../esolang/p/hello-pylongolf.pylongolf) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Pylongolf) · copied |
 | PyMOL script | Graphics, audio and diagrams | [hello-pymol.pml](../languages/p/hello-pymol.pml) | No | Yes | No | [it](https://it.wikipedia.org/wiki/PyMOL) | [en](https://en.wikipedia.org/wiki/PyMOL) | |
 | Pyret | Functional | [hello-pyret.arr](../languages/p/hello-pyret.arr) | No | Yes | No | | | |
+| Pyrex | General-purpose | [hello-pyrex.pyx](../languages/p/hello-pyrex.pyx) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Pyrex_%28programming_language%29) | |
 | Pysembly | Low-level | [hello-pysembly.psmb](../esolang/p/hello-pysembly.psmb) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Pysembly) · adapted |
 | Pyth | Golfing | [hello-pyth.pyth](../languages/p/hello-pyth.pyth) | No | Yes | Yes | | [en](https://en.wikipedia.org/wiki/Code_golf#Dedicated_golfing_languages) | [Esolang](https://esolangs.org/wiki/Pyth) · adapted |
 | PythBrSc | High-level | [hello-pythbrsc.pythbrsc](../esolang/p/hello-pythbrsc.pythbrsc) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/PythBrSc) · copied |

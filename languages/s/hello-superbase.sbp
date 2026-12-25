@@ -1,0 +1,4 @@
+REM Superbase Basic Language
+SUB main()
+  REQUEST "Hello, world!","",1
+END SUB

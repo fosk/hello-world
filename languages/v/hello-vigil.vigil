@@ -1,0 +1,4 @@
+def main():
+    greeting = 'Hello, world!'
+    print greeting
+    swear greeting == 'Hello, world!'

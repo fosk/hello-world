@@ -1,0 +1,3 @@
+; QModem terminal program script
+DISPLAYLN "Hello, world!"
+EXIT

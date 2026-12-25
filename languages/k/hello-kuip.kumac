@@ -1,0 +1,4 @@
+* Macro of the CERN PAW analysis program
+macro hello
+  mess 'Hello, world!'
+return

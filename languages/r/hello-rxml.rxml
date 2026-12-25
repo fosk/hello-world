@@ -1,0 +1,2 @@
+<set variable="var.greeting" value="Hello, world!"/>
+&var.greeting;

@@ -1,0 +1,5 @@
+|* 3GL program script of the Baan ERP
+function main()
+{
+	message("Hello, world!")
+}

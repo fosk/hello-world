@@ -1,0 +1,2 @@
+// AndurilScript, workflow language for data analysis
+std.echo("Hello, world!")

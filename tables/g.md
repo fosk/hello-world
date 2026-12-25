@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · **G** · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-212 languages, 110 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+222 languages, 111 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -12,6 +12,7 @@
 | G'MIC | Graphics, audio and diagrams | [hello-gmic.gmic](../languages/g/hello-gmic.gmic) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/G'MIC) | |
 | G&#42; | Golfing | [hello-g-star.gstar](../esolang/g/hello-g-star.gstar) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/G%2A) · copied |
 | Gabuzomeu | Other esoteric | [hello-gabuzomeu.gabuzomeu](../esolang/g/hello-gabuzomeu.gabuzomeu) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Gabuzomeu) · adapted |
+| GALA | General-purpose | [hello-gala.gala](../languages/g/hello-gala.gala) | No | Yes | No | | | |
 | Galang!! | Stack-based | [hello-galang.galang](../esolang/g/hello-galang.galang) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Galang%21%21) · adapted |
 | Galaxy (StarCraft II) | Games and interactive fiction | [hello-galaxy.galaxy](../languages/g/hello-galaxy.galaxy) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/StarCraft_II:_Wings_of_Liberty) | |
 | Gambas | BASIC | [hello-gambas.gbs](../languages/g/hello-gambas.gbs) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Gambas) | [en](https://en.wikipedia.org/wiki/Gambas) | |
@@ -53,6 +54,7 @@
 | Genius (GEL) | Mathematics and statistics | [hello-genius.gel](../languages/g/hello-genius.gel) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Genius_%28mathematics_software%29) | |
 | Genshi | Template | [hello-genshi.genshi](../languages/g/hello-genshi.genshi) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Genshi_%28templating_language%29) | |
 | Genstat | Mathematics and statistics | [hello-genstat.gen](../languages/g/hello-genstat.gen) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Genstat) | |
+| Gensym G2 | Industrial and robotics | [hello-gensym-g2.kb](../languages/g/hello-gensym-g2.kb) | No | Yes | No | | | |
 | Gentee | General-purpose | [hello-gentee.g](../languages/g/hello-gentee.g) | No | Yes | No | | | |
 | Gentoo ebuild | Build and configuration | [hello-ebuild.ebuild](../languages/e/hello-ebuild.ebuild) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Portage_%28software%29) | [en](https://en.wikipedia.org/wiki/Portage_%28software%29) | |
 | Gentzen | High-level | [hello-gentzen.gentzen](../esolang/g/hello-gentzen.gentzen) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Gentzen) · adapted |
@@ -96,6 +98,7 @@
 | Glee | General-purpose | [hello-glee.glee](../languages/g/hello-glee.glee) | No | Yes | No | | | |
 | GLEE (GLEƎe🐈) | Brainfuck family | [hello-glee-cat.gleee](../esolang/g/hello-glee-cat.gleee) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/GLEE) · adapted |
 | Glimmer (template tag) | Template | [hello-glimmer.gjs](../languages/g/hello-glimmer.gjs) | No | Yes | No | | | |
+| Glisp | Graphics, audio and diagrams | [hello-glisp-graphics.glisp](../languages/g/hello-glisp-graphics.glisp) | No | Yes | No | | | |
 | Global Script | General-purpose | [hello-global-script.gs](../languages/g/hello-global-script.gs) | No | Yes | No | | | |
 | Globglogabgalab | Themed | [hello-globglogabgalab.globglogabgalab](../esolang/g/hello-globglogabgalab.globglogabgalab) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Globglogabgalab) · adapted |
 | GlovePIE | Graphics, audio and diagrams | [hello-glovepie.pie](../languages/g/hello-glovepie.pie) | No | Yes | No | | | |
@@ -112,6 +115,7 @@
 | GNU as directives | Assembly and bytecode | [hello-gas-directives.s](../languages/g/hello-gas-directives.s) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/GNU_Assembler) | |
 | GNU Awk | Text processing and editors | [hello-gawk.gawk](../languages/g/hello-gawk.gawk) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Gawk) | |
 | GNU Common Lisp | Lisp | [hello-gcl.gcl](../languages/g/hello-gcl.gcl) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/GNU_Common_Lisp) | |
+| GNU find | Shell | [hello-gnu-find.sh](../languages/g/hello-gnu-find.sh) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Find_%28Unix%29) | [en](https://en.wikipedia.org/wiki/Find_%28Unix%29) | |
 | GNU Prolog | Logic and proofs | [hello-gnu-prolog.prolog](../languages/g/hello-gnu-prolog.prolog) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/GNU_Prolog) | [en](https://en.wikipedia.org/wiki/GNU_Prolog) | |
 | GNU Screen configuration | Build and configuration | [hello-gnu-screen.screenrc](../languages/g/hello-gnu-screen.screenrc) | No | No | No | [it](https://it.wikipedia.org/wiki/GNU_Screen) | [en](https://en.wikipedia.org/wiki/GNU_Screen) | |
 | gnuplot | Mathematics and statistics | [hello-gnuplot.gnuplot](../languages/g/hello-gnuplot.gnuplot) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Gnuplot) | [en](https://en.wikipedia.org/wiki/Gnuplot) | |
@@ -148,6 +152,7 @@
 | Gophermap | Markup and styling | [hello-gophermap.gophermap](../languages/g/hello-gophermap.gophermap) | No | No | No | [it](https://it.wikipedia.org/wiki/Gopher_%28informatica%29) | [en](https://en.wikipedia.org/wiki/Gopher_%28protocol%29) | |
 | Gora | High-level | [hello-gora.gora](../esolang/g/hello-gora.gora) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Gora) · copied |
 | GORBITSA | Cell-based | [hello-gorbitsa.gbt](../esolang/g/hello-gorbitsa.gbt) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/GORBITSA) · adapted |
+| GorillaScript | General-purpose | [hello-gorillascript.gs](../languages/g/hello-gorillascript.gs) | No | Yes | No | | | |
 | Gosu | General-purpose | [hello-gosu.gsp](../languages/g/hello-gosu.gsp) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Gosu_%28programming_language%29) | |
 | Goto machine | Other esoteric | [hello-goto-machine.gotomachine](../esolang/g/hello-goto-machine.gotomachine) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Goto_machine) · copied |
 | GOTO++ | Other esoteric | [hello-gotoplusplus.gpp](../esolang/g/hello-gotoplusplus.gpp) | No | | Yes | [it](https://it.wikipedia.org/wiki/Linguaggi_di_programmazione_non_basati_sull%27inglese#Linguaggi_di_programmazione_basati_su_lingue_diverse_dall%27inglese) | [en](https://en.wikipedia.org/wiki/Non-English-based_programming_languages#Based_on_non-English_languages) | [Esolang](https://esolangs.org/wiki/GOTO%2B%2B) · adapted |
@@ -163,6 +168,7 @@
 | Gradle | Build and configuration | [hello-gradle.gradle](../languages/g/hello-gradle.gradle) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Gradle) | [en](https://en.wikipedia.org/wiki/Gradle) | |
 | Gradle Kotlin DSL | Build and configuration | [hello-gradle-kotlin.kts](../languages/g/hello-gradle-kotlin.kts) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Gradle) | [en](https://en.wikipedia.org/wiki/Gradle) | |
 | GrADS | Mathematics and statistics | [hello-grads.gs](../languages/g/hello-grads.gs) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/GrADS) | |
+| GraFORTH | General-purpose | [hello-graforth.fth](../languages/g/hello-graforth.fth) | No | Yes | No | | | |
 | Grain | General-purpose | [hello-grain.gr](../languages/g/hello-grain.gr) | No | Yes | No | | | |
 | grammar | String rewriting | [hello-grammar.gram](../esolang/g/hello-grammar.gram) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Grammar) · copied |
 | Grammatical Framework | Functional | [hello-grammatical-framework.gf](../languages/g/hello-grammatical-framework.gf) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Grammatical_Framework_%28programming_language%29) | |
@@ -202,6 +208,7 @@
 | GTA3script | Games and interactive fiction | [hello-gta3script.sc](../languages/g/hello-gta3script.sc) | No | Yes | No | | | |
 | GtkBuilder | Markup and styling | [hello-gtkbuilder.ui](../languages/g/hello-gtkbuilder.ui) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Glade) | [en](https://en.wikipedia.org/wiki/Glade_Interface_Designer) | |
 | gtltem | Other esoteric | [hello-gtltem.gtltem](../esolang/g/hello-gtltem.gtltem) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Gtltem) · adapted |
+| GTML (preprocessor) | Template | [hello-gtml.gtml](../languages/g/hello-gtml.gtml) | No | No | No | | | |
 | Guava | Cell-based | [hello-guava.guava](../esolang/g/hello-guava.guava) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Guava) · adapted |
 | Guesolang | Other esoteric | [hello-guesolang.guesolang](../esolang/g/hello-guesolang.guesolang) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Guesolang) · adapted |
 | Guess | Other esoteric | [hello-guess.guess](../esolang/g/hello-guess.guess) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Guess) · copied |
@@ -210,6 +217,7 @@
 | Gui4Cli | Graphics, audio and diagrams | [hello-gui4cli.gc](../languages/g/hello-gui4cli.gc) | No | Yes | No | | | |
 | Guile | Lisp | [hello-guile.scm](../languages/g/hello-guile.scm) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/GNU_Guile) | [en](https://en.wikipedia.org/wiki/GNU_Guile) | |
 | Guish | Graphics, audio and diagrams | [hello-guish.gsh](../languages/g/hello-guish.gsh) | No | Yes | No | | | |
+| Guix Workflow Language | Build and configuration | [hello-guix-workflow.w](../languages/g/hello-guix-workflow.w) | No | Yes | No | | | |
 | GuLang | Cell-based | [hello-gulang.gulang](../esolang/g/hello-gulang.gulang) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/GuLang) · adapted |
 | Gulpfile | Build and configuration | [hello-gulpfile.gulpfile.js](../languages/g/hello-gulpfile.gulpfile.js) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Gulp.js) | |
 | Gupta SAL (Team Developer) | Database | [hello-gupta-sal.apt](../languages/g/hello-gupta-sal.apt) | No | Yes | No | | | |
@@ -217,4 +225,6 @@
 | Gurling | High-level | [hello-gurling.gurling](../esolang/g/hello-gurling.gurling) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Gurling) · adapted |
 | gvpr | Graphics, audio and diagrams | [hello-gvpr.gvpr](../languages/g/hello-gvpr.gvpr) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Graphviz) | [en](https://en.wikipedia.org/wiki/Graphviz) | |
 | GW-BASIC | BASIC | [hello-gw-basic.bas](../languages/g/hello-gw-basic.bas) | No | Yes | No | [it](https://it.wikipedia.org/wiki/GW-BASIC) | [en](https://en.wikipedia.org/wiki/GW-BASIC) | |
+| Gwion | Graphics, audio and diagrams | [hello-gwion.gw](../languages/g/hello-gwion.gw) | No | Yes | No | | | |
+| GXL (Graph eXchange Language) | Data format | [hello-gxl.gxl](../languages/g/hello-gxl.gxl) | No | No | No | [it](https://it.wikipedia.org/wiki/GXL) | [en](https://en.wikipedia.org/wiki/GXL) | |
 | GynkoSoft | General-purpose | [hello-gynkosoft.gynkosoft](../languages/g/hello-gynkosoft.gynkosoft) | No | Yes | No | | | |

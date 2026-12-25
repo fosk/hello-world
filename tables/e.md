@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · **E** · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-168 languages, 76 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+185 languages, 77 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -16,6 +16,7 @@
 | EasyFlakes | Brainfuck family | [hello-easyflakes.easyflakes](../esolang/e/hello-easyflakes.easyflakes) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/EasyFlakes) · adapted |
 | EasyLang | General-purpose | [hello-easylang.el](../languages/e/hello-easylang.el) | No | Yes | No | | | |
 | Easytrieve | Database | [hello-easytrieve.ezt](../languages/e/hello-easytrieve.ezt) | No | Yes | No | | | |
+| eAthena Script | Games and interactive fiction | [hello-eathena.txt](../languages/e/hello-eathena.txt) | No | Yes | No | | | |
 | EBNF (ISO 14977) | Parser generator | [hello-ebnf.ebnf](../languages/e/hello-ebnf.ebnf) | No | No | No | [it](https://it.wikipedia.org/wiki/Extended_Backus-Naur_form) | [en](https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form) | |
 | Ebur | Joke | [hello-ebur.ebur](../esolang/e/hello-ebur.ebur) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Ebur) · adapted |
 | Ebur+ | Joke | [hello-eburplus.eburp](../esolang/e/hello-eburplus.eburp) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Ebur%2B) · adapted |
@@ -27,6 +28,7 @@
 | ECLiPSe CLP | Logic and proofs | [hello-eclipse-clp.ecl](../languages/e/hello-eclipse-clp.ecl) | No | Yes | No | [it](https://it.wikipedia.org/wiki/ECLiPSe) | [en](https://en.wikipedia.org/wiki/ECLiPSe) | |
 | Ecstasy | General-purpose | [hello-ecstasy.x](../languages/e/hello-ecstasy.x) | No | Yes | No | | | |
 | ed | Text processing and editors | [hello-ed.ed](../languages/e/hello-ed.ed) | Yes | | No | [it](https://it.wikipedia.org/wiki/Ed_%28Unix%29) | [en](https://en.wikipedia.org/wiki/Ed_%28text_editor%29) | |
+| ed script | Text processing and editors | [hello-ed-script.ed](../languages/e/hello-ed-script.ed) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Ed_%28Unix%29) | [en](https://en.wikipedia.org/wiki/Ed_%28text_editor%29) | |
 | Edge | Template | [hello-edge.edge](../languages/e/hello-edge.edge) | No | Yes | No | | | |
 | Edge Side Includes | Template | [hello-esi.esi](../languages/e/hello-esi.esi) | No | No | No | | [en](https://en.wikipedia.org/wiki/Edge_Side_Includes) | |
 | EdgeQL | Database | [hello-edgeql.edgeql](../languages/e/hello-edgeql.edgeql) | No | No | No | | | |
@@ -34,6 +36,7 @@
 | EditorConfig | Build and configuration | [hello-editorconfig.editorconfig](../languages/e/hello-editorconfig.editorconfig) | No | No | No | | [en](https://en.wikipedia.org/wiki/EditorConfig) | |
 | Edje Data Collection | Markup and styling | [hello-edje.edc](../languages/e/hello-edje.edc) | No | Yes | No | | | |
 | edn | Data format | [hello-edn.edn](../languages/e/hello-edn.edn) | Yes | No | No | | | |
+| EDUMIPS64 | Assembly and bytecode | [hello-edumips64.s](../languages/e/hello-edumips64.s) | No | Yes | No | | | |
 | EEL (Extensible Embeddable Language) | General-purpose | [hello-eel.eel](../languages/e/hello-eel.eel) | No | Yes | No | | | |
 | Eero | General-purpose | [hello-eero.eero](../languages/e/hello-eero.eero) | No | Yes | No | | | |
 | EEx | Template | [hello-eex.eex](../languages/e/hello-eex.eex) | Yes | Yes | No | | | |
@@ -54,6 +57,7 @@
 | EJS | Template | [hello-ejs.ejs](../languages/e/hello-ejs.ejs) | Yes | Yes | No | | | |
 | Ela | General-purpose | [hello-ela.ela](../languages/e/hello-ela.ela) | No | Yes | No | | | |
 | ELAN | General-purpose | [hello-elan.elan](../languages/e/hello-elan.elan) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/ELAN_%28programming_language%29) | |
+| ELAN (EUMEL) | General-purpose | [hello-elan-eumel.elan](../languages/e/hello-elan-eumel.elan) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/ELAN_%28programming_language%29) | |
 | elastiC | General-purpose | [hello-elastic.ec](../languages/e/hello-elastic.ec) | No | Yes | No | | | |
 | Element | Golfing | [hello-element.element](../esolang/e/hello-element.element) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Element) · adapted |
 | ElemScript | Themed | [hello-elemscript.elemscript](../esolang/e/hello-elemscript.elemscript) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/ElemScript) · copied |
@@ -62,7 +66,10 @@
 | Elisa | General-purpose | [hello-elisa.elisa](../languages/e/hello-elisa.elisa) | No | Yes | No | | | |
 | Elixir | General-purpose | [hello-elixir.exs](../languages/e/hello-elixir.exs) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Elixir_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Elixir_%28programming_language%29) | |
 | Elm | General-purpose | [hello-elm.elm](../languages/e/hello-elm.elm) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Elm_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Elm_%28programming_language%29) | |
+| Eloquence (HP 250) | BASIC | [hello-eloquence.bas](../languages/e/hello-eloquence.bas) | No | Yes | No | | | |
+| ELPI | Logic and proofs | [hello-elpi.elpi](../languages/e/hello-elpi.elpi) | No | Yes | No | | | |
 | Elvish | Shell | [hello-elvish.elv](../languages/e/hello-elvish.elv) | Yes | Yes | No | | | |
+| Em (markup) | Markup and styling | [hello-em-markup.em](../languages/e/hello-em-markup.em) | No | No | No | | | |
 | Emacs Lisp | Lisp | [hello-emacs-lisp.el](../languages/e/hello-emacs-lisp.el) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Emacs_Lisp) | |
 | Emacs Muse | Markup and styling | [hello-muse.muse](../languages/m/hello-muse.muse) | Yes | No | No | | | |
 | Email message (RFC 5322) | Data format | [hello-email.eml](../languages/e/hello-email.eml) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Posta_elettronica) | [en](https://en.wikipedia.org/wiki/Email) | |
@@ -70,6 +77,7 @@
 | Embeddable Common Lisp | Lisp | [hello-ecl-lisp.ecl](../languages/e/hello-ecl-lisp.ecl) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Embeddable_Common_Lisp) | |
 | EmberScript | General-purpose | [hello-emberscript.em](../languages/e/hello-emberscript.em) | No | Yes | No | [it](https://it.wikipedia.org/wiki/CoffeeScript) | [en](https://en.wikipedia.org/wiki/CoffeeScript) | |
 | Emerald | General-purpose | [hello-emerald.m](../languages/e/hello-emerald.m) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Emerald_%28programming_language%29) | |
+| Emfatic | Data format | [hello-emfatic.emf](../languages/e/hello-emfatic.emf) | No | No | No | | [en](https://en.wikipedia.org/wiki/Eclipse_Modeling_Framework) | |
 | Emmental | Stack-based | [hello-emmental.emmental](../languages/e/hello-emmental.emmental) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Emmental) · adapted |
 | Emmet | Markup and styling | [hello-emmet.emmet](../languages/e/hello-emmet.emmet) | No | No | No | | [en](https://en.wikipedia.org/wiki/Emmet_%28software%29) | |
 | Emo | Brainfuck family | [hello-emo.emo](../esolang/e/hello-emo.emo) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Emo) · adapted |
@@ -96,15 +104,18 @@
 | Enrtopy | Other esoteric | [hello-enrtopy.enrtopy](../esolang/e/hello-enrtopy.enrtopy) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Enrtopy) · adapted |
 | Enrtopy++ | Other esoteric | [hello-enrtopyplusplus.enrtopypp](../esolang/e/hello-enrtopyplusplus.enrtopypp) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Enrtopy%2B%2B) · adapted |
 | EnScript | Low-level | [hello-enscript.enscript](../esolang/e/hello-enscript.enscript) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/EnScript) · copied |
+| Enso | General-purpose | [hello-enso.enso](../languages/e/hello-enso.enso) | No | Yes | No | | | |
 | Entfedern | High-level | [hello-entfedern.entfedern](../esolang/e/hello-entfedern.entfedern) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Entfedern) · copied |
 | EntropyAssembler | Other esoteric | [hello-entropyassembler.entropyassembler](../esolang/e/hello-entropyassembler.entropyassembler) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/EntropyAssembler) · adapted |
 | Envy | Brainfuck family | [hello-envy.envy](../esolang/e/hello-envy.envy) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Envy) · adapted |
 | EO | General-purpose | [hello-eo.eo](../languages/e/hello-eo.eo) | No | Yes | No | | | |
 | Eof | Other esoteric | [hello-eof.eof](../esolang/e/hello-eof.eof) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Eof) · adapted |
 | EOS 2 | General-purpose | [hello-eos2.eos](../languages/e/hello-eos2.eos) | No | Yes | No | | | |
+| EPICS database | Industrial and robotics | [hello-epics.db](../languages/e/hello-epics.db) | No | | No | | [en](https://en.wikipedia.org/wiki/EPICS) | |
 | EPL (Eltron) | Other | [hello-epl.epl](../languages/e/hello-epl.epl) | No | No | No | | | |
 | EPL Main | Other esoteric | [hello-epl-main.eplmain](../esolang/e/hello-epl-main.eplmain) | No | Yes | No | | | [Esolang](https://esolangs.org/wiki/EPL_Main) · adapted |
 | Epoxy | General-purpose | [hello-epoxy.epoxy](../languages/e/hello-epoxy.epoxy) | No | Yes | No | | | |
+| Epsilon Object Language | General-purpose | [hello-epsilon-eol.eol](../languages/e/hello-epsilon-eol.eol) | No | Yes | No | | | |
 | EPUB package (OPF) | Data format | [hello-epub-opf.opf](../languages/e/hello-epub-opf.opf) | Yes | No | No | [it](https://it.wikipedia.org/wiki/EPub) | [en](https://en.wikipedia.org/wiki/EPUB) | |
 | eqn | Markup and styling | [hello-eqn.eqn](../languages/e/hello-eqn.eqn) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Eqn_%28software%29) | |
 | EragonLang | Themed | [hello-eragonlang.eragon](../esolang/e/hello-eragonlang.eragon) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/EragonLang) · copied |
@@ -124,11 +135,13 @@
 | EsoBASIC | High-level | [hello-esobasic.esobasic](../esolang/e/hello-esobasic.esobasic) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/EsoBASIC) · adapted |
 | EsoChar | Other esoteric | [hello-esochar.esochar](../esolang/e/hello-esochar.esochar) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/EsoChar) · adapted |
 | EsoFmt | Other esoteric | [hello-esofmt.esofmt](../esolang/e/hello-esofmt.esofmt) | No | No | Yes | | | [Esolang](https://esolangs.org/wiki/EsoFmt) · adapted |
+| Esofunk | General-purpose | [hello-esofunk.esf](../languages/e/hello-esofunk.esf) | No | Yes | Yes | | | |
 | Esolang spec | Pseudonatural | [hello-esolang-spec.esolangspec](../esolang/e/hello-esolang-spec.esolangspec) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Esolang_spec) · copied |
 | Esolangs | Joke | [hello-esolangs.esolangs](../esolang/e/hello-esolangs.esolangs) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Esolangs) · adapted |
 | Esomath | Other esoteric | [hello-esomath.esomath](../esolang/e/hello-esomath.esomath) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Esomath) · adapted |
 | EsoPy Framework | Other esoteric | [hello-esopy-framework.esopyframework](../esolang/e/hello-esopy-framework.esopyframework) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/EsoPy_Framework) · adapted |
 | Español | Pseudonatural | [hello-espanol.espanol](../esolang/e/hello-espanol.espanol) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Espa%C3%B1ol) · adapted |
+| Esterel | Industrial and robotics | [hello-esterel.strl](../languages/e/hello-esterel.strl) | No | | No | | [en](https://en.wikipedia.org/wiki/Esterel) | |
 | ESTree | Data format | [hello-estree.estree.json](../languages/e/hello-estree.estree.json) | Yes | No | No | | | |
 | Estrita | High-level | [hello-estrita.est](../esolang/e/hello-estrita.est) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/User:Aadenboy/Estrita) |
 | ETA | Stack-based | [hello-eta.eta](../esolang/e/hello-eta.eta) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/ETA) · adapted |
@@ -162,15 +175,19 @@
 | EXEC 2 | Shell | [hello-exec-2.exec](../languages/e/hello-exec-2.exec) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/EXEC_2) | |
 | execline | Shell | [hello-execline.execline](../languages/e/hello-execline.execline) | Yes | | No | | | |
 | Execode | Functional | [hello-execode.ec](../esolang/e/hello-execode.ec) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Execode) · adapted |
+| Executable JSON (xjson) | General-purpose | [hello-executable-json.json](../languages/e/hello-executable-json.json) | No | Yes | No | | | |
 | Executio | Other esoteric | [hello-executio.executio](../esolang/e/hello-executio.executio) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Executio) · copied |
 | Exim string expansion | Build and configuration | [hello-exim.exim](../languages/e/hello-exim.exim) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Exim) | |
+| exkited | Template | [hello-exkited.html](../languages/e/hello-exkited.html) | No | Yes | No | | | |
 | Exp | Other esoteric | [hello-exp.exp](../esolang/e/hello-exp.exp) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Exp) · adapted |
 | Expansion | Output only | [hello-expansion.expansion](../esolang/e/hello-expansion.expansion) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Expansion) · adapted |
 | Expect | Shell | [hello-expect.exp](../languages/e/hello-expect.exp) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Expect) | [en](https://en.wikipedia.org/wiki/Expect) | |
 | EXPRESS | Data format | [hello-express.exp](../languages/e/hello-express.exp) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/EXPRESS_%28data_modeling_language%29) | |
 | Expression | Other esoteric | [hello-expression.expression](../esolang/e/hello-expression.expression) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Expression) · adapted |
 | Expressions | High-level | [hello-expressions.expressions](../esolang/e/hello-expressions.expressions) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Expressions) · copied |
+| Extempore | Graphics, audio and diagrams | [hello-extempore.xtm](../languages/e/hello-extempore.xtm) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Extempore_%28software%29) | |
 | Extended Brainfuck | General-purpose | [hello-extended-brainfuck.ebf](../languages/e/hello-extended-brainfuck.ebf) | Yes | Yes | Yes | [it](https://it.wikipedia.org/wiki/Brainfuck) | [en](https://en.wikipedia.org/wiki/Brainfuck) | |
 | ExtendedPig | Cell-based | [hello-extendedpig.epig](../esolang/e/hello-extendedpig.epig) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/ExtendedPig) · adapted |
 | ExtendScript (Adobe) | General-purpose | [hello-extendscript.jsx](../languages/e/hello-extendscript.jsx) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/ExtendScript) | |
+| EYG | Functional | [hello-eyg.eyg](../languages/e/hello-eyg.eyg) | No | Yes | No | | | |
 | Ezhil | General-purpose | [hello-ezhil.n](../languages/e/hello-ezhil.n) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Ezhil_%28programming_language%29) | |

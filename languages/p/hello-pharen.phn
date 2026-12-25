@@ -1,0 +1,2 @@
+; Lisp that compiles to PHP
+(print "Hello, world!\n")

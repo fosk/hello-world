@@ -1,0 +1,3 @@
+* Macro for the Boxer text editor
+<macro=1><name="hello">
+Hello,<sp>world!<enter>

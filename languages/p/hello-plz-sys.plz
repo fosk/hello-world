@@ -1,0 +1,15 @@
+hello module
+
+constant
+  CONOUT := 2   ! console output device !
+
+external
+  PUTSTRING procedure (unit byte, ptr ^byte)
+
+global
+  main procedure
+  entry
+    PUTSTRING (CONOUT, #'Hello, world!%r/')
+  end main
+
+end hello

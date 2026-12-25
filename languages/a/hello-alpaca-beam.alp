@@ -1,0 +1,7 @@
+module hello
+
+export main/1
+
+let main _ =
+  beam :io :format [c"Hello, world!~n", []] with
+    _ -> ()

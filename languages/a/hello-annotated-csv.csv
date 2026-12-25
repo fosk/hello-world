@@ -1,0 +1,5 @@
+#group,false,false,false
+#datatype,string,long,string
+#default,_result,,
+,result,table,greeting
+,,0,"Hello, world!"

@@ -1,0 +1,6 @@
+#define GREETING Hello, world!
+<html>
+<body>
+<p><<GREETING>></p>
+</body>
+</html>

@@ -1,0 +1,4 @@
+// hello
+main() {
+  puts("Hello, world!\n");
+}

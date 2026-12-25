@@ -1,0 +1,7 @@
+/* Objective extensions for C */
+int main (int argc, char **argv) {
+  String new greeting;
+
+  greeting = "Hello, world!";
+  printf ("%s\n", greeting);
+}

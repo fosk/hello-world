@@ -2,11 +2,11 @@
 
 [![Verify](https://github.com/fosk/hello-world/actions/workflows/verify.yml/badge.svg)](https://github.com/fosk/hello-world/actions/workflows/verify.yml)
 
-"Hello, world!" in 5,000 versions, each with the typical file extension of its language.
+"Hello, world!" in 5,423 versions, each with the typical file extension of its language.
 
 Files are named `hello-<language>.<extension>`, with the language in lowercase. They are in two folders, divided by initial because GitHub lists at most 1,000 files per folder:
 
-- `languages/<initial>/`: 2,738, with the best-known languages, dialects, assemblers, markup languages and tools. Many names and syntax examples come from [Rosetta Code](https://rosettacode.org), [Linguist](https://github.com/github-linguist/linguist), [PLDB](https://pldb.io), [99 Bottles of Beer](https://99-bottles-of-beer.net), the [Hello World Collection](http://helloworldcollection.de) and [leachim6/hello-world](https://github.com/leachim6/hello-world)
+- `languages/<initial>/`: 3,161, with the best-known languages, dialects, assemblers, markup languages and tools. Many names and syntax examples come from [Rosetta Code](https://rosettacode.org), [Linguist](https://github.com/github-linguist/linguist), [PLDB](https://pldb.io), [99 Bottles of Beer](https://99-bottles-of-beer.net), the [Hello World Collection](http://helloworldcollection.de) and [leachim6/hello-world](https://github.com/leachim6/hello-world)
 - `esolang/<initial>/`: 2,262 from the [Language list](https://esolangs.org/wiki/Language_list) of Esolang
 
 Some tools don't accept a hyphen in the file name or want a specific name: for example Nim, Gleam, Haxe, Coq, MATLAB, Clean, TLA+ and ActionScript. In those cases, rename the file before using it.
@@ -21,7 +21,7 @@ node verify/verify.js
 
 It runs 1,698 programs and compares their output. It only makes sure that the others contain the text.
 
-At each push, [GitHub Actions](.github/workflows/verify.yml) runs this script and also runs 872 programs with their real compilers and interpreters on Linux, macOS and Windows. See [verify/README.md](verify/README.md) for the details.
+At each push, [GitHub Actions](.github/workflows/verify.yml) runs this script and also runs 881 programs with their real compilers and interpreters on Linux, macOS and Windows. See [verify/README.md](verify/README.md) for the details.
 
 ## How to read the tables
 
@@ -42,34 +42,34 @@ The languages are in alphabetical order, with a page for each initial:
 |---|--:|--:|--:|
 | [Symbols](tables/symbols.md) | 117 | 89 | 108 |
 | [0-9](tables/0-9.md) | 71 | 53 | 69 |
-| [A](tables/a.md) | 426 | 190 | 124 |
-| [B](tables/b.md) | 301 | 191 | 205 |
-| [C](tables/c.md) | 340 | 151 | 127 |
-| [D](tables/d.md) | 184 | 98 | 94 |
-| [E](tables/e.md) | 168 | 76 | 81 |
-| [F](tables/f.md) | 189 | 104 | 103 |
-| [G](tables/g.md) | 212 | 110 | 75 |
-| [H](tables/h.md) | 143 | 82 | 74 |
-| [I](tables/i.md) | 110 | 46 | 54 |
-| [J](tables/j.md) | 119 | 62 | 31 |
-| [K](tables/k.md) | 78 | 25 | 23 |
-| [L](tables/l.md) | 176 | 92 | 72 |
-| [M](tables/m.md) | 300 | 143 | 125 |
-| [N](tables/n.md) | 153 | 84 | 69 |
-| [O](tables/o.md) | 124 | 59 | 52 |
-| [P](tables/p.md) | 323 | 153 | 145 |
-| [Q](tables/q.md) | 55 | 28 | 31 |
-| [R](tables/r.md) | 191 | 109 | 86 |
-| [S](tables/s.md) | 454 | 223 | 219 |
-| [T](tables/t.md) | 265 | 143 | 132 |
-| [U](tables/u.md) | 85 | 45 | 42 |
-| [V](tables/v.md) | 89 | 35 | 29 |
-| [W](tables/w.md) | 105 | 52 | 51 |
-| [X](tables/x.md) | 79 | 44 | 17 |
-| [Y](tables/y.md) | 38 | 23 | 14 |
-| [Z](tables/z.md) | 39 | 14 | 12 |
+| [A](tables/a.md) | 456 | 191 | 124 |
+| [B](tables/b.md) | 318 | 191 | 205 |
+| [C](tables/c.md) | 369 | 151 | 127 |
+| [D](tables/d.md) | 198 | 98 | 94 |
+| [E](tables/e.md) | 185 | 77 | 82 |
+| [F](tables/f.md) | 203 | 104 | 103 |
+| [G](tables/g.md) | 222 | 111 | 75 |
+| [H](tables/h.md) | 156 | 82 | 74 |
+| [I](tables/i.md) | 122 | 46 | 54 |
+| [J](tables/j.md) | 133 | 62 | 31 |
+| [K](tables/k.md) | 92 | 25 | 23 |
+| [L](tables/l.md) | 189 | 92 | 72 |
+| [M](tables/m.md) | 323 | 144 | 125 |
+| [N](tables/n.md) | 163 | 84 | 69 |
+| [O](tables/o.md) | 139 | 59 | 53 |
+| [P](tables/p.md) | 353 | 153 | 146 |
+| [Q](tables/q.md) | 61 | 28 | 31 |
+| [R](tables/r.md) | 213 | 109 | 86 |
+| [S](tables/s.md) | 501 | 227 | 220 |
+| [T](tables/t.md) | 293 | 144 | 132 |
+| [U](tables/u.md) | 95 | 45 | 42 |
+| [V](tables/v.md) | 99 | 35 | 30 |
+| [W](tables/w.md) | 116 | 52 | 51 |
+| [X](tables/x.md) | 86 | 44 | 17 |
+| [Y](tables/y.md) | 39 | 23 | 14 |
+| [Z](tables/z.md) | 45 | 14 | 12 |
 | [Other scripts](tables/other.md) | 66 | 47 | 65 |
-| **Total** | **5,000** | **2,571** | **2,329** |
+| **Total** | **5,423** | **2,580** | **2,334** |
 
 ## License
 

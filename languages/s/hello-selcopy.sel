@@ -1,0 +1,6 @@
+* SELCOPY for IBM mainframes
+  READ CARD
+  PRINT 'Hello, world!'
+  STOP
+END
+DUMMY CARD

@@ -1,0 +1,4 @@
+% Run with the query: hello.
+mode hello.
+hello <-
+    write('Hello, world!') & nl.

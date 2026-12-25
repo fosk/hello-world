@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · **U** · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-85 languages, 45 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+95 languages, 45 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -11,7 +11,10 @@
 | Ubercode | General-purpose | [hello-ubercode.cls](../languages/u/hello-ubercode.cls) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Ubercode) | |
 | UberGenes | Low-level | [hello-ubergenes.ug](../esolang/u/hello-ubergenes.ug) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/UberGenes) · adapted |
 | Ubiquity (Mozilla) | General-purpose | [hello-ubiquity.ubiquity](../languages/u/hello-ubiquity.ubiquity) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Ubiquity_%28Firefox%29) | |
+| uC++ | General-purpose | [hello-micro-cpp.cc](../languages/m/hello-micro-cpp.cc) | No | Yes | No | | | |
+| UC4 Script | Shell | [hello-uc4-script.uc4](../languages/u/hello-uc4-script.uc4) | No | Yes | No | | | |
 | UCanCode | Other esoteric | [hello-ucancode.ucancode](../esolang/u/hello-ucancode.ucancode) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/UCanCode) · adapted |
+| UCG | Build and configuration | [hello-ucg.ucg](../languages/u/hello-ucg.ucg) | No | | No | | | |
 | UCI (OpenWrt) | Build and configuration | [hello-uci.uci](../languages/u/hello-uci.uci) | No | No | No | | | |
 | UCL (Universal Configuration Language) | Build and configuration | [hello-ucl.ucl](../languages/u/hello-ucl.ucl) | No | No | No | | | |
 | UClang&#42; | Low-level | [hello-uclang-star.uclang](../esolang/u/hello-uclang-star.uclang) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/UClang%2A) · adapted |
@@ -23,14 +26,17 @@
 | UEFI Shell script | Shell | [hello-uefi-shell.nsh](../languages/u/hello-uefi-shell.nsh) | No | Yes | No | [it](https://it.wikipedia.org/wiki/UEFI) | [en](https://en.wikipedia.org/wiki/UEFI#UEFI shell) | |
 | UFSA | Other esoteric | [hello-ufsa.ufsa](../esolang/u/hello-ufsa.ufsa) | No | No | Yes | | | [Esolang](https://esolangs.org/wiki/UFSA) · adapted |
 | ugBASIC | BASIC | [hello-ugbasic.ugb](../languages/u/hello-ugbasic.ugb) | No | Yes | No | | | |
+| UGCL | Shell | [hello-ugcl.ugcl](../languages/u/hello-ugcl.ugcl) | No | Yes | No | | | |
 | UGGA | Cell-based | [hello-ugga.ugga](../esolang/u/hello-ugga.ugga) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/UGGA) · adapted |
 | Uhidklol | Low-level | [hello-uhidklol.uhidklol](../esolang/u/hello-uhidklol.uhidklol) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Uhidklol) · adapted |
 | UIML | Markup and styling | [hello-uiml.uiml](../languages/u/hello-uiml.uiml) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/UIML) | |
 | Uiua | Mathematics and statistics | [hello-uiua.ua](../languages/u/hello-uiua.ua) | No | Yes | No | | | [Esolang](https://esolangs.org/wiki/Uiua) |
 | ULEX | Brainfuck family | [hello-ulex.txt](../esolang/u/hello-ulex.txt) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/ULEX) · adapted |
+| uLisp | Lisp | [hello-ulisp-mcu.lisp](../languages/u/hello-ulisp-mcu.lisp) | No | Yes | No | | | |
 | ulsl | Other esoteric | [hello-ulsl.ulsl](../esolang/u/hello-ulsl.ulsl) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Ulsl) · copied |
 | UltimateBinary | Brainfuck family | [hello-ultimatebinary.ultbin](../esolang/u/hello-ultimatebinary.ultbin) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/UltimateBinary) · adapted |
 | UltiSnips | Text processing and editors | [hello-ultisnips.snippets](../languages/u/hello-ultisnips.snippets) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Vim_%28editor_di_testo%29) | [en](https://en.wikipedia.org/wiki/Vim_%28text_editor%29) | |
+| UltraMacros (AppleWorks) | Text processing and editors | [hello-ultramacros.mac](../languages/u/hello-ultramacros.mac) | No | Yes | No | | | |
 | Umajin | General-purpose | [hello-umajin.u](../languages/u/hello-umajin.u) | No | Yes | No | | | |
 | Umka | General-purpose | [hello-umka.um](../languages/u/hello-umka.um) | Yes | Yes | No | | | |
 | Umple | General-purpose | [hello-umple.ump](../languages/u/hello-umple.ump) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Umple) | |
@@ -57,6 +63,7 @@
 | UNITE | Other esoteric | [hello-unite.unite](../esolang/u/hello-unite.unite) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/UNITE) · adapted |
 | Universal Business Language | Data format | [hello-ubl.xml](../languages/u/hello-ubl.xml) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Universal_Business_Language) | |
 | Universal Scene Description | Graphics, audio and diagrams | [hello-usd.usda](../languages/u/hello-usd.usda) | No | No | No | | [en](https://en.wikipedia.org/wiki/Universal_Scene_Description) | |
+| UniVerse BASIC | BASIC | [hello-universe-basic.b](../languages/u/hello-universe-basic.b) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Rocket_U2) | |
 | Unlambda | Functional | [hello-unlambda.unl](../languages/u/hello-unlambda.unl) | Yes | Yes | Yes | | [en](https://en.wikipedia.org/wiki/Unlambda) | [Esolang](https://esolangs.org/wiki/Unlambda) · copied |
 | UnnumericJS | Output only | [hello-unnumericjs.unnumericjs](../esolang/u/hello-unnumericjs.unnumericjs) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/UnnumericJS) · adapted |
 | UnnumericPy | High-level | [hello-unnumericpy.unnumericpy](../esolang/u/hello-unnumericpy.unnumericpy) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/UnnumericPy) · adapted |
@@ -81,12 +88,15 @@
 | Use-after-free | Output only | [hello-use-after-free.useafterfree](../esolang/u/hello-use-after-free.useafterfree) | No | No | Yes | | | [Esolang](https://esolangs.org/wiki/Use-after-free) · copied |
 | User&#58;A (USERA) | Output only | [hello-usera.usera](../esolang/u/hello-usera.usera) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/USERA) · adapted |
 | UserNo | Themed | [hello-userno.userno](../esolang/u/hello-userno.userno) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/UserNo) · adapted |
+| UserTalk | General-purpose | [hello-usertalk.ut](../languages/u/hello-usertalk.ut) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/UserLand_Software) | |
 | USSR | Assembly and bytecode | [hello-ussr.ussr](../languages/u/hello-ussr.ussr) | No | Yes | No | | | |
 | UTC+8 | Pseudonatural | [hello-utc-plus-8.utc8](../esolang/u/hello-utc-plus-8.utc8) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/UTC%2B8) · adapted |
 | UTFool | General-purpose | [hello-utfool.uft](../languages/u/hello-utfool.uft) | No | Yes | No | | | |
 | UUAG (attribute grammars) | Functional | [hello-uuag.ag](../languages/u/hello-uuag.ag) | Yes | Yes | No | | | |
 | UwU | Brainfuck family | [hello-uwu.uwu](../esolang/u/hello-uwu.uwu) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/UwU) · adapted |
 | UwU&#58; A cute esolang | High-level | [hello-uwu-a-cute-esolang.uwucute](../esolang/u/hello-uwu-a-cute-esolang.uwucute) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/UwU:_A_cute_esolang) · adapted |
+| UX Markup (Fuse) | Markup and styling | [hello-fuse-ux.ux](../languages/f/hello-fuse-ux.ux) | No | | No | | | |
+| UXF | Data format | [hello-uxf.uxf](../languages/u/hello-uxf.uxf) | No | No | No | | | |
 | Uxntal | Assembly and bytecode | [hello-uxntal.tal](../languages/u/hello-uxntal.tal) | Yes | Yes | No | | | |
 | Uyir | General-purpose | [hello-uyir.uyir](../languages/u/hello-uyir.uyir) | No | Yes | No | | | |
 | Uyjhmn n | High-level | [hello-uyjhmn-n.uyjhmnn](../esolang/u/hello-uyjhmn-n.uyjhmnn) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Uyjhmn_n) · copied |

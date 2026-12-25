@@ -1,0 +1,6 @@
+' Reflection terminal emulator macro
+Sub Main
+  With Application
+    MsgBox "Hello, world!"
+  End With
+End Sub

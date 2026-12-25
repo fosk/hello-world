@@ -1,0 +1,4 @@
+' Event handler of a Tibbo device
+sub on_sys_init()
+    sys.debugprint("Hello, world!")
+end sub

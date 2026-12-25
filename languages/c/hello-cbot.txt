@@ -1,0 +1,4 @@
+extern void object::Hello()
+{
+	message("Hello, world!");
+}

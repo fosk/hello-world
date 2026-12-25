@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · **A** · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-426 languages, 190 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+456 languages, 191 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -14,6 +14,7 @@
 | A Triple Sharp | Other esoteric | [hello-a-triple-sharp.atriplesharp](../esolang/a/hello-a-triple-sharp.atriplesharp) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/A_Triple_Sharp) · copied |
 | A Very BASIC Esolang | Pseudonatural | [hello-a-very-basic-esolang.verybasic](../esolang/a/hello-a-very-basic-esolang.verybasic) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/A_Very_BASIC_Esolang) · adapted |
 | A-DU | Themed | [hello-a-du.adu](../esolang/a/hello-a-du.adu) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/A-DU) · adapted |
+| A-Frame | Graphics, audio and diagrams | [hello-a-frame.html](../languages/a/hello-a-frame.html) | No | | No | | [en](https://en.wikipedia.org/wiki/A-Frame_%28software%29) | |
 | a-gram | Other esoteric | [hello-a-gram.agram](../esolang/a/hello-a-gram.agram) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/A-gram) · copied |
 | A&#58;; | Other esoteric | [hello-a-colon-semicolon.acs](../esolang/a/hello-a-colon-semicolon.acs) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/A:%3B) · adapted |
 | A?! | Themed | [hello-a-question-bang.aquestionbang](../esolang/a/hello-a-question-bang.aquestionbang) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/A%3F%21) · adapted |
@@ -38,12 +39,14 @@
 | Abcdefghijklmnopqrstuvwxyz | Joke | [hello-abcdefghijklmnopqrstuvwxyz.abcdefghijklmnopqrstuvwxyz](../esolang/a/hello-abcdefghijklmnopqrstuvwxyz.abcdefghijklmnopqrstuvwxyz) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Abcdefghijklmnopqrstuvwxyz) · adapted |
 | ABCLang | Stack-based | [hello-abclang.abclang](../esolang/a/hello-abclang.abclang) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/ABCLang) · adapted |
 | ABCstr | String rewriting | [hello-abcstr.abcstr](../esolang/a/hello-abcstr.abcstr) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/ABCstr) · adapted |
+| ABEL (HDL) | Hardware and GPU | [hello-abel-hdl.abl](../languages/a/hello-abel-hdl.abl) | No | | No | | [en](https://en.wikipedia.org/wiki/Advanced_Boolean_Expression_Language) | |
 | ABFC (Another BrainFuck Clone) | Brainfuck family | [hello-abfc.abfc](../esolang/a/hello-abfc.abfc) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/ABFC_%28Another_BrainFuck_Clone%29) · adapted |
 | ABNF | Parser generator | [hello-abnf.abnf](../languages/a/hello-abnf.abnf) | No | No | No | | [en](https://en.wikipedia.org/wiki/Augmented_Backus%E2%80%93Naur_form) | |
 | ABPLWNL | Other esoteric | [hello-abplwnl.abplwnl](../esolang/a/hello-abplwnl.abplwnl) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/ABPLWNL) · adapted |
 | ABrainloller | Two-dimensional | [hello-abrainloller.abrainloller](../esolang/a/hello-abrainloller.abrainloller) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/ABrainloller) · adapted |
 | ABS | Shell | [hello-abs.abs](../languages/a/hello-abs.abs) | No | Yes | No | | | |
 | Abundance | Other | [hello-abundance.abd](../languages/a/hello-abundance.abd) | No | Yes | No | | | |
+| Abyss | General-purpose | [hello-abyss.a](../languages/a/hello-abyss.a) | No | Yes | No | | | |
 | Acc!! | Low-level | [hello-acc-double-bang.accdoublebang](../esolang/a/hello-acc-double-bang.accdoublebang) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Acc%21%21) · adapted |
 | ACCUMULATOR | Output only | [hello-accumulator.accumulator](../esolang/a/hello-accumulator.accumulator) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/ACCUMULATOR) · copied |
 | ACE (TeraText) | Database | [hello-ace-teratext.ace](../languages/a/hello-ace-teratext.ace) | No | Yes | No | | | |
@@ -76,6 +79,7 @@
 | AFTL | Stack-based | [hello-aftl.aftl](../esolang/a/hello-aftl.aftl) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/AFTL) · copied |
 | Agda | Logic and proofs | [hello-agda.agda](../languages/a/hello-agda.agda) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Agda_%28programming_language%29) | |
 | Agena | General-purpose | [hello-agena.agn](../languages/a/hello-agena.agn) | No | Yes | No | | | |
+| AgentSpeak (Jason) | Logic and proofs | [hello-agentspeak-jason.asl](../languages/a/hello-agentspeak-jason.asl) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/AgentSpeak) | |
 | Agony | Brainfuck family | [hello-agony.agony](../esolang/a/hello-agony.agony) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Agony) · adapted |
 | Ags | Other esoteric | [hello-ags.ags](../esolang/a/hello-ags.ags) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Ags) · adapted |
 | AGS Script | Games and interactive fiction | [hello-ags-script.asc](../languages/a/hello-ags-script.asc) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Adventure_Game_Studio) | [en](https://en.wikipedia.org/wiki/Adventure_Game_Studio) | |
@@ -107,6 +111,7 @@
 | Alex (lexer) | Parser generator | [hello-alex-lexer.x](../languages/a/hello-alex-lexer.x) | Yes | Yes | No | | | |
 | AlexScript | General-purpose | [hello-alexscript.alxs](../languages/a/hello-alexscript.alxs) | No | Yes | No | | | |
 | Algae | Mathematics and statistics | [hello-algae.A](../languages/a/hello-algae.A) | No | Yes | No | | | |
+| AlgoBox | Other | [hello-algobox.algo](../languages/a/hello-algobox.algo) | No | Yes | No | | | |
 | ALGOL 60 | General-purpose | [hello-algol-60.alg](../languages/a/hello-algol-60.alg) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/ALGOL_60) | |
 | ALGOL 68 | General-purpose | [hello-algol-68.a68](../languages/a/hello-algol-68.a68) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/ALGOL_68) | |
 | ALGOL W | General-purpose | [hello-algol-w.alw](../languages/a/hello-algol-w.alw) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/ALGOL_W) | |
@@ -117,15 +122,19 @@
 | Alisa⚛ | Other esoteric | [hello-alisa.alisa](../esolang/a/hello-alisa.alisa) | No | No | Yes | | | [Esolang](https://esolangs.org/wiki/Alisa%E2%9A%9B) · adapted |
 | ALLCAPS | Stack-based | [hello-allcaps.allcaps](../esolang/a/hello-allcaps.allcaps) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/ALLCAPS) · adapted |
 | AllChar | Golfing | [hello-allchar.allchar](../esolang/a/hello-allchar.allchar) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/AllChar) · adapted |
+| Allegro Common Lisp | Lisp | [hello-allegro-cl.cl](../languages/a/hello-allegro-cl.cl) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Allegro_Common_Lisp) | |
 | Alloy | Logic and proofs | [hello-alloy.als](../languages/a/hello-alloy.als) | No | | No | | [en](https://en.wikipedia.org/wiki/Alloy_%28specification_language%29) | |
 | Alma | General-purpose | [hello-alma.alma](../languages/a/hello-alma.alma) | No | Yes | No | | | |
 | ALMBARC12YO | Brainfuck family | [hello-almbarc12yo.almbarc](../esolang/a/hello-almbarc12yo.almbarc) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/ALMBARC12YO) · adapted |
 | ALMFCPLIR | Functional | [hello-almfcplir.almfcplir](../esolang/a/hello-almfcplir.almfcplir) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/ALMFCPLIR) · copied |
+| Almide | General-purpose | [hello-almide.almd](../languages/a/hello-almide.almd) | No | Yes | No | | | |
 | Almquist shell (dash) | Shell | [hello-almquist-shell.ash](../languages/a/hello-almquist-shell.ash) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Almquist_shell) | |
 | Alore | General-purpose | [hello-alore.alo](../languages/a/hello-alore.alo) | No | Yes | No | | | |
+| Alpaca (BEAM) | Functional | [hello-alpaca-beam.alp](../languages/a/hello-alpaca-beam.alp) | No | Yes | No | | | |
 | Alpha | Other esoteric | [hello-alpha-esolang.alphagreek](../esolang/a/hello-alpha-esolang.alphagreek) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Alpha) · adapted |
 | Alpha Five Xbasic | Database | [hello-alpha-five-xbasic.xbasic](../languages/a/hello-alpha-five-xbasic.xbasic) | No | Yes | No | | | |
 | Alphab | Other esoteric | [hello-alphab.alphab](../esolang/a/hello-alphab.alphab) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Alphab) · adapted |
+| AlphaBASIC | BASIC | [hello-alphabasic.bas](../languages/a/hello-alphabasic.bas) | No | Yes | No | | | |
 | Alphabet Stew | Brainfuck family | [hello-alphabet-stew.stew](../esolang/a/hello-alphabet-stew.stew) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Alphabet_Stew) · adapted |
 | Alphabrain | Brainfuck family | [hello-alphabrain.alphabrain](../esolang/a/hello-alphabrain.alphabrain) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Alphabrain) · adapted |
 | Alphacode | Stack-based | [hello-alphacode.alphacode](../esolang/a/hello-alphacode.alphacode) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Alphacode) · copied |
@@ -136,16 +145,19 @@
 | ALPL | Functional | [hello-alpl.alpl](../esolang/a/hello-alpl.alpl) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/ALPL) · adapted |
 | Altair BASIC | BASIC | [hello-altair-basic.bas](../languages/a/hello-altair-basic.bas) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Altair_BASIC) | [en](https://en.wikipedia.org/wiki/Altair_BASIC) | |
 | Alumina | General-purpose | [hello-alumina.alu](../languages/a/hello-alumina.alu) | No | Yes | No | | | |
+| Amanda | Functional | [hello-amanda.ama](../languages/a/hello-amanda.ama) | No | Yes | No | | | |
 | Amazing Hopper | General-purpose | [hello-amazing-hopper.hopper](../languages/a/hello-amazing-hopper.hopper) | No | Yes | No | | | |
 | Amazon Ion | Data format | [hello-ion.ion](../languages/i/hello-ion.ion) | No | No | No | | | |
 | Amazon States Language | Build and configuration | [hello-amazon-states-language.asl.json](../languages/a/hello-amazon-states-language.asl.json) | Yes | Yes | No | | | |
 | Amber | Shell | [hello-amber.ab](../languages/a/hello-amber.ab) | No | Yes | No | | | |
+| Amber for Parrot | General-purpose | [hello-amber-parrot.amber](../languages/a/hello-amber-parrot.amber) | No | Yes | No | | | |
 | AmbientTalk | General-purpose | [hello-ambienttalk.at](../languages/a/hello-ambienttalk.at) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/AmbientTalk) | |
 | Amethyst | High-level | [hello-amethyst.ame](../esolang/a/hello-amethyst.ame) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Amethyst) · copied |
 | Amiga BASIC | BASIC | [hello-amiga-basic.bas](../languages/a/hello-amiga-basic.bas) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Amiga_Basic) | |
 | Amiga E | General-purpose | [hello-amiga-e.e](../languages/a/hello-amiga-e.e) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Amiga_E) | |
 | AmigaDOS | Shell | [hello-amigados.script](../languages/a/hello-amigados.script) | No | Yes | No | [it](https://it.wikipedia.org/wiki/AmigaDOS) | [en](https://en.wikipedia.org/wiki/AmigaDOS) | |
 | Amit | Joke | [hello-amit.amit](../esolang/a/hello-amit.amit) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Amit) · adapted |
+| AML (Arc Macro Language) | Other | [hello-arc-macro-language.aml](../languages/a/hello-arc-macro-language.aml) | No | Yes | No | | | |
 | AmogusScript | Themed | [hello-amogusscript.amogusscript](../esolang/a/hello-amogusscript.amogusscript) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/AmogusScript) · adapted |
 | Among Us | Stack-based | [hello-among-us.amongus](../esolang/a/hello-among-us.amongus) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Among_Us) · adapted |
 | AMOS BASIC | BASIC | [hello-amos.asc](../languages/a/hello-amos.asc) | No | Yes | No | [it](https://it.wikipedia.org/wiki/AMOS_BASIC) | [en](https://en.wikipedia.org/wiki/AMOS_%28programming_language%29) | |
@@ -161,10 +173,12 @@
 | Andrei Machine 9000 | Other esoteric | [hello-andrei-machine-9000.am9](../esolang/a/hello-andrei-machine-9000.am9) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Andrei_Machine_9000) · copied |
 | Android (Java) | General-purpose | [hello-android.activity.java](../languages/a/hello-android.activity.java) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Sviluppo_di_software_Android) | [en](https://en.wikipedia.org/wiki/Android_software_development) | |
 | Android layout | Markup and styling | [hello-android-layout.xml](../languages/a/hello-android-layout.xml) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Android) | [en](https://en.wikipedia.org/wiki/Android_%28operating_system%29) | |
+| Anduril | Other | [hello-anduril.and](../languages/a/hello-anduril.and) | No | | No | | | |
 | AngelScript | General-purpose | [hello-angelscript.as](../languages/a/hello-angelscript.as) | No | Yes | No | [it](https://it.wikipedia.org/wiki/AngelScript) | [en](https://en.wikipedia.org/wiki/AngelScript) | |
 | Anguish | Brainfuck family | [hello-anguish.anguish](../esolang/a/hello-anguish.anguish) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Anguish) |
 | Angular template | Template | [hello-angular.component.html](../languages/a/hello-angular.component.html) | No | No | No | [it](https://it.wikipedia.org/wiki/Angular) | [en](https://en.wikipedia.org/wiki/Angular_%28web_framework%29) | |
 | Anko | General-purpose | [hello-anko.ank](../languages/a/hello-anko.ank) | No | Yes | No | | | |
+| Annotated CSV (InfluxDB) | Data format | [hello-annotated-csv.csv](../languages/a/hello-annotated-csv.csv) | No | No | No | | [en](https://en.wikipedia.org/wiki/InfluxDB) | |
 | AnnoyingScript | High-level | [hello-annoyingscript.annoyingscript](../esolang/a/hello-annoyingscript.annoyingscript) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/AnnoyingScript) · adapted |
 | AnotherStonck | Stack-based | [hello-anotherstonck.anotherstonck](../esolang/a/hello-anotherstonck.anotherstonck) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/AnotherStonck) · adapted |
 | Ans | High-level | [hello-ans.ans](../esolang/a/hello-ans.ans) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Ans) · adapted |
@@ -177,6 +191,7 @@
 | AntLang | General-purpose | [hello-antlang.ant](../languages/a/hello-antlang.ant) | No | Yes | No | | | |
 | Antlers (Statamic) | Template | [hello-antlers.antlers.html](../languages/a/hello-antlers.antlers.html) | No | Yes | No | | | |
 | ANTLR | Parser generator | [hello-antlr.g4](../languages/a/hello-antlr.g4) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/ANTLR) | [en](https://en.wikipedia.org/wiki/ANTLR) | |
+| Anubis | Functional | [hello-anubis.anubis](../languages/a/hello-anubis.anubis) | No | Yes | No | | | |
 | AnyGolf | Golfing | [hello-anygolf.anygolf](../esolang/a/hello-anygolf.anygolf) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/AnyGolf) · adapted |
 | Anyways | Pseudonatural | [hello-anyways.anyways](../esolang/a/hello-anyways.anyways) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Anyways) · adapted |
 | AoA | Joke | [hello-aoa.aoa](../esolang/a/hello-aoa.aoa) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/AoA) · adapted |
@@ -205,6 +220,7 @@
 | Aquas | Other esoteric | [hello-aquas.aquas](../esolang/a/hello-aquas.aquas) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Aquas) · adapted |
 | Arc | Lisp | [hello-arc.arc](../languages/a/hello-arc.arc) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Arc_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Arc_%28programming_language%29) | |
 | ArchieML | Data format | [hello-archieml.aml](../languages/a/hello-archieml.aml) | No | No | No | | | |
+| Arden Syntax | Other | [hello-arden-syntax.mlm](../languages/a/hello-arden-syntax.mlm) | No | | No | | [en](https://en.wikipedia.org/wiki/Arden_syntax) | |
 | Arduino | General-purpose | [hello-arduino.ino](../languages/a/hello-arduino.ino) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Arduino_%28hardware%29) | [en](https://en.wikipedia.org/wiki/Arduino) | |
 | Arena | General-purpose | [hello-arena.are](../languages/a/hello-arena.are) | No | Yes | No | | | |
 | Arendelle | Graphics, audio and diagrams | [hello-arendelle.arendelle](../languages/a/hello-arendelle.arendelle) | No | Yes | No | | | |
@@ -221,6 +237,7 @@
 | ArkScript | General-purpose | [hello-arkscript.ark](../languages/a/hello-arkscript.ark) | No | Yes | No | | | |
 | ArkTS | General-purpose | [hello-arkts.ets](../languages/a/hello-arkts.ets) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/ArkTS) | |
 | ARM template (Azure) | Build and configuration | [hello-arm-template.azuredeploy.json](../languages/a/hello-arm-template.azuredeploy.json) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Microsoft_Azure) | [en](https://en.wikipedia.org/wiki/Microsoft_Azure) | |
+| Armed Bear Common Lisp | Lisp | [hello-abcl.lisp](../languages/a/hello-abcl.lisp) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Common_LISP) | [en](https://en.wikipedia.org/wiki/Common_Lisp) | |
 | ARMLite | Low-level | [hello-armlite.armlite](../esolang/a/hello-armlite.armlite) | No | No | No | | | [Esolang](https://esolangs.org/wiki/ARMLite) · adapted |
 | ArnoldC | Joke | [hello-arnoldc.arnoldc](../languages/a/hello-arnoldc.arnoldc) | No | | Yes | | [en](https://en.wikipedia.org/wiki/LOLCODE#Related_projects) | [Esolang](https://esolangs.org/wiki/ArnoldC) · copied |
 | AroundEnglish | Pseudonatural | [hello-aroundenglish.aroundenglish](../esolang/a/hello-aroundenglish.aroundenglish) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/AroundEnglish) · adapted |
@@ -236,16 +253,21 @@
 | AsciiDots | Two-dimensional | [hello-asciidots.asciidots](../esolang/a/hello-asciidots.asciidots) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/AsciiDots) · adapted |
 | ASCIIfuck | Brainfuck family | [hello-asciifuck.asciifuck](../esolang/a/hello-asciifuck.asciifuck) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/ASCIIfuck) · adapted |
 | AsciiFunc | High-level | [hello-asciifunc.ascf](../esolang/a/hello-asciifunc.ascf) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/AsciiFunc) · adapted |
+| AsciiMath | Markup and styling | [hello-asciimath.txt](../languages/a/hello-asciimath.txt) | No | No | No | | [en](https://en.wikipedia.org/wiki/AsciiMath) | |
 | ASCIIscript | High-level | [hello-asciiscript.asciiscript](../esolang/a/hello-asciiscript.asciiscript) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/ASCIIscript) · adapted |
 | asdf | Brainfuck family | [hello-asdf.asdf](../esolang/a/hello-asdf.asdf) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Asdf) · copied |
+| ASHE | BASIC | [hello-ashe.txt](../languages/a/hello-ashe.txt) | No | Yes | No | | | |
 | ASIC | BASIC | [hello-asic.asi](../languages/a/hello-asic.asi) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/ASIC_programming_language) | |
 | Asig | Other esoteric | [hello-asig.asig](../esolang/a/hello-asig.asig) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Asig) · adapted |
 | Asm.js | Assembly and bytecode | [hello-asm-js.js](../languages/a/hello-asm-js.js) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Asm.js) | |
 | asm2bf | Brainfuck family | [hello-asm2bf.asm](../esolang/a/hello-asm2bf.asm) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Asm2bf) · copied |
 | AsmFuck | Brainfuck family | [hello-asmfuck.asmfuck](../esolang/a/hello-asmfuck.asmfuck) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/AsmFuck) · adapted |
+| AsmL | Logic and proofs | [hello-asml.asml](../languages/a/hello-asml.asml) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Abstract_state_machine) | [en](https://en.wikipedia.org/wiki/Abstract_state_machine) | |
 | ASN.1 (value notation) | Data format | [hello-asn1.asn1](../languages/a/hello-asn1.asn1) | No | No | No | [it](https://it.wikipedia.org/wiki/ASN.1) | [en](https://en.wikipedia.org/wiki/ASN.1) | |
+| Asomiya | General-purpose | [hello-asomiya.asom](../languages/a/hello-asomiya.asom) | No | Yes | No | | | |
 | ASP (classic) | Template | [hello-asp.asp](../languages/a/hello-asp.asp) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Active_Server_Pages) | [en](https://en.wikipedia.org/wiki/Active_Server_Pages) | |
 | ASP.NET Web Forms | Template | [hello-asp-net-web-forms.aspx](../languages/a/hello-asp-net-web-forms.aspx) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/ASP.NET_Web_Forms) | |
+| Aspect (Procomm Plus) | Shell | [hello-procomm-aspect.was](../languages/p/hello-procomm-aspect.was) | No | Yes | No | | | |
 | AspectC++ | General-purpose | [hello-aspect-cpp.ah](../languages/a/hello-aspect-cpp.ah) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/AspectC%2B%2B) | |
 | AspectJ | General-purpose | [hello-aspectj.aj](../languages/a/hello-aspectj.aj) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/AspectJ) | [en](https://en.wikipedia.org/wiki/AspectJ) | |
 | AsPL | Brainfuck family | [hello-aspl.aspl](../esolang/a/hello-aspl.aspl) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/AsPL) · adapted |
@@ -404,14 +426,18 @@
 | At some land | Two-dimensional | [hello-at-some-land.atsml](../esolang/a/hello-at-some-land.atsml) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/At_some_land) · adapted |
 | Atari BASIC | BASIC | [hello-atari-basic.lst](../languages/a/hello-atari-basic.lst) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Atari_BASIC) | [en](https://en.wikipedia.org/wiki/Atari_BASIC) | |
 | Atari ST BASIC | BASIC | [hello-atari-st.bas](../languages/a/hello-atari-st.bas) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Atari_ST_BASIC) | [en](https://en.wikipedia.org/wiki/Atari_ST_BASIC) | |
+| ATL (transformation language) | General-purpose | [hello-atl-transformation.atl](../languages/a/hello-atl-transformation.atl) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/ATLAS_Transformation_Language) | |
 | Atle | High-level | [hello-atle.atle](../esolang/a/hello-atle.atle) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Atle) · copied |
 | Atom | Data format | [hello-atom.atom](../languages/a/hello-atom.atom) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Atom) | [en](https://en.wikipedia.org/wiki/Atom_%28web_standard%29) | |
 | ATS | General-purpose | [hello-ats.dats](../languages/a/hello-ats.dats) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/ATS_%28programming_language%29) | |
 | Attache | General-purpose | [hello-attache.attache](../languages/a/hello-attache.attache) | No | Yes | No | | | |
 | AttoASM | Low-level | [hello-attoasm.attoasm](../esolang/a/hello-attoasm.attoasm) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/AttoASM) · adapted |
 | Attribute-Relation File Format | Data format | [hello-arff.arff](../languages/a/hello-arff.arff) | No | No | No | [it](https://it.wikipedia.org/wiki/Weka_%28software%29) | [en](https://en.wikipedia.org/wiki/Weka_%28software%29) | |
+| atx | Markup and styling | [hello-atx.atx](../languages/a/hello-atx.atx) | No | No | No | | | |
 | Aubergine | Low-level | [hello-aubergine.aub](../esolang/a/hello-aubergine.aub) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Aubergine) · adapted |
 | AuFI | Output only | [hello-aufi.aufi](../esolang/a/hello-aufi.aufi) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/AuFI) · adapted |
+| Aurora (Ionic Wind) | General-purpose | [hello-aurora-ionic.src](../languages/a/hello-aurora-ionic.src) | No | Yes | No | | | |
+| Aurora Macro Language | Text processing and editors | [hello-aurora-macro.aml](../languages/a/hello-aurora-macro.aml) | No | Yes | No | | | |
 | Austral | General-purpose | [hello-austral.aum](../languages/a/hello-austral.aum) | No | Yes | No | | | |
 | AutoCAD DXF | Graphics, audio and diagrams | [hello-dxf.dxf](../languages/d/hello-dxf.dxf) | No | No | No | [it](https://it.wikipedia.org/wiki/AutoCAD_DXF) | [en](https://en.wikipedia.org/wiki/AutoCAD_DXF) | |
 | AutoCAD script | Graphics, audio and diagrams | [hello-autocad-script.scr](../languages/a/hello-autocad-script.scr) | No | No | No | [it](https://it.wikipedia.org/wiki/AutoCAD) | [en](https://en.wikipedia.org/wiki/AutoCAD) | |
@@ -424,10 +450,14 @@
 | Automake | Build and configuration | [hello-automake.am](../languages/a/hello-automake.am) | Yes | No | No | [it](https://it.wikipedia.org/wiki/GNU_Automake) | [en](https://en.wikipedia.org/wiki/Automake) | |
 | Autotest | Build and configuration | [hello-autotest.at](../languages/a/hello-autotest.at) | Yes | Yes | No | | | |
 | Avail | General-purpose | [hello-avail.avail](../languages/a/hello-avail.avail) | No | Yes | No | | | |
+| Avenue (ArcView) | Other | [hello-avenue.ave](../languages/a/hello-avenue.ave) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/ArcView) | |
+| Aviarc Workflow | Other | [hello-aviarc.xml](../languages/a/hello-aviarc.xml) | No | | No | | | |
 | AviSynth | Graphics, audio and diagrams | [hello-avisynth.avs](../languages/a/hello-avisynth.avs) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/AviSynth) | |
+| AVL BASIC | BASIC | [hello-avl-basic.bas](../languages/a/hello-avl-basic.bas) | No | Yes | No | | | |
 | Avro IDL | Data format | [hello-avro.avdl](../languages/a/hello-avro.avdl) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Apache_Avro) | |
 | Awful | General-purpose | [hello-awful.yuk](../languages/a/hello-awful.yuk) | No | Yes | No | | | |
 | AWK | Text processing and editors | [hello-awk.awk](../languages/a/hello-awk.awk) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Awk) | [en](https://en.wikipedia.org/wiki/AWK) | |
+| AWL (Siemens STL) | Industrial and robotics | [hello-awl-siemens.awl](../languages/a/hello-awl-siemens.awl) | No | | No | | | |
 | AWS CloudFormation | Build and configuration | [hello-cloudformation.template](../languages/c/hello-cloudformation.template) | No | No | No | | [en](https://en.wikipedia.org/wiki/AWS_CloudFormation) | |
 | Axe Parser (TI-83 Plus) | General-purpose | [hello-axe.txt](../languages/a/hello-axe.txt) | No | Yes | No | | | |
 | Azure Pipelines | Build and configuration | [hello-azure-pipelines.yml](../languages/a/hello-azure-pipelines.yml) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Azure_DevOps) | |

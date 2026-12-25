@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · **V** · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-89 languages, 35 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+99 languages, 35 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -10,6 +10,7 @@
 | V+ (Adept) | Industrial and robotics | [hello-v-plus-adept.v2](../languages/v/hello-v-plus-adept.v2) | No | Yes | No | | | |
 | V++ | Functional | [hello-vplusplus.vpp](../esolang/v/hello-vplusplus.vpp) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/V%2B%2B) · adapted |
 | V3i | Other esoteric | [hello-v3i.v3i](../esolang/v/hello-v3i.v3i) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/V3i) · adapted |
+| V8 Torque | General-purpose | [hello-v8-torque.tq](../languages/v/hello-v8-torque.tq) | No | Yes | No | [it](https://it.wikipedia.org/wiki/V8_%28motore_JavaScript%29) | [en](https://en.wikipedia.org/wiki/V8_%28JavaScript_engine%29) | |
 | Vagrantfile | Build and configuration | [hello-vagrant.vagrantfile](../languages/v/hello-vagrant.vagrantfile) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Vagrant_%28software%29) | [en](https://en.wikipedia.org/wiki/Vagrant_%28software%29) | |
 | Vala | General-purpose | [hello-vala.vala](../languages/v/hello-vala.vala) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Vala_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Vala_%28programming_language%29) | |
 | Vale | General-purpose | [hello-vale.vale](../languages/v/hello-vale.vale) | No | Yes | No | | | |
@@ -24,17 +25,20 @@
 | Vatical | General-purpose | [hello-vatical.vatical](../languages/v/hello-vatical.vatical) | No | Yes | Yes | | | |
 | VAX BASIC | BASIC | [hello-vax-basic.bas](../languages/v/hello-vax-basic.bas) | No | Yes | No | | | |
 | VAX MACRO | Assembly and bytecode | [hello-vax-macro.mar](../languages/v/hello-vax-macro.mar) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/VAX_MACRO) | |
+| VAX SCAN | Text processing and editors | [hello-vax-scan.scn](../languages/v/hello-vax-scan.scn) | No | Yes | No | | | |
 | VBA | BASIC | [hello-vba.bas](../languages/v/hello-vba.bas) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Visual_Basic_for_Applications) | [en](https://en.wikipedia.org/wiki/Visual_Basic_for_Applications) | |
 | VBasicDellExp J# | High-level | [hello-vbasicdellexp-jsharp.vbdjs](../esolang/v/hello-vbasicdellexp-jsharp.vbdjs) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/VBasicDellExp_JSharp) · copied |
 | VBScript | Shell | [hello-vbscript.vbs](../languages/v/hello-vbscript.vbs) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/VBScript) | [en](https://en.wikipedia.org/wiki/VBScript) | |
 | vCard | Data format | [hello-vcard.vcf](../languages/v/hello-vcard.vcf) | Yes | No | No | [it](https://it.wikipedia.org/wiki/VCard) | [en](https://en.wikipedia.org/wiki/VCard) | |
 | VCL (Varnish) | Build and configuration | [hello-vcl.vcl](../languages/v/hello-vcl.vcl) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Vinyl_Cache) | |
 | VD3 | Low-level | [hello-vd3.vd3](../esolang/v/hello-vd3.vd3) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/VD3) · adapted |
+| VectorScript | Graphics, audio and diagrams | [hello-vectorscript.vs](../languages/v/hello-vectorscript.vs) | No | Yes | No | | | |
 | Vedit macro language | Text processing and editors | [hello-vedit.vdm](../languages/v/hello-vedit.vdm) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/VEDIT) | |
 | Vega | Graphics, audio and diagrams | [hello-vega.vg.json](../languages/v/hello-vega.vg.json) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Vega_and_Vega-Lite_visualisation_grammars) | |
 | Vega-Lite | Graphics, audio and diagrams | [hello-vega-lite.vl.json](../languages/v/hello-vega-lite.vl.json) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Vega_and_Vega-Lite_visualisation_grammars) | |
 | Velocity | Template | [hello-velocity.vm](../languages/v/hello-velocity.vm) | Yes | | No | [it](https://it.wikipedia.org/wiki/Apache_Velocity) | [en](https://en.wikipedia.org/wiki/Apache_Velocity) | |
 | Velocityfuck | Brainfuck family | [hello-velocityfuck.velocityfuck](../esolang/v/hello-velocityfuck.velocityfuck) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Velocityfuck) · adapted |
+| Vely | Template | [hello-vely.vely](../languages/v/hello-vely.vely) | No | Yes | No | | | |
 | Vento | Template | [hello-vento.vto](../languages/v/hello-vento.vto) | No | Yes | No | | | |
 | Vera | Hardware and GPU | [hello-vera.vr](../languages/v/hello-vera.vr) | No | Yes | No | | | |
 | Verbexx | General-purpose | [hello-verbexx.verbexx](../languages/v/hello-verbexx.verbexx) | No | Yes | No | | | |
@@ -51,8 +55,10 @@
 | Vexi | Markup and styling | [hello-vexi.t](../languages/v/hello-vexi.t) | No | Yes | No | | | |
 | vfl | Stack-based | [hello-vfl.vfl](../esolang/v/hello-vfl.vfl) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Vfl) · adapted |
 | VFUSL | Stack-based | [hello-vfusl.vfusl](../esolang/v/hello-vfusl.vfusl) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/VFUSL) · adapted |
+| VGL (SampleManager) | Database | [hello-vgl.rpf](../languages/v/hello-vgl.rpf) | No | Yes | No | | | |
 | VHDL | Hardware and GPU | [hello-vhdl.vhdl](../languages/v/hello-vhdl.vhdl) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/VHDL) | [en](https://en.wikipedia.org/wiki/VHDL) | |
 | Vibes | High-level | [hello-vibes.vibes](../esolang/v/hello-vibes.vibes) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Vibes) · adapted |
+| Vigil | General-purpose | [hello-vigil.vigil](../languages/v/hello-vigil.vigil) | No | Yes | Yes | | | |
 | Vim script | Text processing and editors | [hello-vim.vim](../languages/v/hello-vim.vim) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Vim_%28text_editor%29#Vim_script) | |
 | Vim snippet | Text processing and editors | [hello-vim-snippet.snippets](../languages/v/hello-vim-snippet.snippets) | No | No | No | | | |
 | Vim9 script | Text processing and editors | [hello-vim9.vim](../languages/v/hello-vim9.vim) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Vim_%28editor_di_testo%29) | [en](https://en.wikipedia.org/wiki/Vim_%28text_editor%29) | |
@@ -62,11 +68,14 @@
 | Virgil | General-purpose | [hello-virgil.v3](../languages/v/hello-virgil.v3) | No | Yes | No | | | |
 | Virgo | Other esoteric | [hello-virgo.virgo](../esolang/v/hello-virgo.virgo) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Virgo) · adapted |
 | VirtualGameCard | Other esoteric | [hello-virtualgamecard.virtualgamecard](../esolang/v/hello-virtualgamecard.virtualgamecard) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/VirtualGameCard) · adapted |
+| Visdown | Graphics, audio and diagrams | [hello-visdown.md](../languages/v/hello-visdown.md) | No | | No | | | |
 | Visual Basic .NET | BASIC | [hello-vbnet.vb](../languages/v/hello-vbnet.vb) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Visual_Basic_.NET) | [en](https://en.wikipedia.org/wiki/Visual_Basic_%28.NET%29) | |
 | Visual Basic 6 | BASIC | [hello-visual-basic-6.bas](../languages/v/hello-visual-basic-6.bas) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Visual_Basic) | [en](https://en.wikipedia.org/wiki/Visual_Basic_%28classic%29) | |
 | Visual Basic for DOS | BASIC | [hello-vbdos.bas](../languages/v/hello-vbdos.bas) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Visual_Basic) | [en](https://en.wikipedia.org/wiki/Visual_Basic_%28classic%29) | |
+| Visual DataFlex | Database | [hello-visual-dataflex.src](../languages/v/hello-visual-dataflex.src) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/DataFlex) | |
 | Visual DialogScript | BASIC | [hello-visual-dialogscript.dsc](../languages/v/hello-visual-dialogscript.dsc) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Visual_DialogScript) | |
 | Visual FoxPro | Database | [hello-visual-foxpro.prg](../languages/v/hello-visual-foxpro.prg) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Visual_FoxPro) | [en](https://en.wikipedia.org/wiki/Visual_FoxPro) | |
+| Visual J++ | General-purpose | [hello-visual-jpp.java](../languages/v/hello-visual-jpp.java) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Visual_J%2B%2B) | [en](https://en.wikipedia.org/wiki/Visual_J%2B%2B) | |
 | Visual Objects | Database | [hello-visual-objects.prg](../languages/v/hello-visual-objects.prg) | No | Yes | No | | | |
 | Visual Prolog | Logic and proofs | [hello-visual-prolog.pro](../languages/v/hello-visual-prolog.pro) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Visual_Prolog) | |
 | Visual Studio project (vcxproj) | Build and configuration | [hello-vcxproj.vcxproj](../languages/v/hello-vcxproj.vcxproj) | Yes | No | No | | | |
@@ -92,6 +101,7 @@
 | VSL (Virtools) | Games and interactive fiction | [hello-virtools-vsl.vsl](../languages/v/hello-virtools-vsl.vsl) | No | Yes | No | | | |
 | VTL-2 | BASIC | [hello-vtl-2.vtl](../languages/v/hello-vtl-2.vtl) | No | Yes | No | | | |
 | Vue | Template | [hello-vue.vue](../languages/v/hello-vue.vue) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Vue.js) | [en](https://en.wikipedia.org/wiki/Vue.js) | |
+| Vulcan.NET | General-purpose | [hello-vulcan-net.prg](../languages/v/hello-vulcan-net.prg) | No | Yes | No | | | |
 | vurl | Other esoteric | [hello-vurl.vurl](../esolang/v/hello-vurl.vurl) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Vurl) · copied |
 | Vyper | General-purpose | [hello-vyper.vy](../languages/v/hello-vyper.vy) | No | No | No | | | |
 | Vyxal | Golfing | [hello-vyxal.vy](../languages/v/hello-vyxal.vy) | No | Yes | Yes | | [en](https://en.wikipedia.org/wiki/Code_golf#Dedicated_golfing_languages) | [Esolang](https://esolangs.org/wiki/Vyxal) · adapted |

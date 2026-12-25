@@ -1,0 +1,6 @@
+{ Object Pascal ancestor of the Apple Lisa Workshop }
+PROGRAM Hello;
+
+BEGIN
+  WriteLn('Hello, world!');
+END.

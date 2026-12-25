@@ -1,0 +1,4 @@
+// Compiles to a regular expression
+<start>;
+"Hello, world!";
+<end>;

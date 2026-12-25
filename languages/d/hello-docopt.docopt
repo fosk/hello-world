@@ -1,0 +1,9 @@
+Hello, world!
+
+Usage:
+  hello [--name=<name>]
+  hello (-h | --help)
+
+Options:
+  -h --help      Show this screen.
+  --name=<name>  Who to greet [default: world].

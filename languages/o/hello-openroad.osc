@@ -1,0 +1,4 @@
+initialize =
+begin
+  message 'Hello, world!';
+end

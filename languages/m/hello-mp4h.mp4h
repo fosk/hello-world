@@ -1,0 +1,2 @@
+<define-tag greeting>Hello, world!</define-tag>
+<greeting/>

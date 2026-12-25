@@ -1,0 +1,5 @@
+; Cakewalk Application Language
+(do
+  (message "Hello, world!")
+  (pause "Hello, world!")
+)

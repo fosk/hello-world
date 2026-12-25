@@ -1,0 +1,9 @@
+IMPLEMENTATION Hello
+
+IMPORT Denotation  ONLY denotation
+       Com[void]   ONLY com
+       ComCompose  COMPLETELY
+       Stream      COMPLETELY
+
+-- hello is declared in Hello.sign as: FUN hello : com[void]
+DEF hello == writeLine(stdOut, "Hello, world!")

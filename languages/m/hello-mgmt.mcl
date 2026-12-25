@@ -1,0 +1,3 @@
+print "greeting" {
+	msg => "Hello, world!",
+}

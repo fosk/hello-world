@@ -1,0 +1,3 @@
+BEGIN JOB HELLO;
+  DISPLAY "Hello, world!";
+END JOB.

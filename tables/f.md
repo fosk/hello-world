@@ -2,17 +2,19 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · **F** · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-189 languages, 104 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+203 languages, 104 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
 | F-PULSE | Brainfuck family | [hello-f-pulse.fpulse](../esolang/f/hello-f-pulse.fpulse) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/F-PULSE) · adapted |
+| F-Script | General-purpose | [hello-f-script.fs](../languages/f/hello-f-script.fs) | No | Yes | No | | | |
 | F,u,c,k. | Joke | [hello-f-u-c-k.fuckdot](../esolang/f/hello-f-u-c-k.fuckdot) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/F,u,c,k.) · copied |
 | F! | Output only | [hello-f-bang.fbang](../esolang/f/hello-f-bang.fbang) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/F%21) · copied |
 | F! U! C! K! What do we appreciate! | Brainfuck family | [hello-f-u-c-k-what-do-we-appreciate.fuckwdwa](../esolang/f/hello-f-u-c-k-what-do-we-appreciate.fuckwdwa) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/F%21_U%21_C%21_K%21_What_do_we_appreciate%21) · adapted |
 | F&#42; | Logic and proofs | [hello-fstar.fst](../languages/f/hello-fstar.fst) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/F%2A_%28programming_language%29) | |
 | F# | General-purpose | [hello-fsharp.fs](../languages/f/hello-fsharp.fs) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/F_Sharp) | [en](https://en.wikipedia.org/wiki/F_Sharp_%28programming_language%29) | |
 | F# Script | General-purpose | [hello-fsharp-script.fsx](../languages/f/hello-fsharp-script.fsx) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/F_Sharp) | [en](https://en.wikipedia.org/wiki/F_Sharp_%28programming_language%29) | |
+| Faber | General-purpose | [hello-faber.fab](../languages/f/hello-faber.fab) | No | Yes | No | | | |
 | Face | Themed | [hello-face.face](../esolang/f/hello-face.face) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Face) · adapted |
 | Facelets | Template | [hello-facelets.xhtml](../languages/f/hello-facelets.xhtml) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Facelets) | |
 | Fackward | Stack-based | [hello-fackward.fackward](../esolang/f/hello-fackward.fackward) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Fackward) · copied |
@@ -39,12 +41,15 @@
 | Fastlane | Other esoteric | [hello-fastlane.fastlane](../esolang/f/hello-fastlane.fastlane) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Fastlane) · adapted |
 | Fastlane Fastfile | Build and configuration | [hello-fastfile.fastfile](../languages/f/hello-fastfile.fastfile) | No | Yes | No | | | |
 | FASTQ | Data format | [hello-fastq.fastq](../languages/f/hello-fastq.fastq) | No | No | No | | [en](https://en.wikipedia.org/wiki/FASTQ_format) | |
+| FastTrack Scripting Host | BASIC | [hello-fasttrack-scripting.fsh](../languages/f/hello-fasttrack-scripting.fsh) | No | Yes | No | | | |
 | FatFinger | Other esoteric | [hello-fatfinger.js](../esolang/f/hello-fatfinger.js) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/FatFinger) · adapted |
 | Faust | Graphics, audio and diagrams | [hello-faust.dsp](../languages/f/hello-faust.dsp) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/FAUST_%28programming_language%29) | |
+| Fay | Functional | [hello-fay.hs](../languages/f/hello-fay.hs) | No | Yes | No | | | |
 | FBSL | BASIC | [hello-fbsl.fbs](../languages/f/hello-fbsl.fbs) | No | Yes | No | | | |
 | Fe | Lisp | [hello-fe.fe](../languages/f/hello-fe.fe) | No | Yes | No | | | |
 | Fear | Other esoteric | [hello-fear.fear](../esolang/f/hello-fear.fear) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Fear) · adapted |
 | Felix | General-purpose | [hello-felix.flx](../languages/f/hello-felix.flx) | No | Yes | No | | | |
+| femtolisp | Lisp | [hello-femtolisp.lsp](../languages/f/hello-femtolisp.lsp) | No | Yes | No | | | |
 | Fennel | Lisp | [hello-fennel.fnl](../languages/f/hello-fennel.fnl) | Yes | Yes | No | | | |
 | ferite | General-purpose | [hello-ferite.fe](../languages/f/hello-ferite.fe) | No | Yes | No | | | |
 | Fermat | Mathematics and statistics | [hello-fermat.fer](../languages/f/hello-fermat.fer) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Fermat_%28computer_algebra_system%29) | |
@@ -60,6 +65,8 @@
 | FictionBook | Markup and styling | [hello-fictionbook.fb2](../languages/f/hello-fictionbook.fb2) | Yes | No | No | [it](https://it.wikipedia.org/wiki/FictionBook) | [en](https://en.wikipedia.org/wiki/FictionBook) | |
 | Fid | General-purpose | [hello-fid.fid](../languages/f/hello-fid.fid) | No | Yes | No | | | |
 | Fift | General-purpose | [hello-fift.fif](../languages/f/hello-fift.fif) | No | Yes | No | | | |
+| FILDZAN 32 | General-purpose | [hello-fildzan.fil](../languages/f/hello-fildzan.fil) | No | Yes | No | | | |
+| Filebench WML | Other | [hello-filebench.f](../languages/f/hello-filebench.f) | No | | No | | | |
 | FileMaker script | Database | [hello-filemaker.fmscript](../languages/f/hello-filemaker.fmscript) | No | Yes | No | [it](https://it.wikipedia.org/wiki/FileMaker) | [en](https://en.wikipedia.org/wiki/FileMaker) | |
 | FileSys | High-level | [hello-filesys.filesys](../esolang/f/hello-filesys.filesys) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/FileSys) · adapted |
 | FILO | Functional | [hello-filo.filo](../esolang/f/hello-filo.filo) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/FILO) · adapted |
@@ -83,6 +90,7 @@
 | FJ | Brainfuck family | [hello-fj.fj](../esolang/f/hello-fj.fj) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/FJ) · adapted |
 | Fjölnir | General-purpose | [hello-fjolnir.fjo](../languages/f/hello-fjolnir.fjo) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Fj%C3%B6lnir_%28programming_language%29) | |
 | flag | Brainfuck family | [hello-flag.flag](../esolang/f/hello-flag.flag) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Flag) · adapted |
+| FlagShip | BASIC | [hello-flagship.prg](../languages/f/hello-flagship.prg) | No | Yes | No | | | |
 | Flaming Thunder | General-purpose | [hello-flaming-thunder.ft](../languages/f/hello-flaming-thunder.ft) | No | Yes | No | | | |
 | FlaScript | General-purpose | [hello-flascript.fls](../languages/f/hello-flascript.fls) | No | Yes | No | | | |
 | Flat OpenDocument | Markup and styling | [hello-flat-opendocument.fodt](../languages/f/hello-flat-opendocument.fodt) | Yes | No | No | [it](https://it.wikipedia.org/wiki/OpenDocument) | [en](https://en.wikipedia.org/wiki/OpenDocument) | |
@@ -99,6 +107,7 @@
 | Flow Uncontrolled | Other esoteric | [hello-flow-uncontrolled.flowuncontrolled](../esolang/f/hello-flow-uncontrolled.flowuncontrolled) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Flow_Uncontrolled) · adapted |
 | Flow9 | Functional | [hello-flow9.flow](../languages/f/hello-flow9.flow) | No | Yes | No | | | |
 | Flowchart | Two-dimensional | [hello-flowchart.flowchart](../esolang/f/hello-flowchart.flowchart) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Flowchart) · copied |
+| Flowchart Fun | Graphics, audio and diagrams | [hello-flowchart-fun.txt](../languages/f/hello-flowchart-fun.txt) | No | No | No | | | |
 | Fluent | Data format | [hello-fluent.ftl](../languages/f/hello-fluent.ftl) | No | No | No | | | |
 | Fluffle Puff | Brainfuck family | [hello-fluffle-puff.flufflepuff](../esolang/f/hello-fluffle-puff.flufflepuff) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Fluffle_Puff) · adapted |
 | Flutter | General-purpose | [hello-flutter.flutter.dart](../languages/f/hello-flutter.flutter.dart) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Flutter_%28software%29) | [en](https://en.wikipedia.org/wiki/Flutter_%28software%29) | |
@@ -107,6 +116,7 @@
 | Fluxbox menu | Build and configuration | [hello-fluxbox.menu](../languages/f/hello-fluxbox.menu) | No | No | No | [it](https://it.wikipedia.org/wiki/Fluxbox) | [en](https://en.wikipedia.org/wiki/Fluxbox) | |
 | FM-Skript | General-purpose | [hello-fm-skript.fm](../languages/f/hello-fm-skript.fm) | No | Yes | No | | | |
 | Fn | Other esoteric | [hello-fn.fn](../esolang/f/hello-fn.fn) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Fn) · copied |
+| FOAF (RDF) | Data format | [hello-foaf.ttl](../languages/f/hello-foaf.ttl) | No | No | No | [it](https://it.wikipedia.org/wiki/FOAF) | [en](https://en.wikipedia.org/wiki/FOAF) | |
 | Fob | Stack-based | [hello-fob.fob](../esolang/f/hello-fob.fob) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Fob) · adapted |
 | FOCAL | General-purpose | [hello-focal.fc](../languages/f/hello-focal.fc) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/FOCAL_%28programming_language%29) | |
 | FOCUS | Database | [hello-focus.fex](../languages/f/hello-focus.fex) | No | Yes | No | | | |
@@ -125,6 +135,7 @@
 | FORM | Mathematics and statistics | [hello-form.frm](../languages/f/hello-form.frm) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/FORM_%28symbolic_manipulation_system%29) | |
 | Formality | Logic and proofs | [hello-formality.fm](../languages/f/hello-formality.fm) | No | Yes | No | | | |
 | Formin | Other esoteric | [hello-formin.fmn](../esolang/f/hello-formin.fmn) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Formin) · adapted |
+| Forml | Functional | [hello-forml.forml](../languages/f/hello-forml.forml) | No | Yes | No | | | |
 | Formula language (HCL Notes) | High-level | [hello-notes-formula.formula](../languages/n/hello-notes-formula.formula) | No | No | No | [it](https://it.wikipedia.org/wiki/Lotus_Notes) | [en](https://en.wikipedia.org/wiki/HCL_Notes) | |
 | Forobj | Stack-based | [hello-forobj.forobj](../esolang/f/hello-forobj.forobj) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Forobj) · adapted |
 | Forte TOOL | General-purpose | [hello-forte-tool.fcd](../languages/f/hello-forte-tool.fcd) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Fort%C3%A9_4GL) | [en](https://en.wikipedia.org/wiki/Fort%C3%A9_4GL) | |
@@ -152,10 +163,12 @@
 | Freestajlo | Stack-based | [hello-freestajlo.freestajlo](../esolang/f/hello-freestajlo.freestajlo) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Freestajlo) · adapted |
 | Frege | General-purpose | [hello-frege.fr](../languages/f/hello-frege.fr) | Yes | Yes | No | | | |
 | FriCAS | Mathematics and statistics | [hello-fricas.input](../languages/f/hello-fricas.input) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/FriCAS) | |
+| Fril | Logic and proofs | [hello-fril.frl](../languages/f/hello-fril.frl) | No | Yes | No | | | |
 | Frink | Mathematics and statistics | [hello-frink.frink](../languages/f/hello-frink.frink) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Frink_%28programming_language%29) | |
 | Frog | Themed | [hello-frog.frgp](../esolang/f/hello-frog.frgp) | No | No | Yes | | | [Esolang](https://esolangs.org/wiki/Frog) · adapted |
 | FROM HERE TO THERE | Other esoteric | [hello-from-here-to-there.fromheretothere](../esolang/f/hello-from-here-to-there.fromheretothere) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/FROM_HERE_TO_THERE) · adapted |
 | Fromage | Other esoteric | [hello-fromage.fromage](../esolang/f/hello-fromage.fromage) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Fromage) · adapted |
+| Frost | General-purpose | [hello-frost.frost](../languages/f/hello-frost.frost) | No | Yes | No | | | |
 | Frosty | Other esoteric | [hello-frosty.frosty](../esolang/f/hello-frosty.frosty) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Frosty) · adapted |
 | fstab | Build and configuration | [hello-fstab.fstab](../languages/f/hello-fstab.fstab) | No | No | No | [it](https://it.wikipedia.org/wiki/Fstab) | [en](https://en.wikipedia.org/wiki/Fstab) | |
 | FTCBASIC | BASIC | [hello-ftcbasic.bas](../languages/f/hello-ftcbasic.bas) | No | Yes | No | | | |
@@ -165,6 +178,7 @@
 | FuckBrain | Brainfuck family | [hello-fuckbrain.fuckbrain](../esolang/f/hello-fuckbrain.fuckbrain) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/FuckBrain) · adapted |
 | Fuckfuck | Brainfuck family | [hello-fuckfuck.ff](../languages/f/hello-fuckfuck.ff) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Fuckfuck) · adapted |
 | FuckTheBit | Other esoteric | [hello-fuckthebit.fuckthebit](../esolang/f/hello-fuckthebit.fuckthebit) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/FuckTheBit) · adapted |
+| Fudgit | Mathematics and statistics | [hello-fudgit.fud](../languages/f/hello-fudgit.fud) | No | Yes | No | | | |
 | Fueue | Queue-based | [hello-fueue.fueue](../esolang/f/hello-fueue.fueue) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Fueue) · copied |
 | Full 0 | Other esoteric | [hello-full-0.full0](../esolang/f/hello-full-0.full0) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Full_0) · copied |
 | Full BASIC (ISO 10279) | BASIC | [hello-full-basic.bas](../languages/f/hello-full-basic.bas) | No | Yes | No | [it](https://it.wikipedia.org/wiki/BASIC) | [en](https://en.wikipedia.org/wiki/BASIC) | |

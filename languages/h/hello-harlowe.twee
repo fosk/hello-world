@@ -1,0 +1,3 @@
+:: Start
+(set: $greeting to "Hello, world!")
+(print: $greeting)

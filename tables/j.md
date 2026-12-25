@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · **J** · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-119 languages, 62 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+133 languages, 62 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -22,9 +22,12 @@
 | Jai | General-purpose | [hello-jai.jai](../languages/j/hello-jai.jai) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Jonathan_Blow#2017%E2%80%93present%3A_Jai_programming_language%2C_Order_of_the_Sinking_Star%2C_and_Braid%2C_Anniversary_Edition) | |
 | Jako | General-purpose | [hello-jako.jako](../languages/j/hello-jako.jako) | No | Yes | No | | | |
 | Jakt | General-purpose | [hello-jakt.jakt](../languages/j/hello-jakt.jakt) | No | Yes | No | | | |
+| JAL | Hardware and GPU | [hello-jal.jal](../languages/j/hello-jal.jal) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/JAL_%28compiler%29) | |
 | Jam | Build and configuration | [hello-jam.jam](../languages/j/hello-jam.jam) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Perforce_Jam) | |
+| Jamal | Other | [hello-jamal.jam](../languages/j/hello-jamal.jam) | No | Yes | No | | | |
 | JamogusLamogusAmogus | Joke | [hello-jamoguslamogusamogus.jamoguslamogusamogus](../esolang/j/hello-jamoguslamogusamogus.jamoguslamogusamogus) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/JamogusLamogusAmogus) · adapted |
 | Janet | Lisp | [hello-janet.janet](../languages/j/hello-janet.janet) | Yes | Yes | No | | | |
+| Jank | Lisp | [hello-jank.jank](../languages/j/hello-jank.jank) | No | Yes | No | | | |
 | Janus (reversible) | General-purpose | [hello-janus.janus](../languages/j/hello-janus.janus) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Janus_%28reversible_computing_programming_language%29) | |
 | JAR manifest | Build and configuration | [hello-jar-manifest.mf](../languages/j/hello-jar-manifest.mf) | No | No | No | [it](https://it.wikipedia.org/wiki/JAR_%28formato_di_file%29) | [en](https://en.wikipedia.org/wiki/JAR_%28file_format%29) | |
 | Jasmin (JVM bytecode) | Assembly and bytecode | [hello-jasmin.j](../languages/j/hello-jasmin.j) | Yes | Yes | No | | | |
@@ -41,6 +44,8 @@
 | JavaScript | General-purpose | [hello-javascript.js](../languages/j/hello-javascript.js) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/JavaScript) | [en](https://en.wikipedia.org/wiki/JavaScript) | |
 | JavaScript (esolang) | High-level | [hello-javascript-esolang.javascriptesolang](../esolang/j/hello-javascript-esolang.javascriptesolang) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/JavaScript) · copied |
 | Javascular | High-level | [hello-javascular.javascular](../esolang/j/hello-javascular.javascular) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Javascular) · adapted |
+| JAWS Scripting Language | Other | [hello-jaws-script.jss](../languages/j/hello-jaws-script.jss) | No | Yes | No | [it](https://it.wikipedia.org/wiki/JAWS) | [en](https://en.wikipedia.org/wiki/JAWS_%28screen_reader%29) | |
+| jBase PROC (jQL) | Database | [hello-jbase-proc.proc](../languages/j/hello-jbase-proc.proc) | No | Yes | No | | | |
 | JC-0715 | Brainfuck family | [hello-jc-0715.jc0715](../esolang/j/hello-jc-0715.jc0715) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/JC-0715) · adapted |
 | jCal | Data format | [hello-jcal.jcal](../languages/j/hello-jcal.jcal) | Yes | No | No | [it](https://it.wikipedia.org/wiki/ICalendar) | [en](https://en.wikipedia.org/wiki/ICalendar) | |
 | JCAMP-DX | Data format | [hello-jcamp.jdx](../languages/j/hello-jcamp.jdx) | No | No | No | | [en](https://en.wikipedia.org/wiki/JCAMP-DX) | |
@@ -48,16 +53,21 @@
 | JCL | Shell | [hello-jcl.jcl](../languages/j/hello-jcl.jcl) | No | No | No | [it](https://it.wikipedia.org/wiki/Job_Control_Language) | [en](https://en.wikipedia.org/wiki/Job_Control_Language) | |
 | Jeb | High-level | [hello-jeb.jeb](../esolang/j/hello-jeb.jeb) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Jeb) · adapted |
 | Jelly | Golfing | [hello-jelly.jelly](../languages/j/hello-jelly.jelly) | No | Yes | Yes | | [en](https://en.wikipedia.org/wiki/Code_golf#Dedicated_golfing_languages) | [Esolang](https://esolangs.org/wiki/Jelly) |
+| Jemplate | Template | [hello-jemplate.tt](../languages/j/hello-jemplate.tt) | No | Yes | No | | | |
 | Jenkinsfile | Build and configuration | [hello-jenkinsfile.jenkinsfile](../languages/j/hello-jenkinsfile.jenkinsfile) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Jenkins_%28software%29) | [en](https://en.wikipedia.org/wiki/Jenkins_%28software%29) | |
 | Jenl | Other esoteric | [hello-jenl.jenl](../esolang/j/hello-jenl.jenl) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Jenl) · adapted |
 | Jennifer | General-purpose | [hello-jennifer.j](../languages/j/hello-jennifer.j) | No | Yes | No | | | |
 | Jess | Logic and proofs | [hello-jess.clp](../languages/j/hello-jess.clp) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Jess_%28informatica%29) | [en](https://en.wikipedia.org/wiki/Jess_%28programming_language%29) | |
+| Jesth | Data format | [hello-jesth.jesth](../languages/j/hello-jesth.jesth) | No | No | No | | | |
+| Jevko | Data format | [hello-jevko.jevko](../languages/j/hello-jevko.jevko) | No | No | No | | | |
 | JEXL | High-level | [hello-jexl.jexl](../languages/j/hello-jexl.jexl) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Apache_Commons) | |
 | JFlex | Parser generator | [hello-jflex.flex](../languages/j/hello-jflex.flex) | Yes | Yes | No | | | |
+| JFugue | Graphics, audio and diagrams | [hello-jfugue.java](../languages/j/hello-jfugue.java) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/JFugue) | |
 | JHYY | General-purpose | [hello-jhyy.jhyy](../languages/j/hello-jhyy.jhyy) | No | Yes | No | | | |
 | Jill | General-purpose | [hello-jill.jill](../languages/j/hello-jill.jill) | No | Yes | No | | | |
 | Jim Tcl | General-purpose | [hello-jim-tcl.jim](../languages/j/hello-jim-tcl.jim) | Yes | Yes | No | | | |
 | Jinja | Template | [hello-jinja.j2](../languages/j/hello-jinja.j2) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Jinja_%28software%29) | [en](https://en.wikipedia.org/wiki/Jinja_%28template_engine%29) | |
+| Jinx | General-purpose | [hello-jinx.jinx](../languages/j/hello-jinx.jinx) | No | Yes | No | | | |
 | Jira wiki markup | Markup and styling | [hello-jira.jira](../languages/j/hello-jira.jira) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Jira) | [en](https://en.wikipedia.org/wiki/Jira_%28software%29) | |
 | Jison | Parser generator | [hello-jison.jison](../languages/j/hello-jison.jison) | No | Yes | No | | | |
 | Jiyu | General-purpose | [hello-jiyu.jyu](../languages/j/hello-jiyu.jyu) | No | Yes | No | | | |
@@ -75,6 +85,7 @@
 | JOSS | General-purpose | [hello-joss.joss](../languages/j/hello-joss.joss) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/JOSS) | |
 | JOVIAL | General-purpose | [hello-jovial.jov](../languages/j/hello-jovial.jov) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/JOVIAL) | |
 | Joy | General-purpose | [hello-joy.joy](../languages/j/hello-joy.joy) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Joy_%28programming_language%29) | [Esolang](https://esolangs.org/wiki/Joy) |
+| jPDL (jBPM) | Other | [hello-jpdl.xml](../languages/j/hello-jpdl.xml) | No | | No | | | |
 | jq | Database | [hello-jq.jq](../languages/j/hello-jq.jq) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Jq_%28programming_language%29) | [Esolang](https://esolangs.org/wiki/Jq) |
 | jQuery | Markup and styling | [hello-jquery.html](../languages/j/hello-jquery.html) | No | Yes | No | [it](https://it.wikipedia.org/wiki/JQuery) | [en](https://en.wikipedia.org/wiki/JQuery) | |
 | JR | Output only | [hello-jr.jr](../esolang/j/hello-jr.jr) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/JR) · adapted |
@@ -86,9 +97,11 @@
 | JSFL (Flash) | General-purpose | [hello-jsfl.jsfl](../languages/j/hello-jsfl.jsfl) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Adobe_Flash) | [en](https://en.wikipedia.org/wiki/Adobe_Flash) | |
 | JSFuck | Other esoteric | [hello-jsfuck.js](../languages/j/hello-jsfuck.js) | Yes | Yes | Yes | | [en](https://en.wikipedia.org/wiki/JSFuck) | [Esolang](https://esolangs.org/wiki/JSFuck) |
 | JSFX (REAPER) | Graphics, audio and diagrams | [hello-jsfx.jsfx](../languages/j/hello-jsfx.jsfx) | No | Yes | No | [it](https://it.wikipedia.org/wiki/REAPER) | [en](https://en.wikipedia.org/wiki/REAPER) | |
+| JSGF | Parser generator | [hello-jsgf.gram](../languages/j/hello-jsgf.gram) | No | No | No | | [en](https://en.wikipedia.org/wiki/JSGF) | |
 | JShell | General-purpose | [hello-jshell.jsh](../languages/j/hello-jshell.jsh) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/JShell) | |
 | JSInstruction | Other esoteric | [hello-jsinstruction.jsinstruction](../esolang/j/hello-jsinstruction.jsinstruction) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/JSInstruction) · adapted |
 | Jsish | General-purpose | [hello-jsish.jsi](../languages/j/hello-jsish.jsi) | No | Yes | No | | | |
+| JSLT | Data format | [hello-jslt.jslt](../languages/j/hello-jslt.jslt) | No | | No | | | |
 | JSMeth | Brainfuck family | [hello-jsmeth.jsmeth](../esolang/j/hello-jsmeth.jsmeth) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/JSMeth) · adapted |
 | JSON | Data format | [hello-json.json](../languages/j/hello-json.json) | Yes | No | No | [it](https://it.wikipedia.org/wiki/JavaScript_Object_Notation) | [en](https://en.wikipedia.org/wiki/JSON) | |
 | JSON Feed | Data format | [hello-json-feed.feed.json](../languages/j/hello-json-feed.feed.json) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/JSON_Feed) | |
@@ -107,6 +120,7 @@
 | JSONseq | Other esoteric | [hello-jsonseq.json](../esolang/j/hello-jsonseq.json) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/JSONseq) · adapted |
 | JSP | Template | [hello-jsp.jsp](../languages/j/hello-jsp.jsp) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/JavaServer_Pages) | [en](https://en.wikipedia.org/wiki/Jakarta_Server_Pages) | |
 | JSX (React) | Template | [hello-jsx.jsx](../languages/j/hello-jsx.jsx) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/JSX_%28programming%29) | |
+| JSYNC | Data format | [hello-jsync.json](../languages/j/hello-jsync.json) | No | No | No | | | |
 | JudoScript | General-purpose | [hello-judoscript.judo](../languages/j/hello-judoscript.judo) | No | Yes | No | | | |
 | Jug | Other esoteric | [hello-jug.jug](../esolang/j/hello-jug.jug) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Jug) · copied |
 | JUICE | Other esoteric | [hello-juice.juice](../esolang/j/hello-juice.juice) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/JUICE) · adapted |

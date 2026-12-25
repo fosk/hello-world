@@ -1,0 +1,5 @@
+<workflow>
+  <dataset name="greeting"/>
+  <create-row dataset="greeting"/>
+  <set-field field="greeting.text" value="Hello, world!"/>
+</workflow>

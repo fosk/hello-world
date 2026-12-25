@@ -1,0 +1,3 @@
+from Standard.Base import all
+
+main = IO.println "Hello, world!"

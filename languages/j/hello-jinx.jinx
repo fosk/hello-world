@@ -1,0 +1,4 @@
+-- Embeddable scripting language for games
+import core
+
+write line "Hello, world!"

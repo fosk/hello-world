@@ -1,0 +1,3 @@
+program
+  put "Hello, world!"
+end program

@@ -1,0 +1,5 @@
+let greeting = "Hello, world!";
+
+out json {
+    message = greeting,
+};

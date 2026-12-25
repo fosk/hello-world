@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · **H** · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-143 languages, 82 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+156 languages, 82 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -19,10 +19,12 @@
 | HAL/S | General-purpose | [hello-hal-s.hal](../languages/h/hello-hal-s.hal) | No | Yes | No | [it](https://it.wikipedia.org/wiki/HAL/S) | [en](https://en.wikipedia.org/wiki/HAL/S) | |
 | Half-Broken Car in Heavy Traffic | Two-dimensional | [hello-half-broken-car-in-heavy-traffic.hbciht](../esolang/h/hello-half-broken-car-in-heavy-traffic.hbciht) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Half-Broken_Car_in_Heavy_Traffic) · copied |
 | Halibut | Markup and styling | [hello-halibut.but](../languages/h/hello-halibut.but) | Yes | No | No | | | |
+| Halo Script | Games and interactive fiction | [hello-halo-script.hsc](../languages/h/hello-halo-script.hsc) | No | Yes | No | | | |
 | Halon | General-purpose | [hello-halon.hsl](../languages/h/hello-halon.hsl) | No | Yes | No | | | |
 | HALT | Other esoteric | [hello-halt.halt](../esolang/h/hello-halt.halt) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/HALT) · adapted |
 | Halt halt halt | Brainfuck family | [hello-halt-halt-halt.hhh](../esolang/h/hello-halt-halt-halt.hhh) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Halt_halt_halt) · adapted |
 | HaltJS | High-level | [hello-haltjs.haltjs](../esolang/h/hello-haltjs.haltjs) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/HaltJS) · adapted |
+| Hamdown | Markup and styling | [hello-hamdown.hd](../languages/h/hello-hamdown.hd) | No | No | No | | | |
 | Haml | Template | [hello-haml.haml](../languages/h/hello-haml.haml) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Haml) | |
 | Hamler | Functional | [hello-hamler.hm](../languages/h/hello-hamler.hm) | No | Yes | No | | | |
 | HAN | Output only | [hello-han.han](../esolang/h/hello-han.han) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/HAN) · copied |
@@ -41,6 +43,8 @@
 | Hardasm | Low-level | [hello-hardasm.hardasm](../esolang/h/hello-hardasm.hardasm) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Hardasm) · copied |
 | Hare | General-purpose | [hello-hare.ha](../languages/h/hello-hare.ha) | No | Yes | No | | | |
 | Hargfak | Brainfuck family | [hello-hargfak.hargfak](../esolang/h/hello-hargfak.hargfak) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Hargfak) · adapted |
+| Harlan | Hardware and GPU | [hello-harlan.kfc](../languages/h/hello-harlan.kfc) | No | Yes | No | | | |
+| Harlowe | Games and interactive fiction | [hello-harlowe.twee](../languages/h/hello-harlowe.twee) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Twine) | [en](https://en.wikipedia.org/wiki/Twine_%28software%29) | |
 | Harmonii | Stack-based | [hello-harmonii.harmonii](../esolang/h/hello-harmonii.harmonii) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Harmonii) · adapted |
 | HARSH | Stack-based | [hello-harsh.harsh](../esolang/h/hello-harsh.harsh) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/HARSH) · adapted |
 | Haskell | General-purpose | [hello-haskell.hs](../languages/h/hello-haskell.hs) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Haskell_%28linguaggio_di_programmazione%29) | [en](https://en.wikipedia.org/wiki/Haskell) | [Esolang](https://esolangs.org/wiki/Haskell) |
@@ -53,6 +57,7 @@
 | Headsecks | Brainfuck family | [hello-headsecks.headsecks](../esolang/h/hello-headsecks.headsecks) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Headsecks) · adapted |
 | Heartfuck | Brainfuck family | [hello-heartfuck.heartfuck](../esolang/h/hello-heartfuck.heartfuck) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Heartfuck) · adapted |
 | Heck | Stack-based | [hello-heck.heck](../esolang/h/hello-heck.heck) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Heck) · adapted |
+| Hecl | General-purpose | [hello-hecl.hcl.tcl](../languages/h/hello-hecl.hcl.tcl) | No | Yes | No | | | |
 | Hedy | General-purpose | [hello-hedy.hedy](../languages/h/hello-hedy.hedy) | No | Yes | No | | | |
 | Hell.js | Other esoteric | [hello-hell-js.helljs](../esolang/h/hello-hell-js.helljs) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Hell.js) · adapted |
 | Hell69 | Joke | [hello-hell69.hell69](../esolang/h/hello-hell69.hell69) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Hell69) · adapted |
@@ -76,6 +81,7 @@
 | HicEst | Mathematics and statistics | [hello-hicest.hic](../languages/h/hello-hicest.hic) | No | Yes | No | | | |
 | High ASM | High-level | [hello-high-asm.highasm](../esolang/h/hello-high-asm.highasm) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/High_ASM) · adapted |
 | Higher Subleq | High-level | [hello-higher-subleq.highersubleq](../esolang/h/hello-higher-subleq.highersubleq) | No | Yes | Yes | | [en](https://en.wikipedia.org/wiki/One-instruction_set_computer#Compilation) | [Esolang](https://esolangs.org/wiki/Higher_Subleq) · adapted |
+| Hilde | General-purpose | [hello-hilde.hilde](../languages/h/hello-hilde.hilde) | No | Yes | No | | | |
 | Himawari | General-purpose | [hello-himawari.hmw](../languages/h/hello-himawari.hmw) | No | Yes | No | | | |
 | HIP (AMD) | Hardware and GPU | [hello-hip.hip](../languages/h/hello-hip.hip) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/ROCm) | |
 | Hippopotomonstrosesquipedalian | Joke | [hello-hippopotomonstrosesquipedalian.hippo](../esolang/h/hello-hippopotomonstrosesquipedalian.hippo) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Hippopotomonstrosesquipedalian) · adapted |
@@ -119,13 +125,18 @@
 | HQ9+2D | Joke | [hello-hq9plus-2d.hq9p2d](../languages/h/hello-hq9plus-2d.hq9p2d) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/HQ9%2B2D) |
 | HQ9+B | Joke | [hello-hq9plus-b.hq9pb](../languages/h/hello-hq9plus-b.hq9pb) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/HQ9%2BB) |
 | HQCF | Joke | [hello-hqcf.hqcf](../esolang/h/hello-hqcf.hqcf) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/HQCF) · adapted |
+| HScript (Houdini) | Shell | [hello-hscript-houdini.cmd](../languages/h/hello-hscript-houdini.cmd) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Houdini_%28software_grafica%29) | [en](https://en.wikipedia.org/wiki/Houdini_%28software%29) | |
+| Hspec | Other | [hello-hspec.hs](../languages/h/hello-hspec.hs) | No | Yes | No | | | |
 | HSQLDB SQL | Database | [hello-hsqldb.sql](../languages/h/hello-hsqldb.sql) | No | Yes | No | [it](https://it.wikipedia.org/wiki/HSQLDB) | [en](https://en.wikipedia.org/wiki/HSQLDB) | |
+| HTBasic | BASIC | [hello-htbasic.bas](../languages/h/hello-htbasic.bas) | No | Yes | No | | | |
 | HTL (HTML Template Language) | Template | [hello-htl.htl.html](../languages/h/hello-htl.htl.html) | No | No | No | | | |
 | HTML | Markup and styling | [hello-html.html](../languages/h/hello-html.html) | Yes | No | No | [it](https://it.wikipedia.org/wiki/HTML) | [en](https://en.wikipedia.org/wiki/HTML) | |
 | HTML Application | General-purpose | [hello-hta.hta](../languages/h/hello-hta.hta) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Applicazione_HTML) | [en](https://en.wikipedia.org/wiki/HTML_Application) | |
 | HTML&#58;&#58;Template (Perl) | Markup and styling | [hello-html-template.tmpl](../languages/h/hello-html-template.tmpl) | Yes | No | No | | | |
+| htmx | Template | [hello-htmx.html](../languages/h/hello-htmx.html) | No | | No | | [en](https://en.wikipedia.org/wiki/Htmx) | |
 | HTPF | Brainfuck family | [hello-htpf.htpf](../esolang/h/hello-htpf.htpf) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/HTPF) · adapted |
 | HTPL | Markup and styling | [hello-htpl.htpl](../esolang/h/hello-htpl.htpl) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/HTPL) · adapted |
+| HTSQL | Database | [hello-htsql.htsql](../languages/h/hello-htsql.htsql) | No | | No | | | |
 | https&#58;//esolangs.org | Other esoteric | [hello-https-esolangs-org.esolangs](../esolang/h/hello-https-esolangs-org.esolangs) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Https://esolangs.org) · adapted |
 | Hubot script | General-purpose | [hello-hubot.coffee](../languages/h/hello-hubot.coffee) | No | Yes | No | | | |
 | huf | Output only | [hello-huf.huf](../esolang/h/hello-huf.huf) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Huf) · adapted |
@@ -135,9 +146,11 @@
 | Huit | Queue-based | [hello-huit.huit](../esolang/h/hello-huit.huit) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Huit) · adapted |
 | Human textlang | Pseudonatural | [hello-human-textlang.humantextlang](../esolang/h/hello-human-textlang.humantextlang) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Human_textlang) · adapted |
 | Human Words | Joke | [hello-human-words.humanwords](../esolang/h/hello-human-words.humanwords) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Human_Words) · copied |
+| Hume | Functional | [hello-hume.hume](../languages/h/hello-hume.hume) | No | | No | | [en](https://en.wikipedia.org/wiki/Hume_%28programming_language%29) | |
 | Hummingbird Basic | BASIC | [hello-hummingbird.ebs](../languages/h/hello-hummingbird.ebs) | No | Yes | No | | | |
 | Hummingmusic | Stack-based | [hello-hummingmusic.hummingmusic](../esolang/h/hello-hummingmusic.hummingmusic) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Hummingmusic) · copied |
 | Hurl | Other | [hello-hurl.hurl](../languages/h/hello-hurl.hurl) | Yes | No | No | | | |
+| Hush | Shell | [hello-hush.hsh](../languages/h/hello-hush.hsh) | No | Yes | No | | | |
 | HXML (Haxe build) | Build and configuration | [hello-hxml.hxml](../languages/h/hello-hxml.hxml) | No | No | No | [it](https://it.wikipedia.org/wiki/Haxe) | [en](https://en.wikipedia.org/wiki/Haxe) | |
 | Hy | Lisp | [hello-hy.hy](../languages/h/hello-hy.hy) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Hy_%28programming_language%29) | |
 | Hybrix | General-purpose | [hello-hybrix.hyb](../languages/h/hello-hybrix.hyb) | No | Yes | No | | | |

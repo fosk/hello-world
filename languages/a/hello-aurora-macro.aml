@@ -1,0 +1,2 @@
+/* Macro of the Aurora text editor */
+msgbox "Hello, world!"

@@ -1,0 +1,6 @@
+\documentclass{article}
+\begin{document}
+<<greeting, echo=FALSE, results='asis'>>=
+cat("Hello, world!")
+@
+\end{document}

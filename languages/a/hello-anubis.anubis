@@ -1,0 +1,9 @@
+ *Project* Hello
+ *Title* Prints the greeting
+
+global define One
+  hello
+    (
+      List(String) args
+    ) =
+  print("Hello, world!\n").

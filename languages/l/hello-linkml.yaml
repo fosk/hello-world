@@ -1,0 +1,7 @@
+id: http://example.org/greeting
+name: greeting
+description: Hello, world!
+prefixes:
+  linkml: https://w3id.org/linkml/
+imports:
+  - linkml:types

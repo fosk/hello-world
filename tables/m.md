@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · **M** · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-300 languages, 143 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+323 languages, 144 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -13,7 +13,10 @@
 | m4 | Template | [hello-m4.m4](../languages/m/hello-m4.m4) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/M4_%28computer_language%29) | |
 | M4sugar | Text processing and editors | [hello-m4sugar.m4s](../languages/m/hello-m4sugar.m4s) | Yes | Yes | No | | | |
 | Macaulay2 | Mathematics and statistics | [hello-macaulay2.m2](../languages/m/hello-macaulay2.m2) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Macaulay2) | |
+| MacBASIC | BASIC | [hello-macbasic.bas](../languages/m/hello-macbasic.bas) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/MacBASIC) | |
+| Macchiato (Lisp) | Lisp | [hello-macchiato-lisp.maki](../languages/m/hello-macchiato-lisp.maki) | No | Yes | No | | | |
 | Mach | General-purpose | [hello-mach.mach](../languages/m/hello-mach.mach) | No | Yes | No | | | |
+| Macintosh Common Lisp | Lisp | [hello-macintosh-common-lisp.lisp](../languages/m/hello-macintosh-common-lisp.lisp) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Macintosh_Common_Lisp) | |
 | Maclisp | Lisp | [hello-maclisp.lisp](../languages/m/hello-maclisp.lisp) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Maclisp) | |
 | Macmac | Functional | [hello-macmac.macmac](../esolang/m/hello-macmac.macmac) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Macmac) · copied |
 | MacroBeep | High-level | [hello-macrobeep.macrobeep](../esolang/m/hello-macrobeep.macrobeep) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/MacroBeep) · adapted |
@@ -37,6 +40,7 @@
 | Mang | Other esoteric | [hello-mang.mang](../esolang/m/hello-mang.mang) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Mang) · adapted |
 | MangularJS | High-level | [hello-mangularjs.mangularjs](../esolang/m/hello-mangularjs.mangularjs) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/MangularJS) · adapted |
 | MANOOL | General-purpose | [hello-manool.mnl](../languages/m/hello-manool.mnl) | No | Yes | No | | | |
+| Manticore | Functional | [hello-manticore.pml](../languages/m/hello-manticore.pml) | No | Yes | No | | | |
 | Manuever | Other esoteric | [hello-manuever.manuever](../esolang/m/hello-manuever.manuever) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Manuever) · adapted |
 | Manufactoria | Two-dimensional | [hello-manufactoria.manufactoria](../esolang/m/hello-manufactoria.manufactoria) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Manufactoria) · adapted |
 | MapBasic | BASIC | [hello-mapbasic.mb](../languages/m/hello-mapbasic.mb) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/MapBasic) | |
@@ -44,6 +48,7 @@
 | Marbelous | Two-dimensional | [hello-marbelous.mbl](../esolang/m/hello-marbelous.mbl) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Marbelous) · adapted |
 | MARC (mnemonic, MRK) | Data format | [hello-marc-mrk.mrk](../languages/m/hello-marc-mrk.mrk) | No | No | No | [it](https://it.wikipedia.org/wiki/MARC) | [en](https://en.wikipedia.org/wiki/MARC_standards) | |
 | MARCXML | Data format | [hello-marcxml.marcxml](../languages/m/hello-marcxml.marcxml) | Yes | No | No | [it](https://it.wikipedia.org/wiki/MARC) | [en](https://en.wikipedia.org/wiki/MARC_standards) | |
+| Margin | Data format | [hello-margin-notation.margin](../languages/m/hello-margin-notation.margin) | No | No | No | | | |
 | MariaDB | Database | [hello-mariadb.sql](../languages/m/hello-mariadb.sql) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/MariaDB) | [en](https://en.wikipedia.org/wiki/MariaDB) | |
 | Mariofuck | Brainfuck family | [hello-mariofuck.mariofuck](../esolang/m/hello-mariofuck.mariofuck) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Mariofuck) · adapted |
 | Mark | Two-dimensional | [hello-mark.mark](../esolang/m/hello-mark.mark) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Mark) · adapted |
@@ -66,6 +71,7 @@
 | Matag | Queue-based | [hello-matag.matag](../esolang/m/hello-matag.matag) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Matag) · adapted |
 | match | Functional | [hello-match.match](../esolang/m/hello-match.match) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Match) · copied |
 | Mathcad | Mathematics and statistics | [hello-mathcad.txt](../languages/m/hello-mathcad.txt) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Mathcad) | [en](https://en.wikipedia.org/wiki/Mathcad) | |
+| MathJSON | Data format | [hello-mathjson.json](../languages/m/hello-mathjson.json) | No | No | No | | | |
 | Mathlang | Stack-based | [hello-mathlang.mathlang](../esolang/m/hello-mathlang.mathlang) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Mathlang) · adapted |
 | MathML | Markup and styling | [hello-mathml.mml](../languages/m/hello-mathml.mml) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/MathML) | [en](https://en.wikipedia.org/wiki/MathML) | |
 | Mathomatic | Mathematics and statistics | [hello-mathomatic.in](../languages/m/hello-mathomatic.in) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Mathomatic) | [en](https://en.wikipedia.org/wiki/Mathomatic) | |
@@ -88,8 +94,10 @@
 | Maze | Two-dimensional | [hello-maze.maze](../esolang/m/hello-maze.maze) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Maze) · adapted |
 | MBASIC (CP/M) | BASIC | [hello-mbasic.bas](../languages/m/hello-mbasic.bas) | No | Yes | No | [it](https://it.wikipedia.org/wiki/MBASIC) | [en](https://en.wikipedia.org/wiki/MBASIC) | |
 | mbox | Data format | [hello-mbox.mbox](../languages/m/hello-mbox.mbox) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Mbox) | |
+| MC# | General-purpose | [hello-mc-sharp.mcs](../languages/m/hello-mc-sharp.mcs) | No | Yes | No | | | |
 | mcfunction (Minecraft) | Games and interactive fiction | [hello-mcfunction.mcfunction](../languages/m/hello-mcfunction.mcfunction) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Minecraft) | [en](https://en.wikipedia.org/wiki/Minecraft) | |
 | McKeeman Form | Parser generator | [hello-mckeeman.mckeeman](../languages/m/hello-mckeeman.mckeeman) | No | No | No | | | |
+| MCPL | General-purpose | [hello-mcpl.m](../languages/m/hello-mcpl.m) | No | Yes | No | | | |
 | MCSBL | General-purpose | [hello-mcsbl.mcsbl](../languages/m/hello-mcsbl.mcsbl) | No | Yes | No | | | |
 | MDL | Lisp | [hello-mdl.mud](../languages/m/hello-mdl.mud) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/MDL_%28programming_language%29) | |
 | MDL Molfile | Data format | [hello-molfile.mol](../languages/m/hello-molfile.mol) | No | No | No | | [en](https://en.wikipedia.org/wiki/Chemical_table_file) | |
@@ -99,8 +107,10 @@
 | MDX (Markdown with JSX) | Markup and styling | [hello-mdx-markdown.mdx](../languages/m/hello-mdx-markdown.mdx) | No | Yes | No | | | |
 | MeawLang | Themed | [hello-meawlang.meaw](../esolang/m/hello-meawlang.meaw) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/MeawLang) · adapted |
 | Mechanicum | Themed | [hello-mechanicum.mechanicum](../esolang/m/hello-mechanicum.mechanicum) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Mechanicum) · adapted |
+| MechaniQue | Other | [hello-mechanique.mq](../languages/m/hello-mechanique.mq) | No | | No | | | |
 | MEI (Music Encoding Initiative) | Graphics, audio and diagrams | [hello-mei.mei](../languages/m/hello-mei.mei) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Music_Encoding_Initiative) | |
 | MEL (Maya) | Graphics, audio and diagrams | [hello-mel.mel](../languages/m/hello-mel.mel) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Maya_Embedded_Language) | |
+| Melody | Text processing and editors | [hello-melody.mdy](../languages/m/hello-melody.mdy) | No | No | No | | | |
 | MelonBasic | BASIC | [hello-melonbasic.mlb](../languages/m/hello-melonbasic.mlb) | No | Yes | No | | | |
 | Memescript | Themed | [hello-memescript.memescript](../esolang/m/hello-memescript.memescript) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Memescript) · adapted |
 | Memfuck | Brainfuck family | [hello-memfuck.memfuck](../esolang/m/hello-memfuck.memfuck) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Memfuck) · adapted |
@@ -123,10 +133,13 @@
 | Meson | Build and configuration | [hello-meson.build](../languages/m/hello-meson.build) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Meson_%28software%29) | |
 | Message Text (Windows) | Data format | [hello-message-text.mc](../languages/m/hello-message-text.mc) | No | No | No | | | |
 | Messyscript | Brainfuck family | [hello-messyscript.messyscript](../esolang/m/hello-messyscript.messyscript) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Messyscript) · adapted |
+| Meta-HTML | Template | [hello-meta-html.mhtml](../languages/m/hello-meta-html.mhtml) | No | Yes | No | | | |
+| MetaCard | Other | [hello-metacard.mc](../languages/m/hello-metacard.mc) | No | Yes | No | | | |
 | Metafont | Graphics, audio and diagrams | [hello-metafont.mf](../languages/m/hello-metafont.mf) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/METAFONT) | [en](https://en.wikipedia.org/wiki/Metafont) | |
 | MetaGlow | Other esoteric | [hello-metaglow.metaglow](../esolang/m/hello-metaglow.metaglow) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/MetaGlow) · adapted |
 | MetaGolfScript | Golfing | [hello-metagolfscript.metagolfscript](../esolang/m/hello-metagolfscript.metagolfscript) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/MetaGolfScript) · adapted |
 | Metal Shading Language | Hardware and GPU | [hello-metal.metal](../languages/m/hello-metal.metal) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Metal_%28API%29) | [en](https://en.wikipedia.org/wiki/Metal_%28API%29) | |
+| Metamath | Logic and proofs | [hello-metamath.mm](../languages/m/hello-metamath.mm) | No | | No | | [en](https://en.wikipedia.org/wiki/Metamath) | |
 | MetaPost | Graphics, audio and diagrams | [hello-metapost.mp](../languages/m/hello-metapost.mp) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/MetaPost) | [en](https://en.wikipedia.org/wiki/MetaPost) | |
 | Metatape | Two-dimensional | [hello-metatape.mt](../esolang/m/hello-metatape.mt) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Metatape) · adapted |
 | Methemetics | Other esoteric | [hello-methemetics.methemetics](../esolang/m/hello-methemetics.methemetics) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Methemetics) · copied |
@@ -135,6 +148,7 @@
 | MeTTa | Logic and proofs | [hello-metta.metta](../languages/m/hello-metta.metta) | No | Yes | No | | | |
 | MewMew | Other esoteric | [hello-mewmew.mewmew](../esolang/m/hello-mewmew.mewmew) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/MewMew) · adapted |
 | MEX (Maximus BBS) | General-purpose | [hello-maximus-mex.mex](../languages/m/hello-maximus-mex.mex) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Maximus_%28BBS%29) | |
+| mgmt (mcl) | Build and configuration | [hello-mgmt.mcl](../languages/m/hello-mgmt.mcl) | No | Yes | No | | | |
 | Mice in a maze | Two-dimensional | [hello-mice-in-a-maze.miceinamaze](../esolang/m/hello-mice-in-a-maze.miceinamaze) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Mice_in_a_maze) · adapted |
 | Michelson | General-purpose | [hello-michelson.tz](../languages/m/hello-michelson.tz) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Tezos) | |
 | Micro | Functional | [hello-micro.micro](../esolang/m/hello-micro.micro) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Micro) · adapted |
@@ -145,6 +159,7 @@
 | Microscript II | Golfing | [hello-microscript-ii.microscript2](../esolang/m/hello-microscript-ii.microscript2) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Microscript_II) · adapted |
 | Microsoft Excel 2003 XML (SpreadsheetML) | Data format | [hello-spreadsheetml.xls](../languages/s/hello-spreadsheetml.xls) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Microsoft_Office_XML_formats) | |
 | Microsoft Extended Color BASIC (CoCo 3) | BASIC | [hello-super-ecb.bas](../languages/s/hello-super-ecb.bas) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Color_BASIC) | |
+| Microsoft Visual Test | BASIC | [hello-visual-test.mst](../languages/v/hello-visual-test.mst) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Visual_Test) | |
 | Microsoft Word 2003 XML (WordprocessingML) | Markup and styling | [hello-wordml.xml](../languages/w/hello-wordml.xml) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/Microsoft_Office_XML_formats) | |
 | Middle Manager | Joke | [hello-middle-manager.middlemanager](../esolang/m/hello-middle-manager.middlemanager) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Middle_Manager) · adapted |
 | Mierda | Brainfuck family | [hello-mierda.mierda](../esolang/m/hello-mierda.mierda) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Mierda) · adapted |
@@ -159,6 +174,7 @@
 | Millfork | General-purpose | [hello-millfork.mfk](../languages/m/hello-millfork.mfk) | No | Yes | No | | | |
 | MIME message | Data format | [hello-mime.mime](../languages/m/hello-mime.mime) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Multipurpose_Internet_Mail_Extensions) | [en](https://en.wikipedia.org/wiki/MIME) | |
 | MimerCode | General-purpose | [hello-mimercode.mimer](../languages/m/hello-mimercode.mimer) | No | Yes | No | | | |
+| Mimix Stream Language | Markup and styling | [hello-mimix-msl.msl](../languages/m/hello-mimix-msl.msl) | No | | No | | | |
 | Mimsy | Cell-based | [hello-mimsy.mimsy](../esolang/m/hello-mimsy.mimsy) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/Mimsy) · copied |
 | min | General-purpose | [hello-min.min](../languages/m/hello-min.min) | Yes | Yes | No | | | |
 | Minaac | Cell-based | [hello-minaac.minaac](../esolang/m/hello-minaac.minaac) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Minaac) · adapted |
@@ -207,11 +223,13 @@
 | mLite | Functional | [hello-mlite.m](../languages/m/hello-mlite.m) | No | Yes | No | | | |
 | mmCIF | Data format | [hello-mmcif.mmcif](../languages/m/hello-mmcif.mmcif) | No | No | No | | [en](https://en.wikipedia.org/wiki/Macromolecular_Crystallographic_Information_File) | |
 | MML (Ericsson AXE) | Industrial and robotics | [hello-mml-axe.mml](../languages/m/hello-mml-axe.mml) | No | No | No | | [en](https://en.wikipedia.org/wiki/AXE_telephone_exchange) | |
+| MMS (VMS) | Build and configuration | [hello-vms-mms.mms](../languages/v/hello-vms-mms.mms) | No | No | No | | | |
 | mn | General-purpose | [hello-mn.mn](../languages/m/hello-mn.mn) | No | Yes | No | | | |
 | MNNBFSL | Brainfuck family | [hello-mnnbfsl.mnnbfsl](../esolang/m/hello-mnnbfsl.mnnbfsl) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/MNNBFSL) · adapted |
 | Moaiscript | Stack-based | [hello-moaiscript.moaiscript](../esolang/m/hello-moaiscript.moaiscript) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Moaiscript) · adapted |
 | moar cheese &#58;3 | Queue-based | [hello-moar-cheese-3.moarcheese](../esolang/m/hello-moar-cheese-3.moarcheese) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Moar_cheese_:3) · copied |
 | Mochi | General-purpose | [hello-mochi.mochi](../languages/m/hello-mochi.mochi) | No | Yes | No | | | |
+| Mocklisp | Lisp | [hello-mocklisp.ml](../languages/m/hello-mocklisp.ml) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Gosling_Emacs) | |
 | Model 204 User Language | Database | [hello-model-204.m204](../languages/m/hello-model-204.m204) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Model_204) | |
 | Modelica | Mathematics and statistics | [hello-modelica.mo](../languages/m/hello-modelica.mo) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Modelica) | [en](https://en.wikipedia.org/wiki/Modelica) | |
 | ModiScript | General-purpose | [hello-modiscript.chai](../languages/m/hello-modiscript.chai) | No | Yes | Yes | | | |
@@ -243,8 +261,10 @@
 | Moonli | General-purpose | [hello-moonli.moonli](../languages/m/hello-moonli.moonli) | No | Yes | No | | | |
 | MoonRock | BASIC | [hello-moonrock.moo](../languages/m/hello-moonrock.moo) | No | Yes | No | | | |
 | MoonScript | General-purpose | [hello-moonscript.moon](../languages/m/hello-moonscript.moon) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Lua#Languages_that_compile_to_Lua) | |
+| Mops | General-purpose | [hello-mops.mops](../languages/m/hello-mops.mops) | No | Yes | No | | | |
 | MoreMathRPN | Stack-based | [hello-moremathrpn.moremathrpn](../esolang/m/hello-moremathrpn.moremathrpn) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/MoreMathRPN) · adapted |
 | Morfa | General-purpose | [hello-morfa.morfa](../languages/m/hello-morfa.morfa) | No | Yes | No | | | |
+| Morloc | Functional | [hello-morloc.loc](../languages/m/hello-morloc.loc) | No | | No | | | |
 | Morpho | Mathematics and statistics | [hello-morpho.morpho](../languages/m/hello-morpho.morpho) | No | Yes | No | | | |
 | Morse-Assembly-Language | Assembly and bytecode | [hello-morse-assembly-language.morseasm](../esolang/m/hello-morse-assembly-language.morseasm) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Morse-Assembly-Language) · adapted |
 | Morsefuck | Brainfuck family | [hello-morsefuck.morsefuck](../languages/m/hello-morsefuck.morsefuck) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Morsefuck) · adapted |
@@ -261,9 +281,11 @@
 | Move (Sui) | General-purpose | [hello-move.move](../languages/m/hello-move.move) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Diem_%28digital_currency%29#Move) | |
 | MoveIt | Other esoteric | [hello-moveit.moveit](../esolang/m/hello-moveit.moveit) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/MoveIt) · adapted |
 | Mox | Low-level | [hello-mox.mox](../esolang/m/hello-mox.mox) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Mox) · adapted |
+| mp4h | Template | [hello-mp4h.mp4h](../languages/m/hello-mp4h.mp4h) | Yes | Yes | No | | | |
 | MPD | General-purpose | [hello-mpd.mpd](../languages/m/hello-mpd.mpd) | No | Yes | No | | | |
 | MPE command file | Shell | [hello-mpe.cmdfile](../languages/m/hello-mpe.cmdfile) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/HP_Multi-Programming_Executive) | |
 | MPEG-DASH manifest | Data format | [hello-dash.mpd](../languages/d/hello-dash.mpd) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Dynamic_Adaptive_Streaming_over_HTTP) | [en](https://en.wikipedia.org/wiki/Dynamic_Adaptive_Streaming_over_HTTP) | |
+| MPI (Fuzzball MUCK) | Other | [hello-fuzzball-mpi.mpi](../languages/f/hello-fuzzball-mpi.mpi) | No | Yes | No | | | |
 | MPL2 | Markup and styling | [hello-mpl2.mpl](../languages/m/hello-mpl2.mpl) | Yes | No | No | | | |
 | MPS (linear programming) | Mathematics and statistics | [hello-mps.mps](../languages/m/hello-mps.mps) | No | No | No | | [en](https://en.wikipedia.org/wiki/MPS_%28format%29) | |
 | MPW Shell | Shell | [hello-mpw-shell.mpw](../languages/m/hello-mpw-shell.mpw) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Macintosh_Programmer's_Workshop) | |
@@ -278,6 +300,7 @@
 | muLISP | Lisp | [hello-mulisp.lsp](../languages/m/hello-mulisp.lsp) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/MuMATH) | |
 | Multiline | Other esoteric | [hello-multiline.multiline](../esolang/m/hello-multiline.multiline) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Multiline) · adapted |
 | MultiMarkdown | Markup and styling | [hello-multimarkdown.mmd](../languages/m/hello-multimarkdown.mmd) | Yes | No | No | | [en](https://en.wikipedia.org/wiki/MultiMarkdown) | |
+| MultiMUD QuestEngine | Games and interactive fiction | [hello-multimud-questengine.quest](../languages/m/hello-multimud-questengine.quest) | No | | No | | | |
 | MultiScript | High-level | [hello-multiscript.multiscript](../esolang/m/hello-multiscript.multiscript) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/MultiScript) · copied |
 | MultiStacker | Stack-based | [hello-multistacker.stkr](../esolang/m/hello-multistacker.stkr) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/MultiStacker) · adapted |
 | MUMPS | General-purpose | [hello-mumps.m](../languages/m/hello-mumps.m) | No | Yes | No | [it](https://it.wikipedia.org/wiki/MUMPS) | [en](https://en.wikipedia.org/wiki/MUMPS) | |

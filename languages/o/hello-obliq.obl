@@ -1,0 +1,2 @@
+wr_putText(wr_stdout, "Hello, world!\n");
+wr_flush(wr_stdout);

@@ -1,0 +1,5 @@
+@python(out: greeting: str)
+greeting = "Hello, world!"
+
+@python(in: greeting: str)
+print(greeting)

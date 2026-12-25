@@ -1,0 +1,5 @@
+record(stringin, "greeting") {
+  field(DESC, "Greeting")
+  field(VAL, "Hello, world!")
+  field(PINI, "YES")
+}

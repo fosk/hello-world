@@ -1,0 +1,11 @@
+program
+
+stream output to "std_out";
+
+box hello
+in  (s::string)
+out (s'::string, o::string)
+match
+  s -> (s, s ++ "\n");
+
+wire hello (hello.s' initially "Hello, world!") (hello.s, output);

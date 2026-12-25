@@ -1,0 +1,11 @@
+% Planc for Norsk Data ND-100
+module hello
+integer array : stack (0:1000)
+
+program : main
+   inistack stack
+   output (1, 'a', 'Hello, world!$')
+endroutine main
+
+endmodule
+$eof

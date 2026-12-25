@@ -1,0 +1,3 @@
+LET Message := concat("Hello, world", "!");
+LET Greeting := "Hello, world!";
+EOF

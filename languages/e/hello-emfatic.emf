@@ -1,0 +1,6 @@
+@namespace(uri="http://example.org/hello", prefix="hello")
+package hello;
+
+class Greeting {
+  attr String text = "Hello, world!";
+}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<sbe:messageSchema xmlns:sbe="http://fixprotocol.io/2016/sbe" package="hello" id="1" version="0" semanticVersion="1.0" description="Hello, world!" byteOrder="littleEndian">
+  <types>
+    <composite name="messageHeader" description="Message identifiers and length of message root">
+      <type name="blockLength" primitiveType="uint16"/>
+      <type name="templateId" primitiveType="uint16"/>
+      <type name="schemaId" primitiveType="uint16"/>
+      <type name="version" primitiveType="uint16"/>
+    </composite>
+    <type name="Greeting" primitiveType="char" length="13" characterEncoding="US-ASCII"/>
+  </types>
+  <sbe:message name="Hello" id="1">
+    <field name="greeting" id="1" type="Greeting"/>
+  </sbe:message>
+</sbe:messageSchema>

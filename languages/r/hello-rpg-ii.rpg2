@@ -1,0 +1,6 @@
+     H
+     F* Prints the greeting on the first page
+     FPRINTER O   F     132            PRINTER
+     C                     SETON                     LR
+     OPRINTER H  01     1P
+     O                                   13 'Hello, world!'

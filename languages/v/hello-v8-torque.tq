@@ -1,0 +1,6 @@
+namespace test {
+  @export
+  macro Hello(): void {
+    Print('Hello, world!');
+  }
+}

@@ -1,0 +1,4 @@
+; Script of the Procomm Plus terminal program
+proc main
+   usermsg "Hello, world!"
+endproc

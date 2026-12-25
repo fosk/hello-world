@@ -1,0 +1,10 @@
+;;; Emacs SRecode template
+set mode "default"
+
+context file
+
+template greeting :blank
+"Insert the greeting."
+----
+Hello, world!
+----

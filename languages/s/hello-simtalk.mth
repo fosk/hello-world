@@ -1,0 +1,4 @@
+is
+do
+  print "Hello, world!";
+end;

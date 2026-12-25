@@ -1,0 +1,7 @@
+! VAX Text Processing Utility
+PROCEDURE hello
+  MESSAGE ("Hello, world!");
+ENDPROCEDURE;
+
+hello;
+QUIT;

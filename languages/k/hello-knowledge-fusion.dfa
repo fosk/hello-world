@@ -1,0 +1,7 @@
+#! NX/KF 4.0
+DefClass: hello (ug_base_part);
+
+(boolean) greeting: @{
+  ug_printValue("Hello, world!");
+  true;
+};

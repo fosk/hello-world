@@ -1,0 +1,4 @@
+(module
+  (define (main)
+    (println "Hello, world!")
+    (return 0)))

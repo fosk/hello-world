@@ -1,0 +1,5 @@
+%% Fuzzy Relational Inference Language, list-based Prolog
+((hello)
+   (pp 'Hello, world!'))
+
+?((hello))

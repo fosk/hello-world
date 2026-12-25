@@ -1,0 +1,7 @@
+# Greets every player who enters the room
+ROOM 2123 ASSIGN
+
+on ENTER_ROOM
+{
+  STR_TO_CHAR "Hello, world!";
+}

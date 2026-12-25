@@ -2,16 +2,18 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · **Z** · [Other scripts](other.md)
 
-39 languages, 14 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+45 languages, 14 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
+| Z-C | General-purpose | [hello-z-c.zc](../languages/z/hello-z-c.zc) | No | Yes | No | | | |
 | z++ | High-level | [hello-zplusplus.zpp](../esolang/z/hello-zplusplus.zpp) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Z%2B%2B) · copied |
 | z2 | General-purpose | [hello-z2.z2](../languages/z/hello-z2.z2) | No | Yes | No | | | |
 | Zalgo | Stack-based | [hello-zalgo.zalgo](../esolang/z/hello-zalgo.zalgo) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Zalgo) · copied |
 | ZecZec | Other esoteric | [hello-zeczec.zeczec](../esolang/z/hello-zeczec.zeczec) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/ZecZec) · copied |
 | Zeek | General-purpose | [hello-zeek.zeek](../languages/z/hello-zeek.zeek) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Zeek) | |
 | Zen C | General-purpose | [hello-zen-c.zc](../languages/z/hello-zen-c.zc) | No | Yes | No | | | |
+| Zeno | General-purpose | [hello-zeno.zen](../languages/z/hello-zeno.zen) | No | Yes | No | | | |
 | ZenScript | Games and interactive fiction | [hello-zenscript.zs](../languages/z/hello-zenscript.zs) | No | Yes | No | | | |
 | Zephir | General-purpose | [hello-zephir.zep](../languages/z/hello-zephir.zep) | No | Yes | No | [it](https://it.wikipedia.org/wiki/PHP) | [en](https://en.wikipedia.org/wiki/PHP) | |
 | Zepto | Lisp | [hello-zepto.zp](../languages/z/hello-zepto.zp) | No | Yes | No | | | |
@@ -29,17 +31,21 @@
 | ZIMPL | Logic and proofs | [hello-zimpl.zpl](../languages/z/hello-zimpl.zpl) | No | Yes | No | | | |
 | Zinc (Warcraft III) | Games and interactive fiction | [hello-warcraft-zinc.zn](../languages/w/hello-warcraft-zinc.zn) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Warcraft_III%3A_Reign_of_Chaos) | [en](https://en.wikipedia.org/wiki/Warcraft_III:_Reign_of_Chaos) | |
 | zkl | General-purpose | [hello-zkl.zkl](../languages/z/hello-zkl.zkl) | No | Yes | No | | | |
+| zMUD script | Games and interactive fiction | [hello-zmud.txt](../languages/z/hello-zmud.txt) | No | Yes | No | | | |
 | Zoea | General-purpose | [hello-zoea.zoea](../languages/z/hello-zoea.zoea) | No | Yes | No | | | |
 | Zoem | Template | [hello-zoem.azm](../languages/z/hello-zoem.azm) | Yes | Yes | No | | | |
 | ZOMBIE | Other esoteric | [hello-zombie.zombie](../languages/z/hello-zombie.zombie) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/ZOMBIE) |
+| ZON (Zig Object Notation) | Data format | [hello-zon.zon](../languages/z/hello-zon.zon) | No | No | No | | | |
 | Zonnon | General-purpose | [hello-zonnon.znn](../languages/z/hello-zonnon.znn) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Zonnon) | |
 | Zoomscript | General-purpose | [hello-zoomscript.zoom](../languages/z/hello-zoomscript.zoom) | No | Yes | No | | | |
+| Zope Page Templates | Template | [hello-zope-zpt.pt](../languages/z/hello-zope-zpt.pt) | No | | No | [it](https://it.wikipedia.org/wiki/Zope_3) | [en](https://en.wikipedia.org/wiki/Zope) | |
 | ZPL (Zebra) | Other | [hello-zpl.zpl](../languages/z/hello-zpl.zpl) | No | No | No | | [en](https://en.wikipedia.org/wiki/Zebra_Programming_Language) | |
 | ZScript (GZDoom) | Games and interactive fiction | [hello-zscript.zs](../languages/z/hello-zscript.zs) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/List_of_Doom_ports) | |
 | Zsh | Shell | [hello-zsh.zsh](../languages/z/hello-zsh.zsh) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Zsh) | [en](https://en.wikipedia.org/wiki/Z_shell) | |
 | ZSharp | General-purpose | [hello-zsharp.zsharp](../languages/z/hello-zsharp.zsharp) | No | Yes | No | | | |
 | ZTOALC L | Other esoteric | [hello-ztoalc-l.ztoalc](../esolang/z/hello-ztoalc-l.ztoalc) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/ZTOALC_L) · adapted |
 | ZUML (ZK) | Markup and styling | [hello-zuml.zul](../languages/z/hello-zuml.zul) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/ZK_%28framework%29) | |
+| Zuo | Lisp | [hello-zuo.zuo](../languages/z/hello-zuo.zuo) | No | Yes | No | | | |
 | ZX Spectrum BASIC | BASIC | [hello-zx-spectrum-basic.bas](../languages/z/hello-zx-spectrum-basic.bas) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Sinclair_BASIC) | [en](https://en.wikipedia.org/wiki/Sinclair_BASIC) | |
 | ZYXBasic | Other esoteric | [hello-zyxbasic.txt](../esolang/z/hello-zyxbasic.txt) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/ZYXBasic) · copied |
 | Zz | General-purpose | [hello-zz.zz](../languages/z/hello-zz.zz) | No | Yes | No | | | |

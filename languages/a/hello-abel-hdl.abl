@@ -1,0 +1,10 @@
+MODULE hello
+TITLE 'Hello, world!'
+
+  A, B  PIN;
+  Y     PIN ISTYPE 'COM';
+
+EQUATIONS
+  Y = A & B;
+
+END hello

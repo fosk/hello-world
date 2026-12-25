@@ -1,0 +1,19 @@
+! Transaction Application Language for the NonStop systems
+?NOLIST
+?SOURCE $SYSTEM.SYSTEM.EXTDECS0 (INITIALIZER, MYTERM, OPEN, WRITE, STOP)
+?LIST
+
+PROC hello MAIN;
+BEGIN
+  INT .term^name[0:11];
+  INT  term;
+  STRING .text[0:12] := "Hello, world!";
+  INT .buffer[0:6];
+  STRING .sbuffer := @buffer '<<' 1;
+
+  CALL INITIALIZER;
+  CALL MYTERM(term^name);
+  CALL OPEN(term^name, term);
+  sbuffer ':=' text FOR 13;
+  CALL WRITE(term, buffer, 13);
+END;

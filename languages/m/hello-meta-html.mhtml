@@ -1,0 +1,2 @@
+<set-var greeting="Hello, world!">
+<get-var greeting>

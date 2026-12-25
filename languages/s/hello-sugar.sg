@@ -1,0 +1,13 @@
+@module helloworld
+	@class HelloWorld
+	| Shows the greeting
+		@property message
+
+		@constructor
+			message = "Hello, world!"
+		@end
+
+		@method say
+			alert (message)
+		@end
+	@end

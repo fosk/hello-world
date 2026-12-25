@@ -1,0 +1,2 @@
+' Script of ArcView GIS 3
+MsgBox.Info("Hello, world!", "Greeting")

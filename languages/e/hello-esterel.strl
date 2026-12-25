@@ -1,0 +1,6 @@
+module HELLO:
+output GREETING : string;
+
+emit GREETING("Hello, world!")
+
+end module

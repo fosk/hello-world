@@ -1,0 +1,4 @@
+frag greeting()
+  p Hello, world!
+
+greeting()

@@ -1,0 +1,22 @@
+maintenance:
+  title: Greeting;;
+  mlmname: hello;;
+  arden: Version 2.5;;
+  version: 1.00;;
+  institution: None;;
+  author: Unknown;;
+  specialist: ;;
+  date: 2026-01-01;;
+  validation: testing;;
+library:
+  purpose: Writes a greeting;;
+  explanation: Always concludes true;;
+  keywords: greeting;;
+  citations: ;;
+knowledge:
+  type: data_driven;;
+  data: ;;
+  evoke: ;;
+  logic: conclude true;;
+  action: write "Hello, world!";;
+end:

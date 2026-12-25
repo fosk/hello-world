@@ -1,0 +1,2 @@
+% Embeddable lambda Prolog interpreter
+main _ :- print "Hello, world!".

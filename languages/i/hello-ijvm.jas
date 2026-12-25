@@ -1,0 +1,32 @@
+// IJVM of Tanenbaum's "Structured Computer Organization"
+.main
+	BIPUSH 0x48	// H
+	OUT
+	BIPUSH 0x65	// e
+	OUT
+	BIPUSH 0x6C	// l
+	OUT
+	BIPUSH 0x6C	// l
+	OUT
+	BIPUSH 0x6F	// o
+	OUT
+	BIPUSH 0x2C	// ,
+	OUT
+	BIPUSH 0x20
+	OUT
+	BIPUSH 0x77	// w
+	OUT
+	BIPUSH 0x6F	// o
+	OUT
+	BIPUSH 0x72	// r
+	OUT
+	BIPUSH 0x6C	// l
+	OUT
+	BIPUSH 0x64	// d
+	OUT
+	BIPUSH 0x21	// !
+	OUT
+	BIPUSH 0xA
+	OUT
+	HALT
+.end-main

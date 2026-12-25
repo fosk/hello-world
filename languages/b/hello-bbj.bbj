@@ -1,0 +1,3 @@
+rem BASIC on the Java virtual machine
+print "Hello, world!"
+release

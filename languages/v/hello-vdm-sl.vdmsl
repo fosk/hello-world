@@ -1,0 +1,8 @@
+module Hello
+exports all
+imports from IO all
+definitions
+operations
+  Run : () ==> ()
+  Run() == let - = IO`println("Hello, world!") in skip;
+end Hello

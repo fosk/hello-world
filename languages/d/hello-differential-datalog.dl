@@ -1,0 +1,3 @@
+output relation Greeting(text: string)
+
+Greeting("Hello, world!").

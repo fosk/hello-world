@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<xupdate:modifications version="1.0" xmlns:xupdate="http://www.xmldb.org/xupdate">
+  <xupdate:append select="/greetings">
+    <xupdate:element name="greeting">Hello, world!</xupdate:element>
+  </xupdate:append>
+</xupdate:modifications>

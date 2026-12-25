@@ -1,0 +1,2 @@
+<p xmlns:tal="http://xml.zope.org/namespaces/tal"
+   tal:content="string:Hello, world!">placeholder</p>

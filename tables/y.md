@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · **Y** · [Z](z.md) · [Other scripts](other.md)
 
-38 languages, 23 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+39 languages, 23 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -24,6 +24,7 @@
 | YASnippet | Text processing and editors | [hello-yasnippet.yasnippet](../languages/y/hello-yasnippet.yasnippet) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Emacs) | [en](https://en.wikipedia.org/wiki/Emacs) | |
 | YATDEL | Two-dimensional | [hello-yatdel.yatdel](../esolang/y/hello-yatdel.yatdel) | No | | Yes | | | [Esolang](https://esolangs.org/wiki/YATDEL) · adapted |
 | Ybc | Other esoteric | [hello-ybc.ybc](../esolang/y/hello-ybc.ybc) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Ybc) · adapted |
+| YCP (YaST) | General-purpose | [hello-ycp.ycp](../languages/y/hello-ycp.ycp) | No | Yes | No | | | |
 | Yecc | Parser generator | [hello-yecc.yrl](../languages/y/hello-yecc.yrl) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/Yacc) | [en](https://en.wikipedia.org/wiki/Yacc) | |
 | YEOOIIOOIOA | Functional | [hello-yeooiiooioa.yeooiiooioa](../esolang/y/hello-yeooiiooioa.yeooiiooioa) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/YEOOIIOOIOA) · copied |
 | Yes/No | Other esoteric | [hello-yes-no.yesno](../esolang/y/hello-yes-no.yesno) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Yes/No) · adapted |

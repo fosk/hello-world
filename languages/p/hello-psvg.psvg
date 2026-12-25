@@ -1,0 +1,4 @@
+<psvg width="200" height="50">
+  <var greeting="Hello, world!"/>
+  <text x="10" y="30">{greeting}</text>
+</psvg>

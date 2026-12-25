@@ -2,7 +2,7 @@
 
 [Symbols](symbols.md) · [0-9](0-9.md) · [A](a.md) · **B** · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other scripts](other.md)
 
-301 languages, 191 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
+318 languages, 191 verified. The [main README](../README.md#how-to-read-the-tables) explains the columns.
 
 | Language | Type | File | Verified | Turing complete | Esoteric | Wikipedia it | Wikipedia en | Esolang |
 |---|---|---|---|---|---|---|---|---|
@@ -14,7 +14,9 @@
 | B♯ | High-level | [hello-b-sharp-esolang.bsharp](../esolang/b/hello-b-sharp-esolang.bsharp) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/B%E2%99%AF) · copied |
 | B2 (Boost.Build) | Build and configuration | [hello-b2.jam](../languages/b/hello-b2.jam) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/Perforce_Jam) | |
 | B2C | Brainfuck family | [hello-b2c.b2c](../esolang/b/hello-b2c.b2c) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/B2C) · adapted |
+| B4A (Basic4android) | BASIC | [hello-b4a.bas](../languages/b/hello-b4a.bas) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Basic4android) | |
 | B4X | BASIC | [hello-b4x.b4x](../languages/b/hello-b4x.b4x) | No | Yes | No | | | |
+| Baan 4GL | Database | [hello-baan-4gl.bc](../languages/b/hello-baan-4gl.bc) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Baan_Corporation) | [en](https://en.wikipedia.org/wiki/Baan_Corporation) | |
 | Baba is program | Other esoteric | [hello-baba-is-program.babaisprogram](../esolang/b/hello-baba-is-program.babaisprogram) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Baba_is_program) · adapted |
 | Babababble | Other esoteric | [hello-babababble.babababble](../esolang/b/hello-babababble.babababble) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Babababble) · copied |
 | Babalang | Themed | [hello-babalang.baba](../esolang/b/hello-babalang.baba) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Babalang) · copied |
@@ -52,7 +54,9 @@
 | BASIC-256 | BASIC | [hello-basic256.kbs](../languages/b/hello-basic256.kbs) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Basic-256) | |
 | BASIC-PLUS | BASIC | [hello-basic-plus.bas](../languages/b/hello-basic-plus.bas) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/BASIC-PLUS) | |
 | BASIC09 | BASIC | [hello-basic09.b09](../languages/b/hello-basic09.b09) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/BASIC09) | |
+| Basic4GL | BASIC | [hello-basic4gl.gb](../languages/b/hello-basic4gl.gb) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Basic4GL) | |
 | Basic4ppc | BASIC | [hello-basic4ppc.sbp](../languages/b/hello-basic4ppc.sbp) | No | Yes | No | | | |
+| BASICODE | BASIC | [hello-basicode.bas](../languages/b/hello-basicode.bas) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Basicode) | [en](https://en.wikipedia.org/wiki/BASICODE) | |
 | Batch (DOS/Windows) | Shell | [hello-batch.bat](../languages/b/hello-batch.bat) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/File_batch) | [en](https://en.wikipedia.org/wiki/Batch_file) | [Esolang](https://esolangs.org/wiki/Batch) · adapted |
 | Bato | General-purpose | [hello-bato.bt](../languages/b/hello-bato.bt) | No | Yes | No | | | |
 | Bats | Build and configuration | [hello-bats.bats](../languages/b/hello-bats.bats) | Yes | Yes | No | | | |
@@ -61,13 +65,18 @@
 | Battlethought | Joke | [hello-battlethought.battlethought](../esolang/b/hello-battlethought.battlethought) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Battlethought) · adapted |
 | Bauberqueue | Queue-based | [hello-bauberqueue.bbq](../esolang/b/hello-bauberqueue.bbq) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Bauberqueue) · adapted |
 | Bawkbawk | Themed | [hello-bawkbawk.bawkbawk](../esolang/b/hello-bawkbawk.bawkbawk) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Bawkbawk) · adapted |
+| Baysick | BASIC | [hello-baysick.scala](../languages/b/hello-baysick.scala) | No | Yes | No | | | |
 | Bazel | Build and configuration | [hello-bazel.bazel](../languages/b/hello-bazel.bazel) | No | No | No | | [en](https://en.wikipedia.org/wiki/Bazel_%28software%29) | |
 | BazzBasic | BASIC | [hello-bazzbasic.bas](../languages/b/hello-bazzbasic.bas) | No | Yes | No | | | |
 | BBC BASIC | BASIC | [hello-bbc-basic.bbc](../languages/b/hello-bbc-basic.bbc) | No | Yes | No | [it](https://it.wikipedia.org/wiki/BBC_BASIC) | [en](https://en.wikipedia.org/wiki/BBC_BASIC) | |
 | BBCode | Markup and styling | [hello-bbcode.bbcode](../languages/b/hello-bbcode.bbcode) | Yes | No | No | [it](https://it.wikipedia.org/wiki/BBCode) | [en](https://en.wikipedia.org/wiki/BBCode) | |
+| BBj | BASIC | [hello-bbj.bbj](../languages/b/hello-bbj.bbj) | No | Yes | No | | | |
+| BBx | BASIC | [hello-bbx.bbx](../languages/b/hello-bbx.bbx) | No | Yes | No | | | |
 | bc (GNU) | Mathematics and statistics | [hello-bc.bc](../languages/b/hello-bc.bc) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/BC_%28linguaggio%29) | [en](https://en.wikipedia.org/wiki/Bc_%28programming_language%29) | |
 | BCDFuck | Brainfuck family | [hello-bcdfuck.bcdfuck](../esolang/b/hello-bcdfuck.bcdfuck) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/BCDFuck) · adapted |
 | BCPL | General-purpose | [hello-bcpl.bcpl](../languages/b/hello-bcpl.bcpl) | No | Yes | No | [it](https://it.wikipedia.org/wiki/BCPL) | [en](https://en.wikipedia.org/wiki/BCPL) | |
+| BCX BASIC | BASIC | [hello-bcx.bas](../languages/b/hello-bcx.bas) | No | Yes | No | | | |
+| Beads | General-purpose | [hello-beads.beads](../languages/b/hello-beads.beads) | No | Yes | No | | | |
 | Beam | Two-dimensional | [hello-beam.beam](../esolang/b/hello-beam.beam) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Beam) · copied |
 | Beancount | Data format | [hello-beancount.beancount](../languages/b/hello-beancount.beancount) | No | No | No | | | |
 | BeanShell | General-purpose | [hello-beanshell.bsh](../languages/b/hello-beanshell.bsh) | Yes | Yes | No | | [en](https://en.wikipedia.org/wiki/BeanShell) | |
@@ -87,6 +96,7 @@
 | Befudge | Two-dimensional | [hello-befudge.bfg](../esolang/b/hello-befudge.bfg) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Befudge) · adapted |
 | Befunge-93 | Two-dimensional | [hello-befunge.befunge](../languages/b/hello-befunge.befunge) | Yes | No | Yes | | [en](https://en.wikipedia.org/wiki/Befunge) | [Esolang](https://esolangs.org/wiki/Befunge) · adapted |
 | Behaviour | Other esoteric | [hello-behaviour.bhv](../esolang/b/hello-behaviour.bhv) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Behaviour) · adapted |
+| Bel | Lisp | [hello-bel.bel](../languages/b/hello-bel.bel) | No | Yes | No | | | |
 | Bell | Other esoteric | [hello-bell.bell](../esolang/b/hello-bell.bell) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Bell) · adapted |
 | Bellbase | High-level | [hello-bellbase.bellbase](../esolang/b/hello-bellbase.bellbase) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Bbe_doc_downloadable) · adapted |
 | Bend | Functional | [hello-bend.bend](../languages/b/hello-bend.bend) | No | Yes | No | | | |
@@ -118,6 +128,7 @@
 | BibTeX style language | Markup and styling | [hello-bst.bst](../languages/b/hello-bst.bst) | Yes | Yes | No | [it](https://it.wikipedia.org/wiki/BibTeX) | [en](https://en.wikipedia.org/wiki/BibTeX) | |
 | Bicep | Build and configuration | [hello-bicep.bicep](../languages/b/hello-bicep.bicep) | No | No | No | | | |
 | Bidiroop | Other esoteric | [hello-bidiroop.bidiroop](../esolang/b/hello-bidiroop.bidiroop) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Bidiroop) · copied |
+| Biferno | Template | [hello-biferno.bfr](../languages/b/hello-biferno.bfr) | No | Yes | No | | | |
 | Bifuck | Brainfuck family | [hello-bifuck.bifuck](../esolang/b/hello-bifuck.bifuck) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Bifuck) · adapted |
 | Bifus | Brainfuck family | [hello-bifus.bifus](../esolang/b/hello-bifus.bifus) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Bifus) · adapted |
 | BigBrain | Brainfuck family | [hello-bigbrain.bigbrain](../esolang/b/hello-bigbrain.bigbrain) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/BigBrain) · adapted |
@@ -150,6 +161,8 @@
 | BitZ | Brainfuck family | [hello-bitz.bitz](../esolang/b/hello-bitz.bitz) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/BitZ) |
 | BizOffers | Other esoteric | [hello-bizoffers.bizoffers](../esolang/b/hello-bizoffers.bizoffers) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/BizOffers) · adapted |
 | Blablafuck | Brainfuck family | [hello-blablafuck.blablafuck](../esolang/b/hello-blablafuck.blablafuck) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Blablafuck) · adapted |
+| BlackCoffee | General-purpose | [hello-blackcoffee.coffee](../languages/b/hello-blackcoffee.coffee) | No | Yes | No | | | |
+| Blacklight | General-purpose | [hello-blacklight.bl](../languages/b/hello-blacklight.bl) | No | Yes | No | | | |
 | BlackSpace (block characters) | Low-level | [hello-blackspace-esolang.blackspaceuni](../esolang/b/hello-blackspace-esolang.blackspaceuni) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/BlackSpace) · adapted |
 | Blade | Template | [hello-blade.blade.php](../languages/b/hello-blade.blade.php) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Laravel) | [en](https://en.wikipedia.org/wiki/Laravel) | |
 | Blast | General-purpose | [hello-blast.blast](../languages/b/hello-blast.blast) | No | Yes | No | | | |
@@ -164,6 +177,7 @@
 | BlitzPlus | BASIC | [hello-blitzplus.bb](../languages/b/hello-blitzplus.bb) | No | Yes | No | [it](https://it.wikipedia.org/wiki/Blitz_BASIC) | [en](https://en.wikipedia.org/wiki/Blitz_BASIC) | |
 | blo | High-level | [hello-blo.blo](../esolang/b/hello-blo.blo) | Yes | No | Yes | | | [Esolang](https://esolangs.org/wiki/Blo) · adapted |
 | blockdiag | Graphics, audio and diagrams | [hello-blockdiag.diag](../languages/b/hello-blockdiag.diag) | Yes | No | No | | | |
+| BlockML | Markup and styling | [hello-blockml.bml](../languages/b/hello-blockml.bml) | No | | No | | | |
 | BlooP | High-level | [hello-bloop.bloop](../languages/b/hello-bloop.bloop) | No | No | Yes | | [en](https://en.wikipedia.org/wiki/BlooP_and_FlooP) | |
 | Blub | Joke | [hello-blub.blub](../languages/b/hello-blub.blub) | Yes | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Blub) · adapted |
 | Blue | Assembly and bytecode | [hello-blue.blue](../languages/b/hello-blue.blue) | No | Yes | No | | | |
@@ -177,6 +191,8 @@
 | BMC Remedy (Action Request System) | Build and configuration | [hello-bmc-remedy.def](../languages/b/hello-bmc-remedy.def) | No | No | No | | [en](https://en.wikipedia.org/wiki/Remedy_Corporation) | |
 | BMFont | Graphics, audio and diagrams | [hello-bmfont.fnt](../languages/b/hello-bmfont.fnt) | No | No | No | | | |
 | BML | General-purpose | [hello-bml.bml](../languages/b/hello-bml.bml) | No | Yes | No | | | |
+| Bobo | General-purpose | [hello-bobo.bb](../languages/b/hello-bobo.bb) | No | Yes | No | | | |
+| bog | General-purpose | [hello-bog.bog](../languages/b/hello-bog.bog) | No | Yes | No | | | |
 | BogusForth | Stack-based | [hello-bogusforth.bogusforth](../esolang/b/hello-bogusforth.bogusforth) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/BogusForth) · copied |
 | Boi | Other esoteric | [hello-boi.boi](../esolang/b/hello-boi.boi) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Boi) · adapted |
 | Bolaga | Stack-based | [hello-bolaga.bolaga](../esolang/b/hello-bolaga.bolaga) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Bolaga) · adapted |
@@ -195,6 +211,7 @@
 | Borth | Stack-based | [hello-borth.borth](../esolang/b/hello-borth.borth) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/Borth) · adapted |
 | Bosque | Functional | [hello-bosque.bsq](../languages/b/hello-bosque.bsq) | No | Yes | No | | [en](https://en.wikipedia.org/wiki/Bosque_%28programming_language%29) | |
 | boxedLANG | High-level | [hello-boxedlang.bx](../esolang/b/hello-boxedlang.bx) | Yes | | Yes | | | [Esolang](https://esolangs.org/wiki/BoxedLANG) · adapted |
+| Boxer macro | Text processing and editors | [hello-boxer-macro.bm](../languages/b/hello-boxer-macro.bm) | No | | No | | | |
 | Boxes | Stack-based | [hello-boxes.boxes](../esolang/b/hello-boxes.boxes) | No | Yes | Yes | | | [Esolang](https://esolangs.org/wiki/Boxes) · adapted |
 | bpftrace | Text processing and editors | [hello-bpftrace.bt](../languages/b/hello-bpftrace.bt) | Yes | | No | | | |
 | BPMN | Build and configuration | [hello-bpmn.bpmn](../languages/b/hello-bpmn.bpmn) | Yes | No | No | [it](https://it.wikipedia.org/wiki/Business_Process_Model_and_Notation) | [en](https://en.wikipedia.org/wiki/Business_Process_Model_and_Notation) | |

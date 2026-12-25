@@ -1,0 +1,2 @@
+{ Script of the PIRCH IRC client }
+command('/display Hello, world!');

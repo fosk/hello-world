@@ -1,0 +1,6 @@
+native DISPLAY(string msg) = 0x43CFAA ?? 0;
+
+function main()
+{
+  DISPLAY("Hello, world!~n~")
+}

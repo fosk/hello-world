@@ -1,0 +1,3 @@
+# Script for the ircII client
+^alias hello echo Hello, world!
+hello
