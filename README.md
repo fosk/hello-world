@@ -21,7 +21,7 @@ node verify/verify.js
 
 It runs 1,698 programs and compares their output. It only makes sure that the others contain the text.
 
-At each push, [GitHub Actions](.github/workflows/verify.yml) runs this script and also runs 875 programs with their real compilers and interpreters on Linux, macOS and Windows. See [verify/README.md](verify/README.md) for the details.
+At each push, [GitHub Actions](.github/workflows/verify.yml) runs this script and also runs 872 programs with their real compilers and interpreters on Linux, macOS and Windows. See [verify/README.md](verify/README.md) for the details.
 
 ## How to read the tables
 

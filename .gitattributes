@@ -1,6 +1,7 @@
 * text=auto eol=lf
 *.bat text eol=crlf
 *.cmd text eol=crlf
+hello-u-boot.cmd text eol=lf
 hello-whitespace.ws -text
 *.png binary
 *.pdf -text
