@@ -1,0 +1,6 @@
+layerinfo "type" = "layout";
+layerinfo "name" = "Hello";
+
+function Page::print() {
+    print "Hello, world!";
+}

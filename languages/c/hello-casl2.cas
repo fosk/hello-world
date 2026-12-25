@@ -1,0 +1,6 @@
+MAIN    START
+        OUT     MSG,LEN
+        RET
+MSG     DC      'Hello, world!'
+LEN     DC      13
+        END

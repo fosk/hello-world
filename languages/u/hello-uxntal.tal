@@ -1,0 +1,13 @@
+( prints a string that ends with a zero, a byte at a time )
+|18 @Console/write
+
+|0100
+	;text
+	&loop
+		LDAk .Console/write DEO
+		INC2 LDAk ,&loop JCN
+	POP2
+	BRK
+
+@text
+	"Hello, 20 "world! 0a 00

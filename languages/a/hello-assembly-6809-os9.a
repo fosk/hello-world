@@ -1,0 +1,26 @@
+* Writes the text to the standard output of OS-9
+         nam   hello
+         ifp1
+         use   defsfile
+         endc
+
+         mod   size,name,Prgrm+Objct,Reent+1,start,msize
+         rmb   200
+msize    equ   .
+
+name     fcs   /hello/
+
+text     fcc   /Hello, world!/
+         fcb   $0D
+length   equ   *-text
+
+start    lda   #1
+         leax  text,pcr
+         ldy   #length
+         os9   I$WritLn
+         clrb
+         os9   F$Exit
+
+         emod
+size     equ   *
+         end

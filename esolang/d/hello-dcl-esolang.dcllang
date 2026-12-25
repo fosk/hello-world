@@ -1,0 +1,3 @@
+DIMENSION,main,nodein(in1),nodeout(out1).{
+ nodeout.write("Hello, world!").
+}

@@ -1,0 +1,10 @@
+/* writes the bytes of: Hello, world! */
+OUTPUT_FORMAT(binary)
+
+SECTIONS
+{
+  .data : {
+    BYTE(0x48) BYTE(0x65) BYTE(0x6C) BYTE(0x6C) BYTE(0x6F) BYTE(0x2C) BYTE(0x20)
+    BYTE(0x77) BYTE(0x6F) BYTE(0x72) BYTE(0x6C) BYTE(0x64) BYTE(0x21) BYTE(0x0A)
+  }
+}

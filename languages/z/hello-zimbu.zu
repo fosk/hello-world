@@ -1,0 +1,4 @@
+FUNC Main() int
+  IO.print("Hello, world!")
+  RETURN 0
+}

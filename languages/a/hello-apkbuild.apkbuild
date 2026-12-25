@@ -1,0 +1,7 @@
+pkgname=hello
+pkgver=1.0
+pkgrel=0
+pkgdesc="Hello, world!"
+url="https://example.org"
+arch="noarch"
+license="MIT"

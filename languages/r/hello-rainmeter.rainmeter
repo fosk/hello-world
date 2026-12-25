@@ -1,0 +1,6 @@
+[Rainmeter]
+Update=1000
+
+[MeterHello]
+Meter=String
+Text=Hello, world!

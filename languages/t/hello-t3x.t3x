@@ -1,0 +1,5 @@
+use t3x: t;
+
+do
+  t.write(T3X.SYSOUT, "Hello, world!\n", 14);
+end

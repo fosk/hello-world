@@ -1,0 +1,8 @@
+SCRIPT_START
+{
+NOP
+
+WAIT 0
+PRINT_STRING_NOW "Hello, world!" 5000 1
+}
+SCRIPT_END

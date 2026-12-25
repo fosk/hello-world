@@ -1,0 +1,5 @@
+class HelloWorld {
+    main() {
+        print("Hello, world!");
+    }
+}

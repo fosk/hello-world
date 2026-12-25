@@ -1,0 +1,16 @@
+@PROGRAM_NAME
+
+__QUANTUM__: 100
+__THREAD__: 1
+
+@predefined functions
+
+@initialize
+
+@main
+->A: {
+    print "Hello, world!"
+    end
+}
+
+@cleanup

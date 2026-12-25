@@ -1,6 +1,6 @@
 'use strict';
 // Interpreters for the programs in esolang/z. The README links the page with the rules of each language.
-const { mustMatch, dialect } = require('../lib/helpers.js');
+const { mustMatch, captured, dialect, accumulator } = require('../lib/helpers.js');
 
 module.exports = {
   // Zalgo
@@ -61,5 +61,37 @@ module.exports = {
       line = line % 2 ? line * 3 + 1 : line / 2;
     }
     return out;
+  },
+
+  // Зсруська bf
+  'hello-zsruska-bf.zsruska': dialect({
+    'управа': '>', 'улева': '<', 'ікремед': '+', 'дєкремед': '-', 'вивід': '.', 'уввід': ',', 'Пачак': '[',
+    'Кінць': ']',
+  }, 'word'),
+
+  // Zidryx myno
+  'hello-zidryx-myno.zidryx': source => {
+    const code = source.trimEnd(), shift = 26 - code.length % 26;
+    const python = code.replace(/[a-z]/gi, letter => {
+      const first = letter < 'a' ? 65 : 97;
+      return String.fromCharCode((letter.charCodeAt(0) - first + shift) % 26 + first);
+    });
+    return mustMatch(python, /^print\("(.*)"\)$/)[1];
+  },
+
+  // Zidsho
+  'hello-zidsho.zidsho': accumulator({ increment: 'i', decrement: 'd', print: 'o' }),
+
+  // ZeptoBasic
+  'hello-zeptobasic.zeptobasic': captured(/^print "(.*)"\n$/),
+
+  // 中文（繁體，台灣）
+  'hello-zhongwen-taiwan.zhongwentw': captured(/^輸出 "(.*)"\n$/),
+
+  // ZecZec
+  'hello-zeczec.zeczec': source => {
+    // The slash escapes the character after it.
+    const text = mustMatch(source, /^\(((?:\/.|[^/,()])*)\)\n$/)[1];
+    return text.replace(/\/(.)/g, '$1');
   },
 };

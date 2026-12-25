@@ -1,0 +1,5 @@
+module juvix;
+
+import Stdlib.Prelude open;
+
+main : IO := printStringLn "Hello, world!";

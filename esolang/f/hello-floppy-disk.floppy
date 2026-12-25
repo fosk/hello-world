@@ -1,0 +1,3 @@
+Insert disk into drive A and press any key
+WRITE “Hello, world!” diska.txt
+READ diska.txt

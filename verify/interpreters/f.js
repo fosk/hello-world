@@ -1,8 +1,8 @@
 'use strict';
 // Interpreters for the programs in esolang/f. The README links the page with the rules of each language.
 const {
-  STEP_LIMIT, mustMatch, sequence, literals, decimals, fromBits, popFrom, builtIn, matchBrackets, brainfuck,
-  dialect, accumulator, walk,
+  STEP_LIMIT, mustMatch, captured, sequence, literals, decimals, reversedString, fromBits, popFrom, builtIn,
+  matchBrackets, brainfuck, dialect, accumulator, walk,
 } = require('../lib/helpers.js');
 
 // Func: the program is a single expression made of calls. In Func++ each character is also a function
@@ -731,4 +731,87 @@ module.exports = {
 
   // FuckBrain
   'hello-fuckbrain.fuckbrain': source => brainfuck(mustMatch(source, /^[^#()]*$/)[0]),
+
+  // Farm
+  'hello-farm.farm': source => {
+    const [, program] = mustMatch(source, /^cock a doodle doo\n([\s\S]*)\nhowl\n$/);
+    return dialect(
+      { moo: '>', quack: '<', woof: '+', meow: '-', grunt: '.', gloup: ',', hiss: '[', blat: ']' }, 'word',
+    )(program);
+  },
+
+  // Fumber
+  'hello-fumber.fumber': source => {
+    const cells = {};
+    let pointer = 0, out = '';
+    for (const [, letter, command] of source.trim().matchAll(/9([^])|(.)/g)) {
+      if (letter) cells[pointer] = (cells[pointer] ?? 0) + letter.charCodeAt(0);
+      else if (command === '1') pointer++;
+      else if (command === '5') out += String.fromCharCode(cells[pointer]);
+      else throw Error('unknown command ' + command);
+    }
+    return out;
+  },
+
+  // Free2Edit
+  'hello-free2edit.f2e': literals(/p(.)/),
+
+  // FuSS
+  'hello-fuss.fuss': captured(/^<sysio>\nsysio\.print\("(.*)"\)\n$/),
+
+  // 💾
+  'hello-floppy-disk.floppy': captured(/^Insert disk into drive A and press any key\nWRITE “(.*)” diska\.txt\nREAD diska\.txt\n$/),
+
+  // F,u,c,k.
+  'hello-f-u-c-k.fuckdot': builtIn('f'),
+
+  // Falsebrain9Q+Fishload
+  'hello-falsebrain9q-plus-fishload.fb9qf': builtIn('H'),
+
+  // FuckTheBit
+  'hello-fuckthebit.fuckthebit': captured(/^(.*)\n$/),
+
+  // Fishheads
+  'hello-fishheads.fishheads': accumulator({ increment: 'i', decrement: 'd', print: 'c' }),
+
+  // FrancePROG
+  'hello-franceprog.franceprog': source => {
+    const [first, ...lines] = source.trimEnd().split('\n'), last = lines.pop();
+    if (first !== 'Alors en gros, on va commencer un programme.') throw Error('missing start');
+    if (last !== "Après, on arrête le programme un instant! C'est bien ça.") throw Error('missing end');
+    return lines.map(line => mustMatch(line, /^Ce serait bien si on écrivait «(.*)»\.$/)[1]).join('\n');
+  },
+
+  // FHC
+  'hello-fhc.fhc': builtIn('H'),
+
+  // FileSys
+  'hello-filesys.filesys': captured(/^mkdir \/var\nout "(.*)" > \/var\/message\.a\necho \/var\/message\.a\n$/),
+
+  // Functional deadfish~
+  'hello-functional-deadfish-tilde.fdeadfish': builtIn('w'),
+
+  // Funicoton
+  'hello-funicoton.funicoton': decimals(/=1,(\d+) '1\n?/),
+
+  // Fist
+  'hello-fist.fist': captured(/^\.(.*)\n$/),
+
+  // Functional (2008)
+  'hello-functional-2008.functional': captured(/^print\("(.*)"\)\n$/),
+
+  // Frosty
+  'hello-frosty.frosty': captured(/^\+0\/(.*)\/!0\/\n$/),
+
+  // Fun Craft
+  'hello-fun-craft.funcraft': captured(/^say (.*)\nexit\n$/),
+
+  // Flux (Esolangist)
+  'hello-flux-esolangist.fluxesolangist': reversedString(/^>0"(.*)"l,e@\n$/),
+
+  // Fallacy
+  'hello-fallacy.fallacy': source => {
+    const list = mustMatch(source, /^startscr\n\nout ([\d ]+) ascii end\n\nendscr\n$/)[1];
+    return String.fromCharCode(...list.split(' '));
+  },
 };

@@ -1,0 +1,5 @@
+module Hello {
+  control {
+    log("Hello, world!");
+  }
+}

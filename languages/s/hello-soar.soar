@@ -1,0 +1,6 @@
+sp {hello-world
+   (state <s> ^superstate nil)
+-->
+   (write |Hello, world!| (crlf))
+   (halt)
+}

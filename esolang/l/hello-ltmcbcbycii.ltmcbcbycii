@@ -1,0 +1,16 @@
+DO ACQUIRE "lib.std"
+DO MATERIALIZE $1 ^13
+DO $1 ^1: 72
+DO $1 ^2: 101
+DO $1 ^3: 108
+DO $1 ^4: 108
+DO $1 ^5: 111
+DO $1 ^6: 44
+DO $1 ^7: 32
+DO $1 ^8: 119
+DO $1 ^9: 111
+DO $1 ^10: 114
+DO $1 ^11: 108
+DO $1 ^12: 100
+DO $1 ^13: 33
+DO WRITE "<sout>" $1

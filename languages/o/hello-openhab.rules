@@ -1,0 +1,6 @@
+rule "Hello"
+when
+    System started
+then
+    logInfo("hello", "Hello, world!")
+end

@@ -1,0 +1,37 @@
+// OTC, of Peter Higginson's simulator, prints a character
+        LDA h
+        OTC
+        LDA e
+        OTC
+        LDA l
+        OTC
+        OTC
+        LDA o
+        OTC
+        LDA comma
+        OTC
+        LDA space
+        OTC
+        LDA w
+        OTC
+        LDA o
+        OTC
+        LDA r
+        OTC
+        LDA l
+        OTC
+        LDA d
+        OTC
+        LDA mark
+        OTC
+        HLT
+h       DAT 72
+e       DAT 101
+l       DAT 108
+o       DAT 111
+comma   DAT 44
+space   DAT 32
+w       DAT 119
+r       DAT 114
+d       DAT 100
+mark    DAT 33

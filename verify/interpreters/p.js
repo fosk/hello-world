@@ -1,9 +1,10 @@
 'use strict';
 // Interpreters for the programs in esolang/p. The README links the page with the rules of each language.
 const {
-  STEP_LIMIT, mustMatch, sequence, literals, decimals, reversedString, repeated, codeList, fromBits, popFrom,
-  builtIn, atomicNumber, matchBrackets, brainfuck, dialect, accumulator,
+  STEP_LIMIT, mustMatch, captured, sequence, literals, decimals, reversedString, repeated, codeList, fromBits,
+  popFrom, builtIn, atomicNumber, matchBrackets, brainfuck, dialect, accumulator,
 } = require('../lib/helpers.js');
+const readPng = require('../lib/png.js');
 
 module.exports = {
   // Pab
@@ -1015,4 +1016,218 @@ module.exports = {
 
   // ++Brainfuck
   'hello-plusplus-brainfuck.ppbf': source => brainfuck(mustMatch(source, /^[-+.\s]*$/)[0]),
+
+  // Poetic
+  'hello-poetic-esolang.ptc': source => {
+    // words longer than 9 letters give more than one digit
+    const digits = [...source.match(/[a-z']+/gi).map(word => {
+      const { length } = word.replaceAll("'", '');
+      return length === 10 ? '0' : String(length);
+    }).join('')].map(Number);
+    let program = '';
+    for (let i = 0; i < digits.length && digits[i]; i++) {
+      if (digits[i] === 9) throw Error('unexpected random value');
+      program += '[]+-><.,'[digits[i] - 1].repeat(digits[i] >= 3 && digits[i] <= 6 ? digits[++i] || 10 : 1);
+    }
+    return brainfuck(program);
+  },
+
+  // PNPL
+  'hello-pnpl.pnpl': source => {
+    let number = BigInt(source.replace(/\s/g, '')), program = '';
+    for (let prime = 2n; number > 1n; prime++) {
+      let composite = false, exponent = 0;
+      for (let i = 2n; i * i <= prime; i++) composite ||= prime % i === 0n;
+      if (composite) continue;
+      for (; number % prime === 0n; exponent++) number /= prime;
+      if (exponent) program += ['>', '<', '+', '-', '[', ']', ',', '.'][exponent - 1];
+    }
+    return brainfuck(program);
+  },
+
+  // PocketFuck
+  'hello-pocketfuck.png': file => dialect(
+    { '000': '+', '001': '-', '010': '>', '011': '<', 100: ',', 101: '.', 110: '[', 111: ']' }, 3,
+  )(readPng(file).pixels.flat().map(color => parseInt(color, 16).toString(2).padStart(24, '0')).join('')),
+
+  // PawPatroler
+  'hello-pawpatroler.pawpatroler': builtIn('A'),
+
+  // %
+  'hello-percent.percent': builtIn('%%'),
+
+  // Pu
+  'hello-pu.pu': builtIn('p'),
+
+  // Pu++
+  'hello-pu-plus-plus.pupp': builtIn('p'),
+
+  // ‰
+  'hello-per-mille.permille': captured(/^"(.*)"\.\n$/),
+
+  // Psychopaths
+  'hello-psychopaths.psychopaths': captured(/^print\("(.*)"\)\n$/),
+
+  // PISW
+  'hello-pisw.pisw': captured(/^Fun:\nStr:\n  (.*)\n$/),
+
+  // Passet
+  'hello-passet.passet': captured(/^royal_ \/ "(.*)"\nprint\(royal_\)\n$/),
+
+  // PrimeFuck
+  'hello-primefuck.primefuck': source => {
+    const primes = [];
+    for (let i = 2; primes.length < 2000; i++) if (primes.every(prime => i % prime)) primes.push(i);
+    let cell = 0, out = '';
+    for (const x of source.replace(/\s/g, '')) {
+      if (x === 'p') cell = primes[cell];
+      else if (x === 'd') cell >>= 1;
+      else if (x === '.') out += String.fromCharCode(cell);
+      else throw Error('unknown command ' + x);
+    }
+    return out;
+  },
+
+  // PaidFuck
+  'hello-paidfuck.paidfuck': source => brainfuck(source),
+
+  // PERPLEX
+  'hello-perplex.perplex': captured(/^10 EPC\n20 INSCRIBE "(.*)"\n30 CONCLUDE\n$/),
+
+  // Plis
+  'hello-plis.plis': captured(/^\?"(.*)"\.\n$/),
+
+  // %m
+  'hello-percent-m.percentm': captured(/^([^%]*)$/),
+
+  // Position
+  'hello-position.position': captured(/^\^\n(.*)\n$/),
+
+  // 'Python' is not recognized
+  'hello-python-is-not-recognized.pinr': literals(/\|(.)/),
+
+  // ParrBF
+  'hello-parrbf.parrbf': source => {
+    const cells = [];
+    let out = '';
+    for (const line of source.trimEnd().split('\n')) {
+      [...line].forEach((x, column) => {
+        const cell = cells[column] ?? 0;
+        if (x === '+') cells[column] = (cell + 1) % 256;
+        else if (x === '.') out += String.fromCharCode(cell);
+        else if (x !== ' ') throw Error('unknown command ' + x);
+      });
+    }
+    return out;
+  },
+
+  // Pește mort+
+  'hello-peste-mort-plus.pestemortplus': accumulator({ increment: 'c', decrement: 's', print: 'd' }),
+
+  // Plus+
+  'hello-plus-plus-variant.plusplusv': source => fromBits(BigInt(source).toString(2).padStart(8 * Math.ceil(BigInt(source).toString(16).length / 2), '0'), 8),
+
+  // Policy Policy
+  'hello-policy-policy.policypolicy': captured(/^⒉R\n(.*)\n$/),
+
+  // Pylongolf
+  'hello-pylongolf.pylongolf': captured(/^"(.*)"\)\n$/),
+
+  // Python but it's trash
+  'hello-python-but-its-trash.pytrash': source => {
+    const strings = mustMatch(source, /^print\((.*)\)\n$/)[1].split('+').map(x => mustMatch(x, /^"([^"]*)"$/)[1]);
+    if (strings.some(x => /\S\s|\s\S/.test(x))) throw Error('whitespace next to other characters');
+    return strings.join('');
+  },
+
+  // Πie
+  'hello-pi-e.pie': dialect({ 1: '>', 0: '<', 'Π': '+', i: '-', e: '.', ',': ',', '[': '[', ']': ']' }),
+
+  // Pico Scheme
+  'hello-pico-scheme.picoscheme': captured(/^\(display "(.*)"\)\n\(newline\)\n$/),
+
+  // Pycone
+  'hello-pycone.pycone': captured(/^\[0\]: print\("(.*)"\)\n$/),
+
+  // 嘭！哐！叮！呲！咣！
+  'hello-peng-kuang-ding-ci-guang.pkdcg': accumulator({ increment: '嘭', decrement: '哐', square: '叮', print: '咣', skip: '！' }),
+
+  // Python But WORST
+  'hello-python-but-worst.pyworst': captured(/^print\('(.*)'\)\n1\/0\n$/),
+
+  // %^2^-1
+  'hello-percent-square-reciprocal.simplent': source => {
+    // The accumulator is always a power of ten: only its exponent is needed.
+    let exponent = 0, out = '';
+    for (const x of source.replace(/\s/g, '')) {
+      if (x === 's') exponent -= 2;
+      else if (x === 'i') exponent -= 3;
+      else if (x === 'm') exponent *= 2;
+      else if (x === 'p') exponent = -exponent;
+      else if (x === 'e') out += String.fromCharCode(exponent);
+      else if (x === "'") exponent = 0;
+      else throw Error('unknown command ' + x);
+      if (Math.abs(exponent) > 3003) exponent = 0;
+    }
+    return out;
+  },
+
+  // Peyo
+  'hello-peyo.peyo': captured(/^10 PRINT "(.*)"\n$/),
+
+  // PlainCore
+  'hello-plaincore.plaincore': captured(/^set a "(.*)"\nout a\n$/),
+
+  // Pyline
+  'hello-pyline.pyline': captured(/^print\("(.*)"\)\n$/),
+
+  // Pyline Classic
+  'hello-pyline-classic.pylineclassic': captured(/^print\("(.*)"\)\n$/),
+
+  // Parse this sic
+  'hello-parse-this-sic.parsethissic': captured(/^\((.*)&\)\*=\n$/),
+
+  // ParScript
+  'hello-parscript.parscript': captured(/^\((.*)\)p\n$/),
+
+  // PIKOlang
+  'hello-pikolang.pikolang': captured(/^#"(.*)"&;\n$/),
+
+  // Prompt
+  'hello-prompt.prompt': captured(/^Print "(.*)" to the screen and halt\.\n$/),
+
+  // 'Python' is not recognized as an internal or external command, operable program or batch file.
+  'hello-python-is-not-recognized-as-a-command.pinrc': literals(/\\(.)/),
+
+  // +++
+  'hello-plus-plus-plus.plusplusplus': decimals(/(\d+) !\$ ?/),
+
+  // Pointer Calculus
+  'hello-pointer-calculus.pointercalculus': decimals(/out &(\d+)\.;\n?/),
+
+  // Powder
+  'hello-powder.powder': source => {
+    const { output } = JSON.parse(source);
+    return Object.keys(output).map((key, i) => {
+      if (+key !== i + 1) throw Error('unexpected key ' + key);
+      return String.fromCharCode(output[key]);
+    }).join('');
+  },
+
+  // Printscript
+  'hello-printscript.printscript': captured(/^print "(.*)"\n$/),
+
+  // Pancakes
+  'hello-pancakes.pancakes': captured(/^"(.*)\\n" putstring\n$/),
+
+  // Parking lot
+  'hello-parking-lot.parkinglot': source => {
+    const [, columns, cars] = mustMatch(source, /^The parking lot has 1 rows and (\d+) columns\n([^]*)$/);
+    const places = Array(+columns).fill('');
+    sequence(/There's a car at \(1,(\d+)\)\nThe car pays \$(\d+) to park\n?/, ([, place, code]) => {
+      places[place - 1] = String.fromCharCode(code);
+      return '';
+    })(cars);
+    return places.join('') + '\n';
+  },
 };

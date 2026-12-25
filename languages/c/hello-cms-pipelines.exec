@@ -1,0 +1,2 @@
+/* REXX */
+'PIPE literal Hello, world! | console'

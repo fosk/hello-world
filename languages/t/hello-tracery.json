@@ -1,0 +1,5 @@
+{
+  "origin": ["#greeting#, #name#!"],
+  "greeting": ["Hello"],
+  "name": ["world"]
+}

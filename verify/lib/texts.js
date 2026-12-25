@@ -20,12 +20,14 @@ const petscii = source => {
 };
 
 const TEXTS = {
+  'hello-retro.retro': source => mustMatch(source, /^'(\S+) s:put nl\n$/)[1].replaceAll('_', ' '),
   'hello-2kwlang.2kwlang': strings,
   'hello-addsubjump.addsubjump': codes(/^\.data H: ([\d ]+) E:E/m),
   'hello-aendzirae.aendzirae': codes(/^x\{([\d,]+)\}/m),
   'hello-aetherc.aetherc': strings,
   'hello-asm-6502.a65': petscii,
   'hello-asm-6502-vic20.s': petscii,
+  'hello-autohotkey-v1.ahk': source => mustMatch(source, /^FileAppend, (.*)`n, \*$/m)[1].replace('`,', ','),
   'hello-bitbitjump.bitbitjump': codes(/H:([\d\s]+) -1$/m),
   'hello-cionom.cio': separateCodes(/^ +copy\*\[\+\]=c 0 \d+ (\d+)$/gm),
   'hello-dunka.dunka': codes(/^D ([\d-]+)$/m),

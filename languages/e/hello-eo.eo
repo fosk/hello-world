@@ -1,0 +1,5 @@
++alias org.eolang.io.stdout
+
+[args...] > app
+  stdout > @
+    "Hello, world!\n"

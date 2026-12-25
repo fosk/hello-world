@@ -1,0 +1,4 @@
+Cls
+Print "Hello, world!"
+WaitKey
+End

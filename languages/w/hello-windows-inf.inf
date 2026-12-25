@@ -1,0 +1,6 @@
+[Version]
+Signature="$Windows NT$"
+Provider=%Greeting%
+
+[Strings]
+Greeting="Hello, world!"

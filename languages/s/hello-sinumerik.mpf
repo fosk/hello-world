@@ -1,0 +1,3 @@
+MSG("Hello, world!")
+G4 F5
+M30

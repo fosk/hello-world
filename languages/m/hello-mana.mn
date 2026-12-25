@@ -1,0 +1,4 @@
+action Hello::init
+{
+  print("Hello, world!\n");
+}

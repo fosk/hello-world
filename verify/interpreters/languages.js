@@ -739,4 +739,131 @@ module.exports = {
     while (todo.length) out += todo.splice(Math.floor(Math.random() * todo.length), 1)[0] + '\n';
     return out;
   },
+
+  // Binary Lambda Calculus, with bytes
+  'hello-binary-lambda-calculus.blc8': source => {
+    // the only term is 0010, the identity: the rest of its byte is ignored and the rest of the input is its argument
+    if (source.charCodeAt(0) >> 4 !== 0b0010) throw Error('unknown term');
+    return source.slice(1);
+  },
+
+  // DUP
+  'hello-dup.dup': source => {
+    const stack = [], pop = popFrom(stack);
+    return sequence(/'(.)|(\d+)|,|\s/s, m => {
+      if (m[1]) stack.push(m[1].charCodeAt(0));
+      else if (m[2]) stack.push(+m[2]);
+      else if (m[0] === ',') return String.fromCharCode(pop());
+      return '';
+    })(source + ' ');
+  },
+
+  // Extended Brainfuck, type I: what follows @ is in the memory when the program starts
+  'hello-extended-brainfuck.ebf': source => {
+    const at = source.indexOf('@'), program = source.slice(0, at), tape = [...source.slice(at + 1)].map(c => c.charCodeAt(0));
+    const loop = mustMatch(program, /^\[([.>]*)\]$/)[1];
+    let pointer = 0, out = '';
+    while (tape[pointer]) {
+      for (const command of loop) {
+        if (command === '.') out += String.fromCharCode(tape[pointer]);
+        else pointer++;
+      }
+    }
+    return out;
+  },
+
+  // Little Man Computer, with the characters of Peter Higginson's simulator
+  'hello-little-man-computer.lmc': source => {
+    const lines = source.split('\n').map(line => line.replace(/\/\/.*/, '')).filter(line => line.trim());
+    const labels = {}, memory = lines.map((line, address) => {
+      const [, label, name, operand] = mustMatch(line, /^(\w*)\s+(LDA|OTC|HLT|DAT)(?:\s+(\w+))?$/);
+      if (label) labels[label] = address;
+      return { name, operand };
+    });
+    if (memory.length > 100) throw Error('the program is longer than the memory');
+    let accumulator = 0, out = '';
+    for (const { name, operand } of memory) {
+      if (name === 'HLT') return out;
+      if (name === 'LDA') accumulator = +memory[labels[operand]].operand;
+      else if (name === 'OTC') out += String.fromCharCode(accumulator);
+      else throw Error('data in the program');
+    }
+    throw Error('no HLT');
+  },
+
+  // Tracery
+  'hello-tracery.json': source => {
+    const rules = JSON.parse(source);
+    const expand = text => text.replace(/#(\w+)#/g, (_, name) => expand(rules[name][Math.floor(Math.random() * rules[name].length)]));
+    return expand('#origin#');
+  },
+
+  // TRAC
+  'hello-trac.trac': source => {
+    // #(name,argument...) calls a function, a comma in parentheses is part of an argument and ' ends the program
+    const [, name, text] = mustMatch(source, /^#\((\w+),\(([^()]*)\)\)'\n$/);
+    if (name !== 'ps') throw Error('unknown function ' + name);
+    return text;
+  },
+
+  // Uxntal
+  'hello-uxntal.tal': source => {
+    const memory = [], labels = {}, references = [], tokens = source.replace(/\(\s[^)]*\s\)/g, ' ').trim().split(/\s+/);
+    const codes = { BRK: 0x00, INC2: 0x21, POP2: 0x22, LDAk: 0x94, DEO: 0x17, JCN: 0x0d };
+    let address = 0, scope = '';
+    const put = byte => { memory[address++] = byte; };
+    for (const token of tokens) {
+      const rest = token.slice(1), name = rest[0] === '&' ? scope + '/' + rest.slice(1) : rest;
+      if (token[0] === '|') address = parseInt(rest, 16);
+      else if (token[0] === '@') labels[scope = rest] = address;
+      else if (token[0] === '&') labels[scope + '/' + rest] = address;
+      else if (token[0] === '$') address += parseInt(rest, 16);
+      else if (token[0] === '"') for (const c of rest) put(c.charCodeAt(0));
+      else if (token in codes) put(codes[token]);
+      else if (/^[0-9a-f]{2}$/.test(token)) put(parseInt(token, 16));
+      else if (/^[;.,]/.test(token)) {
+        put(token[0] === ';' ? 0xa0 : 0x80);
+        references.push([token[0], address, name]);
+        address += token[0] === ';' ? 2 : 1;
+      } else throw Error('unknown token ' + token);
+    }
+    // ; is an absolute address of two bytes, . is one in the first page and , is relative to the next instruction
+    for (const [kind, at, name] of references) {
+      if (!(name in labels)) throw Error('unknown label ' + name);
+      if (kind === ';') [memory[at], memory[at + 1]] = [labels[name] >> 8, labels[name] & 255];
+      else memory[at] = kind === '.' ? labels[name] : (labels[name] - at - 2) & 255;
+    }
+    const stack = [], pop = popFrom(stack), pop2 = () => pop() + pop() * 256, push2 = x => stack.push(x >> 8 & 255, x & 255);
+    let out = '';
+    for (let pc = 0x100, steps = 0; steps < STEP_LIMIT; steps++) {
+      const code = memory[pc++];
+      if (code === 0x00) return out;
+      else if (code === 0x80) stack.push(memory[pc++]);
+      else if (code === 0xa0) stack.push(memory[pc++], memory[pc++]);
+      else if (code === 0x21) push2(pop2() + 1);
+      else if (code === 0x22) pop2();
+      else if (code === 0x94) { const from = pop2(); push2(from); stack.push(memory[from]); }
+      else if (code === 0x17) { const device = pop(); if (device === 0x18) out += String.fromCharCode(pop()); }
+      else if (code === 0x0d) { const by = pop(); if (pop()) pc += by << 24 >> 24; }
+      else throw Error('unknown instruction ' + code);
+    }
+    throw Error('step limit');
+  },
+
+  // xEec
+  'hello-xeec.xeec': source => {
+    const tokens = source.trim().split(/\s+/), stack = [], pop = popFrom(stack);
+    let out = '';
+    for (let i = 0, steps = 0; i < tokens.length; i++) {
+      if (steps++ > STEP_LIMIT) throw Error('step limit');
+      const token = tokens[i];
+      if (/^h#\d+$/.test(token)) stack.push(+token.slice(2));
+      else if (/^h\$.$/.test(token)) stack.push(token.charCodeAt(2));
+      else if (token === 'o$') out += String.fromCharCode(stack.at(-1));
+      else if (token === 'p') pop();
+      else if (/^jn/.test(token)) { if (stack.length) i = tokens.indexOf('>' + token.slice(2)); }
+      else if (token[0] !== '>') throw Error('unknown command ' + token);
+    }
+    return out;
+  },
 };

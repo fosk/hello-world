@@ -1,0 +1,10 @@
+module Hello {
+    inherits {
+        Heron.Windows.Console;
+    }
+    methods {
+        Main() {
+            WriteLine("Hello, world!");
+        }
+    }
+}

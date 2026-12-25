@@ -1,0 +1,1 @@
+string GREETING=Hello, world!

@@ -1,0 +1,4 @@
+st = >>
+push "!dlrow ,olleH" into st
+while st != null:
+    outascii from st

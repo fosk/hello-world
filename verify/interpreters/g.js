@@ -1,6 +1,9 @@
 'use strict';
 // Interpreters for the programs in esolang/g. The README links the page with the rules of each language.
-const { STEP_LIMIT, mustMatch, sequence, literals, repeated, popFrom, builtIn, brainfuck, dialect, walk } = require('../lib/helpers.js');
+const {
+  STEP_LIMIT, mustMatch, captured, sequence, literals, reversedString, repeated, popFrom, builtIn, brainfuck,
+  dialect, phrases, accumulator, walk,
+} = require('../lib/helpers.js');
 
 module.exports = {
   // Gabuzomeu
@@ -346,5 +349,142 @@ module.exports = {
       else out += cells[pointer];
     }
     return out;
+  },
+
+  // Gen Alpha Brainrot
+  'hello-gen-alpha-brainrot.brainrot': dialect({
+    skibidi: '>', rizz: '<', sigma: '+', gyatt: '-', ohio: '.', blud: ',', grimaceshake: '[', fanumtax: ']',
+  }, 'line'),
+
+  // GERMAN
+  'hello-german.german': dialect({
+    RECHTS: '>', LINKS: '<', ADDITION: '+', SUBTRAKTION: '-', AUSGABE: '.', EINGABE: ',', SCHLEIFENANFANG: '[',
+    SCHLEIFENENDE: ']',
+  }, 'word'),
+
+  // Gf
+  'hello-gf.gf': phrases({ '❤️': '>', '💙': '<', '💜': '+', '💛': '-', '💚': '.', '🩵': ',', '🩶': '[', '🤍': ']' }),
+
+  // Gammascript
+  'hello-gammascript.gammascript': captured(/^write (.*)\n$/),
+
+  // Gora
+  'hello-gora.gora': captured(/^ex "(.*)"\n$/),
+
+  // 瓜
+  'hello-gua.gua': captured(/^([^瓜]*)$/),
+
+  // GLEE (GLEƎe🐈)
+  'hello-glee-cat.gleee': source => {
+    let open = false;
+    return brainfuck(source.replace(/eee?|./gu, token => {
+      if (token !== 'Ǝ') return { eee: '+', ee: '-', L: '>', G: '<', '🐈': '.', E: ',', ' ': '' }[token];
+      open = !open;
+      return open ? '[' : ']';
+    }));
+  },
+
+  // GlyphCode
+  'hello-glyphcode.glyphcode': accumulator({ increment: '⬆', decrement: '⬇', print: '❌', skip: '☀' }),
+
+  // Guh
+  'hello-guh.guh': source => {
+    const [, items] = mustMatch(source, /^guh (.*)\n(?:guh){5}\nguhguh\n$/);
+    return items.split(' ').map(item => item.length > 1 ? String.fromCharCode(+item) : item).reverse().join('');
+  },
+
+  // GridPointerFuck
+  'hello-gridpointerfuck.gridpointerfuck': accumulator({ increment: 'i', decrement: 'd', print: '.' }),
+
+  // Gopher (esolang)
+  'hello-gopher-esolang.gopheresolang': source => {
+    const steps = { '+': 1, '-': -1, '×': 4, '÷': -4, '^': 8, '@': -8, '?': 16, '!': -16, '&': 32, '%': -32, $: 64, '#': -64 };
+    let pointer = 0, out = '';
+    for (const x of mustMatch(source, /^(.*)=\n$/)[1]) {
+      if (x === '<') out += String.fromCharCode(pointer);
+      else if (x in steps) pointer += steps[x];
+      else throw Error('unknown command ' + x);
+    }
+    return out;
+  },
+
+  // Gamma
+  'hello-gamma-esolang.gammagreek': source => {
+    let value = 0;
+    return sequence(/\+(α+)\n?|!(β+)\n?|\$\n?/, ([, up, down]) => {
+      value += (up ?? '').length - (down ?? '').length;
+      return up || down ? '' : String.fromCharCode(value);
+    })(source);
+  },
+
+  // Gar
+  'hello-gar.gar': source => {
+    const stack = [], pop = popFrom(stack);
+    let out = '';
+    for (const line of source.trim().split('\n')) {
+      if (/^>+$/.test(line)) stack.push(line.length);
+      else if (line === '+') stack.push(pop() + pop());
+      else if (line === '*') stack.push(pop() * pop());
+      else if (line === ':') stack.push(...Array(2).fill(pop()));
+      else if (line === '&') stack.push(pop(), pop());
+      else if (line === ',,') out += String.fromCharCode(...stack.splice(0));
+      else throw Error('unknown command ' + line);
+    }
+    return out;
+  },
+
+  // geometryjunp
+  'hello-geometryjunp.geometryjunp': source => dialect({ '◢': '>', '▴': '<', _: '+', '▲': '-', '›': '.', '»': ',', '⦾': '[', '■': ']' })(
+    mustMatch(source, /^□([^\]]*)\]\n$/)[1]
+  ),
+
+  // Globglogabgalab
+  'hello-globglogabgalab.globglogabgalab': source => phrases({
+    'Dibble dabble shribble shrabble glibbi-glap shwap': '>',
+    'Shwabble dabble glibble glabble schribble shwap glab': '<', "I'm full of shwibbly kind": '+',
+    "I'm full of liber kind": '-', 'I am the yeast of thoughts and minds': '.', 'Simply delicious': ',',
+    'Ooh, ha ha ha, mmm, splendid': '[', 'Ohm, ha ha ha ha': ']',
+  })(mustMatch(source, /^I am the Globglogabgalab\.([^]*)$/)[1]),
+
+  // G Sharp
+  'hello-g-sharp-esolang.gsharp': captured(/^make main\[\n  print\["(.*)"\]\n\]\n$/),
+
+  // golfuck
+  'hello-golfuck.golfuck': captured(/^'(.*)\n$/),
+
+  // GolFunc
+  'hello-golfunc.golfunc': captured(/^\.P"(.*)\n$/),
+
+  // Glassman
+  'hello-glassman.glassman': captured(/^Let's paint a picture\nThey're calling her (.*)\nWoppity wop\n$/),
+
+  // GolferDream
+  'hello-golferdream.golferdream': reversedString(/^"(.*)"p\n$/),
+
+  // Gridify
+  'hello-gridify.gridify': reversedString(/^"(.*)"r@\n$/),
+
+  // gtltem
+  'hello-gtltem.gtltem': accumulator({ increment: '>', decrement: '<', print: '!' }),
+
+  // Gurling
+  'hello-gurling.gurling': captured(/^include io; io\.prn\("(.*)"\);\n$/),
+
+  // Greentext
+  'hello-greentext.greentext': captured(/^>mfw "(.*)"\n$/),
+
+  // Geom++
+  'hello-geom-plus-plus.geompp': source => {
+    const lines = source.split('\n'), [, text, name] = mustMatch(lines[2], /^nil \* \( " (.*) " \) > (\w+)$/);
+    if (lines[1] !== 'origin origin @ > _ ( origin origin @ > _ ) > nil') throw Error('nil is not defined');
+    if (lines[3] !== name + ' *') throw Error('unknown name ' + lines[3]);
+    return text;
+  },
+
+  // Gentzen
+  'hello-gentzen.gentzen': source => {
+    const lines = source.split('\n');
+    if (lines[2] !== 'main : () / ($1(iosys) |- $2(++));' || lines[4] !== '-> main;') throw Error('unexpected program');
+    return mustMatch(lines[3], /^main = \[x,y\] cut "(.*)" \[z\] outtext x z y;$/)[1];
   },
 };

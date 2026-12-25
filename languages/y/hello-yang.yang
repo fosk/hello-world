@@ -1,0 +1,9 @@
+module hello {
+  namespace "urn:example:hello";
+  prefix h;
+
+  leaf greeting {
+    type string;
+    default "Hello, world!";
+  }
+}

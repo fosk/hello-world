@@ -1,0 +1,3 @@
+Host hello
+    HostName localhost
+    RemoteCommand echo "Hello, world!"

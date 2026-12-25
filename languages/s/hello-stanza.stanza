@@ -1,0 +1,4 @@
+defpackage hello :
+  import core
+
+println("Hello, world!")

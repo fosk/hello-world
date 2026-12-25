@@ -1,0 +1,3 @@
+void InitMap () {
+    UIDisplayMessage(PlayerGroupAll(), c_messageAreaSubtitle, StringToText("Hello, world!"));
+}

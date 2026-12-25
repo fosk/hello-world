@@ -1,0 +1,11 @@
+module main
+  func start()
+    # Minimal initialization of the Hybrix framework console
+    console::init(io::tilemap_a)
+    var font_layer: tile_layer
+    font_layer <- new tile_layer(io::tilemap_a, io::tileset_a_addresses)
+    font_layer.load_tileset(art::fonts[0])
+
+    console::print("Hello, world!")
+  end func
+end module

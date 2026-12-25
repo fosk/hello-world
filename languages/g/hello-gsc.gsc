@@ -1,0 +1,4 @@
+main()
+{
+    iPrintLnBold( "Hello, world!" );
+}

@@ -1,0 +1,7 @@
+dml 1.4;
+
+device hello;
+
+method init() {
+    log info: "Hello, world!";
+}

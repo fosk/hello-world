@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jnlp spec="1.0+" href="hello.jnlp">
+  <information>
+    <title>Hello, world!</title>
+    <vendor>Hello</vendor>
+  </information>
+  <resources><jar href="hello.jar"/></resources>
+  <application-desc main-class="Hello"/>
+</jnlp>

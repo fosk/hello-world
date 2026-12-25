@@ -1,8 +1,8 @@
 'use strict';
 // Interpreters for the programs in esolang/c. The README links the page with the rules of each language.
 const {
-  mustMatch, sequence, literals, decimals, hexadecimals, fromBits, popFrom, brainfuck, dialect, accumulator, walk,
-  chicken,
+  mustMatch, captured, sequence, literals, decimals, hexadecimals, fromBits, popFrom, builtIn, brainfuck, dialect,
+  phrases, accumulator, walk, chicken,
 } = require('../lib/helpers.js');
 
 module.exports = {
@@ -737,4 +737,194 @@ module.exports = {
     }
     return out;
   },
+
+  // Chespirito
+  'hello-chespirito.chespirito': dialect({
+    chompiras: '>', chaparron: '<', chilindrina: '+', chiquitolina: '-', chanfle: '.', chapulin: ',',
+    chipote: '[', chillon: ']',
+  }, 'word'),
+
+  // Colonoscopy
+  'hello-colonoscopy.colonoscopy': phrases({
+    ';};': '>', ';{;': '<', ';;};': '+', ';;{;': '-', ';;;};': '.', ';;;{;': ',', '{{;': '[', '}};': ']',
+  }),
+
+  // 程式設計idioma
+  'hello-cheng-shi-she-ji-idioma.idioma': dialect({
+    '記憶體指標下一個': '>', 'Índice de memoria Anterior': '<', 'Byte Increment': '+', 'बाइट घटाना': '-',
+    'Byte de saída': '.', 'ইনপুট নিন': ',', 'Петля кронштейна одна': '[', 'ブラケットループ2': ']',
+  }, 'line'),
+
+  // C**
+  'hello-c-times-times.ctt': literals(/printc '(.)';\s*/),
+
+  // C-like language
+  'hello-c-like-language.clike': captured(/^printf\("(.*)\\n"\)\n$/),
+
+  // 😭🙏🥀
+  'hello-crying-praying-rose.cryrose': accumulator({ increment: '😭', decrement: '🥹', print: '🗣', skip: '\ufe0f' }),
+
+  // Cello
+  'hello-cello.cello': captured(/^#include "Cello\.h"\n\nint main\(int argc, char \*\*argv\) \{\n    println\("(.*)"\);\n    return 0;\n\}\n$/),
+
+  // Codeglass
+  'hello-codeglass.codeglass': source => {
+    let time = 0, out = '';
+    for (const [command] of source.replace(/\s/g, '').matchAll(/\$\(#\(\)\)|@\(\)|\*|./g)) {
+      time++;
+      if (command === '$(#())') out += String.fromCharCode(time - 1);
+      else if (command === '@()') time = 0;
+      else if (command !== '*') throw Error('unknown command ' + command);
+    }
+    return out;
+  },
+
+  // Coolfudge
+  'hello-coolfudge.coolfudge': source => {
+    const [, text] = mustMatch(source, /^s"(.*)",;@\n$/);
+    const stack = [...text];
+    let out = '';
+    // `;` repeats the comma until the stack is empty
+    while (stack.length) out += stack.pop();
+    return out;
+  },
+
+  // Cappuccino
+  'hello-cappuccino.cappuccino': captured(/^case Main \{\n    static float Main\(Integer args\[\]\) \{\n        System\.out\.println\("(.*)"\);\n    \}\n\}\n$/),
+
+  // 🗓Lang
+  'hello-calendar-lang.datelang': source => {
+    const python = sequence(/U\+(\d+)\/(\d+)\/(\d+)\n?/, ([, month, day, year]) => String.fromCharCode(+month + +day + +year))(source);
+    return mustMatch(python, /^print\('(.*)'\)$/)[1];
+  },
+
+  // Caker
+  'hello-caker.caker': source => {
+    const cells = {};
+    let head = 0, bits = '', out = '';
+    for (const x of source.replace(/\s/g, '')) {
+      const side = cells[head] ? 1 : -1;
+      if (x === 'ω') cells[head + side] = cells[head + side] ? 0 : 1;
+      else if (x === 'Ω') head += side;
+      else if (x === 'θ') bits += cells[head] ?? 0;
+      else if (x === 'Θ') {
+        out += String.fromCharCode(parseInt(bits, 2));
+        bits = '';
+      } else throw Error('unknown command ' + x);
+    }
+    return out;
+  },
+
+  // CIOL
+  'hello-ciol.ciol': captured(/^r(.*);\n$/),
+
+  // Cell
+  'hello-cell.cell': decimals(/(?:j0 )?a(\d+) \.\s*/),
+
+  // Cark
+  'hello-cark.cark': captured(/^([^*{}[\]]*)$/),
+
+  // ConstantLanguage()
+  'hello-constantlanguage.constantlanguage': captured(/^ConstantLanguage\("(.*)"\)\n$/),
+
+  // Chaotic Quartet 2: Electric Boogaloo
+  'hello-chaotic-quartet-2.chaoticquartet2': decimals(/a yells (\d+)\na shouts\n?/),
+
+  // Coders Coding Coders
+  'hello-coders-coding-coders.ccc': captured(/^PRINT "(.*)"\n$/),
+
+  // Collabi
+  'hello-collabi.collabi': captured(/^\((.*)\) PRINT\n$/),
+
+  // Csub
+  'hello-csub.csub': captured(/^int main\(\)\n\{\n    write\("(.*)"\);\n\}\n$/),
+
+  // Counting
+  'hello-counting.counting': captured(/^when 1\n    out "(.*)"\n    halt\n$/),
+
+  // CreativeScript v2
+  'hello-creativescript-v2.creativescript2': captured(/^say! (.*)\n$/),
+
+  // Cat (Language)
+  'hello-cat-language.catlanguage': captured(/^meow "(.*)"\n$/),
+
+  // Collab
+  'hello-collab.collab': captured(/^#"(.*)"o\n$/),
+
+  // CLEAR (esolang)
+  'hello-clear-esolang.clearesolang': captured(/^~\('(.*)'\)\*\n$/),
+
+  // Coolbeans
+  'hello-coolbeans.coolbeans': captured(/^>&#(.*)#\$\n$/),
+
+  // Cocomelon
+  'hello-cocomelon.cocomelon': captured(/^\*cocomelon intro\*\n"(.*)"\n$/),
+
+  // Cheese++
+  'hello-cheese-plus-plus.cheesepp': captured(/^Cheese\n    Wensleydale\(Swiss(.*)Swiss\)Brie\nNoCheese\n$/),
+
+  // CSOT
+  'hello-csot.csot': builtIn('h'),
+
+  // Cookie
+  'hello-cookie.cookie': source => {
+    const lines = source.trim().split('\n'), text = mustMatch(lines.splice(0, 1)[0], /^let Milk Dunked helloworld cookie be "(.*)"$/)[1];
+    const frame = [
+      'put helloworld cookie on Cookie tray',
+      'bake the cookies on Cookie tray',
+      'eat helloworld cookie from the tray',
+      'end the cooking',
+    ];
+    if (lines.join('|') !== frame.join('|')) throw Error('unexpected program');
+    return text;
+  },
+
+  // C@
+  'hello-c-at.cat-esolang': literals(/([^:\/$.])\./),
+
+  // Clockwise
+  'hello-clockwise.clockwise': source => {
+    // The pointer only turns clockwise; back in the first cell the program ends. The lowest bit of the value is sent out.
+    let value = 0, bits = '', started = false;
+    walk(source, {
+      '+': state => {
+        if (started && !state.x && !state.y) state.running = false;
+        else value++;
+        started = true;
+      },
+      '-': () => value--,
+      ';': () => { bits += value & 1; },
+      R: state => state.turn(-state.dy, state.dx),
+    });
+    return fromBits(bits, 7);
+  },
+
+  // Cable
+  'hello-cable.cable': captured(/^\[Print "(.*)"\]\n$/),
+
+  // Cedar--
+  'hello-cedar-minus-minus.cedarmm': captured(/^include IO\.\nIO::puts << "(.*)"\.\n$/),
+
+  // CAPI
+  'hello-capi.capi': captured(/^print `(.*)';\n$/),
+
+  // CTBASIC
+  'hello-ctbasic.ctbasic': captured(/^PRINT "(.*)"\n$/),
+
+  // CAESAR (esolang)
+  'hello-caesar-esolang.caesarlang': captured(/^save (.*);\nyell;\n$/),
+
+  // Collern
+  'hello-collern.collern': captured(/^\{(.*)\}¨¬\.\n$/),
+
+  // .CHE$$
+  'hello-chess-esolang.chesschess': source => {
+    // A square that holds a white pawn prints the text that is sent to it.
+    const [, piece, square, target, text] = mustMatch(source, /^@(.)(\w\d)\n&(\w\d)(.*)\n$/);
+    if (piece !== 'P' || square !== target) throw Error('there is no pawn on ' + target);
+    return text;
+  },
+
+  // CDE2+
+  'hello-cde2-plus.cde2': source => decimals(/PT(\d+)E:/)(mustMatch(source, /^(.*)EDE\n$/)[1]),
 };

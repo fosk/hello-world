@@ -1,0 +1,1 @@
+push "Hello, world!" print

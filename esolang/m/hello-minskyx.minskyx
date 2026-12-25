@@ -1,0 +1,26 @@
+c0 = 72
+outputascii(c0)
+c0 = 101
+outputascii(c0)
+c0 = 108
+outputascii(c0)
+c0 = 108
+outputascii(c0)
+c0 = 111
+outputascii(c0)
+c0 = 44
+outputascii(c0)
+c0 = 32
+outputascii(c0)
+c0 = 119
+outputascii(c0)
+c0 = 111
+outputascii(c0)
+c0 = 114
+outputascii(c0)
+c0 = 108
+outputascii(c0)
+c0 = 100
+outputascii(c0)
+c0 = 33
+outputascii(c0)

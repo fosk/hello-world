@@ -1,0 +1,4 @@
+Project hello {
+  database_type: 'PostgreSQL'
+  Note: 'Hello, world!'
+}

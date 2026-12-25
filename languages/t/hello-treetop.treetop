@@ -1,0 +1,5 @@
+grammar Hello
+  rule greeting
+    'Hello, world!'
+  end
+end

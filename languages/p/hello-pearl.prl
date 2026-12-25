@@ -1,0 +1,10 @@
+MODULE(hello);
+SYSTEM;
+   termout: STDOUT;
+PROBLEM;
+   SPC termout DATION OUT ALPHIC CONTROL(ALL);
+
+   hello: TASK MAIN;
+      PUT 'Hello, world!' TO termout BY A, SKIP;
+   END;
+MODEND;

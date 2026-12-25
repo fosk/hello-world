@@ -1,0 +1,4 @@
+> origin > unit
+origin origin @ > _ ( origin origin @ > _ ) > nil
+nil * ( " Hello, world! " ) > print_hello_world
+print_hello_world *

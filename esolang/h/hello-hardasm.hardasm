@@ -1,0 +1,24 @@
+add [10] 'H'
+add [11] 'e'
+add [12] 'l'
+add [13] 'o'
+add [14] ','
+add [15] ' '
+add [16] 'w'
+add [17] 'r'
+add [18] 'd'
+add [19] '!'
+putc [10]
+putc [11]
+putc [12]
+putc [12]
+putc [13]
+putc [14]
+putc [15]
+putc [16]
+putc [13]
+putc [17]
+putc [12]
+putc [18]
+putc [19]
+halt

@@ -1,6 +1,6 @@
 'use strict';
 // Interpreters for the programs in esolang/v. The README links the page with the rules of each language.
-const { STEP_LIMIT, mustMatch, reversedString, popFrom } = require('../lib/helpers.js');
+const { STEP_LIMIT, mustMatch, captured, decimals, reversedString, popFrom } = require('../lib/helpers.js');
 
 module.exports = {
   // Varnand
@@ -218,4 +218,19 @@ module.exports = {
     }
     return out;
   },
+
+  // VNL
+  'hello-vnl.vnl': captured(/^print\("(.*)"\)\n$/),
+
+  // VBasicDellExp J#
+  'hello-vbasicdellexp-jsharp.vbdjs': captured(/^base J# \{\n    result\("(.*)"\)\n\}\n$/),
+
+  // VarStack
+  'hello-varstack.varstack': captured(/^hello;"(.*);halt\n$/),
+
+  // Vanhauser
+  'hello-vanhauser.vanhauser': decimals(/set a (\d+)\noat a\n?/),
+
+  // VFUSL
+  'hello-vfusl.vfusl': captured(/^\|(.*)\| print\n$/),
 };

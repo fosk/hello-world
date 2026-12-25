@@ -1,0 +1,5 @@
+algoritmo hello;
+
+início
+    imprima("Hello, world!");
+fim

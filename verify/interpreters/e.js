@@ -1,6 +1,9 @@
 'use strict';
 // Interpreters for the programs in esolang/e. The README links the page with the rules of each language.
-const { STEP_LIMIT, mustMatch, sequence, decimals, popFrom, builtIn, matchBrackets, dialect, accumulator } = require('../lib/helpers.js');
+const {
+  STEP_LIMIT, mustMatch, captured, sequence, decimals, fromBits, popFrom, builtIn, matchBrackets, brainfuck,
+  dialect, phrases, accumulator,
+} = require('../lib/helpers.js');
 
 module.exports = {
   // Ebur
@@ -343,4 +346,119 @@ module.exports = {
 
   // EISC
   'hello-eisc.eisc': builtIn('Hello'),
+
+  // EmptyFuck
+  'hello-emptyfuck.emptyfuck': source => {
+    const lengths = source.replace(/\n$/, '').split('\n').map(line => mustMatch(line, /^ +$/)[0].length);
+    return brainfuck(lengths.map((length, i) => ' +-><.,[]'[length - (lengths[i - 1] ?? 0)]).join(''));
+  },
+
+  // Executio
+  'hello-executio.executio': source => {
+    const [, program] = mustMatch(source, /^\(\(exec\|all\|HQ9\+\)\)\n(.*)$/s);
+    return builtIn('H')(program);
+  },
+
+  // Encircle
+  'hello-encircle.encircle': captured(/^«“(.*)”\|\[0\|0\]»\n$/),
+
+  // Expression
+  'hello-expression.expression': captured(/^\(•o•\) "(.*)"\n$/),
+
+  // Español
+  'hello-espanol.espanol': captured(/^Este programa envia a la consola el texto "(.*)"\n$/),
+
+  // English*
+  'hello-english-star.englishstar': captured(/^Print the following to console: (.*)\n$/),
+
+  // EragonLang
+  'hello-eragonlang.eragon': captured(/^Kvetha fricaya!\nThorta (.*)\nSe onr sverdar sitja hvass!\n$/),
+
+  // EsoChar
+  'hello-esochar.esochar': captured(/^l(.*);\n$/),
+
+  // Eezy
+  'hello-eezy.eezy': accumulator({ increment: '+', decrement: '-', print: '.' }),
+
+  // Everybody!
+  'hello-everybody.everybody': captured(/^Hello everyone!\nSay the phrase "(.*)"!\n$/),
+
+  // EasyFlakes
+  'hello-easyflakes.easyflakes': phrases({ right: '>', left: '<', up: '+', down: '-', output: '.', input: ',', 'bracket(': '[', ')': ']' }),
+
+  // …
+  'hello-ellipsis.ellipsis': builtIn('((.)!'),
+
+  // exec
+  'hello-exec.exec': captured(/^print\('(.*)'\)\n$/),
+
+  // EmojiStack
+  'hello-emojistack.emojistack': decimals(/🔢 (\d+) ⏹️ 📤\n?/),
+
+  // Esolangs
+  'hello-esolangs.esolangs': builtIn('HQ9+<H>'),
+
+  // Envy
+  'hello-envy.envy': accumulator({ increment: '+', decrement: '-', print: '@' }),
+
+  // Egnufeb
+  'hello-egnufeb.egnufeb': source => {
+    // The pointer goes right: § is a mark, p prints the first value of the queue, ? skips the next command
+    // if the queue is empty, / goes back to the mark and | discards the pointer.
+    const program = [...mustMatch(source, /^>(.*)\n$/)[1]], queue = [];
+    let quoted = false, out = '';
+    for (let i = 0; i < program.length; i++) {
+      const x = program[i];
+      if (x === "'") quoted = !quoted;
+      else if (quoted) queue.push(x);
+      else if (x === 'p') out += queue.shift();
+      else if (x === '?') i += queue.length ? 0 : 1;
+      else if (x === '/') i = program.lastIndexOf('§', i);
+      else if (x === '|') return out;
+      else if (x !== '§') throw Error('unknown command ' + x);
+    }
+    throw Error('the pointer left the program');
+  },
+
+  // EA Script, It's in the code.
+  'hello-ea-script.eascript': captured(/^Pprint\("(.*)"\)\n$/),
+
+  // EsoBASIC
+  'hello-esobasic.esobasic': captured(/^CLS\nPRINT (.*)\nEND\n$/),
+
+  // Eror
+  'hello-eror.eror': captured(/^PRINT "(.*)"\n$/),
+
+  // Emoji
+  'hello-emoji.emoji': captured(/^💬(.*)➡\n$/),
+
+  // 🐑Ⓜ️😮🧀
+  'hello-ewemohcheese.ewemohcheese': captured(/^🖨️⏩(.*)\n$/),
+
+  // Englisht
+  'hello-englisht.englisht': captured(/^say (.*)\n$/),
+
+  // Erase
+  'hello-erase.erase': source => {
+    const [text, ...lines] = source.trimEnd().split('\n');
+    return lines.map(line => text[mustMatch(line, /^print (\d+)$/)[1]]).join('');
+  },
+
+  // EnScript
+  'hello-enscript.enscript': decimals(/LDA A, (\d+)\nOUT A\n?/),
+
+  // EmojiCoder
+  'hello-emojicoder.emojicoder': sequence(/👋🔡([🌚🌝]{8})\n?/, ([, moons]) => {
+    const bits = [...moons].map(moon => moon === '🌝' ? 1 : 0).join('');
+    return fromBits(bits, 8);
+  }),
+
+  // Eremias 2
+  'hello-eremias-2.eremias2': captured(/^10 print \("(.*)"\)\n$/),
+
+  // Entfedern
+  'hello-entfedern.entfedern': captured(/^Hello \{\n    String hello;\n\n    finalize\(\) \{\n        hello = "(.*)\\n";\n        printed\(hello\);\n    \}\n\}\n$/),
+
+  // Emoticode
+  'hello-emoticode.emoticode': captured(/^:S_"(.*)\\n"\nO_O :P :D -_-\n$/),
 };

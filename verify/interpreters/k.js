@@ -1,6 +1,6 @@
 'use strict';
 // Interpreters for the programs in esolang/k. The README links the page with the rules of each language.
-const { mustMatch, sequence, builtIn, dialect } = require('../lib/helpers.js');
+const { mustMatch, captured, sequence, builtIn, brainfuck, dialect } = require('../lib/helpers.js');
 
 module.exports = {
   // Kalgarn
@@ -148,4 +148,30 @@ module.exports = {
   'hello-k-on-fuck.keionfuck': source => dialect(
     { AAA: '>', AAB: '<', ABA: '+', ABB: '-', BBA: '[', BBB: ']', BAA: '.', BAB: ',' }, 3,
   )(source.replaceAll('うん', 'A').replaceAll('たん', 'B')),
+
+  // Kate
+  'hello-kate.kate': captured(/^Kate Kate\n(.*)\nKate\n$/),
+
+  // Kcufniarb (Buckets)
+  'hello-kcufniarb-buckets.kcufbuckets': source => {
+    let current = 0;
+    return brainfuck([...source.trimEnd()].map(x => {
+      const code = x.charCodeAt(0), distance = code - current;
+      if (code > 126) throw Error('unknown command ' + x);
+      current = code;
+      return (distance > 0 ? '+' : '-').repeat(Math.abs(distance)) + '.';
+    }).join(''));
+  },
+
+  // Keep-It-Simple-Syntax
+  'hello-keep-it-simple-syntax.kiss': captured(/^PR "(.*)"\nHT\n$/),
+
+  // Kylin
+  'hello-kylin.kylin': captured(/^class HelloWorld \{\n    main\(\) \{\n        print\("(.*)"\);\n    \}\n\}\n$/),
+
+  // 坑Q9+
+  'hello-keng-q9-plus.kengq9': builtIn('H'),
+
+  // Kentarg
+  'hello-kentarg.ke': captured(/^print \[(.*)\]\n$/),
 };

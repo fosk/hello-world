@@ -1,0 +1,4 @@
+&("Hello, world!")
+call(1)
+movargs(*0)
+run()

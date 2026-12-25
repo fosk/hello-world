@@ -1,0 +1,9 @@
+composition "Hello, world!" of "Composer"
+{
+ %
+ player player1 {
+    grammar lindenmayer
+    %
+    axiom->print("Hello, world!");
+ }
+}

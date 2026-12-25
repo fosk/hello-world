@@ -1,0 +1,4 @@
+#std_io;
+&msg:["Hello, world!"];
+&std_out_txt_tgt:&msg;
+@std_out_txt;

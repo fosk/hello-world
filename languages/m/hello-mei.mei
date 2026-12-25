@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="4.0.0">
+  <meiHead>
+    <fileDesc>
+      <titleStmt><title>Hello, world!</title></titleStmt>
+      <pubStmt/>
+    </fileDesc>
+  </meiHead>
+</mei>

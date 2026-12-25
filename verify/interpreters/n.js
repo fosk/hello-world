@@ -1,8 +1,8 @@
 'use strict';
 // Interpreters for the programs in esolang/n. The README links the page with the rules of each language.
 const {
-  STEP_LIMIT, mustMatch, sequence, literals, decimals, binaries, reversedString, repeated, popFrom, brainfuck,
-  dialect,
+  STEP_LIMIT, mustMatch, captured, sequence, literals, decimals, hexadecimals, binaries, reversedString, repeated,
+  fromBits, popFrom, builtIn, brainfuck, dialect, phrases, runJavaScript,
 } = require('../lib/helpers.js');
 
 module.exports = {
@@ -411,6 +411,148 @@ module.exports = {
         return letter;
       } else index += steps[m[0]];
       return '';
+    })(source);
+  },
+
+  // Nagawooski
+  'hello-nagawooski.nagawooski': phrases({ na: '>', ga: '<', woo: '+', ski: '-', an: '.', ag: ',', oow: '[', iks: ']' }),
+
+  // Nyank
+  'hello-nyank.nyank': dialect({
+    'nyank?': '>', 'nyank!': '<', 'NYANK,': '+', 'nyank,': '-', 'Nyank!': '.', 'Nyank?': ',', 'NYANK?': '[',
+    'NYANK!': ']',
+  }, 'word'),
+
+  // Numberwang (brainfuck derivative)
+  'hello-numberwang-brainfuck.numberwang': dialect({ 0: '>', 1: '<', 9: '+', 2: '-', 3: '.', 8: ',', 4: '[', 7: ']' }),
+
+  // No.js
+  'hello-no-js.nojs': source => {
+    let out = '';
+    runJavaScript(source, { console: { log: () => { out += 'No.'; }, warn: text => { out += text; } } });
+    return out;
+  },
+
+  // Numlist
+  'hello-numlist.numlist': source => {
+    const numbers = source.trim().split(' ').map(Number);
+    let out = '', steps = 0;
+    for (let i = 0; i < numbers.length;) {
+      if (++steps > STEP_LIMIT) throw Error('step limit');
+      const next = i + numbers[i];
+      if (next < 0) out += String.fromCodePoint(-next);
+      i = next < 0 ? i + 1 : next;
+    }
+    return out;
+  },
+
+  // NONAME2
+  'hello-noname2.noname2': captured(/^o\("(.*)"\)\n$/),
+
+  // nimi pali
+  'hello-nimi-pali.nimipali': captured(/^toki!\n  o toki e ni: (.*)\nmi tawa\n$/),
+
+  // Normalized Fumber
+  'hello-normalized-fumber.nfumber': literals(/%(.)\./),
+
+  // NIAGOAVR
+  'hello-niagoavr.niagoavr': source => {
+    const [, track] = mustMatch(source, /^ v\n\(([I\- ]+)\]\n$/);
+    return fromBits(track.replaceAll(' ', '').replaceAll('I', '0').replaceAll('-', '1'), 8);
+  },
+
+  // Nors
+  'hello-nors.nors': source => {
+    let state = [...source.replace(/\s/g, '')].map(Number);
+    for (let steps = 0; state[0] !== 1; steps++) {
+      if (steps > STEP_LIMIT) throw Error('step limit');
+      if (state.length % 2) state.push(0);
+      state = Array.from({ length: state.length / 2 }, (_, i) => {
+        const [a, b] = state.slice(2 * i, 2 * i + 2);
+        return +!(a || b);
+      });
+    }
+    return fromBits(state.slice(1).join(''), 8);
+  },
+
+  // NOB
+  'hello-nob.nob': source => dialect({ 11: '+', 12: '-', 13: '>', 21: '<', 22: '[', 23: ']', 31: ',', 32: '.' }, 2)(BigInt(source).toString(4)),
+
+  // NANDNZ
+  'hello-nandnz.nandnz': source => {
+    const memory = source.trim().split(/\s+/).map(Number);
+    let next = 0, out = '';
+    for (let steps = 0; next >= 0; steps++) {
+      if (steps > STEP_LIMIT) throw Error('step limit');
+      const [a, b, jump] = memory.slice(next, next + 3);
+      next += 3;
+      if (b === -1) out += String.fromCharCode(memory[a]);
+      else if (!(a in memory) || !(b in memory)) throw Error('unknown address');
+      else {
+        memory[a] = ~(memory[a] & memory[b]);
+        if (memory[a]) next = jump;
+      }
+    }
+    return out;
+  },
+
+  // NLRNIS
+  'hello-nlrnis.nlrnis': captured(/^>#(.*)\n$/),
+
+  // no fuck...
+  'hello-no-fuck-dots.nofuckdots': builtIn('h'),
+
+  // NoSubject
+  'hello-nosubject.nosubject': captured(/^says "(.*)"\n$/),
+
+  // Novar
+  'hello-novar.novar': source => {
+    const texts = { a: 'H', b: 'e', c: 'l', d: 'o', e: ',', f: ' ', g: 'w', h: 'r', i: 'd', j: '!' };
+    return sequence(/([a-j])/, m => texts[m[1]])(source);
+  },
+
+  // Neoff
+  'hello-neoff.neoff': captured(/^Display Text (.*)\n$/),
+
+  // Noida
+  'hello-noida.noida': captured(/^print : \[(.*)\]\n$/),
+
+  // Nio
+  'hello-nio.nio': captured(/^>"(.*)"O\n$/),
+
+  // NotMarkup
+  'hello-notmarkup.notmarkup': captured(/^<print>"(.*)"<\/print>\n$/),
+
+  // NoGolfersLand
+  'hello-nogolfersland.nogolfersland': reversedString(/^"(.*)"\{,\}\n$/),
+
+  // Numberlang
+  'hello-numberlang.numberlang': source => {
+    const list = mustMatch(source, /^1\n10 4((?: \d{3})+)\n0\n$/)[1];
+    return String.fromCharCode(...list.trim().split(' '));
+  },
+
+  // Nybble
+  'hello-nybble.nybble': source => {
+    // Command 00: prints the characters after it, six digits each, until the end of the line.
+    const digits = mustMatch(source, /^00((?:[0-9A-F]{6})+)\n$/)[1];
+    return hexadecimals(/([0-9A-F]{6})/)(digits);
+  },
+
+  // Nybble v2
+  'hello-nybble-v2.nybblev2': source => {
+    // Command 00: prints the characters after it, six digits each, until the end of the line.
+    const digits = mustMatch(source, /^00((?:[0-9A-F]{6})+)\n$/)[1];
+    return hexadecimals(/([0-9A-F]{6})/)(digits);
+  },
+
+  // Neucomp
+  'hello-neucomp.neucomp': source => {
+    const registers = {};
+    return sequence(/(?:Let (\d+) (\d+)|Prt (\d+))\n?/, ([, register, value, print]) => {
+      if (register) registers[register] = +value;
+      else if (!(print in registers)) throw Error('unknown register ' + print);
+      return print ? String.fromCharCode(registers[print]) : '';
     })(source);
   },
 };

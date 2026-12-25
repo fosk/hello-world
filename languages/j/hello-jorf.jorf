@@ -1,0 +1,3 @@
+Hello:Start
+  Msg:Add("Hello, world!", "Ok")
+  Return

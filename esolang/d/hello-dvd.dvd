@@ -1,0 +1,3 @@
+Create Hello World.txt
+WRITE "Hello, world!" Hello World.txt
+READ Hello World.txt

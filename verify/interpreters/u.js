@@ -1,6 +1,6 @@
 'use strict';
 // Interpreters for the programs in esolang/u. The README links the page with the rules of each language.
-const { mustMatch, sequence, decimals, popFrom, brainfuck, dialect } = require('../lib/helpers.js');
+const { mustMatch, captured, sequence, literals, decimals, popFrom, brainfuck, dialect } = require('../lib/helpers.js');
 
 module.exports = {
   // Ueck
@@ -191,4 +191,64 @@ module.exports = {
     const bits = [...Buffer.from(source.replace(/\n$/, ''))].map(byte => byte.toString(2).padStart(8, '0')).join('');
     return brainfuck(bits.match(/.../g).map(code => '+-><.,[]'[parseInt(code, 2)]).join(''));
   },
+
+  // UwU
+  'hello-uwu.uwu': dialect({ OwO: '>', '°w°': '<', UwU: '+', QwQ: '-', '@w@': '.', '>w<': ',', '~w~': '[', '¯w¯': ']' }, 'word'),
+
+  // UltimateBinary
+  'hello-ultimatebinary.ultbin': source => brainfuck(
+    source.replace(/\s/g, '').match(/10*/g).map(token => '><+-[].,'[token.length - 1]).join(''),
+  ),
+
+  // ulsl
+  'hello-ulsl.ulsl': captured(/^o "(.*)"\n$/),
+
+  // UNITE
+  'hello-unite.unite': source => {
+    const [, left, right] = mustMatch(source, /^unite (.+) with (.+)\nprint\n$/);
+    return `${left} ${right}`;
+  },
+
+  // Udymts
+  'hello-udymts.udymts': source => {
+    const python = source.replace(/[a-z]/gi, x => String.fromCharCode(x.charCodeAt(0) + (/[a-e]/i.test(x) ? 21 : -5)));
+    return mustMatch(python, /^print\("(.*)"\)\n$/)[1];
+  },
+
+  // Uranium-235
+  'hello-uranium-235.uranium235': source => {
+    const [, applications, printed] = mustMatch(source, /^(:+)((?:\..)+)k\n$/);
+    if (applications.length !== printed.length / 2) throw Error('unexpected number of applications');
+    return literals(/\.(.)/)(printed);
+  },
+
+  // (Un)computable
+  'hello-un-computable.uncomputable': captured(/^\((.*)\)P\n$/),
+
+  // Unique
+  'hello-unique.unique': captured(/^1 PRINT "(.*)";\n$/),
+
+  // UClang*
+  'hello-uclang-star.uclang': source => literals(/\u00a0(.)¡/)(mustMatch(source, /^(.*)ª\n$/)[1]),
+
+  // UwU: A cute esolang
+  'hello-uwu-a-cute-esolang.uwucute': captured(/^ouo "(.*)" >>\n$/),
+
+  // UpDown
+  'hello-updown.updown': source => {
+    const variables = {};
+    return sequence(/(?:(up|down) ([A-Z]) (\d+)|print ([A-Z]));\s*/, ([, command, name, number, print]) => {
+      if (command) variables[name] = (variables[name] || 0) + (command === 'up' ? +number : -number);
+      return print ? String.fromCharCode(variables[print]) : '';
+    })(source);
+  },
+
+  // Unicode World
+  'hello-unicode-world.unicodeworld': captured(/^print\("(.*)"\)‐\n$/),
+
+  // UniGolf
+  'hello-unigolf.unigolf': captured(/^"(.*)"O\n$/),
+
+  // Untitled
+  'hello-untitled.untitled': source => decimals(/(\d+):/)(mustMatch(source, /^>(.*)\*\n$/)[1]),
 };

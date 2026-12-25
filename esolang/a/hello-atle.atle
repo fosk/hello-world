@@ -1,0 +1,3 @@
+@execute: True
+@print: "Hello, world!"
+@halt: True

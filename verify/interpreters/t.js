@@ -1,8 +1,10 @@
 'use strict';
 // Interpreters for the programs in esolang/t. The README links the page with the rules of each language.
 const {
-  STEP_LIMIT, mustMatch, sequence, decimals, hexadecimals, codeList, popFrom, builtIn, brainfuck, dialect, chicken,
+  STEP_LIMIT, mustMatch, captured, sequence, literals, decimals, hexadecimals, codeList, fromBits, popFrom,
+  builtIn, matchBrackets, brainfuck, dialect, chicken,
 } = require('../lib/helpers.js');
+const readPng = require('../lib/png.js');
 
 module.exports = {
   // Tag
@@ -718,5 +720,296 @@ module.exports = {
       else if (value === 0) i = lines[i] - 2;
     }
     return out;
+  },
+
+  // The Code of the Seven
+  'hello-the-code-of-the-seven.seven': dialect({
+    Father: '>', Mother: '<', Maiden: '+', Crone: '-', Warrior: '.', Smith: ',', Stranger: '[', "R'hllor": ']',
+  }, 'word'),
+
+  // There Once was a Fish Named Fred
+  'hello-there-once-was-a-fish-named-fred.fred': dialect({ once: '>', there: '<', was: '+', a: '-', fish: '.', named: '[', Fred: ']' }, 'word'),
+
+  // Tahled
+  'hello-tahled.tahled': source => {
+    const digits = source.match(/[a-z']+/gi).map(word => word.replaceAll("'", '').length % 10);
+    let program = '';
+    for (let i = 0; i < digits.length && digits[i]; i++) {
+      if (digits[i] === 9) throw Error('unexpected random value');
+      program += '[]+-><.,'[digits[i] - 1].repeat(digits[i] >= 3 && digits[i] <= 6 ? digits[++i] || 10 : 1);
+    }
+    return brainfuck(program);
+  },
+
+  // TapeFuck
+  'hello-tapefuck.tapefuck': source => {
+    // the same loops move both tapes: the command tape goes back to its place at the end of each cycle
+    const program = [...source.replace(/\s/g, '')], jumps = matchBrackets(program), cells = {};
+    let pointer = 0, command = 0, out = '';
+    for (let i = 0, steps = 0; i < program.length; i++) {
+      if (++steps > STEP_LIMIT) throw Error('step limit');
+      const x = program[i], cell = cells[pointer] ?? 0;
+      if (x === '>') pointer++;
+      else if (x === '<') pointer--;
+      else if (x === 'v') command = (command + 1) % 8;
+      else if (x === '^') command = (command + 7) % 8;
+      else if (x === '[') i = cell ? i : jumps[i];
+      else if (x === ']') i = cell ? jumps[i] : i;
+      else if (x !== 'x') throw Error('unknown command ' + x);
+      else if (command === 2) cells[pointer] = (cell + 1) % 256;
+      else if (command === 3) cells[pointer] = (cell + 255) % 256;
+      else if (command === 4) out += String.fromCharCode(cell);
+      else throw Error('unexpected command');
+    }
+    return out;
+  },
+
+  // tictactoe
+  'hello-tictactoe.tictactoe': source => {
+    // each bit is a game: 1 if the first player wins, 0 if the second one does
+    const bits = sequence(/(176849|14283)\s*/, m => m[1] === '14283' ? '1' : '0')(source);
+    return dialect({ '000': '+', '001': '-', '010': '>', '011': '<', 100: '.', 101: ',', 110: '[', 111: ']' }, 3)(bits);
+  },
+
+  // 🍉🍉🍉🍌🍌🍌🍍🍍🍍
+  'hello-triple-salad.triplesalad': source => {
+    const triplets = [...source.replace(/\s/g, '')].map(fruit => '🍉🍌🍍'.indexOf(fruit) / 2).join('').match(/.{3}/g);
+    const baskets = [0, 0, 0];
+    let out = '';
+    for (const [a, b, basket] of triplets) {
+      if (a + b === '00') baskets[basket]++;
+      else if (a + b === '01') baskets[basket]--;
+      else if (a + b === '02') out += String.fromCodePoint(baskets[basket]);
+      else throw Error('unexpected verb ' + a + b);
+    }
+    return out;
+  },
+
+  // Triple Threat
+  'hello-triple-threat.tt': source => {
+    const program = source.trim().split(/[-\n]/), jumps = matchBrackets(program, '10', '30');
+    const stacks = [[], [], [], []];
+    const pop = i => stacks[i].pop() ?? 0;
+    let out = '';
+    for (let i = 0, steps = 0; program[i] !== '00'; i++) {
+      if (++steps > STEP_LIMIT) throw Error('step limit');
+      const command = program[i];
+      if (command === '11') stacks[1].push(0);
+      else if (command === '22') stacks[2].push(1);
+      else if (command === '33') pop(3);
+      else if (command === '12') stacks[2].push(pop(1));
+      else if (command === '23') stacks[3].push(pop(2));
+      else if (command === '31') stacks[1].push(...Array(2).fill(pop(3)));
+      else if (command === '13') stacks[3].push(pop(1) + pop(3));
+      else if (command === '21') stacks[1].push(-pop(2) + pop(1));
+      else if (command === '32') {
+        out += String.fromCharCode(pop(2));
+        stacks[2].push(pop(3));
+      } else if (command === '10') i = pop(1) ? i : jumps[i];
+      else if (command === '30') i = pop(3) ? jumps[i] : i;
+      else throw Error('unknown command ' + command);
+    }
+    return out;
+  },
+
+  // Tr (esolang)
+  'hello-tr-esolang.tiro': builtIn('2'),
+
+  // ***
+  'hello-three-asterisks.asterisks': captured(/^P\*(.*)\*\n$/),
+
+  // TVM&OBJECT
+  'hello-tvm-and-object.tvmobject': source => {
+    const [, name, text, said] = mustMatch(source, /^OBJECT CREATE (\w+) CONTAINING "(.*)"\nSAY (\w+)\n$/);
+    if (name !== said) throw Error('unknown object ' + said);
+    return text;
+  },
+
+  // 2 bytes :^)
+  'hello-two-bytes-smile.2bytes': source => source,
+
+  // 2 bytes B)
+  'hello-two-bytes-sunglasses.2bytesb': source => source,
+
+  // Textile (HQ9+)
+  'hello-textile-hq9.textilehq9': captured(/^([^/]*)$/),
+
+  // True (Ractangle)
+  'hello-true-ractangle.trueract': captured(/^"(.*)"\.\|\n$/),
+
+  // The Formal Letter
+  'hello-the-formal-letter.formal': captured(/^Dear program,\n[^]*phrase "(.*)" for[^]*Sincerely,\nThe Programmer\.\n$/),
+
+  // t3rc+
+  'hello-t3rc-plus.t3rcp': source => {
+    const [, moves, text] = mustMatch(source, /^\\;([←↑→↓↖↗↘↙]+)\n\n(.*)\n$/s);
+    const grid = text.split('\n');
+    // the pointer starts at the bottom right
+    let y = grid.length - 1, x = grid[y].length - 1, out = grid[y][x];
+    for (const move of moves) {
+      x += { '←': -1, '↖': -1, '↙': -1, '→': 1, '↗': 1, '↘': 1 }[move] ?? 0;
+      y += { '↑': -1, '↖': -1, '↗': -1, '↓': 1, '↘': 1, '↙': 1 }[move] ?? 0;
+      out += grid[y][x];
+    }
+    return out;
+  },
+
+  // Turth-machine
+  'hello-turth-machine.turth': captured(/^Output "(.*)"\n$/),
+
+  // Trans-dimensional
+  'hello-trans-dimensional.transdimensional': captured(/^dimension X;\nput \[X:1\] -> "(.*)";\noutput get \[X:1\];\n$/),
+
+  // Tyit
+  'hello-tyit.tyit': source => {
+    const rows = [];
+    let x = 0, y = 0;
+    for (const command of source.replace(/\s/g, '')) {
+      rows[y] ??= Array(8).fill(0);
+      if (command === '>') x++;
+      else if (command === '<') x--;
+      else if (command === 'v') y++;
+      else if (command === '^') y--;
+      else if (command === '!') rows[y][x] ^= 1;
+      else if (command === '_') x = x ? 0 : 7;
+      else if (command === '|') return fromBits(rows.flat().join(''), 8);
+      else throw Error('unknown command ' + command);
+      if (x < 0 || x > 7 || y < 0) throw Error('outside the grid');
+    }
+    throw Error('missing end of program');
+  },
+
+  // Threads
+  'hello-threads.threads': captured(/^o\."(.*)"\n$/),
+
+  // Traxler
+  'hello-traxler.traxler': source => {
+    // The program is framed by pipes: from B up to the string and down to the end, which prints the stack.
+    const [top, text, middle, last, bottom] = source.split('\n').map(line => mustMatch(line, /^ [|\/\\](.*)[|\/\\]$|^$/)[1]);
+    if (![top, bottom].every(line => /^-+$/.test(line))) throw Error('missing frame');
+    if (!/^  \| +\|  $/.test(middle) || !/^  B +_  $/.test(last)) throw Error('missing pipes');
+    return mustMatch(text, /^  \/"(.*)"\\  $/)[1];
+  },
+
+  // Texter
+  'hello-texter.texter': source => {
+    // a^b reverses a and appends b; the backslash escapes the symbol after it.
+    const [, first, second] = mustMatch(source, /^([\w, ]+)\^((?:[\w, ]|\\\S)+)\n$/);
+    return [...first].reverse().join('') + second.replace(/\\(.)/g, '$1');
+  },
+
+  // Trail
+  'hello-trail.trail': sequence(/([<>ˇ]+)\)?\n?/, ([, trail]) => {
+    if (/<>|></.test(trail)) throw Error('the trail collides with itself');
+    const bits = trail.replace(/ˇ/g, '').replace(/</g, '1').replace(/>/g, '0');
+    return String.fromCharCode(parseInt(bits, 2));
+  }),
+
+  // Testnamefornow
+  'hello-testnamefornow.testnamefornow': literals(/b(.)/),
+
+  // tq
+  'hello-tq.tq': captured(/^'(.*)'\n$/),
+
+  // The Bluetooth Device Is Ready To Pair (TBDIRTP)
+  'hello-the-bluetooth-device-is-ready-to-pair-tbdirtp.tbdirtp': captured(/^Power on\.\nDevice paired "(.*)"\.\nPower off\.\n$/),
+
+  // TernLSB
+  'hello-ternlsb.png': file => {
+    // Each channel holds a command in its last two ternary digits, up to 22.
+    const channels = readPng(file).pixels.flat().join('').match(/../g).map(x => parseInt(x, 16) % 9);
+    if (!channels.includes(8)) throw Error('missing end');
+    return brainfuck(channels.slice(0, channels.indexOf(8)).map(command => '+-,.<>[]'[command]).join(''));
+  },
+
+  // Tekst
+  'hello-tekst.tekst': captured(/^print\("(.*)"\)\n$/),
+
+  // Tri-Tru-Eso
+  'hello-tri-tru-eso.trueso': captured(/^OUT TXT (.*)\n$/),
+
+  // T-Regs
+  'hello-t-regs.tregs': captured(/^10 \/\.\*\/(.*)\/\n$/),
+
+  // Trow
+  'hello-trow.trow': captured(/^- (.*)\n$/),
+
+  // ~This=That
+  'hello-tilde-this-that.thisthat': captured(/^x=(.*)\nx=\\o\n$/),
+
+  // ~Ω₁
+  'hello-tilde-omega-1.omega1': captured(/^"(.*)"¶\n$/),
+
+  // Telegram (esolang)
+  'hello-telegram-esolang.telegram': captured(/^START SET X TO STRING (.*) PRINT STRING X STOP END\n$/),
+
+  // Total LISTP
+  'hello-total-listp.listp': captured(/^\[display "(.*)"\]\n$/),
+
+  // The bluetooth device is ready to pair
+  'hello-the-bluetooth-device-is-ready-to-pair.tbdirp': source => {
+    const lines = source.trim().split('\n'), text = mustMatch(lines.splice(2, 1)[0], /^Helloworld bluetooth device is "(.*)"\.$/)[1];
+    const frame = [
+      'Power on.',
+      'Helloworld bluetooth device is ready to pair.',
+      'Helloworld bluetooth device is connected successfully.',
+      'Power off.',
+    ];
+    if (lines.join('|') !== frame.join('|')) throw Error('unexpected program');
+    return text;
+  },
+
+  // Teacher
+  'hello-teacher.teacher': source => {
+    const lines = source.trim().split('\n'), text = mustMatch(lines.splice(3, 1)[0], /^OK CLASS, (.*)$/)[1];
+    const frame = [
+      'TIME FOR CLASS',
+      'Ihavetocreatethisvariableoritwillthrowanerror Enters the school',
+      'Ihavetocreatethisvariableoritwillthrowanerror IS 0 YEARS OLD',
+      'CLASS IS DISMISSED',
+    ];
+    if (lines.join('|') !== frame.join('|')) throw Error('unexpected program');
+    return text;
+  },
+
+  // Twoee
+  'hello-twoee.twoee': source => {
+    const lines = source.trim().split('\n'), start = mustMatch(lines.pop(), /^;;=(.*)$/)[1];
+    const rules = lines.map(line => mustMatch(line, /^(.+?)::=(.*)$/).slice(1));
+    return rules.reduce((text, [from, to]) => text.replace(from, to), start);
+  },
+
+  // Tueue
+  'hello-tueue.tueue': decimals(/ASC (\d+)\n?/),
+
+  // Threi
+  'hello-threi.threi': source => {
+    // o> leaves a 0 and moves on, ho> leaves a 1.
+    return fromBits(sequence(/(h?)o>\n?/, ([, one]) => one ? '1' : '0')(source), 8);
+  },
+
+  // Turin
+  'hello-turin.turin': source => {
+    // In the only state, on a 0, it writes the bits and moves after each of them.
+    const moves = mustMatch(source, /^OUT ASCII\nIN ASCII\nSTART~0:((?:[01]>)+)\n$/)[1];
+    return fromBits(moves.replace(/>/g, ''), 8);
+  },
+
+  // Tina
+  'hello-tina.tina': captured(/^\.zstr MSG "(.*)\\n"\n\nstart:\n  OUTZ MSG\n  HALT\n$/),
+
+  // T^
+  'hello-t-caret.tcaret': captured(/^\^ "TA" "(.*)"\n\$\n$/),
+
+  // The maniacs in Montana
+  'hello-the-maniacs-in-montana.montana': captured(/^protest\("(.*)"\)\n$/),
+
+  // Turi
+  'hello-turi.turi': builtIn('h'),
+
+  // TCC (esolang)
+  'hello-tcc-esolang.tccesolang': source => {
+    const rows = mustMatch(source, /^CREATE hello_world\n([^]*)\nIN     hello_world CHOOSE 1\n$/)[1];
+    return literals(/INSERT hello_world VALUES \("(.)"\)\n?/)(rows);
   },
 };

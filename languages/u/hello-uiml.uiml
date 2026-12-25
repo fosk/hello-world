@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uiml xmlns="http://docs.oasis-open.org/uiml/ns/uiml4.0">
+  <interface>
+    <structure>
+      <part id="greeting" class="Label"/>
+    </structure>
+    <style>
+      <property part-name="greeting" name="text">Hello, world!</property>
+    </style>
+  </interface>
+</uiml>

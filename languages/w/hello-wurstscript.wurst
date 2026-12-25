@@ -1,0 +1,5 @@
+package Hello
+import Printing
+
+init
+	print("Hello, world!")

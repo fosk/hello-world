@@ -1,6 +1,9 @@
 'use strict';
 // Interpreters for the programs in esolang/h. The README links the page with the rules of each language.
-const { STEP_LIMIT, mustMatch, sequence, literals, decimals, hexadecimals, popFrom, brainfuck, dialect } = require('../lib/helpers.js');
+const {
+  STEP_LIMIT, mustMatch, captured, sequence, literals, decimals, hexadecimals, reversedString, fromBits, popFrom,
+  builtIn, brainfuck, dialect, chicken,
+} = require('../lib/helpers.js');
 
 module.exports = {
   // 哈基米
@@ -391,4 +394,144 @@ module.exports = {
 
   // Halt halt halt
   'hello-halt-halt-halt.hhh': source => brainfuck(mustMatch(source, /^[^?]*$/)[0]),
+
+  // HuffPuff
+  'hello-huffpuff.huffpuff': dialect({
+    HUFFLEPUFFHUFFLEPUFF: '>', HUFFLEPUFFLETHUFFLEPUFFLET: '<', HUFFLEPUFF: '+', HUFFLEPUFFLET: '-',
+    HUFFLEPUFFLETHUFFLEPUFFHUFFLEPUFFLET: '.', HUFFLEPUFFHUFFLEPUFFLETHUFFLEPUFF: ',',
+    HUFFLEPUFFHUFFLEPUFFLET: '[', HUFFLEPUFFLETHUFFLEPUFF: ']',
+  }, 'word'),
+
+  // HTPF
+  'hello-htpf.htpf': dialect({ '>': '>', '<': '<', '=': '+', '/': '-', '"': '.', '#': ',', '&': '[', ';': ']' }),
+
+  // ! ! ! ! !?! ! ! Hello, world? !? ?!
+  'hello-hello-world-question.hwq': source => source.trim() === 'Hello, world!' ? 'Hello, world?' : 'Hello, world!',
+
+  // HQCF
+  'hello-hqcf.hqcf': builtIn('H'),
+
+  // H+-QCF
+  'hello-h-plus-minus-qcf.hpmqcf': builtIn('H'),
+
+  // hq9+ (lowercase)
+  'hello-hq9-plus-lowercase.hq9p': builtIn('h'),
+
+  // HQ9+-*/1234567890
+  'hello-hq9-plus-minus-times-divide.hq9calc': builtIn('H'),
+
+  // Hippopotomonstrosesquipedalian
+  'hello-hippopotomonstrosesquipedalian.hippo': source => fromBits(source.trim().split(/\s+/).map(word => {
+    if (word === 'hippopotomonstrosesquipedalian') return 0;
+    return +(word === mustMatch(word, /^pneumonoultramicroscopicsilicovolcanoconiosis$/)[0]);
+  }).join(''), 8),
+
+  // HypertextingScript
+  'hello-hypertextingscript.hts': captured(/^h1\("(.*)"\)\n$/),
+
+  // Hummingmusic
+  'hello-hummingmusic.hummingmusic': captured(/^"(.*)" deep bop\n$/),
+
+  // Happy Ghast
+  'hello-happy-ghast.happyghast': captured(/^hello<Happy Ghast>(.*)\n$/),
+
+  // hoid
+  'hello-hoid.hoid': builtIn('h'),
+
+  // 🕳️
+  'hello-hole.hole': captured(/^❓\*"(.*)"\*\n$/),
+
+  // Hell69
+  'hello-hell69.hell69': source => {
+    // Each code is a hexadecimal number read as a decimal one and multiplied by 69; a final letter becomes the next one.
+    const codes = {};
+    for (let i = 32; i < 127; i++) {
+      const [tens, units] = i.toString(16);
+      const code = /\d/.test(units) ? 69 * (tens + units) : 69 * tens + String.fromCharCode(units.charCodeAt(0) + 1);
+      codes[String(code).replaceAll('0', '69')] = String.fromCharCode(i);
+    }
+    return mustMatch(source, /^(.*)\/-\/31169\n$/)[1].split('/-/31169').slice(1).map(code => {
+      const character = codes[mustMatch(code, /^69x(\w+)$/)[1]];
+      if (!character) throw Error('unknown code ' + code);
+      return character;
+    }).join('');
+  },
+
+  // 🕳️Q9+
+  'hello-hole-q9-plus.holeq9plus': builtIn('H'),
+
+  // H̱
+  'hello-h-macron-below.hmacron': source => {
+    // Each opcode of Chicken is a binary number: its first digit is underlined, h is 0 and H is 1.
+    const codes = source.replace(/\s/g, '').match(/(?:ẖ|H\u0331)(?:h|H(?!\u0331))*/g);
+    return chicken(codes.map(code => {
+      const digits = code.replace('ẖ', 'h').replace('H̱', 'H').replace(/h/g, '0').replace(/H/g, '1');
+      return parseInt(digits, 2);
+    }));
+  },
+
+  // H🌍+
+  'hello-h-world-plus.hworldplus': builtIn('hwq'),
+
+  // Hexagrid
+  'hello-hexagrid.hexagrid': source => {
+    // The pointer moves on a grid with the sixteen hexadecimal digits, four on each row.
+    let x = 0, y = 0, digits = '';
+    for (const command of mustMatch(source, /^stack\{!(.*)o\};\n$/)[1]) {
+      if (command === '>') x++;
+      else if (command === '<') x--;
+      else if (command === 'v') y++;
+      else if (command === '^') y--;
+      else if (command === '+') digits += (4 * y + x).toString(16);
+      else throw Error('unknown command ' + command);
+      if (x < 0 || y < 0 || x > 3 || y > 3) throw Error('the pointer left the grid');
+    }
+    return hexadecimals(/(..)/)(digits);
+  },
+
+  // Hanoi Love
+  'hello-hanoi-love.hanoilove': source => {
+    // The first stack gives 1 when it is empty: ; adds it to the register and the backquote subtracts it.
+    let register = 0;
+    return sequence(/([;`]*)"'\n?/, ([, steps]) => {
+      for (const x of steps) register += x === ';' ? 1 : -1;
+      return String.fromCharCode(register);
+    })(source);
+  },
+
+  // HakerScript
+  'hello-hakerscript.hakerscript': captured(/^install "show"\nshow "(.*)"\n$/),
+
+  // H++
+  'hello-h-plus-plus.hplusplus': captured(/^main \{\n  print "(.*)";\n\}\n$/),
+
+  // HolyPy
+  'hello-holypy.holypy': captured(/^"(.*)\\n"\n$/),
+
+  // Here's Some Predefined Stuff. Now Go Invent Everything Else
+  'hello-hspsngiee.hspsngiee': captured(/^v "(.*)"\n$/),
+
+  // Horse
+  'hello-horse.horse': captured(/^HELLO WORLD <1:\[PRINT "(.*)"\]\[HALT\]>\n$/),
+
+  // HTPL
+  'hello-htpl.htpl': captured(/^<htpl>\n  <p>(.*)<\/p>\n<\/htpl>\n$/),
+
+  // Human textlang
+  'hello-human-textlang.humantextlang': captured(/^Say (.*)\n$/),
+
+  // Headache
+  'hello-headache.ha': captured(/^void main\(\) \{\n    @"(.*)\\n";\n\}\n$/),
+
+  // HZfunge
+  'hello-hzfunge.hzfunge': reversedString(/^＂(.*)＂右双桥写横终\n$/),
+
+  // Hardasm
+  'hello-hardasm.hardasm': source => {
+    const memory = {};
+    return sequence(/(?:add \[(\d+)\] '(.)'|putc \[(\d+)\]|halt)\n?/, ([, address, character, print]) => {
+      if (address) memory[address] = character;
+      return print ? memory[print] : '';
+    })(source);
+  },
 };

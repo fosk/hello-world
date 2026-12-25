@@ -1,0 +1,3 @@
+#Block(Main).Start
+    echo "Hello, world!"
+#Block(Main).End

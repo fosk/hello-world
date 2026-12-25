@@ -1,0 +1,13 @@
+up A 72; print A;
+up B 101; print B;
+up C 108; print C;
+print C;
+up D 111; print D;
+up E 44; print E;
+up F 32; print F;
+up G 119; print G;
+print D;
+up H 114; print H;
+print C;
+up I 100; print I;
+up J 33; print J;

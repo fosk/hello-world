@@ -1,0 +1,11 @@
+#include "NXCDefs.h"
+
+dseg segment
+  text byte[] 'Hello, world!'
+dseg ends
+
+thread main
+  TextOut(0, LCD_LINE1, text)
+  wait 5000
+  exit
+endt

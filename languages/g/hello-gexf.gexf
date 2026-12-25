@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gexf xmlns="http://gexf.net/1.3" version="1.3">
+  <graph>
+    <nodes><node id="0" label="Hello, world!"/></nodes>
+  </graph>
+</gexf>

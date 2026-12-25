@@ -14,6 +14,9 @@ const mustMatch = (text, pattern) => {
   return m;
 };
 
+// Programs with one instruction, or a few, that print the text in the first group of `pattern`.
+const captured = pattern => source => mustMatch(source, pattern)[1];
+
 // Reads the program as a sequence of instructions, all matching `pattern`,
 // and joins what `print` returns for each of them.
 const sequence = (pattern, print) => source => {
@@ -132,6 +135,25 @@ const dialect = (table, unit = 'character') => source => {
     if (!(token in table)) throw Error('unknown token ' + token);
     return table[token];
   }).join(''));
+};
+
+// Like `dialect`, for commands made of any number of characters or words: they are found by comparing the longest ones first.
+// Spaces and line breaks between them are ignored.
+const phrases = (table, { ignoreCase = false } = {}) => source => {
+  const lower = text => ignoreCase ? text.toLowerCase() : text, text = lower(source.replace(/\s+/g, ' ').trim());
+  const names = Object.keys(table).map(lower).sort((a, b) => b.length - a.length);
+  const commands = Object.fromEntries(Object.entries(table).map(([name, command]) => [lower(name), command]));
+  let program = '';
+  for (let i = 0; i < text.length;) {
+    if (text[i] === ' ') i++;
+    else {
+      const name = names.find(name => text.startsWith(name, i));
+      if (!name) throw Error('unknown command at ' + text.slice(i, i + 12));
+      program += commands[name];
+      i += name.length;
+    }
+  }
+  return brainfuck(program);
 };
 
 // Languages with a single accumulator, such as Deadfish: `table` names the commands.
@@ -290,7 +312,7 @@ const walk = (source, commands, { quote = '"', wrap = true, x = 0, y = 0 } = {})
 };
 
 module.exports = {
-  STEP_LIMIT, mustMatch, sequence, literals, decimals, hexadecimals, binaries, reversedString, repeated, collect,
-  codeList, fromBits, popFrom, builtIn, atomicNumber, matchBrackets, brainfuck, dialect, accumulator, tapeText,
+  STEP_LIMIT, mustMatch, captured, sequence, literals, decimals, hexadecimals, binaries, reversedString, repeated, collect,
+  codeList, fromBits, popFrom, builtIn, atomicNumber, matchBrackets, brainfuck, dialect, phrases, accumulator, tapeText,
   befunge, walk, subleq, chicken, runJavaScript,
 };

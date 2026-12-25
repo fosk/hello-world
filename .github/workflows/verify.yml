@@ -85,6 +85,7 @@ jobs:
               sdcc sdcc-ucsim snakemake snek-bin sng snmp supervisor surgescript thrift-compiler tmux uuagc vim-nox yara
               9base parser3-cgi systemd derby-tools ocaml-nox libcommons-logging-java python3-lxml
               xvfb xauth libspring-core-java
+              chezscheme conky-cli gambc python3-dnspython tcl-itcl4 xotcl
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -123,7 +124,7 @@ jobs:
               robot-framework solidity swi-prolog
           - group: brew4
             formulas: >-
-              apache-spark avro-tools cadence cake cromwell cryptol csvq futhark hurl mongosh nextflow pandoc
+              apache-spark avro-tools cadence cake cromwell cryptol csvq futhark gauche hurl mongosh nextflow pandoc
               prog8 prqlc risor sbt svgbob urweb xidel ytt
     steps:
       - uses: actions/checkout@v7

@@ -1,0 +1,4 @@
+class Hello
+{
+	static func main(args: [String]) = print 'Hello, world!'
+}

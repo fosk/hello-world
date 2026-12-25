@@ -1,0 +1,5 @@
+@DISPLAY {Title = "Greeting"}
+
+Print("Hello, world!")
+WaitLeftMouse
+End

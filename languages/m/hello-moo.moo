@@ -1,0 +1,1 @@
+player:tell("Hello, world!");

@@ -1,0 +1,5 @@
+The hello IsA location
+    Description "Hello, world!"
+End The hello.
+
+Start At hello.

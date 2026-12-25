@@ -1,0 +1,5 @@
+<program>
+    <main>
+        <print literal="Hello, world!"/>
+    </main>
+</program>

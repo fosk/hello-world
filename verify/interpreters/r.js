@@ -1,8 +1,8 @@
 'use strict';
 // Interpreters for the programs in esolang/r. The README links the page with the rules of each language.
 const {
-  STEP_LIMIT, mustMatch, sequence, decimals, hexadecimals, binaries, reversedString, fromBits, popFrom,
-  matchBrackets, brainfuck, dialect, tapeText, walk,
+  STEP_LIMIT, mustMatch, captured, sequence, literals, decimals, hexadecimals, binaries, reversedString, codeList,
+  fromBits, popFrom, matchBrackets, brainfuck, dialect, tapeText, walk,
 } = require('../lib/helpers.js');
 
 module.exports = {
@@ -614,4 +614,152 @@ module.exports = {
     }
     return out;
   },
+
+  // Raylang
+  'hello-raylang.raylang': dialect({
+    ray: '>', lib: '<', raylib: '+', libray: '-', raylibray: '.', libraylib: ',', rayray: '[', liblib: ']',
+  }, 'word'),
+
+  // Revolution 9
+  'hello-revolution-9.revolution9': dialect({
+    'turn me on, dead man': '>', "It's alright": '<', 'Number 9': '+', 'if you become naked': '-',
+    'The Beatles': '.', 'Paul is dead': ',', 'Revolution 1': '[', 'Revolution 9': ']',
+  }, 'line'),
+
+  // Rotator
+  'hello-rotator.rotator': source => {
+    const program = [...source.replace(/\s/g, '')], jumps = matchBrackets(program), cells = [0, 0, 0, 0, 0];
+    let pointer = 0, out = '';
+    for (let i = 0, steps = 0; i < program.length; i++) {
+      if (++steps > STEP_LIMIT) throw Error('step limit');
+      const x = program[i];
+      if (x === '>') pointer++;
+      else if (x === '+') cells[pointer]++;
+      else if (x === '-') cells[pointer] = Math.max(0, cells[pointer] - 1);
+      else if (x === '.') out += String.fromCharCode(cells[pointer]);
+      else if (x === '[') i = cells[pointer] ? i : jumps[i];
+      else if (x === ']') i = cells[pointer] ? jumps[i] : i;
+      else throw Error('unknown command ' + x);
+      pointer = (pointer + 1) % 5;
+    }
+    return out;
+  },
+
+  // Rchdcgmfxrnhejwk
+  'hello-rchdcgmfxrnhejwk.rchdcg': captured(/^pewjfg "(.*)"\n$/),
+
+  // RELATIONS
+  'hello-relations.relations': captured(/^youre beautiful\nwhether only my\ni love you\n(.*)\nlets meet\n$/),
+
+  // Remove n' Check
+  'hello-remove-n-check.rnc': captured(/^Return '(.*)'\n$/),
+
+  // Rhymolang
+  'hello-rhymolang.rhymolang': source => {
+    const [, text, rhyme] = mustMatch(source, /^(.*) print\n(.*)\n$/);
+    // the rhyme depends on the syllables of the text, here counted from the groups of vowels
+    if (text.match(/[aeiou]+/gi).length !== 3 || rhyme !== 'come have a mint') throw Error('it does not rhyme');
+    return text;
+  },
+
+  // ruiebce
+  'hello-ruiebce.ruiebce': captured(/^([^"']*)$/),
+
+  // Reversed
+  'hello-reversed.reversed': source => {
+    let direction = 1, out = '';
+    for (let i = 0, steps = 0; i < source.length; i += direction) {
+      if (++steps > STEP_LIMIT) throw Error('step limit');
+      if (i < 0) i = source.length - 1;
+      if (source[i] === 'R') direction = -direction;
+      else out += source[i];
+    }
+    return out;
+  },
+
+  // ROT13-Ruby
+  'hello-rot13-ruby.rb13': source => {
+    const rotate = letter => String.fromCharCode(letter.charCodeAt(0) + (/[a-m]/i.test(letter) ? 13 : -13));
+    return mustMatch(source.replace(/[a-z]/gi, rotate), /^puts "(.*)"\n$/)[1];
+  },
+
+  // Ralative 1 Bit
+  'hello-ralative-1-bit.ralative1bit': source => {
+    const cells = [...source.trim()].map(Number);
+    for (let i = 0, steps = 0; cells[i]; i = (i + 1) % cells.length) {
+      if (++steps > STEP_LIMIT) throw Error('step limit');
+      cells[(i + 1) % cells.length] ^= 1;
+    }
+    return fromBits(cells.join(''), 8);
+  },
+
+  // Rotten
+  'hello-rotten.rotten': source => {
+    const [, shift = 13, text] = mustMatch(source, /^(?:(\d+)\$)?(.*)\n$/);
+    return text.replace(/[a-z]/gi, x => {
+      const first = x < 'a' ? 65 : 97;
+      return String.fromCharCode((x.charCodeAt(0) - first + +shift) % 26 + first);
+    });
+  },
+
+  // Rhapsody
+  'hello-rhapsody.rhapsody': source => {
+    const pitches = source.trim().split(/\s+/).map(Number);
+    return brainfuck(pitches.slice(1).map((pitch, i) => {
+      const command = '><+-.,[]'[(pitch - pitches[i] + 130) % 13];
+      if (!command) throw Error('unknown interval');
+      return command;
+    }).join(''));
+  },
+
+  // R++
+  'hello-r-plus-plus.rpp': captured(/^print '(.*)':\n$/),
+
+  // RIfP
+  'hello-rifp.rifp': captured(/^\$(.*)\n$/),
+
+  // Rebmu
+  'hello-rebmu.rebmu': captured(/^p"(.*)"\n$/),
+
+  // Recall
+  'hello-recall.recall': captured(/^\((.*)\)\/\n$/),
+
+  // Rat of choice
+  'hello-rat-of-choice.ratofchoice': reversedString(/^"(.*)"\.\n$/),
+
+  // Rooms
+  'hello-rooms.rooms': source => {
+    // Between the entrance, > and the exit, @ each character after an asterisk is printed.
+    const room = mustMatch(source, /^A\*\*=\n>(.*)@\n$/)[1];
+    return literals(/\*(.)/)(room);
+  },
+
+  // Rosa Parks
+  'hello-rosa-parks.rosaparks': source => {
+    // Every device sends its value to its targets at each step; the values that meet are joined with OR.
+    const targets = source.trim().split('\n').map(line => mustMatch(line, /^("."|\d+)((?: \w+)+)$/).slice(1));
+    let values = {}, out = '';
+    for (let step = 0; step < 14; step++) {
+      const next = {};
+      for (const [device, list] of targets) {
+        const value = device[0] === '"' ? step === 0 && device.charCodeAt(1) : values[device];
+        for (const target of list.trim().split(' ')) next[target] |= value;
+      }
+      values = next;
+      if (values.OUTPUT) out += String.fromCharCode(values.OUTPUT);
+    }
+    return out;
+  },
+
+  // Recurl
+  'hello-recurl.recurl': source => codeList(mustMatch(source, /^A:<([\d,]+)>;A\$0;\n$/)[1]),
+
+  // Remove Line Numbers
+  'hello-remove-line-numbers.removelinenumbers': captured(/^1 (.*)\n$/),
+
+  // Reaph
+  'hello-reaph.reaph': captured(/^o\("(.*)"\)\n$/),
+
+  // Roman
+  'hello-roman.roman': captured(/^ORIGO IMPERII\n    IMPRIME\("(.*)"\)\nRVINA IMPERII\n$/),
 };

@@ -1,0 +1,3 @@
+push "!dlrow ,olleH"
+while stack != null:
+    outascii

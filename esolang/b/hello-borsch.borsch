@@ -1,0 +1,2 @@
+Step 1: Import library(I/O); JMP step 2
+Step 2: Output("Hello, world!")

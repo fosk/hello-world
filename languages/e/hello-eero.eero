@@ -1,0 +1,5 @@
+#import <Foundation/Foundation.h>
+
+int main()
+  puts('Hello, world!'.UTF8String)
+  return 0

@@ -1,0 +1,12 @@
+; writes white characters in the video memory at 0x8000
+        SET I, 0
+:loop   IFE [text + I], 0
+        SET PC, end
+        SET A, [text + I]
+        BOR A, 0xF000
+        SET [0x8000 + I], A
+        ADD I, 1
+        SET PC, loop
+:end    SET PC, end
+
+:text   DAT "Hello, world!", 0

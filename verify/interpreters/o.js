@@ -1,6 +1,9 @@
 'use strict';
 // Interpreters for the programs in esolang/o. The README links the page with the rules of each language.
-const { STEP_LIMIT, mustMatch, sequence, literals, decimals, builtIn, brainfuck } = require('../lib/helpers.js');
+const {
+  STEP_LIMIT, mustMatch, captured, sequence, literals, decimals, reversedString, fromBits, builtIn, brainfuck,
+  dialect,
+} = require('../lib/helpers.js');
 
 module.exports = {
   // O(א₀)
@@ -147,4 +150,92 @@ module.exports = {
 
   // OneVar
   'hello-onevar.onevar': sequence(/_=(\d+)\n\.\n?/, m => String.fromCharCode(Number(m[1]))),
+
+  // Oof
+  'hello-oof.oof': dialect({ f: '>', of: '<', oof: '+', ooof: '-', oooof: '.', ooooof: ',', oooooof: '[', ooooooof: ']' }, 'word'),
+
+  // o⟴o+vFuck
+  'hello-o-arrow-o-plus-vfuck.ovfuck': dialect({ '↛': '>', '↚': '<', '∐': '+', '⌦': '-', '⌆': '.', '⌅': ',', '《': '[', '》': ']' }),
+
+  // Omam
+  'hello-omam.omam': dialect({
+    'hold your horses now': '>', 'sleep until the sun goes down': '<', 'through the woods we ran': '+',
+    'deep into the mountain sound': '-', "don't listen to a word i say": '.',
+    'the screams all sound the same': ',', 'though the truth may vary': '[', 'this ship will carry': ']',
+  }, 'line'),
+
+  // Omnis Clocha Clochabilis in Clocherio Clochando Clochans Clochativo Clochare facit Clochabiliter Clochantes
+  'hello-omnis-clocha-clochabilis.oc9': dialect({
+    Clochans: '>', Clochare: '<', Clochando: '+', Clocherio: '-', Clochantes: '.', Clochativo: ',',
+    Clochabilis: '[', Clochabiliter: ']',
+  }, 'word'),
+
+  // ObfuscatedFuck
+  'hello-obfuscatedfuck.obfuck': source => {
+    const table = {
+      o: '0', 0: '0', O: '0', 1: '1', I: '1', '\\': '1', '/': '1', '|': '1', 8: '00', d: '01', q: '01', b: '10', p: '10', P: '10',
+      '%': '010',
+    };
+    return dialect(
+      { '000': '+', '001': '-', '010': '<', '011': '>', 100: '.', 101: ',', 110: '[', 111: ']' }, 3,
+    )(source.replace(/\S/g, token => table[token]));
+  },
+
+  // oOo CODE
+  'hello-ooo-code.ooo': source => {
+    const bits = source.replace(/[^a-z]/gi, '').replace(/[a-z]/g, '0').replace(/[A-Z]/g, '1');
+    return dialect({ '000': '>', '001': '<', 101: '+', 100: '-', 110: '.', 111: ',', '010': '[', '011': ']' }, 3)(bits);
+  },
+
+  // Old GammaScript
+  'hello-old-gammascript.oldgamma': captured(/^write (.*)\n$/),
+
+  // O\I
+  'hello-o-backslash-i.oi': captured(/^!(.*)\n$/),
+
+  // ORS
+  'hello-ors.ors': captured(/^p:\n  sc Writer;\n  Writer\.write\("(.*)"\);\n$/),
+
+  // OneLine
+  'hello-oneline.oneline': captured(/^\$(.*)\$\n$/),
+
+  // OHE
+  'hello-ohe.ohe': () => 'Hello, world!',
+
+  // 1⅞ bytes :3
+  'hello-one-seven-eighths-bytes.1bytes': source => [...source.replace(/\n$/, '')].map(x => String.fromCharCode(x.charCodeAt(0) + 3)).join(''),
+
+  // Objects
+  'hello-objects.objects': captured(/^print\("(.*)"\)\n$/),
+
+  // Or+3
+  'hello-or-plus-3.or3': source => {
+    let bits = '';
+    sequence(/([ft])o\n?/, ([, bit]) => { bits += bit === 't' ? 1 : 0; return ''; })(source);
+    return fromBits(bits, 8, true);
+  },
+
+  // Один
+  'hello-odin-esolang.odinbf': builtIn('H'),
+
+  // OBLIVIA
+  'hello-oblivia.oblivia': captured(/^foo: \{ \^\(\):print\("(.*)"\) \}\nfoo\(\)\n$/),
+
+  // Outinp
+  'hello-outinp.outinp': source => {
+    let second = 0;
+    return sequence(/2in(-\d{4}|\d{5})ouv\.{5}\n?/, m => String.fromCharCode(second += +m[1]))(source);
+  },
+
+  // Oceanfunge
+  'hello-oceanfunge.oceanfunge': reversedString(/^"(.*)"ek\n$/),
+
+  // ONE WAY
+  'hello-one-way.oneway': captured(/^push "(.*)\nprint\n$/),
+
+  // Ooga Booga
+  'hello-ooga-booga.oogabooga': captured(/^SAY "(.*)"\n$/),
+
+  // Overload
+  'hello-overload.overload': literals(/'(.)!/),
 };

@@ -1,8 +1,9 @@
 'use strict';
 // Interpreters for the programs in esolang/s. The README links the page with the rules of each language.
 const {
-  STEP_LIMIT, mustMatch, sequence, literals, decimals, reversedString, repeated, codeList, fromBits, popFrom,
-  builtIn, brainfuck, dialect, accumulator, befunge, walk, subleq,
+  STEP_LIMIT, mustMatch, captured, sequence, literals, decimals, hexadecimals, reversedString, repeated, codeList,
+  fromBits, popFrom, builtIn, brainfuck, dialect, phrases, accumulator, befunge, walk, subleq, chicken,
+  runJavaScript,
 } = require('../lib/helpers.js');
 
 // Self-modifying Brainfuck: the tape also holds the program, that starts from cell 0.
@@ -1190,4 +1191,373 @@ module.exports = {
 
   // SGMJQFuck
   'hello-sgmjqfuck.sgmjqfuck': source => brainfuck(mustMatch(source, /^([^sgmjq]*)q\n$/)[1]),
+
+  // searchfuck
+  'hello-searchfuck.searchfuck': phrases({
+    youtube: '>', facebook: '<', 'whatsapp web': '+', google: '-', gmail: '.', amazon: ',', translate: '[',
+    traductor: ']',
+  }),
+
+  // Solbofuck
+  'hello-solbofuck.solbofuck': source => {
+    const [, program] = mustMatch(source, /^ROCK SOLBO\n([\s\S]*)$/);
+    return dialect({
+      BWEE: '>', BWEEE: '<', BWEEEE: '+', BWEEEEE: '-', BWEEEEEE: '.', BWEEEEEEE: ',', BWEEEEEEEE: '[',
+      BWEEEEEEEEE: ']',
+    }, 'word')(program);
+  },
+
+  // Spider Giant
+  'hello-spider-giant.spidergiant': dialect({
+    Spider: '>', 'He is our hero!': '<', 'We love you spider!': '+', 'Get rid of': '-', 'Must stop!': '.',
+    'Step on Spider!': ',', 'I promise not to kill you.': '[', 'Oh!': ']',
+  }, 'line'),
+
+  // Spaces and tabs
+  'hello-spaces-and-tabs.spacestabs': source => {
+    const [, program] = mustMatch(source, /^([ \t]*)end\n$/);
+    const table = {
+      '   ': '>', ' \t ': '<', '\t  ': '+', '\t \t': '-', '\t\t ': '.', '\t\t\t': ',', '  \t': '[', ' \t\t': ']',
+    };
+    return brainfuck(program.match(/.{3}/g).map(token => table[token]).join(''));
+  },
+
+  // Super SNUSP
+  'hello-super-snusp.ssnusp': source => {
+    const start = source.indexOf('"'), end = source.indexOf("'", start);
+    let cell = 0, digit = false, out = '';
+    for (const x of source.slice(start + 1, end)) {
+      if (/\d/.test(x)) cell = (digit ? cell * 10 : 0) + +x;
+      else if (/[a-z]/i.test(x)) cell = x.charCodeAt(0);
+      else if (x === '.') out += String.fromCharCode(cell);
+      else throw Error('unknown command ' + x);
+      digit = /\d/.test(x);
+    }
+    return out;
+  },
+
+  // 7 (Spira.)
+  'hello-seven-spira.7spira': builtIn('H'),
+
+  // Sumerian
+  'hello-sumerian.sumerian': captured(/^𒁺\("(.*)"\)\n$/),
+
+  // Stupid (variables)
+  'hello-stupid-variables.stupid': captured(/^hw=(.*)\nhw=OUT\n$/),
+
+  // (script())
+  'hello-script-parentheses.scriptp': captured(/^throw '(.*)'\ncatch\n$/),
+
+  // String-rewriting paradigm
+  'hello-string-rewriting-paradigm.srp': source => {
+    const program = [...source];
+    let out = '';
+    for (let i = 0; program.length; i = i >= program.length ? 0 : i) {
+      if (out.length + i > STEP_LIMIT) throw Error('step limit');
+      const x = program.splice(i, 1)[0];
+      if (x === '>') program.push(x);
+      else out += x;
+    }
+    return out;
+  },
+
+  // Spaced
+  'hello-spaced.spaced': source => runJavaScript(`console.log(${[...source.trimEnd()].join(' ')})`),
+
+  // Scroll
+  'hello-scroll.scroll': captured(/^([^[\]$*]*)$/),
+
+  // Shockwave flash (esolang)
+  'hello-shockwave-flash-esolang.swflash': captured(/^"(.*)"\n$/),
+
+  // ScriptJava
+  'hello-scriptjava.scriptjava': source => {
+    const [, text] = mustMatch(source, /^"(.*)"\(log\.console\)\n$/);
+    return [...text].reverse().join('');
+  },
+
+  // Staccues
+  'hello-staccues.staccues': decimals(/(\d+)o/),
+
+  // splitreverse
+  'hello-splitreverse.splitreverse': source => {
+    const [, first, rest] = mustMatch(source, /^([^+*()=\\#])([^+*()=\\#]*)\n$/);
+    return first + [...rest].reverse().join('');
+  },
+
+  // Shishe+
+  'hello-shishe-plus.shishe': source => {
+    const queue = [];
+    let out = '';
+    const next = () => {
+      if (!queue.length) throw Error('empty queue');
+      return queue.shift();
+    };
+    for (const x of source.replace(/\s/g, '')) {
+      if (/\d/.test(x)) queue.push(+x);
+      else if (x === '+') queue.push(next() + next());
+      else if (x === '*') queue.push(next() * next());
+      else if (x === 'v') out += String.fromCharCode(next());
+      else throw Error('unknown command ' + x);
+    }
+    return out;
+  },
+
+  // Suscript
+  'hello-suscript.suscript': captured(/^eject "(.*)"\n$/),
+
+  // Stactal
+  'hello-stactal.stactal': captured(/^\+1\n"(.*)":1\n1 ->\n$/),
+
+  // Spare Change
+  'hello-spare-change.sparechange': source => {
+    let bank = 0;
+    return sequence(/\$(?:=(\d+)|>□)\n?/, ([, amount]) => {
+      if (amount === undefined) return String.fromCharCode(bank);
+      bank = +amount;
+      return '';
+    })(source);
+  },
+
+  // S T ☆ R S .
+  'hello-s-t-a-r-s.stars': captured(/^☆(.*)\n$/),
+
+  // Sd
+  'hello-sd.sd': source => {
+    const program = [...source.trimEnd()];
+    let first = 0, second = 0, mark = 0, out = '';
+    for (let i = 0; i < program.length; i++) {
+      const x = program[i];
+      if (x === '+') first++;
+      else if (x === '-') first--;
+      else if (x === '*') second++;
+      else if (x === '/') second--;
+      else if (x === '.') program[second] = String.fromCharCode(first);
+      else if (x === ',') program[first] = String.fromCharCode(second);
+      else if (x === '@') mark = i;
+      else if (x === '!') out += program.slice(0, mark).join('');
+      else throw Error('unknown command ' + x);
+    }
+    return out;
+  },
+
+  // Sigq
+  'hello-sigq.sigq': decimals(/\{(\d+)\}\. ?/),
+
+  // SWING
+  'hello-swing.swing': source => {
+    const lines = source.trim().split('\n').map(line => +mustMatch(line, /^ ?(\d+)$/)[1]), values = {};
+    let out = '';
+    for (let i = 0; lines[i] !== 500;) {
+      if (lines[i] === 300) {
+        values[lines[i + 1]] = lines[i + 2];
+        i += 3;
+      } else if (lines[i] === 800) {
+        out += String.fromCharCode(values[lines[i + 1]]);
+        i += 2;
+      } else throw Error('unknown operation ' + lines[i]);
+    }
+    return out;
+  },
+
+  // Selfie
+  'hello-selfie.selfie': captured(/^\.(.*)\.\n$/),
+
+  // Self-modifying esolang
+  'hello-self-modifying-esolang.selfmod': captured(/^"(.*)"\n$/),
+
+  // SimpIe progranning language
+  'hello-simpie-progranning-language.simpie': source => hexadecimals(/00 ([\da-f]{2})\n?/)(mustMatch(source, /^([^]*)01 00\n$/)[1]),
+
+  // Steve's Lava Chicken Language
+  'hello-steves-lava-chicken-language.lavachicken': captured(/^La-la-la-lava, ch-ch-ch-chicken\nOoh, mamacita "(.*)"\nOoh, super spicy, it's a lava attack\n$/),
+
+  // Simon says brainfuck
+  'hello-simon-says-brainfuck.simonbf': source => {
+    // The lines without the prefix are ignored.
+    const prefix = 'Simon says: ', lines = source.split('\n').filter(line => line.startsWith(prefix));
+    return brainfuck(lines.map(line => line.slice(prefix.length)).join(''));
+  },
+
+  // StackSwap
+  'hello-stackswap.stackswap': source => {
+    const functions = Object.fromEntries(source.trim().split('\n').map(line => line.split(': ')));
+    let bits = '';
+    const call = name => {
+      if (/^out[01]$/.test(name)) bits += name[3];
+      else if (!(name in functions)) throw Error('unknown function ' + name);
+      else functions[name].split(' ').forEach(call);
+    };
+    call('main');
+    return fromBits(bits, 8, true);
+  },
+
+  // stack-based language
+  'hello-stack-based-language.sbl': accumulator({ increment: 'a', decrement: 'c', print: 'k' }),
+
+  // Sophie
+  'hello-sophie.sophie': source => literals(/#([^$]),/)(mustMatch(source, /^(.*)&\n$/)[1]),
+
+  // SLOS
+  'hello-slos.slos': captured(/^\. "(.*)"\n$/),
+
+  // STRTRAN
+  'hello-strtran.strtran': captured(/^pout "(.*)"\n$/),
+
+  // Secretiv
+  'hello-secretiv.secretiv': captured(/^o <- "(.*)"\n$/),
+
+  // Skibidi Toilet
+  'hello-skibidi-toilet.skibiditoilet': captured(/^Toilet "(.*)"\n$/),
+
+  // Semantic Brain
+  'hello-semantic-brain.sbrain': source => {
+    // What follows @@ fills the cells before the program starts.
+    const [, program, data] = mustMatch(source, /^([^@]*)@@(.*)\n$/);
+    const load = [...data].map(x => '+'.repeat(x.charCodeAt(0))).join('>');
+    return brainfuck(load + '<'.repeat(data.length - 1) + program);
+  },
+
+  // SLet 3
+  'hello-slet-3.slet3': captured(/^for "(.*)" i do put-char latter i all\n$/),
+
+  // stupidBASIC
+  'hello-stupidbasic.stupidbasic': captured(/^program\n say (.*)\nend program\n$/),
+
+  // stupidc
+  'hello-stupidc.stupidc': captured(/^system\(&BE_6502\);\ninclude\(&lcd\.scl\);\n\$lcd\.init\(&f14_l1\);\n\n\$lcd\.print\(#"(.*)"\);\nhalt\(\);\n$/),
+
+  // Suscript 2.0
+  'hello-suscript-2-0.suscript2': captured(/^eject "(.*)"\n$/),
+
+  // six seven
+  'hello-six-seven.sixseven': captured(/^'(.*)' !\n$/),
+
+  // Subtext
+  'hello-subtext.subtext': captured(/^print\((.*)\)\n$/),
+
+  // S (esolang)
+  'hello-s-esolang.sesolang': captured(/^"(.*)"\.\n$/),
+
+  // SaSH (esolang)
+  'hello-sash-esolang.sashlang': captured(/^"(.*)" print\n$/),
+
+  // SStak
+  'hello-sstak.sstak': captured(/^: (.*) :\n$/),
+
+  // Stuck
+  'hello-stuck.stuck': captured(/^"(.*)"\n$/),
+
+  // Say
+  'hello-say.say': captured(/^A: "A, it is '(.*)'"\nA: "A, it is what you think it is not"\n$/),
+
+  // SpellCast
+  'hello-spellcast.spellcast': captured(/^create a new spell named greeting with the power of "(.*)"\nshout the many cries of greeting\n$/),
+
+  // SimpleScript (esolang)
+  'hello-simplescript-esolang.simplescriptesolang': reversedString(/^"(.*)"a\n$/),
+
+  // Stackfest
+  'hello-stackfest.stackfest': reversedString(/^st = >>\npush "(.*)" into st\nwhile st != null:\n    outascii from st\n$/),
+
+  // Stackfest One Stack
+  'hello-stackfest-one-stack.stackfest1': reversedString(/^push "(.*)"\nwhile stack != null:\n    outascii\n$/),
+
+  // SPRH
+  'hello-sprh.sprh': literals(/=(.) Pc ?/),
+
+  // Solus
+  'hello-solus.solus': sequence(/([^$<>|~!@^/]|!)(\$+)/, ([, x, prints]) => (x === '_' ? ' ' : x).repeat(prints.length)),
+
+  // Slink
+  'hello-slink.slink': decimals(/\$(\d+)\./),
+
+  // SGA
+  'hello-sga.sga': sequence(/\+\[(\d+)\]\^\[(\d+)\]\n?/, ([, pushed, printed]) => {
+    if (pushed !== printed) throw Error('the top of the stack is different');
+    return String.fromCharCode(pushed);
+  }),
+
+  // Swapper
+  'hello-swapper.swapper': decimals(/(?:<prtmd>;\n)?out <-> \((\d+)\);\n?/),
+
+  // Stairlang
+  'hello-stairlang.stairlang': decimals(/!(\d+)X,@?/),
+
+  // Super Yellow
+  'hello-super-yellow.superyellow': source => {
+    const digits = 'zero one two three four five six seven eight nine'.split(' ');
+    const words = mustMatch(source, /^black ([a-z| ]+)\n$/)[1].split(' ');
+    return words.map(word => String.fromCharCode(word.split('|').map(x => digits.indexOf(x)).join(''))).join('');
+  },
+
+  // 扌宀 machine
+  'hello-shou-mian-machine.shoumian': source => {
+    let value = 0;
+    return source.trim().split('\n').map(line => {
+      const [, print, sign, number] = mustMatch(line, /^(?:(\.)|([+-]) (\d+))$/);
+      if (print) return String.fromCharCode(value);
+      value += sign === '+' ? +number : -number;
+      return '';
+    }).join('');
+  },
+
+  // Skewedbrain
+  'hello-skewedbrain.skewedbrain': source => {
+    // + adds 3, - subtracts 5, > moves by two cells and . adds 13 to what it prints.
+    const cells = {};
+    let pointer = 0;
+    return sequence(/([+\->.])\n?/, ([, command]) => {
+      const cell = cells[pointer] || 0;
+      if (command === '.') return String.fromCharCode((cell + 13) % 256);
+      if (command === '>') pointer += 2;
+      else cells[pointer] = (cell + (command === '+' ? 3 : 251)) % 256;
+      return '';
+    })(source);
+  },
+
+  // Shishe
+  'hello-shishe.shishe': source => {
+    // The digits are enqueued; the operations take two values from the front of the queue.
+    const queue = [];
+    return sequence(/([\d+*v])\n?/, ([, command]) => {
+      if (/\d/.test(command)) queue.push(+command);
+      else if (!queue.length) throw Error('empty queue');
+      else if (command === 'v') return String.fromCharCode(queue.shift());
+      else queue.push(command === '+' ? queue.shift() + queue.shift() : queue.shift() * queue.shift());
+      return '';
+    })(source);
+  },
+
+  // Seoul
+  'hello-seoul.seoul': captured(/^sys << "(.*)"\n$/),
+
+  // SICKBAY
+  'hello-sickbay.sickbay': captured(/^10 PRINT "(.*)"\n$/),
+
+  // Wow! First genetically proven scaleless ball python!!
+  'hello-scaleless-ball-python.scalelesspython': captured(/^print\("(.*)"\)\n$/),
+
+  // SBL-X
+  'hello-sbl-x.sblx': captured(/^start:\n    "(.*)" r s _s\n$/),
+
+  // Stacks of Queues
+  'hello-stacks-of-queues.stacksofqueues': captured(/^\{'(.*)'C\}\n$/),
+
+  // Swap (esolang)
+  'hello-swap-esolang.swapesolang': source => {
+    // Removes ~a~b~ from the start and swaps every a with b in the rest.
+    const [, first, second, text] = mustMatch(source, /^~([^~]+)~([^~]+)~(.*)\n$/);
+    const parts = text.split(first).map(part => part.split(second).join(first));
+    return parts.join(second);
+  },
+
+  // Simplier
+  'hello-simplier.simplier': source => {
+    const list = mustMatch(source, /^fn main;\nsay ([\d ]+);\nend;\ncall main;\n$/)[1];
+    return String.fromCharCode(...list.split(' '));
+  },
+
+  // Stapler
+  'hello-stapler.stapler': decimals(/\$ \(1\) \((\d+)\)\n?/),
 };

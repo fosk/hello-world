@@ -1,7 +1,8 @@
 'use strict';
 // Interpreters for the programs in esolang/0-9. The README links the page with the rules of each language.
 const {
-  STEP_LIMIT, mustMatch, sequence, literals, decimals, codeList, fromBits, popFrom, dialect, walk, runJavaScript,
+  STEP_LIMIT, mustMatch, captured, sequence, literals, decimals, reversedString, codeList, fromBits, popFrom,
+  matchBrackets, dialect, accumulator, walk, runJavaScript,
 } = require('../lib/helpers.js');
 
 module.exports = {
@@ -455,5 +456,90 @@ module.exports = {
       else throw Error('unsupported command ' + x);
     }
     return out;
+  },
+
+  // 10D Deadfish 7 with Time Travel and a Multiverse
+  'hello-10d-deadfish-7.10ddf7': accumulator({ increment: 'i', decrement: 'd', print: 'u' }),
+
+  // 6-5
+  'hello-6-5.6-5': source => {
+    const steps = { 6: 6, 5: 5, 9: -6, 2: -5 };
+    let cell = 0;
+    return sequence(/([6592])\n?|A\n?/, ([, digit]) => {
+      cell += steps[digit] ?? 0;
+      return digit ? '' : String.fromCharCode(cell);
+    })(source);
+  },
+
+  // 1231
+  'hello-1231.1231': captured(/^0 1 2 (.*)\n$/),
+
+  // 2D imensional
+  'hello-2d-imensional.2dimensional': captured(/^Sp"(.*)"\n$/),
+
+  // 2484345508
+  'hello-2484345508.2484345508': literals(/Never gonna spell a (.) or desert you\n?/),
+
+  // 0x80070050
+  'hello-0x80070050.0x80070050': captured(/^❮(.*)❯\n₫\n$/),
+
+  // 8-Bit
+  'hello-8-bit.8bit': source => {
+    let bit = 0, bits = '';
+    for (const x of source.replace(/[\s!]/g, '')) {
+      if (x === 'f') bit = 1 - bit;
+      else if (x === 'v') bits += bit;
+      else throw Error('unknown command ' + x);
+    }
+    return fromBits(bits, 8);
+  },
+
+  // 2.+-
+  'hello-2-plus-minus.2pm': accumulator({ increment: '+', decrement: '-', print: '.' }),
+
+  // 12
+  'hello-12.12': accumulator({ increment: '+', decrement: '-', print: ',' }),
+
+  // 3chr
+  'hello-3chr.3chr': reversedString(/^psh "(.*)"\nwhl len != 0:\n    pot\n$/),
+
+  // 1nteger
+  'hello-1nteger.1nteger': source => {
+    let number = BigInt(mustMatch(source, /^PNT (\d+)\n$/)[1]), out = '';
+    for (; number; number /= 256n) out = String.fromCharCode(Number(number % 256n)) + out;
+    return out;
+  },
+
+  // 4Head
+  'hello-4head.4head': source => {
+    // Brainfuck on a hold register: @ loads the cell, ! stores it, and a number repeats the command after it.
+    const program = source.replace(/(\d+)(\D)/g, (_, count, x) => x.repeat(count)).replace(/[^\[\]<>+\-.@!]/g, '');
+    const commands = [...program], jumps = matchBrackets(commands), cells = {};
+    let hold = 0, pointer = 0, out = '';
+    for (let i = 0, steps = 0; i < commands.length; i++) {
+      const x = commands[i];
+      if (++steps > STEP_LIMIT) throw Error('step limit');
+      if (x === '@') hold = cells[pointer] || 0;
+      else if (x === '!') cells[pointer] = hold;
+      else if (x === '+') hold++;
+      else if (x === '-') hold--;
+      else if (x === '>') pointer++;
+      else if (x === '<') pointer--;
+      else if (x === '.') out += String.fromCharCode(hold);
+      else if (x === '[' ? !hold : hold) i = jumps[i];
+    }
+    return out;
+  },
+
+  // 95-98
+  'hello-95-98.9598': source => {
+    // x-y appends the numbers between x and y; if x is larger, it deletes the first number. The list starts with a 1.
+    const list = [1];
+    return sequence(/(\d+|[A-Z])-(\d+) ?/, ([, x, y]) => {
+      if (y === '0' && /[A-Z]/.test(x)) return String.fromCharCode(...list);
+      if (+x > +y) list.shift();
+      for (let i = +x + 1; i < +y; i++) list.push(i);
+      return '';
+    })(source);
   },
 };

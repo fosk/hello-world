@@ -1,0 +1,5 @@
+        PROC
+        OPEN (1,O,'TT:')
+        WRITES (1,"Hello, world!")
+        CLOSE 1
+        END

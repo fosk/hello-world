@@ -1,0 +1,5 @@
+struct Hello extends array
+    private static method onInit takes nothing returns nothing
+        call BJDebugMsg("Hello, world!")
+    endmethod
+endstruct

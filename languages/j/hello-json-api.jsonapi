@@ -1,0 +1,7 @@
+{
+  "data": {
+    "type": "greetings",
+    "id": "1",
+    "attributes": { "greeting": "Hello, world!" }
+  }
+}

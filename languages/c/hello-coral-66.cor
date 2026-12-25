@@ -1,0 +1,10 @@
+'external' (
+   'procedure' write (
+      'value''integer', 'byte''array', 'value''integer');
+)
+
+'begin'
+   'byte''array' Buf [1:14] := "Hello, world!", 10;
+
+   write (1, Buf, 14);
+'end'

@@ -1,0 +1,2 @@
+bind @browser
+  [#div text: "Hello, world!"]

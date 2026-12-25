@@ -1,6 +1,6 @@
 'use strict';
 // Interpreters for the programs in esolang/y. The README links the page with the rules of each language.
-const { mustMatch, sequence, hexadecimals, popFrom, brainfuck } = require('../lib/helpers.js');
+const { mustMatch, captured, sequence, hexadecimals, binaries, popFrom, brainfuck } = require('../lib/helpers.js');
 
 module.exports = {
   // Yaren
@@ -69,4 +69,21 @@ module.exports = {
     }
     return out;
   },
+
+  // Yo
+  'hello-yo.yo': source => {
+    const lines = source.trim().split('\n').map(line => line.trim()), text = lines.splice(4, 1)[0];
+    const frame = 'This is Yo!|Yo uses the STD!|Hey Yo give me STD!|Ya. Print me something!|Yeah. This was Yo!';
+    if (lines.join('|') !== frame) throw Error('unexpected program');
+    return mustMatch(text, /^"(.*)"!$/)[1];
+  },
+
+  // Yourlang
+  'hello-yourlang.yourlang': captured(/^"(.*)"\n$/),
+
+  // Yuij
+  'hello-yuij.yuij': captured(/^\|(.*)\|\n$/),
+
+  // Yael
+  'hello-yael.yael': source => binaries(/0000 000 ([01]{8})\n1101 001 000\n?/)(mustMatch(source, /^([^]*)1111\n$/)[1]),
 };

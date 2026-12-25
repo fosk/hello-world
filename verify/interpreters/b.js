@@ -1,9 +1,11 @@
 'use strict';
 // Interpreters for the programs in esolang/b. The README links the page with the rules of each language.
+const { brotliDecompressSync } = require('node:zlib');
 const {
-  STEP_LIMIT, mustMatch, sequence, literals, decimals, binaries, fromBits, popFrom, builtIn, matchBrackets,
-  brainfuck, dialect, befunge, walk, chicken,
+  STEP_LIMIT, mustMatch, captured, sequence, literals, decimals, hexadecimals, binaries, fromBits, popFrom,
+  builtIn, atomicNumber, matchBrackets, brainfuck, dialect, phrases, accumulator, befunge, walk, chicken,
 } = require('../lib/helpers.js');
+const readPng = require('../lib/png.js');
 
 module.exports = {
   // B2C
@@ -1360,5 +1362,458 @@ module.exports = {
     const [, row] = mustMatch(source, /^([-+<>.[\]]*)@\s*$/);
     if (/\[[^\]]*\[/.test(row)) throw Error('nested loops');
     return brainfuck(row);
+  },
+
+  // !?.
+  'hello-bang-question-dot.bqd': dialect({ '.?': '>', '?.': '<', '..': '+', '!!': '-', '!.': '.', '.!': ',', '!?': '[', '?!': ']' }, 2),
+
+  // Benedictum
+  'hello-benedictum.benedictum': dialect({ dex: '>', sin: '<', bene: '+', male: '-', dic: '.', audi: ',', ora: '[', amen: ']' }, 'word'),
+
+  // Brain:D
+  'hello-brain-d.braind': source => {
+    const [, program] = mustMatch(source, /^:([D\s]+)$/);
+    return dialect({ DDD: '>', DDDD: '<', D: '+', DD: '-', DDDDD: '.', DDDDDD: ',', DDDDDDD: '[', DDDDDDDD: ']' }, 'word')(program);
+  },
+
+  // Btjzxgquartfrqifjlv
+  'hello-btjzxgquartfrqifjlv.btjzxg': phrases({ f: '>', rqi: '<', qua: '+', rtf: '-', lv: '.', j: ',', btj: '[', zxg: ']' }),
+
+  // ◼
+  'hello-black-square.blacksquare': dialect({ '▥': '>', '▤': '<', '■': '+', '□': '-', '▣': '.', '▦': ',', '◧': '[', '◨': ']' }),
+
+  // BF (BestCoder)
+  'hello-bf-bestcoder.bfbc': dialect({ '-': '>', '+': '<', '<': '+', '>': '-', '[': '.', ']': ',', '.': '[', ',': ']' }),
+
+  // Bruh@
+  'hello-bruh-at.bruhat': source => {
+    const table = { Bruh: '>', bRuh: '<', BRuh: '+', brUH: '-', bRUH: '.', BRUh: ',', BruH: '[', BrUh: ']' };
+    // each command works in one of the two states and then changes the state, that BRUH and bruh prepare
+    let enabled, program = '';
+    for (const command of source.replace(/@\s*$/, '').split('@').map(command => command.trim())) {
+      if (command === 'BRUH') enabled = false;
+      else if (command === 'bruh') enabled = true;
+      else if (enabled !== '><.,['.includes(table[command])) throw Error('BRUH!!! at ' + command);
+      else {
+        program += table[command];
+        enabled = !enabled;
+      }
+    }
+    return brainfuck(program);
+  },
+
+  // BRaInFUCK (elements)
+  'hello-brainfuck-elements.elementfuck': source => brainfuck(
+    source.trim().split(/\s+/).map(symbol => '+-,.><[]'[atomicNumber(symbol) % 8]).join(''),
+  ),
+
+  // Bad command or file name/No Quine
+  'hello-bad-command-no-quine.badcommand': builtIn('Bad command or file name'),
+
+  // B♯
+  'hello-b-sharp-esolang.bsharp': captured(/^#include<stdio\.h>\nint main\(void\)\n\{\n   printf\("%s", "(.*)\\n"\);\n   return 0;\n\}\n$/),
+
+  // BAL
+  'hello-bal.bal': captured(/^PRINT "(.*)\{N\}"\n$/),
+
+  // Bit-ter lang
+  'hello-bit-ter-lang.bitter': captured(/^\*\/(.*)\/\n$/),
+
+  // Braincinnamon
+  'hello-braincinnamon.cinnamon': source => {
+    let number = BigInt(mustMatch(source, /^cinnamon\((\d+)\)\n$/)[1]), program = '';
+    for (; number; number /= 9n) program = ' <>+-.,[]'[number % 9n] + program;
+    return brainfuck(program);
+  },
+
+  // !$xxx.
+  'hello-bang-dollar-xxx.bangdollar': decimals(/!\$(\d{3})\./),
+
+  // Brainfuck?
+  'hello-brainfuck-question.bfq': source => brainfuck(source),
+
+  // Brainfuck¿
+  'hello-brainfuck-inverted-question.bfiq': source => brainfuck(source),
+
+  // BlackSpace (block characters)
+  'hello-blackspace-esolang.blackspaceuni': source => {
+    let accumulator = 0, out = '';
+    for (const command of source.replace(/\s/g, '').split('▓')) {
+      const [, sign, zeros] = command.match(/^(██▉█|█▉█)(▉{0,3})$/) ?? [];
+      if (sign) accumulator += (sign === '██▉█' ? 1 : -1) * 10 ** zeros.length;
+      else if (command === '█▉██▉▉') out += String.fromCharCode(accumulator);
+      else if (command === '██▉█▉█▉') break;
+      else throw Error('unknown command ' + command);
+    }
+    return out;
+  },
+
+  // BraXYZZYuck
+  'hello-braxyzzyuck.braxyzzyuck': source => {
+    // every character holds four commands of four bits, and E does nothing
+    const digits = [...source.trim()].map(x => x.charCodeAt(0).toString(16).padStart(4, '0')).join('');
+    return brainfuck(digits.replaceAll('e', '').replace(/./g, digit => {
+      if (digit > 7) throw Error('unknown command ' + digit);
+      return '><+-.,[]'[digit];
+    }));
+  },
+
+  // Brotlipython
+  'hello-brotlipython.brotlipython': source => {
+    const python = brotliDecompressSync(Buffer.from(source)).toString();
+    return mustMatch(python, /^print\("(.*)"\)$/)[1];
+  },
+
+  // Borth
+  'hello-borth.borth': captured(/^S:\n(.*)\nprint\nE:\n$/),
+
+  // Briefscript
+  'hello-briefscript.briefscript': builtIn('H'),
+
+  // brainsplosion
+  'hello-brainsplosion.brainsplosion': accumulator({ increment: '+', decrement: '-', print: ',' }),
+
+  // Brachylog
+  'hello-brachylog.brachylog': captured(/^"(.*)"w\n$/),
+
+  // Beta (esolang)
+  'hello-beta-esolang.betagreek': source => {
+    let value = 0;
+    return sequence(/\+(α+)\n?|!(β+)\n?|\$\n?/, ([, up, down]) => {
+      value += (up ?? '').length - (down ?? '').length;
+      return up || down ? '' : String.fromCharCode(value);
+    })(source);
+  },
+
+  // Battlethought
+  'hello-battlethought.battlethought': captured(/^think\nprint\("(.*)"\)\nTERMINATE\n$/),
+
+  // Bifus
+  'hello-bifus.bifus': source => {
+    const key = '!@#$%^&*()-_=+\\|/?<>,.0123456789abcdefghijklmnopqrstuvwxyz[]<>\'"', commands = '<>+-.,[]';
+    return brainfuck([...source.trimEnd()].map(x => {
+      const pair = key.indexOf(x);
+      if (pair < 0) throw Error('unknown command ' + x);
+      return commands[pair >> 3] + commands[pair % 8];
+    }).join(''));
+  },
+
+  // Brainwhirl
+  'hello-brainwhirl.brainwhirl': source => {
+    let position = 0;
+    return brainfuck(mustMatch(source, /^([0-7]+)\n$/)[1].replace(/./g, turns => {
+      position = (8 + position - turns) % 8;
+      return '><+-.,[]'[position];
+    }));
+  },
+
+  // Base64 Text
+  'hello-base64-text.b64text': source => Buffer.from(mustMatch(source, /^([\w+/]+=*)\n$/)[1], 'base64').toString(),
+
+  // Bananaban
+  'hello-bananaban.bananaban': source => {
+    const lines = source.trim().split('\n');
+    if (lines.pop() !== 'set 3 0') throw Error('the program does not halt');
+    return lines.map(line => {
+      const [, value] = mustMatch(line, /^set 1 (\d+|\D)$/);
+      return /\d/.test(value) ? String.fromCharCode(+value) : value;
+    }).join('');
+  },
+
+  // BERT
+  'hello-bert.bert': source => {
+    const [, values] = mustMatch(source, /^BE(.*)RT\n$/);
+    return sequence(/−(\d+(?:\.\d+)?)/, ([, value]) => {
+      const code = value * 69 / 12 / 21;
+      if (Math.abs(code - Math.round(code)) > 1e-6) throw Error('not a character: ' + value);
+      return String.fromCharCode(Math.round(code));
+    })(values);
+  },
+
+  // BFP
+  'hello-bfp.bfp': captured(/^PRINT\((.*)\)\n$/),
+
+  // B-tapemark
+  'hello-b-tapemark.btapemark': source => literals(/\*(.)\+\|/)(mustMatch(source, /^(.*)!\n$/)[1]),
+
+  // BF-ASM:8
+  'hello-bf-asm-8.bfasm8': captured(/^var # out = "(.*)" \.\n$/),
+
+  // Bitcoin
+  'hello-bitcoin.btc': dialect({ next: '>', prev: '<', sell: '+', buy: '-', brag: '.', beg: ',', start: '[', end: ']' }, 'word'),
+
+  // brainfuck for humans
+  'hello-brainfuck-for-humans.bf4h': literals(/set '(.)' and output\.\n?/),
+
+  // Brain Ah Fuck
+  'hello-brain-ah-fuck.brainahfuck': source => {
+    const cells = {};
+    let pointer = 0, bits = '';
+    for (const x of source.replace(/\s/g, '')) {
+      if (x === 's') cells[pointer] = 1 - (cells[pointer] || 0);
+      else if (x === '>') pointer++;
+      else if (x === '<') pointer--;
+      else if (x === '.') bits += cells[pointer] || 0;
+      else throw Error('unknown command ' + x);
+    }
+    return fromBits(bits, 8, true);
+  },
+
+  // Bolic
+  'hello-bolic.bolic': source => {
+    const DIGITS = '⓪①②③④⑤⑥⑦⑧⑨⑩';
+    const product = term => term.split(' × ').map(x => {
+      if (!DIGITS.includes(x)) throw Error('unknown number ' + x);
+      return DIGITS.indexOf(x);
+    }).reduce((a, b) => a * b);
+    return sequence(/✍ (.+)\n?/, m => String.fromCharCode(m[1].split(' ＋ ').map(product).reduce((a, b) => a + b)))(source);
+  },
+
+  // Braimproved
+  'hello-braimproved.braimproved': source => brainfuck(mustMatch(source, /^([-+.,<>[\]]*)h\n$/)[1]),
+
+  // B (None1)
+  'hello-b-none1.bnone1': accumulator({ increment: '+', zero: '>', print: '.' }),
+
+  // █ but with only plausible commands
+  'hello-block-plausible-commands.plausible': captured(/^【(.*)】\n$/),
+
+  // Braincopter
+  'hello-braincopter.png': file => {
+    // The command is the remainder of the color divided by 11: 8 turns the pointer right and 9 left.
+    const { width, height, pixels } = readPng(file);
+    let x = 0, y = 0, dx = 1, dy = 0, program = '';
+    while (x >= 0 && y >= 0 && x < width && y < height) {
+      const command = parseInt(pixels[y][x], 16) % 11;
+      if (command === 8) [dx, dy] = [-dy, dx];
+      else if (command === 9) [dx, dy] = [dy, -dx];
+      else program += '><+-.,[]'[command] ?? '';
+      if (program.length > STEP_LIMIT) throw Error('step limit');
+      x += dx;
+      y += dy;
+    }
+    return brainfuck(program);
+  },
+
+  // BEATFuck
+  'hello-beatfuck.beat': source => {
+    // DATA fills the cells. A single track without loops plays once from left to right.
+    const [, data, track] = mustMatch(source, /^DATA ((?:\d+ ?)+)\n\[\w+\] (.+)\n$/);
+    const commands = { K: '>', S: '<', H: '+', h: '-', O: '.', '.': '' };
+    const load = data.split(' ').map(code => '+'.repeat(code)).join('>') + '<'.repeat(data.split(' ').length - 1);
+    return brainfuck(load + track.split(' ').map(sound => {
+      if (!(sound in commands)) throw Error('unknown sound ' + sound);
+      return commands[sound];
+    }).join(''));
+  },
+
+  // BadEsolangIMadeForABet
+  'hello-badesolangimadeforabet.beimfab': captured(/^<\{\[print\("(.*)"\)\]\}>\n$/),
+
+  // B+*
+  'hello-b-plus-star.bps': captured(/^#include <stdio>\nint main\(\) \{\n    printf\("(.*)"\);\n    exit 0;\n\}\n$/),
+
+  // BlueBell
+  'hello-bluebell.bluebell': captured(/^func main\n  pr (.*)\n  return\n$/),
+
+  // Bored
+  'hello-bored.bored': captured(/^printLn "(.*)"\n$/),
+
+  // Branchback
+  'hello-branchback.branchback': captured(/^print "(.*)"\n$/),
+
+  // BFFuck
+  'hello-bffuck.bffuck': captured(/^print\((.*)\)\n$/),
+
+  // Backtape
+  'hello-backtape.backtape': captured(/^print! "(.*)"\n$/),
+
+  // Bedtime
+  'hello-bedtime.bedtime': captured(/^"(.*)"\n$/),
+
+  // Bleh
+  'hello-bleh.bleh': captured(/^\^: std::io;\n\nmain := io::print "(.*)";\n$/),
+
+  // BFInfinity
+  'hello-bfinfinity.bfinfinity': captured(/^"(.*)"\n$/),
+
+  // Bellbase
+  'hello-bellbase.bellbase': captured(/^func @main\n out "(.*)"\n return\n$/),
+
+  // BrainC
+  'hello-brainc.brainc': captured(/^#std_io;\n&msg:\["(.*)"\];\n&std_out_txt_tgt:&msg;\n@std_out_txt;\n$/),
+
+  // Bgt
+  'hello-bgt.bgt': literals(/P(.)/),
+
+  // Brainwang
+  'hello-brainwang.brainwang': sequence(/([0-7]+)\./, m => String.fromCharCode(parseInt(m[1], 8))),
+
+  // Brainball
+  'hello-brainball.brainball': decimals(/(?:!\(0\)\n)?\^\((\d+)\) >\n?/),
+
+  // Brainflub
+  'hello-brainflub.fl': source => {
+    const program = mustMatch(source, /^([^|]*)\|\n$/)[1];
+    return accumulator({ increment: '+', decrement: '-', print: '=' })(program);
+  },
+
+  // ∽
+  'hello-backwards-tilde.backwardstilde': source => {
+    // t and T change the value, I̅ pushes it and ! prints the top of the stack.
+    const stack = [], pop = popFrom(stack);
+    let value = 0;
+    return sequence(/(I\u0305|[tT!])\s*/, ([, command]) => {
+      if (command === '!') return String.fromCodePoint(pop());
+      if (command === 't') value++;
+      else if (command === 'T') value--;
+      else stack.push(value);
+      return '';
+    })(source);
+  },
+
+  // BigBrain
+  'hello-bigbrain.bigbrain': source => {
+    // Every cell starts from 1; + and - use the value of the cell after the current one, which here never changes.
+    let value = 1, out = '';
+    for (const x of source.replace(/\s/g, '')) {
+      if (x === '+') value += 1;
+      else if (x === '-') value -= 1;
+      else if (x === '.') out += String.fromCharCode(value);
+      else throw Error('unknown command ' + x);
+    }
+    return out;
+  },
+
+  // Bias
+  'hello-bias.bias': source => {
+    // The number of + between the brackets is how much the command after them counts.
+    let cell = 0;
+    return sequence(/\((\++)\)([+\-'])\n?/, ([, bias, command]) => {
+      if (command === "'") return String.fromCharCode(cell).repeat(bias.length);
+      cell += command === '+' ? bias.length : -bias.length;
+      return '';
+    })(source);
+  },
+
+  // Bolaga
+  'hello-bolaga.bolaga': source => {
+    // Pushes the codes, reverses the stack and prints until it is empty.
+    const numbers = mustMatch(source, /^((?:>\d+)+)\$:@;\n$/)[1];
+    return decimals(/>(\d+)/)(numbers);
+  },
+
+  // BitShift
+  'hello-bitshift.bitshift': source => {
+    // The instruction is the length of each run of alternating bits; two equal bits separate the runs.
+    let value = 0, out = '';
+    for (const run of mustMatch(source, /^([01]+)\n$/)[1].match(/(?:0(?=1)|1(?=0))*[01]/g)) {
+      if (run.length === 1) value = value << 1 & 255;
+      else if (run.length === 2) value >>= 1;
+      else if (run.length === 3) value ^= 1;
+      else if (run.length === 4) value ^= 128;
+      else if (run.length === 5) value = 0;
+      else if (run.length === 6) out += String.fromCharCode(value);
+      else throw Error('unknown instruction ' + run);
+    }
+    return out;
+  },
+
+  // Byter
+  'hello-byter.byter': source => {
+    // The code of a character is the position of its cell in a grid of 16 by 16 whose edges are joined.
+    // The arrows turn back once they are used and 0 returns to the cell before.
+    const cells = [...source.replace(/\n/g, '')], turned = { '>': '<', '<': '>', V: 'A', A: 'V' };
+    const moves = { '>': [1, 0], '<': [-1, 0], V: [0, 1], A: [0, -1], '}': [1, 0], '{': [-1, 0], '-': [0, 1], '+': [0, -1] };
+    let position = 0, previous = 0, out = '';
+    for (let steps = 0; cells[position] !== '#'; steps++) {
+      const command = cells[position], from = position;
+      if (steps > STEP_LIMIT) throw Error('step limit');
+      if (command in turned) cells[from] = turned[command];
+      else if ('{}+-$'.includes(command)) out += String.fromCharCode(position);
+      if (command === '$') position = 0;
+      else if (command === '0') position = previous;
+      else {
+        const [x, y] = moves[command];
+        position = (position + x & 15) + 16 * ((position >> 4) + y & 15);
+      }
+      previous = from;
+    }
+    return out;
+  },
+
+  // BSQBL
+  'hello-bsqbl.bsqbl': source => {
+    const program = [...source.trim()], jumps = matchBrackets(program), queue = [];
+    let out = '';
+    for (let i = 0, steps = 0; i < program.length; i++) {
+      const x = program[i];
+      if (++steps > STEP_LIMIT) throw Error('step limit');
+      if (x === '>') queue.push(0);
+      else if (x === ']') i = jumps[i] - 1;
+      else {
+        if (!queue.length) throw Error('empty queue');
+        const value = queue.shift();
+        if (x === '+') queue.push(value + 1 & 255);
+        else if (x === '-') queue.push(value + 255 & 255);
+        else if (x === '<') queue.push(value);
+        else if (x === '"') queue.push(value, value);
+        else if (x === '.') out += String.fromCharCode(value);
+        else if (x === '[') i = value ? i : jumps[i];
+        else throw Error('unknown command ' + x);
+      }
+    }
+    return out;
+  },
+
+  // BCDFuck
+  'hello-bcdfuck.bcdfuck': source => {
+    // Digits add their value to the cell and move on; A goes back and E sends half a byte to the output.
+    const cells = {};
+    let pointer = 0, digits = '';
+    for (const x of source.replace(/\s/g, '')) {
+      if (/\d/.test(x)) cells[pointer] = (cells[pointer++] || 0) + +x & 15;
+      else if (x === 'A') pointer--;
+      else if (x === 'E') digits += (cells[pointer] || 0).toString(16);
+      else throw Error('unknown command ' + x);
+    }
+    return hexadecimals(/(..)/)(digits);
+  },
+
+  // Borsch
+  'hello-borsch.borsch': captured(/^Step 1: Import library\(I\/O\); JMP step 2\nStep 2: Output\("(.*)"\)\n$/),
+
+  // Brainyay
+  'hello-brainyay.brainyay': captured(/^\| \[(.*)\]#\n$/),
+
+  // Brit
+  'hello-brit.brit': captured(/^\|~\/~(.*)\n\|~\.\n$/),
+
+  // Basic Stack
+  'hello-basic-stack.basicstack': source => decimals(/push (\d+)\nout\n?/)(mustMatch(source, /^([^]*\n)stop\n$/)[1]),
+
+  // BFC
+  'hello-bfc.bfc': source => {
+    // The template clears the cell, adds a hexadecimal quantity to it and prints it.
+    const calls = mustMatch(source, /^\{print:c:_\{c\}\+\._\}\n([^]*)$/)[1];
+    return hexadecimals(/\{print:([0-9A-F]+)\}\n?/)(calls);
+  },
+
+  // Beer
+  'hello-beer.beer': decimals(/(\d+) bottles of beer on the wall\.\nPass it around\.\n?/),
+
+  // Boring Chef
+  'hello-boring-chef.boringchef': source => {
+    const variables = {}, stack = [];
+    const [, declarations, steps] = mustMatch(source, new RegExp([
+      '^function HelloWorld\\{\\n  variables\\{\\n([^]*)\\n    stack hi\\n  \\}\\n\\n  methods\\{\\n([^]*)\\n',
+      '    characterize hi\\n    place hi in output\\n\\n    output\\(1\\)\\n  \\}\\n\\}\\n$',
+    ].join('')));
+    for (const line of declarations.split('\n')) {
+      const [, name, value] = mustMatch(line, /^    int (\w+) = (\d+)$/);
+      variables[name] = +value;
+    }
+    for (const line of steps.split('\n')) stack.push(variables[mustMatch(line, /^    place (\w+) on hi$/)[1]]);
+    return String.fromCharCode(...stack.reverse());
   },
 };

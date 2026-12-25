@@ -1,0 +1,3 @@
+table name {
+    nameid 5 "Hello, world!";
+} name;

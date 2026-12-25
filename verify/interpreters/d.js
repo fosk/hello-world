@@ -1,6 +1,9 @@
 'use strict';
 // Interpreters for the programs in esolang/d. The README links the page with the rules of each language.
-const { STEP_LIMIT, mustMatch, sequence, decimals, fromBits, popFrom, brainfuck, dialect, accumulator } = require('../lib/helpers.js');
+const {
+  STEP_LIMIT, mustMatch, captured, sequence, decimals, fromBits, popFrom, builtIn, brainfuck, dialect, accumulator,
+} = require('../lib/helpers.js');
+const readPng = require('../lib/png.js');
 
 module.exports = {
   // DateTri
@@ -677,4 +680,131 @@ module.exports = {
     }
     return out;
   },
+
+  // .:iI1l|!¡
+  'hello-dots-and-lines.dotline': dialect({ '.': '>', ':': '<', i: '+', I: '-', '|': '.', '!': ',', l: '[', 1: ']' }),
+
+  // Deaddih
+  'hello-deaddih.deaddih': builtIn('w'),
+
+  // DDDD
+  'hello-dddd.dddd': captured(/^N(.*)\}J\n$/),
+
+  // Disan Count Pesudocode
+  'hello-disan-count-pseudocode.dcp': captured(/^print "(.*)"\n$/),
+
+  // 📀
+  'hello-dvd.dvd': source => mustMatch(source, /^Create (?<file>.+)\nWRITE "(.*)" \k<file>\nREAD \k<file>\n$/)[2],
+
+  // Delta Salein Å
+  'hello-delta-salein-a.dsa': source => {
+    const [, program] = mustMatch(source, /^άδဆå(.*)\n$/);
+    // the numbers are written with the Burmese digits
+    return decimals(/ω(\d+)ǫ/)(program.replace(/[၀-၉]/g, digit => digit.charCodeAt(0) - 0x1040));
+  },
+
+  // Dumb self-modifying language
+  'hello-dumb-self-modifying-language.dumbself': source => brainfuck(source),
+
+  // Desrever
+  'hello-desrever.desrever': captured(/^\{\n    ;\("(.*)"\)print\n\} \(\)main func\n$/),
+
+  // $replacement
+  'hello-dollar-replacement.dreplacement': captured(/^\$(.*)\[halt\]\n$/),
+
+  // D♭♭
+  'hello-d-double-flat.dflatflat': captured(/^#include <stdio\.h>\nint main\(\) \{\n   printf\("(.*)"\);\n   return 0;\n\}\n$/),
+
+  // definition
+  'hello-definition.definition': captured(/^def main\(\): print\("(.*)"\);\nrun\(main\)\n$/),
+
+  // Dont
+  'hello-dont.dont': decimals(/OUTPUT (\d+)\n?/),
+
+  // Deadfish 2
+  'hello-deadfish-2.deadfish2': accumulator({ increment: 'i', decrement: 'd', print: 'c' }),
+
+  // doEverything();
+  'hello-doeverything.doeverything': captured(/^b\((.*)\);\n$/),
+
+  // Dog (BobSoftOfficial)
+  'hello-dog-bobsoftofficial.dogbob': decimals(/1\ndog\n0\n(\d+)\n?/),
+
+  // Doggo
+  'hello-doggo.doggo': captured(/^label (.*)\n$/),
+
+  // Diabetes mellitus
+  'hello-diabetes-mellitus.diabetesm': captured(/^print '(.*)'\n$/),
+
+  // Deadfish+
+  'hello-deadfish-plus.dfplus': source => {
+    const stack = [], pop = popFrom(stack);
+    let value = 0, out = '';
+    for (const x of source.replace(/\s/g, '')) {
+      if (x === 'i') value++;
+      else if (x === 'd') value--;
+      else if (x === 's') value *= value;
+      else if (x === 'c') value = 0;
+      else if (x === 'o') stack.push(value);
+      else if (x === 'p') out += String.fromCharCode(pop());
+      else throw Error('unknown command ' + x);
+    }
+    return out;
+  },
+
+  // DeathScript
+  'hello-deathscript.deathscript': captured(/^output (.*)\n$/),
+
+  // Deadgirlfriend
+  'hello-deadgirlfriend.deadgirlfriend': captured(/^yurikago kara\nwhen i'm alone, i can still recall "(.*)"\nhakaba made\n$/),
+
+  // Dream Island
+  'hello-dream-island.dreamisland': source => {
+    // The first line is decorative. Each scene is a list of lines spoken by the characters.
+    const [, ...lines] = source.trimEnd().split('\n');
+    let out = '';
+    for (let i = lines.indexOf('Scene 1:') + 1; i < lines.length; i++) {
+      const [, speech] = mustMatch(lines[i], /^  [A-Z][\w ]*: (.+)$/);
+      const said = speech.match(/^I have to say (.*)$/), next = speech.match(/^Then we must continue to (Scene \d+)!$/);
+      if (speech === 'Announcer, let me buy Dream Island!') return out;
+      if (said) out += said[1];
+      else if (next) i = lines.indexOf(next[1] + ':');
+      else if (!/^If you're so smart, \w+, tell me your message!$/.test(speech)) throw Error('unknown speech');
+    }
+    throw Error('missing end');
+  },
+
+  // Deadbird
+  'hello-deadbird.deadbird': accumulator({ increment: 'i', decrement: 'd', print: 'c' }),
+
+  // DCL (dimensional chain language)
+  'hello-dcl-esolang.dcllang': captured(/^DIMENSION,main,nodein\(in1\),nodeout\(out1\)\.\{\n nodeout\.write\("(.*)"\)\.\n\}\n$/),
+
+  // DBR
+  'hello-dbr.png': file => {
+    const commands = {
+      '7f7f7f': '>', b97a57: '<', '3f48cc': '+', ed1c24: '-', a349a4: '+'.repeat(10), c8bfe7: '-'.repeat(10), ff7f27: '.',
+    };
+    // 7092be stops the program.
+    const colors = readPng(file).pixels.flat(), end = colors.indexOf('7092be');
+    return brainfuck(colors.slice(0, end < 0 ? colors.length : end).map(color => {
+      if (!(color in commands)) throw Error('unknown color ' + color);
+      return commands[color];
+    }).join(''));
+  },
+
+  // Do-if
+  'hello-do-if.doif': captured(/^PRINT \{'(.*)'\}\n$/),
+
+  // Dots
+  'hello-dots.dotslang': captured(/^\.\.:(.*);\n\.;\n$/),
+
+  // Duck
+  'hello-duck.ducklang': captured(/^\[(.*)\]`<=`!`\n$/),
+
+  // Deadfish 3
+  'hello-deadfish-3.deadfish3': accumulator({ increment: 'i', decrement: 'd', print: 'c' }),
+
+  // Definer
+  'hello-definer.definer': captured(/^constants:\ndefinitions:\ncode:\n   (.*)\n$/),
 };

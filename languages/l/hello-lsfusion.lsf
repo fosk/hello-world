@@ -1,0 +1,3 @@
+MODULE Hello;
+
+hello() { MESSAGE 'Hello, world!'; }

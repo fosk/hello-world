@@ -1,0 +1,8 @@
+Hello {
+    String hello;
+
+    finalize() {
+        hello = "Hello, world!\n";
+        printed(hello);
+    }
+}

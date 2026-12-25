@@ -1,6 +1,6 @@
 'use strict';
 // Interpreters for the programs in esolang/q. The README links the page with the rules of each language.
-const { STEP_LIMIT, mustMatch, sequence, reversedString, popFrom, brainfuck } = require('../lib/helpers.js');
+const { STEP_LIMIT, mustMatch, captured, sequence, reversedString, fromBits, popFrom, brainfuck } = require('../lib/helpers.js');
 
 module.exports = {
   // Qoibl
@@ -150,5 +150,76 @@ module.exports = {
       cells[cell] = Number(value);
       return '';
     }).join('');
+  },
+
+  // ? $51=
+  'hello-question-dollar-51.q51': captured(/^\$\? 5 (.*) 5\n$/),
+
+  // Quest
+  'hello-quest.quest': captured(/^(.*)\/\n$/),
+
+  // QuirkLang
+  'hello-quirklang.quirklang': captured(/^@start\n@print "(.*)"\n@end\n$/),
+
+  // Quinish
+  'hello-quinish.quinish': source => source.replace(/\$.*?\\/gs, ''),
+
+  // Qwote
+  'hello-qwote.qwote': source => fromBits(source.replace(/\s/g, '').replaceAll('"', '0').replaceAll("'", '1'), 8),
+
+  // QuickLang
+  'hello-quicklang.quicklang': captured(/^\.out:"(.*)";\.end;\n$/),
+
+  // Q47
+  'hello-q47.q47': source => {
+    const stack = [], pop = popFrom(stack);
+    let out = '';
+    for (const x of source.replace(/\s/g, '')) {
+      if (/\d/.test(x)) stack.push(+x);
+      else if (x === '+') stack.push(pop() + pop());
+      else if (x === '*') stack.push(pop() * pop());
+      else if (x === '@') out += String.fromCharCode(pop());
+      else throw Error('unknown command ' + x);
+    }
+    return out;
+  },
+
+  // queue-based esolang
+  'hello-queue-based-esolang.queueesolang': source => {
+    const queue = [];
+    return sequence(/p(.)|Q/, ([, character]) => {
+      if (character) queue.push(character);
+      else if (!queue.length) throw Error('empty queue');
+      return character ? '' : queue.shift();
+    })(source);
+  },
+
+  // Quudo
+  'hello-quudo.quudo': captured(/^&\("(.*)"\)\ncall\(1\)\nmovargs\(\*0\)\nrun\(\)\n$/),
+
+  // Quests
+  'hello-quests.quests': captured(/^p\((.*)\) >\(0\)\n$/),
+
+  // QuakeScript
+  'hello-quakescript.quakescript': captured(/^echo "(.*)"\n$/),
+
+  // QLTYE
+  'hello-qltye.qltye': captured(/^输出 『(.*)』\n$/),
+
+  // Qiunx
+  'hello-qiunx.qiunx': source => {
+    const stack = [], pop = popFrom(stack);
+    return sequence(/(?::(\d+)|pop) ?/, ([, number]) => {
+      if (!number) return String.fromCharCode(pop());
+      stack.push(+number);
+      return '';
+    })(source);
+  },
+
+  // "quote
+  'hello-quote.quote': source => {
+    // q escapes the character after it: a bare e would be the stored string.
+    const text = mustMatch(source, /^"((?:q.|[^"eq])*)"\n$/)[1];
+    return text.replace(/q(.)/g, '$1');
   },
 };

@@ -1,0 +1,3 @@
+module "/pliant/language/compiler.pli"
+
+console "Hello, world!" eol

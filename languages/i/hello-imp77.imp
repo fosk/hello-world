@@ -1,0 +1,4 @@
+%begin
+  printstring("Hello, world!")
+  newline
+%endofprogram

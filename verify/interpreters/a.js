@@ -1,8 +1,8 @@
 'use strict';
 // Interpreters for the programs in esolang/a. The README links the page with the rules of each language.
 const {
-  STEP_LIMIT, mustMatch, sequence, literals, decimals, repeated, codeList, fromBits, popFrom, builtIn,
-  atomicNumber, matchBrackets, brainfuck, dialect, accumulator, walk, subleq,
+  STEP_LIMIT, mustMatch, captured, sequence, literals, decimals, repeated, codeList, fromBits, popFrom, builtIn,
+  atomicNumber, matchBrackets, brainfuck, dialect, accumulator, befunge, walk, subleq,
 } = require('../lib/helpers.js');
 
 // Assembler for Addleq. An instruction has three addresses: without the third one, it goes on to the next
@@ -635,5 +635,214 @@ module.exports = {
     // Every command works on cell 0.
     const [, commands] = mustMatch(source, /^0([-+.\s]*)$/);
     return brainfuck(commands);
+  },
+
+  // AAA
+  'hello-aaa.aaa': dialect({ aAaA: '>', AAaa: '<', AAAA: '+', AaAa: '-', aAaa: '.', aaaa: ',', aaAA: '[', aaaA: ']' }, 4),
+
+  // ALMBARC12YO
+  'hello-almbarc12yo.almbarc': dialect({ sus: '>', sussy: '<', amogus: '+', imposter: '-', us: '.', Example: ',', vent: '[', among: ']' }, 'word'),
+
+  // Alphabrain
+  'hello-alphabrain.alphabrain': source => brainfuck(source.trim().split(/\s+/).map(word => {
+    const sum = [...mustMatch(word, /^[a-z]+$/)[0]].reduce((total, letter) => total + letter.charCodeAt(0) - 96, 0);
+    if (sum > 90) return ']';
+    return { 0: '>', 1: '<', 2: '+', 3: '-', 4: '.', 6: ',', 8: '[' }[Math.floor((sum - 1) / 10)];
+  }).join('')),
+
+  // Alberto
+  'hello-alberto.alberto': builtIn('alberto.hottie.'),
+
+  // &-/
+  'hello-ampersand-minus-slash.ampdash': captured(/^&-print (.*)\n&-halt\n$/),
+
+  // A Very BASIC Esolang
+  'hello-a-very-basic-esolang.verybasic': captured(/^START PROGRAM\nPRINT OUT THE CURRENT STRING "(.*)"\nEXIT\n$/),
+
+  // ABCstr
+  'hello-abcstr.abcstr': source => {
+    const lines = source.trimEnd().split('\n'), labels = new Set(lines.filter(line => !/[=-]/.test(line)));
+    let memory = 'abc', out = '';
+    for (const line of lines) {
+      const [, from, command, to] = line.match(/^(.*?)([=-])(.*)$/) ?? [];
+      if (command && memory.includes(from)) {
+        memory = memory.replace(from, () => to);
+        if (command === '-') out += from;
+      } else if (command && !labels.has(from)) throw Error('unknown label ' + from);
+    }
+    return out;
+  },
+
+  // Aceto
+  'hello-aceto.aceto': source => {
+    const rows = source.replace(/\n$/, '').split('\n').reverse(), size = rows.length;
+    // the program follows a Hilbert curve that starts at the bottom left
+    let program = '';
+    for (let i = 0; i < size * size; i++) {
+      let x = 0, y = 0;
+      for (let side = 1, rest = i; side < size; side *= 2, rest >>= 2) {
+        const right = rest >> 1 & 1, up = (rest ^ right) & 1;
+        if (!up) [x, y] = right ? [side - 1 - y, side - 1 - x] : [y, x];
+        x += side * right;
+        y += side * up;
+      }
+      program += rows[y][x] ?? ' ';
+    }
+    const stack = [];
+    let out = '';
+    for (const [token, text] of program.matchAll(/"([^"]*)"|./g)) {
+      if (text !== undefined) stack.push(text);
+      else if (/\d/.test(token)) stack.push(+token);
+      else if (token === 'p') out += stack.pop();
+      else if (token === 'c') stack.push(String.fromCharCode(stack.pop()));
+      else if (token === 'd') stack.push(stack.at(-1));
+      else if (token === 'I') stack.push(stack.pop() + 1);
+      else if ('+-*'.includes(token)) {
+        const b = stack.pop(), a = stack.pop();
+        stack.push(token === '+' ? a + b : token === '-' ? a - b : a * b);
+      } else if (token !== ' ') throw Error('unknown command ' + token);
+    }
+    return out;
+  },
+
+  // Alphacode
+  'hello-alphacode.alphacode': captured(/^a (.*) e\n$/),
+
+  // A "real" esolang
+  'hello-a-real-esolang.realesolang': dialect({
+    pea: '+', corn: '-', greenbean: '>', broccoli: '<', cauliflower: '[', zucchini: ']', lettuce: '.', spinach: ',',
+  }, 'word'),
+
+  // AnotherStonck
+  'hello-anotherstonck.anotherstonck': decimals(/>(\d+)\./),
+
+  // Abcdefghijklmnopqrstuvwxyz
+  'hello-abcdefghijklmnopqrstuvwxyz.abcdefghijklmnopqrstuvwxyz': sequence(/abc(.{5}|.{1,4}$)/, m => m[1]),
+
+  // العربية
+  'hello-al-arabiyyah.alarabiyyah': captured(/^طبع \((.*)\)\n$/),
+
+  // Alpha
+  'hello-alpha-esolang.alphagreek': source => {
+    let value = 0;
+    return sequence(/\+(α+)\n?|([-$])\n?/, ([, up, command]) => {
+      if (command === '$') return String.fromCharCode(value);
+      if (up) value += up.length;
+      else {
+        value = +[...String(value)].reverse().join('');
+        if (value > 255) value = 0;
+      }
+      return '';
+    })(source);
+  },
+
+  // ASCII art-
+  'hello-ascii-art-minus.asciiartminus': dialect({ '>': '>', '<': '<', '+': '+', '-': '-', '.': '.', ',': ',', '[': '[', ']': ']' }),
+
+  // Alphalang
+  'hello-alphalang.alphalang': accumulator({ increment: 'A', decrement: 'B', print: 'K' }),
+
+  // Anyways
+  'hello-anyways.anyways': captured(/^There was a guy called (.*)\n"Ow!" it said\.\nThat's all folks!\n$/),
+
+  // Albanian Laundry Machine
+  'hello-albanian-laundry-machine.laundry': source => {
+    // The aliquot number is the sum of the proper divisors.
+    const aliquot = n => {
+      let sum = n > 1 ? 1 : 0;
+      for (let i = 2; i * i <= n; i++) if (n % i === 0) sum += i * i === n ? i : i + n / i;
+      return sum;
+    };
+    const commands = { f: n => n ? 0 : 1, g: n => n * n + 1, í: aliquot, ç: n => Math.ceil(+Math.cbrt(n).toFixed(9)) };
+    let value = 0, out = '';
+    for (const x of source.replace(/\s/g, '')) {
+      if (x === 'j') out += String.fromCharCode(value);
+      else value = commands[x](value);
+    }
+    return out;
+  },
+
+  // →
+  'hello-arrow-rewriting.arrowrewrite': source => {
+    // The data starts as a dollar sign followed by random characters: here there are none.
+    const rules = source.trim().split('\n').map(line => mustMatch(line, /^(\.\*|\w+) → (.*)$/).slice(1));
+    let data = '$', out = '';
+    for (let steps = 0; steps < STEP_LIMIT; steps++) {
+      const rule = rules.find(([pattern]) => pattern === '.*' || data.includes(pattern));
+      if (!rule) return out;
+      const text = rule[1].replace(/\s*\.(\d+)\s*/g, (_, code) => (out += String.fromCharCode(code), ''));
+      if (text.includes('@')) return out;
+      data = rule[0] === '.*' ? text : data.replace(rule[0], text);
+    }
+    throw Error('step limit');
+  },
+
+  // ASCIIscript
+  'hello-asciiscript.asciiscript': captured(/^d H\. ::\n  p "(.*)";\n  h 0;\n$/),
+
+  // AEAV
+  'hello-aeav.aeav': captured(/^helloworld = "(.*)"\nout helloworld\n$/),
+
+  // AIGenLang
+  'hello-aigenlang.aigenlang': captured(/^SET msg "(.*)"\nPRINT msg\n$/),
+
+  // Aarkinitio
+  'hello-aarkinitio.aarkinitio': captured(/^poke 0\neqr 0 (.*)\npeek\n$/),
+
+  // AnnoyingScript
+  'hello-annoyingscript.annoyingscript': captured(/^>\{(.*)\}\n$/),
+
+  // AroundEnglish
+  'hello-aroundenglish.aroundenglish': captured(/^hi\nim saying "(.*)"\nbye\n$/),
+
+  // ALMFCPLIR
+  'hello-almfcplir.almfcplir': captured(/^main > \{ print > \{"(.*)"\} \}\n$/),
+
+  // Asig
+  'hello-asig.asig': captured(/^~\{@greeting \[(.*)\]\}\n~\{\|@greeting\}\n$/),
+
+  // Atle
+  'hello-atle.atle': captured(/^@execute: True\n@print: "(.*)"\n@halt: True\n$/),
+
+  // ArrowPrint
+  'hello-arrowprint.arrowprint': captured(/^>"(.*)"\?@@\n$/),
+
+  // @tention!
+  'hello-at-tention.attention': source => {
+    // Enqueues each character to A, then moves them all to the output.
+    const [, queue] = mustMatch(source, /^A@=;((?:A.'<;)+)A!\{A\$>\};\n$/);
+    return literals(/A(.)'<;/)(queue);
+  },
+
+  // ABCLang
+  'hello-abclang.abclang': sequence(/aaa((?:(?!ccc)[abc]{3})+)ccccab\n?/, ([, digits]) => {
+    // Push and print: the number is in base 26, with its lowest digit first, and each digit in base 3.
+    const values = digits.match(/.../g).map(x => parseInt(x.replace(/[abc]/g, y => 'abc'.indexOf(y)), 3));
+    return String.fromCharCode(values.reduceRight((sum, value) => sum * 26 + value, 0));
+  }),
+
+  // A345120268A9
+  'hello-a345120268a9.a345120268a9': captured(/^pt "(.*)"\n$/),
+
+  // Assembly But Worse
+  'hello-assembly-but-worse.abw': captured(/^#define HELLO "(.*)"\ngoto main\n\nmain:\n  echo HELLO\n  quit\n$/),
+
+  // Arithmetic
+  'hello-arithmetic.arithmetic': (() => {
+    // The points of each exam are the code of a character: they are earned only with the right answer.
+    const exam = /==Begin Exam (\d+)==\n1\. (\d+)\+(\d+)=\? \((\d+) points\)\nA\. (\d+)\nAnswer: A\n==End Exam \1==\n?/;
+    return sequence(exam, ([, , a, b, points, answer]) => {
+      return String.fromCharCode(+a + +b === +answer ? points % 256 : 0);
+    });
+  })(),
+
+  // AsPL
+  'hello-aspl.aspl': source => literals(/>?\[o,(.)\]/)(mustMatch(source, /^(.*)a\n$/)[1]),
+
+  // At some land
+  'hello-at-some-land.atsml': source => {
+    // Numbers, arithmetic and output work as in Befunge.
+    if (!/^[\d+*.@]+\n$/.test(source)) throw Error('unknown command');
+    return befunge(source.replace(/\./g, ','), { funge98: true });
   },
 };

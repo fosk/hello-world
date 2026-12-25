@@ -1,0 +1,6 @@
+#define HELLO "Hello, world!"
+goto main
+
+main:
+  echo HELLO
+  quit

@@ -1,0 +1,7 @@
+//! zinc
+library Hello {
+    private function onInit() {
+        BJDebugMsg("Hello, world!");
+    }
+}
+//! endzinc

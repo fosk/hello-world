@@ -1,6 +1,9 @@
 'use strict';
 // Interpreters for the programs in esolang/j. The README links the page with the rules of each language.
-const { mustMatch, sequence, decimals, brainfuck, dialect, runJavaScript } = require('../lib/helpers.js');
+const {
+  STEP_LIMIT, mustMatch, captured, sequence, decimals, hexadecimals, fromBits, brainfuck, dialect, accumulator,
+  runJavaScript,
+} = require('../lib/helpers.js');
 
 module.exports = {
   // JamogusLamogusAmogus
@@ -78,4 +81,56 @@ module.exports = {
 
   // Jumplang
   'hello-jumplang.jumplang': source => brainfuck(source.replaceAll('^', '++').replaceAll('v', '--')),
+
+  // Javascular
+  'hello-javascular.javascular': source => runJavaScript([...source].reverse().join('')),
+
+  // 쩐쩐
+  'hello-jjeonjjeon.jjeon': accumulator({ increment: '이', decrement: '데', print: '오', skip: '쩐' }),
+
+  // Juna
+  'hello-juna.juna': source => {
+    const lines = Object.fromEntries(source.trim().split('\n').map(line => {
+      const [, label, ...rest] = mustMatch(line, /^(\d+) (\d+) (\d+|\.) (\d+|\.) (\d+|\.)$/);
+      return [label, rest];
+    }));
+    const registers = {};
+    let bits = '';
+    for (let next = '0', steps = 0; next !== '.'; steps++) {
+      if (steps > STEP_LIMIT) throw Error('step limit');
+      const [a, b, zero, one] = lines[next];
+      let value = registers[a] ?? 0;
+      if (b === '.') bits += value;
+      else registers[b] = value = value && registers[b] ? 0 : 1;
+      next = value ? one : zero;
+    }
+    return fromBits(bits, 8);
+  },
+
+  // J (esolang)
+  'hello-j-esolang.jesolang': captured(/^P\*(.*)\n$/),
+
+  // JR
+  'hello-jr.jr': accumulator({ increment: ']', decrement: '[', print: ',' }),
+
+  // Jolf
+  'hello-jolf.jolf': captured(/^"(.*)\n$/),
+
+  // Jeb
+  'hello-jeb.jeb': captured(/^ej helloworld "(.*)"\nje helloworld\n$/),
+
+  // JavaScript (esolang)
+  'hello-javascript-esolang.javascriptesolang': captured(/^p\("(.*)"\)\n$/),
+
+  // Jackass
+  'hello-jackass.jackass': hexadecimals(/01 ([0-9a-f]{2}) 0d 02\n?/),
+
+  // Jormungandr
+  'hello-jormungandr.jorm': decimals(/\^?\+(\d+)\./),
+
+  // JSON.lang
+  'hello-json-lang.jsonlang': captured(/^\[\n  \("print", "(.*)"\)\n\]\n$/),
+
+  // Jumper
+  'hello-jumper.jumper': source => decimals(/=(\d+)>/)(mustMatch(source, /^(.*)=\n$/)[1]),
 };

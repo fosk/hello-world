@@ -1,0 +1,3 @@
+clr()
+concat("Hello, world!")
+outpstr()

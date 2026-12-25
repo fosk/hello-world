@@ -1,0 +1,10 @@
+package require Itcl
+
+itcl::class Greeter {
+    public method greet {} {
+        puts "Hello, world!"
+    }
+}
+
+Greeter greeter
+greeter greet

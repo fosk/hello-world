@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="hello" tests="1">
+  <testcase name="greeting" classname="Hello"/>
+  <system-out>Hello, world!</system-out>
+</testsuite>

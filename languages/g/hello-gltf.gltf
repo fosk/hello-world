@@ -1,0 +1,4 @@
+{
+  "asset": { "version": "2.0" },
+  "nodes": [ { "name": "Hello, world!" } ]
+}

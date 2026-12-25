@@ -1,0 +1,6 @@
+/JOB
+//NAME HELLO
+//INST
+NOP
+MSG "Hello, world!"
+END

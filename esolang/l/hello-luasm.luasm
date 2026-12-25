@@ -1,0 +1,3 @@
+function main(PE_CONSOLE)
+ printf("Hello, world!")
+end

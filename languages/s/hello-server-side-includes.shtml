@@ -1,0 +1,2 @@
+<!--#set var="hello" value="Hello, world!" -->
+<!--#echo var="hello" -->

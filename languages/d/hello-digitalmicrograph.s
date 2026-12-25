@@ -1,0 +1,1 @@
+Result( "Hello, world!\n" )

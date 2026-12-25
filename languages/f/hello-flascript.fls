@@ -1,0 +1,4 @@
+main() -> main {
+	print(string) -> "Hello, world!"
+	print(newline)
+} main;

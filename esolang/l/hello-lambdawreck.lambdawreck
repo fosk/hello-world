@@ -1,0 +1,8 @@
+func hello =:
+  lambda.str x: 
+    pass: "Hello, world!"
+  end
+end
+out:
+  func.hello (x)
+end

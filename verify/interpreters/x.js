@@ -1,6 +1,6 @@
 'use strict';
 // Interpreters for the programs in esolang/x. The README links the page with the rules of each language.
-const { mustMatch, sequence, literals, builtIn, brainfuck } = require('../lib/helpers.js');
+const { mustMatch, captured, sequence, literals, builtIn, brainfuck } = require('../lib/helpers.js');
 
 module.exports = {
   // x-D
@@ -77,4 +77,35 @@ module.exports = {
 
   // Xjansk
   'hello-xjansk.xjansk': source => sequence(/(\d+)s ?/, m => String.fromCharCode(Number(m[1])))(source),
+
+  // XFuck
+  'hello-xfuck.xfuck': source => brainfuck(source.replace(/\(([<>+-])(\d+)\)/g, (_, command, n) => command.repeat(n))),
+
+  // XSVL
+  'hello-xsvl.xsvl': source => {
+    let cell = 0, out = '';
+    for (const x of source.trim()) {
+      if (x === '+') cell++;
+      else if (x === '-') cell--;
+      else if (/\d/.test(x)) cell *= +x;
+      else if (x === '.') out += String.fromCharCode(cell);
+      else throw Error('unknown command ' + x);
+    }
+    return out;
+  },
+
+  // 隰有苌楚
+  'hello-xi-you-chang-chu.xycc': captured(/^言 (.*)\n$/),
+
+  // X(y)
+  'hello-x-y.xy': captured(/^helloWorld\(\) -> "(.*)"\n$/),
+
+  // 哮 (English version)
+  'hello-xiao-english.xiaoen': captured(/^乒乓 "(.*)"\n$/),
+
+  // XPML17
+  'hello-xpml17.xpml17': captured(/^<program>\n    <main>\n        <print literal="(.*)"\/>\n    <\/main>\n<\/program>\n$/),
+
+  // XMLang
+  'hello-xmlang.xmlang': captured(/^<program>\n    <import id="!std" \/>\n    <call id="println">\n        <str>(.*)<\/str>\n    <\/call>\n<\/program>\n$/),
 };

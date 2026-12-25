@@ -1,0 +1,6 @@
+Begin hello
+
+    MessageBox "Hello, world!"
+    StopScript hello
+
+End

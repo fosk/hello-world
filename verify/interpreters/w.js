@@ -1,6 +1,6 @@
 'use strict';
 // Interpreters for the programs in esolang/w. The README links the page with the rules of each language.
-const { mustMatch, sequence, decimals, brainfuck, dialect } = require('../lib/helpers.js');
+const { mustMatch, captured, sequence, decimals, brainfuck, dialect, walk } = require('../lib/helpers.js');
 
 module.exports = {
   // Waïdyoudoudat
@@ -154,4 +154,74 @@ module.exports = {
     }
     return out;
   },
+
+  // wepmlrio
+  'hello-wepmlrio.wepmlrio': dialect({ r: '>', l: '<', p: '+', m: '-', o: '.', I: ',', w: '[', e: ']' }),
+
+  // Waermlon
+  'hello-waermlon.waermlon': dialect({ w: '>', a: '<', e: '+', r: '-', m: '.', l: ',', o: '[', n: ']' }),
+
+  // WholesomeFuck
+  'hello-wholesomefuck.wholesome': dialect({ ':>': '>', ':<': '<', ':>>': '+', ':<<': '-', ';<<': '.', ';>>': ',', ';<': '[', ';>': ']' }, 'word'),
+
+  // Whole
+  'hello-whole.whole': captured(/^q\*"(.*)"\*\n$/),
+
+  // water
+  'hello-water.water': source => {
+    let top, variable, out = '';
+    for (const line of source.trimEnd().split('\n')) {
+      if (line[0] === ';' && line.length === 2) top = line[1];
+      else if (line === ')1##') variable = top;
+      else if (line === '%#)1') out += variable;
+      else throw Error('unknown command ' + line);
+    }
+    return out;
+  },
+
+  // Wireless Coolbeans
+  'hello-wireless-coolbeans.wcoolbeans': captured(/^> &(.*)& \$\n$/),
+
+  // 文言Python
+  'hello-wenyan-python.wenyanpy': source => {
+    const [, words] = mustMatch(source, /^曰三詞之合：([^、]+、[^、]+、[^、]+)\n$/);
+    return words.split('、').map(word => word === '空之' ? ' ' : word).join('');
+  },
+
+  // WII2D
+  'hello-wii2d.wii2d': source => {
+    const lines = source.split('\n'), y = lines.findIndex(line => line.includes('!')), x = lines[y].indexOf('!');
+    let value = 0;
+    const commands = {
+      '>': s => s.turn(1, 0), '<': s => s.turn(-1, 0), '^': s => s.turn(0, -1), v: s => s.turn(0, 1),
+      '+': () => value++, '-': () => value--, '*': () => { value *= 2; }, s: () => { value *= value; }, '/': () => { value /= 2; },
+      '~': s => { s.out += String.fromCharCode(value); }, '.': s => { s.running = false; },
+    };
+    for (let i = 0; i < 10; i++) commands[i] = () => { value = i; };
+    return walk(source, commands, { x, y: y - 1 });
+  },
+
+  // WarioLang
+  'hello-wariolang.wariolang': captured(/^Set Prompt to "(.*)"\n$/),
+
+  // Wikitext (esolang)
+  'hello-wikitext-esolang.wikitextlang': captured(/^\[\[(.*)\]\]\{\{WIP\}\}\n$/),
+
+  // WibuScript
+  'hello-wibuscript.wibuscript': captured(/^mite\("(.*)"\)\n$/),
+
+  // W (A)
+  'hello-w-a.wlang': captured(/^(.*)"\n$/),
+
+  // WY-Anglis
+  'hello-wy-anglis.wyanglis': captured(/^I have a string\. It is \*"(.*)"\*\. Output it\.\n$/),
+
+  // WLWLWL
+  'hello-wlwlwl.wlwlwl': captured(/^OnceUponATime\n"(.*)"\nWereTheWordsOf OutputString\nToFind OutputString\n$/),
+
+  // WaidWmy
+  'hello-waidwmy.waidwmy': captured(/^I AM GOING TO SAY "(.*)" BECAUSE I CAN\n$/),
+
+  // Where is my esolang?
+  'hello-where-is-my-esolang.wimesolang': decimals(/I've forgot where I put my \w+ for the (\d+)(?:st|nd|rd|th) time!\nwait\. is my mobile here\?\n?/),
 };

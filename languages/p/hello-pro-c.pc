@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+EXEC SQL INCLUDE SQLCA;
+
+int main() {
+   char hello[14];
+   char *connection = "user/password@database";
+
+   EXEC SQL CONNECT :connection;
+
+   EXEC SQL SELECT 'Hello, world!' INTO :hello FROM DUAL;
+
+   printf("%s\n", hello);
+
+   return 0;
+}

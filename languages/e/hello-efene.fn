@@ -1,0 +1,3 @@
+@public
+run = fn ()
+    io.format("Hello, world!~n")

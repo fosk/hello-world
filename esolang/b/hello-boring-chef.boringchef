@@ -1,0 +1,35 @@
+function HelloWorld{
+  variables{
+    int h = 72
+    int e = 101
+    int l = 108
+    int o = 111
+    int comma = 44
+    int space = 32
+    int w = 119
+    int r = 114
+    int d = 100
+    int other = 33
+    stack hi
+  }
+
+  methods{
+    place other on hi
+    place d on hi
+    place l on hi
+    place r on hi
+    place o on hi
+    place w on hi
+    place space on hi
+    place comma on hi
+    place o on hi
+    place l on hi
+    place l on hi
+    place e on hi
+    place h on hi
+    characterize hi
+    place hi in output
+
+    output(1)
+  }
+}

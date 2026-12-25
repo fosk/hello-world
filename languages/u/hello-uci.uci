@@ -1,0 +1,2 @@
+config greeting 'hello'
+	option text 'Hello, world!'

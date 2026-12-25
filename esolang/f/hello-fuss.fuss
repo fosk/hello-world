@@ -1,0 +1,2 @@
+<sysio>
+sysio.print("Hello, world!")

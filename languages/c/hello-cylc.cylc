@@ -1,0 +1,7 @@
+[scheduling]
+    [[graph]]
+        R1 = hello
+
+[runtime]
+    [[hello]]
+        script = echo "Hello, world!"

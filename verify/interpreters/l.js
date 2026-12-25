@@ -1,6 +1,9 @@
 'use strict';
 // Interpreters for the programs in esolang/l. The README links the page with the rules of each language.
-const { mustMatch, sequence, literals, decimals, binaries, popFrom, brainfuck, dialect, accumulator, walk } = require('../lib/helpers.js');
+const {
+  mustMatch, captured, sequence, literals, decimals, binaries, fromBits, popFrom, builtIn, brainfuck, dialect,
+  accumulator, walk,
+} = require('../lib/helpers.js');
 
 module.exports = {
   // La Weá
@@ -489,5 +492,182 @@ module.exports = {
       else throw Error('unsupported function ' + accumulator);
     }
     throw Error('unexpected end of file');
+  },
+
+  // Lazyfuck
+  'hello-lazyfuck.lazyfuck': dialect({ e: '>', t: '<', a: '+', n: '-', s: '.', r: ',', o: '[', i: ']' }),
+
+  // LETTER
+  'hello-letter-esolang.letter': source => {
+    const [, program] = mustMatch(source, /^Dear, Reader\n([\s\S]*)\nLove, Programer\n$/);
+    return dialect({
+      'You might thinking,': '>', 'But,': '<', 'Very great news!': '+', 'Unpleasent news.': '-',
+      "Well, that's that.": '.', 'I would like to hear from you!': ',', 'So hello!': '[',
+      "Let's move on parhaps?": ']',
+    }, 'line')(program);
+  },
+
+  // Luathon
+  'hello-luathon.luathon': captured(/^print\("(.*)"\)\n$/),
+
+  // LinuxLang
+  'hello-linuxlang.linuxlang': captured(/^linux (.*)\n$/),
+
+  // localhost
+  'hello-localhost.localhost': captured(/^say\("(.*)"\)\n$/),
+
+  // langlang
+  'hello-langlang.langlang': captured(/^say "(.*)" to the console\.\n$/),
+
+  // LambdaWreck
+  'hello-lambdawreck.lambdawreck': captured(/^func hello =:\n  lambda\.str x: \n    pass: "(.*)"\n  end\nend\nout:\n  func\.hello \(x\)\nend\n$/),
+
+  // 가축 농장 (Livestock farm)
+  'hello-livestock-farm.farm': accumulator({ increment: '양', decrement: '닭', print: '소' }),
+
+  // Luke's Box Pseudocode
+  'hello-lukes-box-pseudocode.lbp2': sequence(/PRINTC\[ZERO\]\((?:ADD\[NUM\{(\d+),(\d+)\}\]\()?NUM\{(\d+),(\d+)\}\)?\)\n?/,
+    ([, a = 0, b = 0, c, d]) => String.fromCharCode(a * b + c * d)),
+
+  // Licorne
+  'hello-licorne.licorne': captured(/^hurler\.\$\.aux licornes; \$(.*)\ns'arrêter discrétos\n$/),
+
+  // LOLScript
+  'hello-lolscript.lolscript': captured(/^LOL "(.*)"\n$/),
+
+  // lol waht i cant edit talk pages
+  'hello-lol-waht-i-cant-edit-talk-pages.lolwaht': source => {
+    const lines = source.trim().split('\n'), values = {};
+    let out = '';
+    if (lines.pop() !== 'waht i got banned') throw Error('missing end');
+    for (const line of lines) {
+      const [command, name] = mustMatch(line, /^.*?(?:user:|talk:|this )(\w+)/);
+      const edit = line.match(/^edit user talk:\w+ to (remove|change) (\d+) messages?$/);
+      if (/^user:\w+$/.test(line)) values[name] = 0;
+      else if (!(name in values)) throw Error('unknown user ' + name);
+      else if (edit) values[name] += edit[1] === 'change' ? +edit[2] : -edit[2];
+      else if (command === line && line.startsWith('grr why u do this')) out += String.fromCharCode(values[name]);
+      else throw Error('unknown command ' + line);
+    }
+    return out;
+  },
+
+  // 蓝牙设备已准备连接
+  'hello-lanya-shebei.lanya': captured(/^开机。\n设备已配对至"(.*)"。\n关机。\n$/),
+
+  // Lunchable
+  'hello-lunchable.lunchable': source => {
+    const lines = source.trim().split('\n'), stack = [], pop = popFrom(stack);
+    const amounts = { 'a little cheese': 1, 'a handful of cheese': 10, sauce: 100 };
+    let sign = 1, out = '';
+    if (lines.shift() !== 'open lunchable') throw Error('missing start');
+    for (const line of lines) {
+      const amount = amounts[line.match(/^put (.*) on$/)?.[1]];
+      if (amount) stack.push(pop() + sign * amount);
+      else if (line === 'place dough') stack.push(0);
+      else if (line === 'put pepporoni on') sign = -sign;
+      else if (line === 'take bite of pizza') out += String.fromCharCode(stack.at(-1));
+      else if (line === 'eat pizza') pop();
+      else throw Error('unknown command ' + line);
+    }
+    return out;
+  },
+
+  // Lightlang
+  'hello-lightlang.lightlang': source => {
+    let bit = 0, bits = '';
+    for (const x of source.replace(/\s/g, '')) {
+      if (x === '^') bit = 1 - bit;
+      else if (x === '!') bits += bit;
+      else throw Error('unknown command ' + x);
+    }
+    return fromBits(bits, 7);
+  },
+
+  // L (esolang)
+  'hello-l-esolang.lesolang': source => {
+    let first = 0, second = 0, out = '';
+    for (const x of source) {
+      if (x === 'l') first++;
+      else if (x === 'L') second++;
+      else if (x === 'w') first *= second;
+      else if (x === '\n') {
+        out += String.fromCharCode(first);
+        first = 0;
+      } else throw Error('unknown command ' + x);
+    }
+    return out;
+  },
+
+  // Lorem ipsum dolor sit amet, … KUMQUATS
+  'hello-lorem-ipsum-kumquats.kumquats': source => {
+    const lines = source.trim().split('\n'), kumquats = {};
+    let pointer = 1, out = '';
+    if (lines.shift() !== 'Lorem ipsum dolor sit amet') throw Error('missing start');
+    for (const line of lines) {
+      const [, command, number] = mustMatch(line, /^(Quattor|Quinque|Bundle KUMQUAT!!!!!|Kumquatland)(?: (\d+))?$/);
+      if (command === 'Quattor') kumquats[pointer] = (kumquats[pointer] || 0) + +number;
+      else if (command === 'Quinque') kumquats[pointer] = (kumquats[pointer] || 0) - number;
+      else if (command === 'Kumquatland') out += String.fromCharCode(...Object.values(kumquats));
+      else pointer = +number;
+    }
+    return out;
+  },
+
+  // Lookie lookie for cookie
+  'hello-lookie-lookie-for-cookie.cookie': sequence(/👀◀️((?:🍪)+)\n👀▶️🍪\n?/, m => String.fromCharCode([...m[1]].length)),
+
+  // Loader
+  'hello-loader.loader': captured(/^printf "(.*)"\n$/),
+
+  // Luasm
+  'hello-luasm.luasm': captured(/^function main\(PE_CONSOLE\)\n printf\("(.*)"\)\nend\n$/),
+
+  // Luminol
+  'hello-luminol.luminol': captured(/^prints\("(.*)"\);\n$/),
+
+  // Leocode
+  'hello-leocode.leocode': literals(/→?'(.)\./),
+
+  // Linecode
+  'hello-linecode.linecode': source => {
+    // Write 13 values: c and a character, or ss for the space; sl ends the line.
+    const [, count, list] = mustMatch(source, /^w(\d\d)(.*)sl\n$/), values = list.match(/ss|c./g);
+    if (values.join('') !== list || values.length !== +count) throw Error('unexpected values');
+    return values.map(value => value === 'ss' ? ' ' : value[1]).join('') + '\n';
+  },
+
+  // LRIP
+  'hello-lrip.lrip': source => {
+    const stack = [0];
+    return sequence(/([LRIP+])/, ([, command]) => {
+      if (command === 'P') return String.fromCharCode(stack.at(-1));
+      if (command === '+') stack.push(0);
+      else if (command === 'I') stack.push(stack.pop() + 1);
+      else stack.push(command === 'L' ? stack.pop() << 1 : stack.pop() >> 1);
+      return '';
+    })(source);
+  },
+
+  // Losescript
+  'hello-losescript.losescript': builtIn('H'),
+
+  // LLvlN
+  'hello-llvln.llvln': decimals(/(?:RECIPE\n)?SET SOUP (\d+)\nSERVE SOUP CHAR\n?/),
+
+  // Lack
+  'hello-lack.lack': decimals(/L(\d+) P \.\n?/),
+
+  // LTMCBCBYCII
+  'hello-ltmcbcbycii.ltmcbcbycii': source => {
+    const shelf = [], lines = source.trim().split('\n');
+    const size = mustMatch(lines[1], /^DO MATERIALIZE \$1 \^(\d+)$/)[1];
+    for (const line of lines.slice(2, -1)) {
+      const [, place, code] = mustMatch(line, /^DO \$1 \^(\d+): (\d+)$/);
+      if (+place > size) throw Error('the shelf is too small');
+      shelf[place - 1] = String.fromCharCode(code);
+    }
+    if (lines[0] !== 'DO ACQUIRE "lib.std"' || lines.at(-1) !== 'DO WRITE "<sout>" $1') throw Error('unexpected program');
+    return shelf.join('');
   },
 };

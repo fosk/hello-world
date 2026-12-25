@@ -1,8 +1,8 @@
 'use strict';
 // Interpreters for the programs in esolang/m. The README links the page with the rules of each language.
 const {
-  STEP_LIMIT, mustMatch, sequence, literals, decimals, reversedString, codeList, fromBits, popFrom, atomicNumber,
-  matchBrackets, brainfuck, dialect, accumulator, tapeText, walk, chicken,
+  STEP_LIMIT, mustMatch, captured, sequence, literals, decimals, reversedString, codeList, fromBits, popFrom,
+  builtIn, atomicNumber, matchBrackets, brainfuck, dialect, accumulator, tapeText, walk, chicken,
 } = require('../lib/helpers.js');
 
 module.exports = {
@@ -898,5 +898,185 @@ module.exports = {
       else if (command === '[' && !value || command === ']' && value) i = jumps[i];
     }
     return out;
+  },
+
+  // Malbrain
+  'hello-malbrain.malbrain': source => {
+    let command = 0, program = '';
+    for (const x of source) {
+      if (x === '>') command = (command + 1) % 8;
+      if (x === '.') program += '><+-.,[]'[command];
+    }
+    return brainfuck(program);
+  },
+
+  // Microscript II
+  'hello-microscript-ii.microscript2': captured(/^"(.*)"\n$/),
+
+  // maybe
+  'hello-maybe.maybe': captured(/^"(.*)" println \.\n$/),
+
+  // Methesis
+  'hello-methesis.methesis': captured(/^main\(output\(string\(“(.*)”\)\)\)\n$/),
+
+  // MIG
+  'hello-mig.mig': captured(/^0"(.*)"\n$/),
+
+  // mdown
+  'hello-mdown.mdown': captured(/^([^*_#`>]*)$/),
+
+  // Moescript
+  'hello-moescript.moescript': captured(/^\[OWO\/main\]\n<UWU\/main>\n\[nya~\/(.*)\]\n<\\UWU>\n$/),
+
+  // Made up grammar rules
+  'hello-made-up-grammar-rules.grammar': captured(/^a sentence ends with "(.*)"\n$/),
+
+  // M?!
+  'hello-m-question-bang.mqb': source => {
+    let mode = 0;
+    return brainfuck([...source.replace(/\s/g, '')].map(x => {
+      if (x === 'm') mode = (mode + 1) % 4;
+      return x === 'm' ? '' : ['+-', '><', '[]', '.,'][mode]['?!'.indexOf(x)];
+    }).join(''));
+  },
+
+  // Messyscript
+  'hello-messyscript.messyscript': dialect({
+    "20ri-4;t[5;t'[y;e'teu;354y;;56;'5lu;y65l'ytyl';ry;rtly;t'yl'r;y'": '+',
+    "];ae][flw[er.[w;r';ew.'rt;e';,erf/r;t.e'.fre.f'r;.rg;el[rw][p43p3": '-',
+    "930pl[wer;lr[p[lwetl[erwltrewt[er;t3l.t;43.';w]er\\e]e;g[er.][.rt[.e[w]r[": '<',
+    "\\];[]lr[plp[r[pelpr[,gp[lsp[glr[pt,g[pr,g[lsg[plfsdgdsfpl[erlt[lwt[43[]5l4[;.tr.": '>',
+    "][][e[w]prepf][eg]rpe[t]lre[]lgr]o320wr89`]2l1]p`l23pr2o4]2lf]2;r][32;r][2``]234;][23": '.',
+    "]\\]p][l[weo[p4o40ti40er0iteotp[r]23;[rle[wptlo34wtp[rel[1;`][l3[l[rplew[fl[`1[l[wlr[pewlr[p": ',',
+    "\\];[]fl[roeotp[ore][gper][g;rw][;g][r;eg][le]f[el]f]w[r][wper][pwtlregl]erl][;]e;][e;t[erpt][p": '[',
+    "\\[]pe[3202-432o-0rkepk[1[pwplwpflerp[glep[r[er[pe[tpre][]t\\][p[0-=30-323-=232[r[ept[erg[erpt]": ']',
+  }, 'line'),
+
+  // Mox
+  'hello-mox.mox': source => {
+    const lines = source.trim().split('\n'), cells = [0];
+    let pointer = 0, out = '';
+    for (let i = 0, steps = 0; i < lines.length; i++) {
+      if (++steps > STEP_LIMIT) throw Error('step limit');
+      const [, command, a, b] = mustMatch(lines[i], /^(m|i|(?=!)|(?=g))(?:!(\d+)|g(\d+,\d+))?$/);
+      if (command === 'm') cells[++pointer] ??= 0;
+      else if (command === 'i') cells[pointer]++;
+      else if (a) out += String.fromCharCode(cells[a]);
+      else {
+        const [line, limit] = b.split(',').map(Number);
+        if (cells[pointer] <= limit) i = line - 2;
+      }
+    }
+    return out;
+  },
+
+  // Mail
+  'hello-mail-esolang.mail': captured(/^"(.*)" @ ;\n$/),
+
+  // MinskyX
+  'hello-minskyx.minskyx': decimals(/c0 = (\d+)\noutputascii\(c0\)\n?/),
+
+  // Mindwhipper
+  'hello-mindwhipper.mindwhipper': source => {
+    const steps = { '+': 1, '-': -1, ']': 10, '[': -10 };
+    let cell = 0, out = '';
+    for (const x of source.replace(/\s/g, '')) {
+      if (x === '.') out += String.fromCharCode(cell);
+      else if (x in steps) cell += steps[x];
+      else throw Error('unknown command ' + x);
+    }
+    return out;
+  },
+
+  // moar cheese :3
+  'hello-moar-cheese-3.moarcheese': literals(/\((.)\) ?/),
+
+  // Meow (tommyaweosme)
+  'hello-meow-tommyaweosme.meowt': captured(/^meow\("(.*)"\)\n$/),
+
+  // ->
+  'hello-minusgreater.minusgreater': captured(/^\\p(.*)\n$/),
+
+  // Multiline
+  'hello-multiline.multiline': captured(/^print\("(.*)"\)\n$/),
+
+  // mihaieso esomixup
+  'hello-mihaieso-esomixup.esomixup': builtIn('w'),
+
+  // Moditape
+  'hello-moditape.mt': literals(/([^[\]|_:#&?])\]?/),
+
+  // MarkupL
+  'hello-markupl.markupl': captured(/^"(.*)"\n$/),
+
+  // Minipy
+  'hello-minipy.minipy': captured(/^p\("(.*)"\)\n$/),
+
+  // MUSYS
+  'hello-musys.musys': captured(/^"(.*)" \$\n$/),
+
+  // MatrixLang
+  'hello-matrixlang.matrixlang': captured(/^trace "(.*)"\n$/),
+
+  // Manuever
+  'hello-manuever.manuever': captured(/^P\((.*)\)\n$/),
+
+  // Minic
+  'hello-minic.minic': captured(/^main\(\)\{puts\("(.*)"\);\}\n$/),
+
+  // Minkolang
+  'hello-minkolang.minkolang': captured(/^"(.*)"\(O\)\.\n$/),
+
+  // Merucik
+  'hello-merucik.merucik': captured(/^"(.*)"\[\.<\]\n$/),
+
+  // MultiScript
+  'hello-multiscript.multiscript': source => {
+    const main = mustMatch(source, /^@PROGRAM_NAME\n[\s\S]*\n@main\n([\s\S]*)\n\n@cleanup\n$/)[1];
+    return mustMatch(main, /^->A: \{\n    print "(.*)"\n    end\n\}$/)[1];
+  },
+
+  // MacroBeep
+  'hello-macrobeep.macrobeep': source => mustMatch(source, /^macro main\n  pr (\S+)\n$/)[1].replace(/\[\]/g, ' '),
+
+  // -string
+  'hello-minus-string.minusstring': source => {
+    // Each word starts with a hyphen; a hyphen alone is a space.
+    const words = mustMatch(source, /^-out = (.*)\n$/)[1].split(' ');
+    return words.map(word => mustMatch(word, /^-(.*)$/)[1] || ' ').join('');
+  },
+
+  // MeawLang
+  'hello-meawlang.meaw': (() => {
+    let value = 0;
+    return sequence(/M([iye])(a+)w\s*/, ([, command, count]) => {
+      if (command === 'e') return String.fromCharCode(value).repeat(count.length);
+      value += command === 'i' ? count.length : -count.length;
+      return '';
+    });
+  })(),
+
+  // MikuLang
+  'hello-mikulang.mikulang': source => {
+    let value = 0, out = '';
+    const lines = mustMatch(source, /^([^]*)\nZundamon\n$/)[1].split('\n');
+    for (const line of lines) {
+      const [, command, number] = mustMatch(line, /^(Miku|Teto|Gumi)(?: (\d+))?$/);
+      if (command === 'Gumi') out += String.fromCharCode(value);
+      else value += command === 'Miku' ? +number : -number;
+    }
+    return out;
+  },
+
+  // MetaGolfScript
+  'hello-metagolfscript.metagolfscript': captured(/^'(.*)'\n$/),
+
+  // Morse-Assembly-Language
+  'hello-morse-assembly-language.morseasm': source => {
+    const letters = { '.-': 'A', '--': 'M', '---': 'O', '..-': 'U', '-': 'T', '...-': 'V', '-..-': 'X', '--..--': ',' };
+    const digits = ['-----', '.----', '..---', '...--', '....-', '.....', '-....', '--...', '---..', '----.'];
+    const decode = word => word.split(' ').map(x => letters[x] || digits.indexOf(x)).join('');
+    const lines = source.trim().split('\n').map(line => line.split(' / ').map(decode).join(' '));
+    return decimals(/MOV AX, (\d+)\nOUT AX\n?/)(lines.join('\n'));
   },
 };

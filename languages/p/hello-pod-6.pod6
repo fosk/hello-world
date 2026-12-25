@@ -1,0 +1,3 @@
+=begin pod
+Hello, world!
+=end pod

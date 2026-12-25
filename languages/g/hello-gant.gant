@@ -1,0 +1,5 @@
+target(hello: 'Prints a greeting') {
+    println 'Hello, world!'
+}
+
+setDefaultTarget(hello)

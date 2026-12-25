@@ -1,6 +1,10 @@
 'use strict';
 // Interpreters for the programs in esolang/i. The README links the page with the rules of each language.
-const { mustMatch, sequence, literals, decimals, hexadecimals, fromBits, brainfuck, dialect, accumulator } = require('../lib/helpers.js');
+const {
+  STEP_LIMIT, mustMatch, captured, sequence, literals, decimals, hexadecimals, fromBits, matchBrackets, brainfuck,
+  dialect, phrases, accumulator, befunge,
+} = require('../lib/helpers.js');
+const readPng = require('../lib/png.js');
 
 module.exports = {
   // ΙΧΘΥΣ
@@ -291,4 +295,113 @@ module.exports = {
 
   // Inverted
   'hello-inverted.inverted': source => dialect({ dec: '+', inc: '-', left: '>', right: '<', text: '.', while: '[', end: ']' }, 'line')(source),
+
+  // I use Arch btw
+  'hello-i-use-arch-btw.archbtw': dialect({ i: '>', use: '<', arch: '+', linux: '-', btw: '.', by: ',', the: '[', way: ']' }, 'word'),
+
+  // InternationalFuck
+  'hello-internationalfuck.interfuck': phrases({
+    'you put it down like new york city': '>', 'i never sleep': '<', 'wild like los angeles': '+',
+    'my fantasy': '-', 'hotter than miami': '.', 'i feel the heat': ',', 'oh oh oh oh': '[',
+    "it's international love": ']',
+  }, { ignoreCase: true }),
+
+  // Initialization
+  'hello-initialization.init': captured(/^main = putStrLn "(.*)"\n$/),
+
+  // i (esolang)
+  'hello-i-befunge.ibefunge': captured(/^: (.*)\n$/),
+
+  // !INTERNET
+  'hello-internet.internet': captured(/^"(.*)"\n$/),
+
+  // Inputfish
+  'hello-inputfish.inputfish': literals(/o(.)/),
+
+  // Ilı
+  'hello-ili.ili': accumulator({ increment: 'I', decrement: 'l', print: 'ı' }),
+
+  // 'interbasic
+  'hello-interbasic.interbasic': captured(/^READ "(.*)"\nDATA\n$/),
+
+  // Ifthen
+  'hello-ifthen.ifthen': captured(/^If\(True\) Then Do All The Things Below\{\n  Print "(.*)" to the Console;\n\}\n$/),
+
+  // Implieses
+  'hello-implieses.implieses': source => {
+    let state = [...source.replace(/\s/g, '')].map(Number);
+    for (let steps = 0; state[0] !== 0; steps++) {
+      if (steps > STEP_LIMIT) throw Error('step limit');
+      if (state.length % 2) state.push(0);
+      state = Array.from({ length: state.length / 2 }, (_, i) => {
+        const [a, b] = state.slice(2 * i, 2 * i + 2);
+        return +(!a || b);
+      });
+    }
+    return fromBits(state.slice(1).join(''), 8);
+  },
+
+  // Idego
+  'hello-idego.idego': source => {
+    let cell = 0;
+    return sequence(/(-?\d+|OUT) 1\n?/, ([, value]) => {
+      if (value === 'OUT') return String.fromCharCode(cell);
+      cell += +value;
+      return '';
+    })(source);
+  },
+
+  // Improbable
+  'hello-improbable.improbable': captured(/^`(.*)`\n$/),
+
+  // IntStr
+  'hello-intstr.intstr': captured(/^clr\(\)\nconcat\("(.*)"\)\noutpstr\(\)\n$/),
+
+  // ifunge
+  'hello-ifunge.png': file => {
+    const brightest = color => Math.max(...color.match(/../g).map(channel => parseInt(channel, 16)));
+    const text = readPng(file).pixels.map(row => String.fromCharCode(...row.map(brightest)));
+    return befunge(text.join('\n') + '\n');
+  },
+
+  // Infbf
+  'hello-infbf.infbf': source => {
+    // Each cell is named after the dimensions where the pointer is on the second side.
+    const program = [...source.trim()], jumps = matchBrackets(program), cells = {}, sides = new Set();
+    let dimension = 0, out = '';
+    for (let i = 0, steps = 0; i < program.length; i++) {
+      if (++steps > STEP_LIMIT) throw Error('step limit');
+      const x = program[i], name = [...sides].sort((a, b) => a - b).join();
+      const cell = cells[name] ?? 0;
+      if (x === '>') dimension++;
+      else if (x === '<') dimension--;
+      else if (x === '|') sides.delete(dimension) || sides.add(dimension);
+      else if (x === '+') cells[name] = (cell + 1) % 256;
+      else if (x === '-') cells[name] = (cell + 255) % 256;
+      else if (x === '.') out += String.fromCharCode(cell);
+      else if (x === '[') i = cell ? i : jumps[i];
+      else if (x === ']') i = cell ? jumps[i] : i;
+      else throw Error('unknown command ' + x);
+    }
+    return out;
+  },
+
+  // ITMR
+  'hello-itmr.itmr': accumulator({ increment: '+', decrement: '-', print: ':' }),
+
+  // imput
+  'hello-imput.imput': captured(/^ouput\("(.*)"\)\n$/),
+
+  // Ideadfish
+  'hello-ideadfish.png': file => {
+    const commands = { '7f0000': 'i', '007f7f': 'd', '00007f': 's', '7f7f7f': 'o' }, { pixels } = readPng(file);
+    if (pixels.length !== 1) throw Error('the image must have a single row');
+    return accumulator({ increment: 'i', decrement: 'd', square: 's', print: 'o' })(pixels[0].map(color => commands[color]).join(''));
+  },
+
+  // Infinite commands???
+  'hello-infinite-commands.infinitecommands': captured(/^print\n(.*)\n$/),
+
+  // ∞
+  'hello-infinity-esolang.infinity': captured(/^→「(.*)」\n$/),
 };

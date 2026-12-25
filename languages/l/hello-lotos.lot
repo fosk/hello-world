@@ -1,0 +1,5 @@
+(* the process offers the text at the gate v *)
+process Hello [v] : exit :=
+  v ! "Hello, world!" ;
+  exit
+endproc

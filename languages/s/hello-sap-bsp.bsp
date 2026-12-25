@@ -1,0 +1,5 @@
+<%@page language="abap"%>
+<html><body>
+<% data greeting type string value 'Hello, world!'. %>
+<%= greeting %>
+</body></html>

@@ -1,0 +1,10 @@
+package require XOTcl
+namespace import xotcl::*
+
+Class Greeter
+Greeter instproc greet {} {
+    puts "Hello, world!"
+}
+
+Greeter greeter
+greeter greet

@@ -1,0 +1,3 @@
+_printf("Hello, world!\n");
+
+escape 0;

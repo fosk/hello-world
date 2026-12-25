@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Hello</class>
+ <widget class="QWidget" name="Hello">
+  <widget class="QLabel" name="greeting">
+   <property name="text">
+    <string>Hello, world!</string>
+   </property>
+  </widget>
+ </widget>
+</ui>

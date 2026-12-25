@@ -1,0 +1,4 @@
+(define-service (hello)
+  (<HTML>
+    (<HEAD> (<TITLE> "Greeting"))
+    (<BODY> "Hello, world!")))

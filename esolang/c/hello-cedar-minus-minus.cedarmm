@@ -1,0 +1,2 @@
+include IO.
+IO::puts << "Hello, world!".

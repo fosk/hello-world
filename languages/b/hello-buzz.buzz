@@ -1,0 +1,5 @@
+import "std";
+
+fun main() > void {
+    std\print("Hello, world!");
+}

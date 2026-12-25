@@ -1,0 +1,10 @@
+{
+  "StartAt": "Hello",
+  "States": {
+    "Hello": {
+      "Type": "Pass",
+      "Result": "Hello, world!",
+      "End": true
+    }
+  }
+}
